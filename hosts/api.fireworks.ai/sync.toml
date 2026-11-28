@@ -31,6 +31,10 @@ pin = "pinned"
 model = "z-ai/glm-5.2"
 pin = "pinned"
 
+["accounts/fireworks/models/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
 ["accounts/fireworks/models/inkling"]
 model = "thinkingmachines/inkling"
 pin = "pinned"

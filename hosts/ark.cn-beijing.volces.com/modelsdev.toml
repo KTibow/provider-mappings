@@ -78,6 +78,10 @@ pin = "pinned"
 model = "bytedance-seed/seed-evolving"
 pin = "pinned"
 
+["doubao-seed-translation-250915"]
+model = "bytedance-seed/seed-translation"
+pin = "pinned"
+
 ["glm-5-2-260617"]
 model = "z-ai/glm-5.2"
 pin = "pinned"

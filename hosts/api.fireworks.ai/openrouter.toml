@@ -22,10 +22,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
-["accounts/fireworks/models/gpt-oss-120b"]
-model = "openai/gpt-oss-120b"
-pin = "pinned"
-
 ["accounts/fireworks/models/hy4-flash"]
 model = "tencent/hy4-flash"
 pin = "pinned"

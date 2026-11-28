@@ -339,10 +339,6 @@ pin = "pinned"
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
 
-["fugu-max"]
-model = "sakana/fugu-max"
-pin = "pinned"
-
 ["fugu-ultra"]
 model = "sakana/fugu-ultra"
 pin = "pinned"
@@ -369,6 +365,10 @@ pin = "pinned"
 
 ["gemini-3.1-flash-lite"]
 model = "google/gemini-3.1-flash-lite"
+pin = "pinned"
+
+["gemini-3.1-pro-preview"]
+model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
 
 ["gemini-3.5-flash-lite"]
@@ -409,10 +409,6 @@ pin = "pinned"
 
 ["gemini-flash-latest"]
 model = "~google/gemini-flash-latest"
-pin = "floating"
-
-["gemini-pro-latest"]
-model = "~google/gemini-pro-latest"
 pin = "floating"
 
 ["gemma-2-27b-it"]
@@ -579,10 +575,6 @@ pin = "pinned"
 model = "openai/gpt-4o-2024-11-20"
 pin = "pinned"
 
-["gpt-4o-mini-2024-07-18"]
-model = "openai/gpt-4o-mini-2024-07-18"
-pin = "pinned"
-
 ["gpt-5"]
 model = "openai/gpt-5"
 pin = "pinned"
@@ -605,10 +597,6 @@ pin = "pinned"
 
 ["gpt-5.1-codex"]
 model = "openai/gpt-5.1-codex"
-pin = "pinned"
-
-["gpt-5.1-codex-max"]
-model = "openai/gpt-5.1-codex-max"
 pin = "pinned"
 
 ["gpt-5.1-codex-mini"]
@@ -728,6 +716,10 @@ model = "ibm-granite/granite-4.2-8b"
 pin = "pinned"
 
 ["grok-4.20"]
+model = "x-ai/grok-4.20"
+pin = "pinned"
+
+["grok-4.20-0309-reasoning"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
 
@@ -1005,10 +997,6 @@ pin = "pinned"
 
 ["mistral-large-4-1t-a52b"]
 model = "mistralai/mistral-large-4-0"
-pin = "pinned"
-
-["mistral-medium-3"]
-model = "mistralai/mistral-medium-3"
 pin = "pinned"
 
 ["mistral-medium-3.5"]

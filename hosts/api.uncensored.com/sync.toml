@@ -3,18 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["aion-3-5"]
-model = "aion-labs/aion-3.5"
-pin = "pinned"
-
-["aion-3-5-mini"]
-model = "aion-labs/aion-3.5-mini"
-pin = "pinned"
-
-["aion-labs.aion-2-0"]
-model = "aion-labs/aion-2.0"
-pin = "pinned"
-
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -163,6 +151,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["gemini-omni-1-2-flash"]
+model = "google/gemini-omni-1.2-flash"
+pin = "pinned"
+
 ["gemma-3-27b-it"]
 model = "google/gemma-3-27b-it"
 pin = "pinned"
@@ -283,6 +275,10 @@ pin = "pinned"
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
+["gpt-6.1-terra-pro"]
+model = "openai/gpt-6.1-terra-pro"
+pin = "pinned"
+
 ["gpt-61-sol"]
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
@@ -343,8 +339,24 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
+["hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+
+["hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+
 ["inkling"]
 model = "thinkingmachines/inkling"
+pin = "pinned"
+
+["inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
+["inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
 ["kimi-k2"]
@@ -391,6 +403,10 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["mimo-v2-6-flash-mopd"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
+pin = "pinned"
+
 ["minimax-m2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"
@@ -403,12 +419,12 @@ pin = "pinned"
 model = "mistralai/ministral-14b-2512"
 pin = "pinned"
 
-["mistral-large"]
-model = "mistralai/mistral-large"
-pin = "pinned"
-
 ["mistral-small-3.2-24b-instruct"]
 model = "mistralai/mistral-small-3.2-24b-instruct"
+pin = "pinned"
+
+["muse-ember"]
+model = "meta/muse-ember"
 pin = "pinned"
 
 ["muse-spark-open"]
@@ -443,24 +459,16 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
+["pixtral-large-2502"]
+model = "mistralai/pixtral-large-2502"
+pin = "pinned"
+
 ["qwen-3-6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
 ["qwen-3-8-2-4t-a95b"]
 model = "qwen/qwen3.8-2.4t-a95b"
-pin = "pinned"
-
-["qwen-3-8-flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
-["qwen-3-8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
-
-["qwen-4-max"]
-model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["qwen3-235b-a22b-2507"]

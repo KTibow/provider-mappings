@@ -2,20 +2,16 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["ByteDance-Seed/UI-TARS-1.5-7B"]
+model = "bytedance/ui-tars-1.5-7b"
+pin = "pinned"
+
 ["CohereLabs/command-a-plus-05-2026-bf16"]
 model = "cohere/command-a-plus"
 pin = "pinned"
 
 ["Gryphe/MythoMax-L2-13b"]
 model = "gryphe/mythomax-l2-13b"
-pin = "pinned"
-
-["MiniMaxAI/MiniMax-M2"]
-model = "minimax/minimax-m2"
-pin = "pinned"
-
-["MiniMaxAI/MiniMax-M2.1"]
-model = "minimax/minimax-m2.1"
 pin = "pinned"
 
 ["MiniMaxAI/MiniMax-M2.5"]
@@ -34,12 +30,12 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["NousResearch/Hermes-3-Llama-3.1-70B"]
-model = "nousresearch/hermes-3-llama-3.1-70b"
-pin = "pinned"
-
 ["NousResearch/Hermes-4-405B"]
 model = "nousresearch/hermes-4-405b"
+pin = "pinned"
+
+["Qwen/Qwen2.5-72B-Instruct"]
+model = "qwen/qwen-2.5-72b-instruct"
 pin = "pinned"
 
 ["Qwen/Qwen2.5-Coder-32B-Instruct"]
@@ -54,10 +50,6 @@ pin = "pinned"
 model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 
-["Qwen/Qwen3-235B-A22B-Thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
-pin = "pinned"
-
 ["Qwen/Qwen3-30B-A3B"]
 model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
@@ -68,10 +60,6 @@ pin = "pinned"
 
 ["Qwen/Qwen3-32B"]
 model = "qwen/qwen3-32b"
-pin = "pinned"
-
-["Qwen/Qwen3-8B"]
-model = "alibaba/qwen3-8b"
 pin = "pinned"
 
 ["Qwen/Qwen3-Coder-30B-A3B-Instruct"]
@@ -106,8 +94,8 @@ pin = "pinned"
 model = "qwen/qwen3-vl-30b-a3b-instruct"
 pin = "pinned"
 
-["Qwen/Qwen3.5-122B-A10B"]
-model = "qwen/qwen3.5-122b-a10b"
+["Qwen/Qwen3-VL-8B-Instruct"]
+model = "qwen/qwen3-vl-8b-instruct"
 pin = "pinned"
 
 ["Qwen/Qwen3.5-27B"]
@@ -146,10 +134,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
-["Qwen/Qwen3.8-Flash-Next-FP8"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
 ["RekaAI/reka-edge-2603"]
 model = "rekaai/reka-edge"
 pin = "pinned"
@@ -160,14 +144,6 @@ pin = "pinned"
 
 ["Undi95/ReMM-SLERP-L2-13B"]
 model = "undi95/remm-slerp-l2-13b"
-pin = "pinned"
-
-["XiaomiMiMo/MiMo-V2.5"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-
-["XiaomiMiMo/MiMo-V2.5-Pro"]
-model = "xiaomi/mimo-v2.5-pro"
 pin = "pinned"
 
 ["XiaomiMiMo/MiMo-V2.6-Flash-MOPD"]
@@ -182,20 +158,8 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
 
-["aisingapore/Gemma-SEA-LION-v4-27B-IT"]
-model = "aisingapore/gemma-sea-lion-v4-27b-it"
-pin = "pinned"
-
-["alpindale/WizardLM-2-8x22B"]
-model = "microsoft/wizardlm-2-8x22b"
-pin = "pinned"
-
 ["anthracite-org/magnum-v4-72b"]
 model = "anthracite-org/magnum-v4-72b"
-pin = "pinned"
-
-["deepseek-ai/DeepSeek-R1"]
-model = "deepseek/deepseek-r1"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-R1-0528"]
@@ -204,10 +168,6 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V3"]
 model = "deepseek/deepseek-chat"
-pin = "pinned"
-
-["deepseek-ai/DeepSeek-V3-0324"]
-model = "deepseek/deepseek-chat-v3-0324"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V3.1"]
@@ -282,16 +242,8 @@ pin = "pinned"
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
 
-["inclusionAI/Ling-3.0-flash-Fin"]
-model = "inclusionai/ling-3.0-flash-fin"
-pin = "pinned"
-
 ["inclusionAI/Ling-3.0-flash-VL"]
 model = "inclusionai/ling-3.0-flash-vl"
-pin = "pinned"
-
-["inclusionAI/Ling-3.1-flash"]
-model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
 ["inclusionAI/LingSante-3.1-air-VL"]
@@ -304,10 +256,6 @@ pin = "pinned"
 
 ["meta-llama/Llama-3.1-8B-Instruct"]
 model = "meta-llama/llama-3.1-8b-instruct"
-pin = "pinned"
-
-["meta-llama/Llama-3.2-1B-Instruct"]
-model = "meta-llama/llama-3.2-1b-instruct"
 pin = "pinned"
 
 ["meta-llama/Llama-3.2-3B-Instruct"]
@@ -338,20 +286,12 @@ pin = "pinned"
 model = "meta/muse-spark-open"
 pin = "pinned"
 
+["microsoft/phi-4"]
+model = "microsoft/phi-4"
+pin = "pinned"
+
 ["mistralai/Mistral-Large-4-1T-A52B"]
 model = "mistralai/mistral-large-4-0"
-pin = "pinned"
-
-["moonshotai/Kimi-K2-Instruct"]
-model = "moonshotai/kimi-k2"
-pin = "pinned"
-
-["moonshotai/Kimi-K2-Instruct-0905"]
-model = "moonshotai/kimi-k2-0905"
-pin = "pinned"
-
-["moonshotai/Kimi-K2-Thinking"]
-model = "moonshotai/kimi-k2-thinking"
 pin = "pinned"
 
 ["moonshotai/Kimi-K2.5"]
@@ -394,10 +334,6 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
-["nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4"]
-model = "nvidia/nemotron-3.5-super-vl"
-pin = "pinned"
-
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
@@ -412,18 +348,6 @@ pin = "pinned"
 
 ["reflection/Beam-1.0-501B-A23B"]
 model = "reflection/beam-1.0-501b-a23b"
-pin = "pinned"
-
-["stepfun-ai/Step-3.5-Flash"]
-model = "stepfun/step-3.5-flash"
-pin = "pinned"
-
-["stepfun-ai/Step-3.7-Flash"]
-model = "stepfun/step-3.7-flash"
-pin = "pinned"
-
-["tencent/Hy3"]
-model = "tencent/hy3"
 pin = "pinned"
 
 ["tencent/Hy4"]
@@ -454,32 +378,8 @@ pin = "pinned"
 model = "thinkingmachines/inkling-small"
 pin = "pinned"
 
-["zai-org/AutoGLM-Phone-9B-Multilingual"]
-model = "z-ai/autoglm-phone-9b-multilingual"
-pin = "pinned"
-
-["zai-org/GLM-4.5"]
-model = "z-ai/glm-4.5"
-pin = "pinned"
-
-["zai-org/GLM-4.5-Air"]
-model = "z-ai/glm-4.5-air"
-pin = "pinned"
-
-["zai-org/GLM-4.5V"]
-model = "z-ai/glm-4.5v"
-pin = "pinned"
-
 ["zai-org/GLM-4.6"]
 model = "z-ai/glm-4.6"
-pin = "pinned"
-
-["zai-org/GLM-4.6V"]
-model = "z-ai/glm-4.6v"
-pin = "pinned"
-
-["zai-org/GLM-4.6V-Flash"]
-model = "z-ai/glm-4.6v-flash"
 pin = "pinned"
 
 ["zai-org/GLM-4.7"]
@@ -492,10 +392,6 @@ pin = "pinned"
 
 ["zai-org/GLM-5"]
 model = "z-ai/glm-5"
-pin = "pinned"
-
-["zai-org/GLM-5.1"]
-model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["zai-org/GLM-5.2"]

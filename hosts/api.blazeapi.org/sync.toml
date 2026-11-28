@@ -333,11 +333,6 @@ model = "anthropic/claude-opus-4.8"
 pin = "pinned"
 quant = "fp16"
 
-["claude-opus-4.5"]
-model = "anthropic/claude-opus-4.5"
-pin = "pinned"
-quant = "fp16"
-
 ["claude-opus-4.6"]
 model = "anthropic/claude-opus-4.6"
 pin = "pinned"
@@ -390,11 +385,6 @@ quant = "fp16"
 
 ["deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-quant = "fp16"
-
-["deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 quant = "fp16"
 
@@ -1179,11 +1169,6 @@ model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 quant = "fp16"
 
-["qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
-pin = "pinned"
-quant = "fp16"
-
 ["qwen3-32b"]
 model = "qwen/qwen3-32b"
 pin = "pinned"
@@ -1216,6 +1201,11 @@ quant = "fp16"
 
 ["qwen3.6-27b"]
 model = "qwen/qwen3.6-27b"
+pin = "pinned"
+quant = "fp16"
+
+["qwen3.8-2.4t-a95b"]
+model = "qwen/qwen3.8-2.4t-a95b"
 pin = "pinned"
 quant = "fp16"
 

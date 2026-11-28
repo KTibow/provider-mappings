@@ -15,20 +15,8 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["ag/gemini-4-argon"]
-model = "google/gemini-4-argon"
-pin = "pinned"
-
-["ag/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
-pin = "pinned"
-
-["ag/gemini-4-neon"]
-model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["ali/glm-5.2"]
@@ -1600,16 +1588,40 @@ pin = "floating"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
+["orca/anthropic/claude-fable-5.1"]
+model = "anthropic/claude-fable-5.1"
+pin = "pinned"
+
 ["orca/anthropic/claude-fable-5.2"]
 model = "anthropic/claude-fable-5.2"
 pin = "pinned"
 
-["orca/anthropic/claude-opus-5.5"]
-model = "anthropic/claude-opus-5.5"
+["orca/anthropic/claude-opus-4.8"]
+model = "anthropic/claude-opus-4.8"
+pin = "pinned"
+
+["orca/anthropic/claude-opus-5"]
+model = "anthropic/claude-opus-5"
+pin = "pinned"
+
+["orca/anthropic/claude-sonnet-4.6"]
+model = "anthropic/claude-sonnet-4.6"
+pin = "pinned"
+
+["orca/anthropic/claude-sonnet-5"]
+model = "anthropic/claude-sonnet-5"
+pin = "pinned"
+
+["orca/anthropic/claude-sonnet-5.5"]
+model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
 ["orca/deepseek/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
+["orca/deepseek/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["orca/deepseek/deepseek-v4.1-flash"]
@@ -1628,6 +1640,10 @@ pin = "pinned"
 model = "google/gemini-4-carbon"
 pin = "pinned"
 
+["orca/kimi/kimi-k2.6"]
+model = "moonshotai/kimi-k2.6"
+pin = "pinned"
+
 ["orca/kimi/kimi-k2.7-code"]
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
@@ -1640,6 +1656,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["orca/minimax/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
 ["orca/openai/gpt-5.4-mini"]
 model = "openai/gpt-5.4-mini"
 pin = "pinned"
@@ -1648,8 +1668,16 @@ pin = "pinned"
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
 
+["orca/openai/gpt-5.6-sol"]
+model = "openai/gpt-5.6-sol"
+pin = "pinned"
+
 ["orca/openai/gpt-5.6-terra"]
 model = "openai/gpt-5.6-terra"
+pin = "pinned"
+
+["orca/openai/gpt-6-luna"]
+model = "openai/gpt-6-luna"
 pin = "pinned"
 
 ["orca/openai/gpt-6-sol"]
@@ -1660,16 +1688,16 @@ pin = "pinned"
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
-["orca/qwen/qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
 ["orca/z-ai/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["orca/z-ai/glm-5.3"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["orca/z-ai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["qwen-image-3.0-pro"]

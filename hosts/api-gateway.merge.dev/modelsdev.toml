@@ -606,6 +606,10 @@ pin = "pinned"
 model = "qwen/qwen3-vl-30b-a3b-instruct"
 pin = "pinned"
 
+["qwen/qwen3-vl-8b-instruct"]
+model = "qwen/qwen3-vl-8b-instruct"
+pin = "pinned"
+
 ["qwen/qwen3-vl-flash"]
 model = "alibaba/qwen3-vl-flash"
 pin = "pinned"

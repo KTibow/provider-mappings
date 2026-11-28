@@ -786,6 +786,10 @@ pin = "pinned"
 model = "writer/palmyra-vision-7b"
 pin = "pinned"
 
+["phi-4"]
+model = "microsoft/phi-4"
+pin = "pinned"
+
 ["pixtral-large-2502"]
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"
@@ -796,6 +800,10 @@ pin = "pinned"
 
 ["qwen-mt-plus"]
 model = "alibaba/qwen-mt-plus"
+pin = "pinned"
+
+["qwen2.5-72b-instruct"]
+model = "qwen/qwen-2.5-72b-instruct"
 pin = "pinned"
 
 ["qwen2.5-7b-instruct"]
