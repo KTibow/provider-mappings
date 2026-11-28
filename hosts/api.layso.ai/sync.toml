@@ -63,6 +63,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
+["deepseek-v4-1-flash-1017-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
 ["deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -85,6 +89,14 @@ pin = "pinned"
 
 ["deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek-v4.1-flash-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
+["e2ee-gemma-4-26b-a4b-uncensored-p"]
+model = "venice/e2ee-gemma-4-26b-a4b-uncensored"
 pin = "pinned"
 
 ["gemini-2.5-flash"]
@@ -451,6 +463,10 @@ pin = "pinned"
 model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"
 
+["qwen3.6-plus-uncensored"]
+model = "venice/qwen3.6-plus-uncensored"
+pin = "pinned"
+
 ["qwen3.8-2.4t-a95b"]
 model = "qwen/qwen3.8-2.4t-a95b"
 pin = "pinned"
@@ -469,4 +485,12 @@ pin = "pinned"
 
 ["qwen4-max"]
 model = "qwen/qwen4-max"
+pin = "pinned"
+
+["venice-uncensored-1.2"]
+model = "venice/venice-uncensored-1.2"
+pin = "pinned"
+
+["venice-uncensored-role-play"]
+model = "venice/venice-uncensored-role-play"
 pin = "pinned"

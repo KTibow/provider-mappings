@@ -11,10 +11,6 @@ pin = "pinned"
 model = "minimax/hailuo-3-max"
 pin = "pinned"
 
-["MiniMax-M2.1"]
-model = "minimax/minimax-m2.1"
-pin = "pinned"
-
 ["MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -375,10 +371,6 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
-["gemini-3.1-pro-preview"]
-model = "google/gemini-3.1-pro-preview"
-pin = "pinned"
-
 ["gemini-3.5-flash-lite"]
 model = "google/gemini-3.5-flash-lite"
 pin = "pinned"
@@ -417,6 +409,10 @@ pin = "pinned"
 
 ["gemini-flash-latest"]
 model = "~google/gemini-flash-latest"
+pin = "floating"
+
+["gemini-pro-latest"]
+model = "~google/gemini-pro-latest"
 pin = "floating"
 
 ["gemma-2-27b-it"]
@@ -581,6 +577,10 @@ pin = "pinned"
 
 ["gpt-4o-2024-11-20"]
 model = "openai/gpt-4o-2024-11-20"
+pin = "pinned"
+
+["gpt-4o-mini-2024-07-18"]
+model = "openai/gpt-4o-mini-2024-07-18"
 pin = "pinned"
 
 ["gpt-5"]
@@ -915,10 +915,6 @@ pin = "pinned"
 model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
-["llama-4-scout"]
-model = "meta-llama/llama-4-scout"
-pin = "pinned"
-
 ["llama-4-scout-17b-16e-instruct"]
 model = "meta-llama/llama-4-scout"
 pin = "pinned"
@@ -967,6 +963,10 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["mimo-v2.6-flash-mopd"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
+pin = "pinned"
+
 ["mimo-v2.6-flash-rl"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -1004,10 +1004,6 @@ model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
 ["mistral-large-4-1t-a52b"]
-model = "mistralai/mistral-large-4-0"
-pin = "pinned"
-
-["mistral-large-4.0"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
@@ -1247,10 +1243,6 @@ pin = "pinned"
 model = "perceptron/perceptron-mk1"
 pin = "pinned"
 
-["perceptron-mk1.5"]
-model = "perceptron/perceptron-mk1.5"
-pin = "pinned"
-
 ["perplexity-sonar"]
 model = "perplexity/sonar"
 pin = "pinned"
@@ -1301,6 +1293,10 @@ pin = "pinned"
 
 ["qwen3-235b-a22b-thinking-2507"]
 model = "qwen/qwen3-235b-a22b-thinking-2507"
+pin = "pinned"
+
+["qwen3-30b-a3b"]
+model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
 
 ["qwen3-30b-a3b-instruct-2507"]
@@ -1529,10 +1525,6 @@ pin = "pinned"
 
 ["remm-slerp-l2-13b"]
 model = "undi95/remm-slerp-l2-13b"
-pin = "pinned"
-
-["ripple-65b-preview"]
-model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"
 
 ["schematron-v2-small"]

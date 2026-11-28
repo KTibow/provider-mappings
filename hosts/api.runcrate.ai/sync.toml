@@ -235,10 +235,6 @@ quant = "bf16"
 model = "mistralai/devstral-2512"
 pin = "pinned"
 
-["mistralai/magistral-small-2509"]
-model = "mistralai/magistral-small-2509"
-pin = "pinned"
-
 ["mistralai/ministral-3-14b-instruct"]
 model = "mistralai/ministral-14b-2512"
 pin = "pinned"
@@ -249,6 +245,10 @@ pin = "pinned"
 
 ["mistralai/ministral-3-8b-instruct"]
 model = "mistralai/ministral-8b-2512"
+pin = "pinned"
+
+["mistralai/mistral-large-3"]
+model = "mistralai/mistral-large-2512"
 pin = "pinned"
 
 ["mistralai/mistral-large-4-0"]
