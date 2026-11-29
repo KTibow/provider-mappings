@@ -11,7 +11,7 @@ model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
 ["meta-llama/llama-4-maverick-17b-128e-instruct-fp8"]
-model = "meta/llama-4-maverick-17b-instruct"
+model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
 ["mistralai/mistral-small-3-1-24b-instruct-2503"]

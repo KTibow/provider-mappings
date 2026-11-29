@@ -388,6 +388,11 @@ model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 quant = "fp16"
 
+["deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+quant = "fp16"
+
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -1256,6 +1261,11 @@ quant = "fp16"
 
 ["tokv2/claude-fable-5-1"]
 model = "anthropic/claude-fable-5.1"
+pin = "pinned"
+quant = "fp16"
+
+["tokv2/claude-haiku-4-5-20251001"]
+model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 quant = "fp16"
 

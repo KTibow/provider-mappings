@@ -15,8 +15,20 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["ag/gemini-4-argon"]
+model = "google/gemini-4-argon"
+pin = "pinned"
+
+["ag/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["ag/gemini-4-neon"]
+model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["ali/glm-5.2"]
@@ -945,32 +957,36 @@ model = "openai/gpt-6-astra"
 pin = "pinned"
 
 ["gpt-6-astra-pro"]
-model = "openai/gpt-6-astra-pro"
+model = "openai/gpt-6-astra"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6-luna"]
 model = "openai/gpt-6-luna"
 pin = "pinned"
 
 ["gpt-6-luna-pro"]
-model = "openai/gpt-6-luna-pro"
+model = "openai/gpt-6-luna"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6-sol"]
 model = "openai/gpt-6-sol"
 pin = "pinned"
 
 ["gpt-6-sol-pro"]
-model = "openai/gpt-6-sol-pro"
+model = "openai/gpt-6-sol"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6.1-sol"]
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
 ["gpt-6.1-sol-pro"]
-model = "openai/gpt-6.1-sol-pro"
+model = "openai/gpt-6.1-sol"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6.1-terra"]
 model = "openai/gpt-6.1-terra"
@@ -1588,10 +1604,6 @@ pin = "floating"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
-["orca/anthropic/claude-fable-5.1"]
-model = "anthropic/claude-fable-5.1"
-pin = "pinned"
-
 ["orca/anthropic/claude-fable-5.2"]
 model = "anthropic/claude-fable-5.2"
 pin = "pinned"
@@ -1612,20 +1624,8 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5"
 pin = "pinned"
 
-["orca/anthropic/claude-sonnet-5.5"]
-model = "anthropic/claude-sonnet-5.5"
-pin = "pinned"
-
 ["orca/deepseek/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
-["orca/deepseek/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
-["orca/deepseek/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
 ["orca/deepseek/deepseek-v4.1-flash-1017"]
@@ -1636,28 +1636,12 @@ pin = "pinned"
 model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
 
-["orca/google/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
-["orca/kimi/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
+["orca/google/gemini-3.8-flash"]
+model = "google/gemini-3.8-flash"
 pin = "pinned"
 
 ["orca/kimi/kimi-k2.7-code"]
 model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["orca/kimi/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["orca/kimi/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["orca/minimax/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["orca/openai/gpt-5.4-mini"]
@@ -1666,10 +1650,6 @@ pin = "pinned"
 
 ["orca/openai/gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
-["orca/openai/gpt-5.6-sol"]
-model = "openai/gpt-5.6-sol"
 pin = "pinned"
 
 ["orca/openai/gpt-5.6-terra"]

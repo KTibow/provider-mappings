@@ -235,10 +235,6 @@ pin = "floating"
 model = "deepseek/deepseek-v4-flash-vision-exp"
 pin = "pinned"
 
-["deepseek/deepseek-v4-pro-0813"]
-model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
 ["deepseek/deepseek-v4-pro-0813:thinking"]
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
@@ -253,10 +249,6 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["deepseek/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1017-uncensored"]
@@ -607,10 +599,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
-["moonshotai/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
 ["morph/morph-v3-fast"]
 model = "morph/morph-v3-fast"
 pin = "pinned"
@@ -788,80 +776,90 @@ model = "openai/gpt-5.5"
 pin = "pinned"
 
 ["openai/gpt-5.6-luna-pro"]
-model = "openai/gpt-5.6-luna-pro"
+model = "openai/gpt-5.6-luna"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
 
 ["openai/gpt-5.6-sol-pro"]
-model = "openai/gpt-5.6-sol-pro"
+model = "openai/gpt-5.6-sol"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-5.6-terra"]
 model = "openai/gpt-5.6-terra"
 pin = "pinned"
 
 ["openai/gpt-5.6-terra-pro"]
-model = "openai/gpt-5.6-terra-pro"
+model = "openai/gpt-5.6-terra"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-6-astra"]
 model = "openai/gpt-6-astra"
 pin = "pinned"
 
 ["openai/gpt-6-astra-pro"]
-model = "openai/gpt-6-astra-pro"
+model = "openai/gpt-6-astra"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-6-luna-decisions"]
 model = "openai/gpt-6-luna-decisions"
 pin = "pinned"
 
 ["openai/gpt-6-luna-pro"]
-model = "openai/gpt-6-luna-pro"
+model = "openai/gpt-6-luna"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-6-sol"]
 model = "openai/gpt-6-sol"
 pin = "pinned"
 
 ["openai/gpt-6-sol-pro"]
-model = "openai/gpt-6-sol-pro"
+model = "openai/gpt-6-sol"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-6.1-sol"]
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
 ["openai/gpt-6.1-sol-pro"]
-model = "openai/gpt-6.1-sol-pro"
+model = "openai/gpt-6.1-sol"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-6.1-terra"]
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
 ["openai/gpt-6.1-terra-pro"]
-model = "openai/gpt-6.1-terra-pro"
+model = "openai/gpt-6.1-terra"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
 ["openai/gpt-6.2-astra-pro"]
-model = "openai/gpt-6.2-astra-pro"
+model = "openai/gpt-6.2-astra"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
 ["openai/gpt-6.2-sol-pro"]
-model = "openai/gpt-6.2-sol-pro"
+model = "openai/gpt-6.2-sol"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
@@ -1123,10 +1121,6 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
-["stepfun/step-5-preview"]
-model = "stepfun/step-5-preview"
-pin = "pinned"
-
 ["tee/deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
@@ -1201,10 +1195,6 @@ pin = "pinned"
 
 ["tencent/hy3"]
 model = "tencent/hy3"
-pin = "pinned"
-
-["tencent/hy4"]
-model = "tencent/hy4"
 pin = "pinned"
 
 ["tencent/hy4-flash"]
@@ -1331,10 +1321,6 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
-["xiaomi/mimo-v2.6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
 ["xiaomi/mimo-v2.6-pro-ultraspeed"]
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
 pin = "pinned"
@@ -1353,14 +1339,6 @@ pin = "pinned"
 
 ["z-ai/glm-5"]
 model = "z-ai/glm-5"
-pin = "pinned"
-
-["z-ai/glm-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
-["z-ai/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["z-ai/glm-5.3-flashx"]

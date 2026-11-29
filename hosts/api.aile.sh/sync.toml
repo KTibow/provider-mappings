@@ -19,8 +19,16 @@ pin = "pinned"
 model = "anthropic/claude-fable-5.2"
 pin = "pinned"
 
+["cc/claude-haiku-4-5-20251001"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
 ["cc/claude-haiku-5-5"]
 model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
+["cc/claude-opus-4-5-20251101"]
+model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
 ["cc/claude-opus-4-6"]
@@ -41,6 +49,10 @@ pin = "pinned"
 
 ["cc/claude-opus-5-5"]
 model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["cc/claude-sonnet-4-5-20250929"]
+model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
 ["cc/claude-sonnet-4-6"]
@@ -401,6 +413,14 @@ pin = "pinned"
 
 ["opencode-go/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["opencode-go/muse-spark-1.2-contributor"]
+model = "meta/muse-spark-1.2-contributor"
+pin = "pinned"
+
+["opencode-go/muse-spark-1.3-contributor"]
+model = "meta/muse-spark-1.3-contributor"
 pin = "pinned"
 
 ["opencode-go/qwen3.7-plus"]

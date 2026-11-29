@@ -316,8 +316,9 @@ model = "openai/gpt-6-luna"
 pin = "pinned"
 
 ["gpt-6-luna-pro"]
-model = "openai/gpt-6-luna-pro"
+model = "openai/gpt-6-luna"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6-sol"]
 model = "openai/gpt-6-sol"

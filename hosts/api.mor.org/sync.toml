@@ -184,32 +184,36 @@ model = "openai/gpt-5.6-luna"
 pin = "pinned"
 
 ["GPT-5.6 Luna Pro"]
-model = "openai/gpt-5.6-luna-pro"
+model = "openai/gpt-5.6-luna"
 pin = "pinned"
+mode = "pro"
 
 ["GPT-5.6 Sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
 
 ["GPT-5.6 Sol Pro"]
-model = "openai/gpt-5.6-sol-pro"
+model = "openai/gpt-5.6-sol"
 pin = "pinned"
+mode = "pro"
 
 ["GPT-5.6 Terra"]
 model = "openai/gpt-5.6-terra"
 pin = "pinned"
 
 ["GPT-5.6 Terra Pro"]
-model = "openai/gpt-5.6-terra-pro"
+model = "openai/gpt-5.6-terra"
 pin = "pinned"
+mode = "pro"
 
 ["GPT-6 Astra"]
 model = "openai/gpt-6-astra"
 pin = "pinned"
 
 ["GPT-6 Astra Pro"]
-model = "openai/gpt-6-astra-pro"
+model = "openai/gpt-6-astra"
 pin = "pinned"
+mode = "pro"
 
 ["GPT-6 Luna"]
 model = "openai/gpt-6-luna"
@@ -232,16 +236,18 @@ model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
 ["GPT-6.2 Astra Pro"]
-model = "openai/gpt-6.2-astra-pro"
+model = "openai/gpt-6.2-astra"
 pin = "pinned"
+mode = "pro"
 
 ["GPT-6.2 Sol"]
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
 ["GPT-6.2 Sol Pro"]
-model = "openai/gpt-6.2-sol-pro"
+model = "openai/gpt-6.2-sol"
 pin = "pinned"
+mode = "pro"
 
 ["Gemini 3 Flash Preview"]
 model = "google/gemini-3-flash-preview"
@@ -524,8 +530,9 @@ model = "openai/gpt-5.6-sol"
 pin = "pinned"
 
 ["gpt-5.6-sol-pro"]
-model = "openai/gpt-5.6-sol-pro"
+model = "openai/gpt-5.6-sol"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-5.6-terra"]
 model = "openai/gpt-5.6-terra"

@@ -439,11 +439,11 @@ model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
 ["meta.llama4-maverick-17b-instruct-v1:0"]
-model = "meta/llama-4-maverick-17b-instruct"
+model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
 ["meta.llama4-scout-17b-instruct-v1:0"]
-model = "meta/llama-4-scout-17b-instruct"
+model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
 ["minimax.minimax-m2"]
@@ -667,11 +667,11 @@ model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
 ["us.meta.llama4-maverick-17b-instruct-v1:0"]
-model = "meta/llama-4-maverick-17b-instruct"
+model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
 ["us.meta.llama4-scout-17b-instruct-v1:0"]
-model = "meta/llama-4-scout-17b-instruct"
+model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
 ["us.mistral.pixtral-large-2502-v1:0"]

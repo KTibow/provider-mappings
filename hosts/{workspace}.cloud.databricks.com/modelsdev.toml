@@ -215,7 +215,7 @@ model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["databricks-llama-4-maverick"]
-model = "meta/llama-4-maverick-17b-instruct"
+model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
 ["databricks-meta-llama-3-1-8b-instruct"]

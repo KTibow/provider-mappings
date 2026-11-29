@@ -232,6 +232,7 @@
     ],
     "api.abliteratedllm.dev": [
       "deepseek-v4.1-flash-1017-ultrafast",
+      "glm-5.3-cyber-abliterated",
       "glm-5.3-fast",
       "glm-5.3-flash-abliterated"
     ],
@@ -442,6 +443,7 @@
       "inference.net/deepseek-v4.1-flash-latest",
       "inference.net/llama-3.2-11b-instruct",
       "kimi-k3.1-pro-highspeed",
+      "kimi-k3.1-pro-prime",
       "llama-3.2-11b-instruct",
       "minimax-m2.1-lightning",
       "minimax-text-01",
@@ -771,6 +773,7 @@
       "deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated"
     ],
     "dashscope-intl.aliyuncs.com": [
+      "kimi-k3.1-pro-prime",
       "mindlab/macaron-v1.1-venti-pro",
       "qwen-flash",
       "qwen-max",
@@ -789,6 +792,7 @@
       "deepseek-r1-distill-qwen-14b",
       "deepseek-r1-distill-qwen-32b",
       "deepseek-r1-distill-qwen-7b",
+      "kimi-k3.1-pro-prime",
       "moonshot-kimi-k2-instruct",
       "qwen-deep-research",
       "qwen-doc-turbo",
@@ -831,7 +835,6 @@
       "infer/claude-fable-5-1:low-cost",
       "infer/claude-opus-5-5:low-cost",
       "infer/claude-sonnet-5-5:low-cost",
-      "infer/gemini-3.1-pro-preview:low-cost",
       "infer/gemini-3.8-flash:low-cost",
       "infer/gpt-6-astra:low-cost",
       "infer/gpt-6.1-sol:low-cost",
@@ -1104,6 +1107,9 @@
       "qwen3-vl-30b-a3b",
       "qwen3guard-gen-0.6b",
       "qwen3guard-gen-8b"
+    ],
+    "oathbreaker.ai": [
+      "oathbreaker-deepseek-v4.1-flash-fast"
     ],
     "open.bigmodel.cn": [
       "glm-5.3-highspeed"

@@ -7,7 +7,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "aion-labs/aion-2.0-20260223"
+  "permaslug": "aion-labs/aion-2.0-20260223",
+  "price": {
+   "cache_read": 0.2,
+   "input": 0.8,
+   "output": 1.6
+  }
  },
  "aion-labs/aion-3.0": {
   "input": [
@@ -17,7 +22,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "aion-labs/aion-3.0-20260707"
+  "permaslug": "aion-labs/aion-3.0-20260707",
+  "price": {
+   "cache_read": 0.75,
+   "input": 3,
+   "output": 6
+  }
  },
  "aion-labs/aion-3.0-mini": {
   "input": [
@@ -27,7 +37,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "aion-labs/aion-3.0-mini-20260707"
+  "permaslug": "aion-labs/aion-3.0-mini-20260707",
+  "price": {
+   "cache_read": 0.18,
+   "input": 0.7,
+   "output": 1.4
+  }
  },
  "aion-labs/aion-3.5": {
   "input": [
@@ -37,7 +52,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "aion-labs/aion-3.5-20260923"
+  "permaslug": "aion-labs/aion-3.5-20260923",
+  "price": {
+   "cache_read": 0.75,
+   "input": 3,
+   "output": 6
+  }
  },
  "aion-labs/aion-3.5-mini": {
   "input": [
@@ -47,7 +67,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "aion-labs/aion-3.5-mini-20260923"
+  "permaslug": "aion-labs/aion-3.5-mini-20260923",
+  "price": {
+   "cache_read": 0.18,
+   "input": 0.7,
+   "output": 1.4
+  }
  },
  "aion-labs/aion-rp-llama-3.1-8b": {
   "hf": "aion-labs/Aion-RP-Llama-3.1-8B",
@@ -58,7 +83,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "aion-labs/aion-rp-llama-3.1-8b"
+  "permaslug": "aion-labs/aion-rp-llama-3.1-8b",
+  "price": {
+   "input": 0.8,
+   "output": 1.6
+  }
  },
  "alibaba/happyhorse-1.0": {
   "input": [
@@ -143,7 +172,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "amazon/nova-2-lite-v1"
+  "permaslug": "amazon/nova-2-lite-v1",
+  "price": {
+   "input": 0.3,
+   "output": 2.5
+  }
  },
  "amazon/nova-lite-v1": {
   "input": [
@@ -154,7 +187,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "amazon/nova-lite-v1"
+  "permaslug": "amazon/nova-lite-v1",
+  "price": {
+   "input": 0.06,
+   "output": 0.24
+  }
  },
  "amazon/nova-micro-v1": {
   "input": [
@@ -164,7 +201,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "amazon/nova-micro-v1"
+  "permaslug": "amazon/nova-micro-v1",
+  "price": {
+   "input": 0.035,
+   "output": 0.14
+  }
  },
  "amazon/nova-premier-v1": {
   "input": [
@@ -175,7 +216,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "amazon/nova-premier-v1"
+  "permaslug": "amazon/nova-premier-v1",
+  "price": {
+   "cache_read": 0.625,
+   "input": 2.5,
+   "output": 12.5
+  }
  },
  "amazon/nova-pro-v1": {
   "input": [
@@ -186,7 +232,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "amazon/nova-pro-v1"
+  "permaslug": "amazon/nova-pro-v1",
+  "price": {
+   "input": 0.8,
+   "output": 3.2
+  }
  },
  "amazon/titan-embed-image-v1": {
   "input": [
@@ -197,7 +247,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "amazon/titan-embed-image-v1-20261026"
+  "permaslug": "amazon/titan-embed-image-v1-20261026",
+  "price": {
+   "input": 0.8,
+   "output": 0
+  }
  },
  "amazon/titan-embed-text-v1": {
   "input": [
@@ -207,7 +261,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "amazon/titan-embed-text-v1-20261026"
+  "permaslug": "amazon/titan-embed-text-v1-20261026",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
  },
  "amazon/titan-embed-text-v2": {
   "input": [
@@ -217,7 +275,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "amazon/titan-embed-text-v2-20261026"
+  "permaslug": "amazon/titan-embed-text-v2-20261026",
+  "price": {
+   "input": 0.02,
+   "output": 0
+  }
  },
  "antdigital/lingdt-decision-fast-1.0": {
   "formerly": [
@@ -242,7 +304,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthracite-org/magnum-v4-72b"
+  "permaslug": "anthracite-org/magnum-v4-72b",
+  "price": {
+   "cache_read": 2.5,
+   "input": 2.5,
+   "output": 5
+  }
  },
  "anthropic/claude-fable-5": {
   "input": [
@@ -254,7 +321,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-5-fable-20260609"
+  "permaslug": "anthropic/claude-5-fable-20260609",
+  "price": {
+   "cache_read": 1,
+   "cache_write": 12.5,
+   "input": 10,
+   "output": 50
+  }
  },
  "anthropic/claude-fable-5.1": {
   "input": [
@@ -266,7 +339,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-fable-5.1-20260831"
+  "permaslug": "anthropic/claude-fable-5.1-20260831",
+  "price": {
+   "cache_read": 0.25,
+   "cache_write": 12.5,
+   "input": 10,
+   "output": 50
+  }
  },
  "anthropic/claude-fable-5.2": {
   "input": [
@@ -278,7 +357,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-fable-5.2-20261109"
+  "permaslug": "anthropic/claude-fable-5.2-20261109",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 10,
+   "input": 8,
+   "output": 40
+  }
  },
  "anthropic/claude-haiku-4.5": {
   "input": [
@@ -290,7 +375,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-4.5-haiku-20251001"
+  "permaslug": "anthropic/claude-4.5-haiku-20251001",
+  "price": {
+   "cache_read": 0.1,
+   "cache_write": 1.25,
+   "input": 1,
+   "output": 5
+  }
  },
  "anthropic/claude-haiku-5.5": {
   "input": [
@@ -302,7 +393,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-haiku-5.5-20261007"
+  "permaslug": "anthropic/claude-haiku-5.5-20261007",
+  "price": {
+   "cache_read": 0.01,
+   "cache_write": 0.125,
+   "input": 0.1,
+   "output": 0.5
+  }
  },
  "anthropic/claude-opus-4.1": {
   "input": [
@@ -314,7 +411,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-4.1-opus-20250805"
+  "permaslug": "anthropic/claude-4.1-opus-20250805",
+  "price": {
+   "cache_read": 1.5,
+   "cache_write": 18.75,
+   "input": 15,
+   "output": 75
+  }
  },
  "anthropic/claude-opus-4.5": {
   "input": [
@@ -326,7 +429,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-4.5-opus-20251124"
+  "permaslug": "anthropic/claude-4.5-opus-20251124",
+  "price": {
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "input": 5,
+   "output": 25
+  }
  },
  "anthropic/claude-opus-4.6": {
   "input": [
@@ -338,7 +447,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-4.6-opus-20260205"
+  "permaslug": "anthropic/claude-4.6-opus-20260205",
+  "price": {
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "input": 5,
+   "output": 25
+  }
  },
  "anthropic/claude-opus-4.7": {
   "input": [
@@ -350,7 +465,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-4.7-opus-20260416"
+  "permaslug": "anthropic/claude-4.7-opus-20260416",
+  "price": {
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "input": 5,
+   "output": 25
+  }
  },
  "anthropic/claude-opus-4.8": {
   "input": [
@@ -362,7 +483,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-4.8-opus-20260528"
+  "permaslug": "anthropic/claude-4.8-opus-20260528",
+  "price": {
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "input": 5,
+   "output": 25
+  }
  },
  "anthropic/claude-opus-5": {
   "input": [
@@ -374,7 +501,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-opus-5-20260723"
+  "permaslug": "anthropic/claude-opus-5-20260723",
+  "price": {
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "input": 5,
+   "output": 25
+  }
  },
  "anthropic/claude-opus-5.5": {
   "input": [
@@ -386,7 +519,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-opus-5.5-20260921"
+  "permaslug": "anthropic/claude-opus-5.5-20260921",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 5,
+   "input": 4,
+   "output": 20
+  }
  },
  "anthropic/claude-sonnet-4.5": {
   "input": [
@@ -398,7 +537,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-4.5-sonnet-20250929"
+  "permaslug": "anthropic/claude-4.5-sonnet-20250929",
+  "price": {
+   "cache_read": 0.3,
+   "cache_write": 3.75,
+   "input": 3,
+   "output": 15
+  }
  },
  "anthropic/claude-sonnet-4.6": {
   "input": [
@@ -410,7 +555,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-4.6-sonnet-20260217"
+  "permaslug": "anthropic/claude-4.6-sonnet-20260217",
+  "price": {
+   "cache_read": 0.3,
+   "cache_write": 3.75,
+   "input": 3,
+   "output": 15
+  }
  },
  "anthropic/claude-sonnet-5": {
   "input": [
@@ -422,7 +573,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-sonnet-5-20260630"
+  "permaslug": "anthropic/claude-sonnet-5-20260630",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 2.5,
+   "input": 2,
+   "output": 10
+  }
  },
  "anthropic/claude-sonnet-5.5": {
   "input": [
@@ -434,7 +591,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "anthropic/claude-sonnet-5.5-20260928"
+  "permaslug": "anthropic/claude-sonnet-5.5-20260928",
+  "price": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "input": 2,
+   "output": 10
+  }
  },
  "apodex/apodex-1.1-mini": {
   "delisted": "2026-11-13",
@@ -458,7 +621,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "assemblyai/assemblyai-tts-1-20261028"
+  "permaslug": "assemblyai/assemblyai-tts-1-20261028",
+  "price": {
+   "input": 15,
+   "output": 0
+  }
  },
  "assemblyai/universal-3-5-pro": {
   "input": [
@@ -468,7 +635,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "assemblyai/universal-3-5-pro-20260914"
+  "permaslug": "assemblyai/universal-3-5-pro-20260914",
+  "price": {
+   "input": 83.3333,
+   "output": 0
+  }
  },
  "assemblyai/universal-3-6-pro": {
   "input": [
@@ -478,7 +649,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "assemblyai/universal-3-6-pro-20261014"
+  "permaslug": "assemblyai/universal-3-6-pro-20261014",
+  "price": {
+   "input": 83.3333,
+   "output": 0
+  }
  },
  "baai/bge-base-en-v1.5": {
   "hf": "BAAI/bge-base-en-v1.5",
@@ -489,7 +664,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "baai/bge-base-en-v1.5-20251117"
+  "permaslug": "baai/bge-base-en-v1.5-20251117",
+  "price": {
+   "input": 0.005,
+   "output": 0
+  }
  },
  "baai/bge-large-en-v1.5": {
   "hf": "BAAI/bge-large-en-v1.5",
@@ -500,7 +679,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "baai/bge-large-en-v1.5-20251117"
+  "permaslug": "baai/bge-large-en-v1.5-20251117",
+  "price": {
+   "input": 0.01,
+   "output": 0
+  }
  },
  "baai/bge-m3": {
   "hf": "BAAI/bge-m3",
@@ -511,7 +694,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "baai/bge-m3-20251117"
+  "permaslug": "baai/bge-m3-20251117",
+  "price": {
+   "input": 0.01,
+   "output": 0
+  }
  },
  "baidu/ernie-5.5-flash-preview": {
   "formerly": [
@@ -535,7 +722,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "baidu/ernie-light-dt-1.0-intl-20261110"
+  "permaslug": "baidu/ernie-light-dt-1.0-intl-20261110",
+  "price": {
+   "cache_read": 0.113,
+   "input": 1.13,
+   "output": 3.94
+  }
  },
  "baseten/bison-1": {
   "hf": "baselabs/bison-1",
@@ -547,7 +739,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "baseten/bison-1-20261120"
+  "permaslug": "baseten/bison-1-20261120",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
  },
  "baseten/elephant-1": {
   "hf": "baselabs/elephant-1",
@@ -559,7 +755,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "baseten/elephant-1-20261021"
+  "permaslug": "baseten/elephant-1-20261021",
+  "price": {
+   "input": 0.035,
+   "output": 0
+  }
  },
  "baseten/groundhog-1": {
   "hf": "baselabs/groundhog-1",
@@ -571,7 +771,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "baseten/groundhog-1-20261120"
+  "permaslug": "baseten/groundhog-1-20261120",
+  "price": {
+   "input": 0.035,
+   "output": 0
+  }
  },
  "baseten/joey-1": {
   "hf": "baselabs/joey-1",
@@ -583,7 +787,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "baseten/joey-1-20261029"
+  "permaslug": "baseten/joey-1-20261029",
+  "price": {
+   "input": 0.01,
+   "output": 0
+  }
  },
  "baseten/mammoth-1": {
   "hf": "baselabs/mammoth-1",
@@ -595,7 +803,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "baseten/mammoth-1-20261021"
+  "permaslug": "baseten/mammoth-1-20261021",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
  },
  "black-forest-labs/flux-3-image": {
   "input": [
@@ -708,7 +920,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "bytedance-seed/seed-2-1-turbo-20260810"
+  "permaslug": "bytedance-seed/seed-2-1-turbo-20260810",
+  "price": {
+   "input": 0.5,
+   "output": 2.5
+  }
  },
  "bytedance-seed/seed-2.0-lite": {
   "input": [
@@ -720,7 +936,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "bytedance-seed/seed-2.0-lite-20260309"
+  "permaslug": "bytedance-seed/seed-2.0-lite-20260309",
+  "price": {
+   "input": 0.25,
+   "output": 2
+  }
  },
  "bytedance-seed/seed-2.0-mini": {
   "input": [
@@ -732,7 +952,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "bytedance-seed/seed-2.0-mini-20260224"
+  "permaslug": "bytedance-seed/seed-2.0-mini-20260224",
+  "price": {
+   "input": 0.1,
+   "output": 0.4
+  }
  },
  "bytedance-seed/seed-audio-1-0": {
   "input": [
@@ -742,7 +966,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "bytedance-seed/seed-audio-1-0-20260630"
+  "permaslug": "bytedance-seed/seed-audio-1-0-20260630",
+  "price": {
+   "input": 0,
+   "output": 2500
+  }
  },
  "bytedance-seed/seed-tts-3-0": {
   "input": [
@@ -752,7 +980,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "bytedance-seed/seed-tts-3-0-20261125"
+  "permaslug": "bytedance-seed/seed-tts-3-0-20261125",
+  "price": {
+   "input": 20,
+   "output": 0
+  }
  },
  "bytedance-seed/seedream-4.5": {
   "input": [
@@ -884,7 +1116,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "bytedance/ui-tars-1.5-7b"
+  "permaslug": "bytedance/ui-tars-1.5-7b",
+  "price": {
+   "cache_read": 0.1,
+   "input": 0.1,
+   "output": 0.2
+  }
  },
  "canopylabs/orpheus-3b-0.1-ft": {
   "input": [
@@ -894,7 +1131,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "canopylabs/orpheus-3b-0.1-ft"
+  "permaslug": "canopylabs/orpheus-3b-0.1-ft",
+  "price": {
+   "input": 7,
+   "output": 0
+  }
  },
  "cloudflare/clairic": {
   "hf": "Cloudflare/clairic",
@@ -906,7 +1147,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "cloudflare/clairic-20261029"
+  "permaslug": "cloudflare/clairic-20261029",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
  },
  "cloudflare/clef": {
   "hf": "Cloudflare/clef",
@@ -918,7 +1163,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "cloudflare/clef"
+  "permaslug": "cloudflare/clef",
+  "price": {
+   "input": 0.192,
+   "output": 0
+  }
  },
  "cloudflare/clef-flash": {
   "hf": "Cloudflare/clef-flash",
@@ -930,7 +1179,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "cloudflare/clef-flash"
+  "permaslug": "cloudflare/clef-flash",
+  "price": {
+   "input": 0.038,
+   "output": 0
+  }
  },
  "cloudflare/clef-omni": {
   "hf": "Cloudflare/clef-omni",
@@ -944,7 +1197,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "cloudflare/clef-omni-20261009"
+  "permaslug": "cloudflare/clef-omni-20261009",
+  "price": {
+   "input": 0.15,
+   "output": 0
+  }
  },
  "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
   "hf": "cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
@@ -955,7 +1212,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "venice/uncensored"
+  "permaslug": "venice/uncensored",
+  "price": {
+   "input": 0.2,
+   "output": 0.9
+  }
  },
  "cohere/command-a": {
   "hf": "CohereForAI/c4ai-command-a-03-2025",
@@ -966,7 +1227,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "cohere/command-a-03-2025"
+  "permaslug": "cohere/command-a-03-2025",
+  "price": {
+   "input": 2.5,
+   "output": 10
+  }
  },
  "cohere/command-a-plus": {
   "hf": "CohereLabs/command-a-plus-05-2026-bf16",
@@ -978,7 +1243,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "cohere/command-a-plus-05-2026"
+  "permaslug": "cohere/command-a-plus-05-2026",
+  "price": {
+   "cache_read": 0.15,
+   "input": 0.3,
+   "output": 1.5
+  }
  },
  "cohere/command-r-08-2024": {
   "hf": "CohereLabs/c4ai-command-r-08-2024",
@@ -989,7 +1259,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "cohere/command-r-08-2024"
+  "permaslug": "cohere/command-r-08-2024",
+  "price": {
+   "input": 0.15,
+   "output": 0.6
+  }
  },
  "cohere/command-r-plus-08-2024": {
   "hf": "CohereLabs/c4ai-command-r-plus-08-2024",
@@ -1000,7 +1274,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "cohere/command-r-plus-08-2024"
+  "permaslug": "cohere/command-r-plus-08-2024",
+  "price": {
+   "input": 2.5,
+   "output": 10
+  }
  },
  "cohere/command-r7b-12-2024": {
   "hf": "CohereLabs/c4ai-command-r7b-12-2024",
@@ -1011,7 +1289,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "cohere/command-r7b-12-2024"
+  "permaslug": "cohere/command-r7b-12-2024",
+  "price": {
+   "input": 0.0375,
+   "output": 0.15
+  }
  },
  "cohere/embed-5-fast": {
   "input": [
@@ -1022,7 +1304,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "cohere/embed-5-fast-20261029"
+  "permaslug": "cohere/embed-5-fast-20261029",
+  "price": {
+   "input": 0.08,
+   "output": 0
+  }
  },
  "cohere/embed-5-pro": {
   "input": [
@@ -1033,7 +1319,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "cohere/embed-5-pro-20261029"
+  "permaslug": "cohere/embed-5-pro-20261029",
+  "price": {
+   "input": 0.12,
+   "output": 0
+  }
  },
  "cohere/north-mini-code": {
   "delisted": "2026-11-20",
@@ -1108,7 +1398,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "deepgram/aura-2-20260716"
+  "permaslug": "deepgram/aura-2-20260716",
+  "price": {
+   "input": 30,
+   "output": 0
+  }
  },
  "deepgram/flux-tts": {
   "input": [
@@ -1118,7 +1412,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "deepgram/flux-tts-20260812"
+  "permaslug": "deepgram/flux-tts-20260812",
+  "price": {
+   "input": 45,
+   "output": 0
+  }
  },
  "deepgram/nova-3": {
   "input": [
@@ -1128,7 +1426,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "deepgram/nova-3-20260714"
+  "permaslug": "deepgram/nova-3-20260714",
+  "price": {
+   "input": 71.66666667,
+   "output": 0
+  }
  },
  "deepseek/deepseek-chat": {
   "hf": "deepseek-ai/DeepSeek-V3",
@@ -1139,7 +1441,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-chat-v3"
+  "permaslug": "deepseek/deepseek-chat-v3",
+  "price": {
+   "input": 0.2574,
+   "output": 1.0287
+  }
  },
  "deepseek/deepseek-chat-v3-0324": {
   "hf": "deepseek-ai/DeepSeek-V3-0324",
@@ -1150,7 +1456,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-chat-v3-0324"
+  "permaslug": "deepseek/deepseek-chat-v3-0324",
+  "price": {
+   "input": 0.25,
+   "output": 1
+  }
  },
  "deepseek/deepseek-chat-v3.1": {
   "hf": "deepseek-ai/DeepSeek-V3.1",
@@ -1161,7 +1471,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-chat-v3.1"
+  "permaslug": "deepseek/deepseek-chat-v3.1",
+  "price": {
+   "cache_read": 0.13,
+   "input": 0.25,
+   "output": 0.95
+  }
  },
  "deepseek/deepseek-r1-0528": {
   "hf": "deepseek-ai/DeepSeek-R1-0528",
@@ -1172,7 +1487,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-r1-0528"
+  "permaslug": "deepseek/deepseek-r1-0528",
+  "price": {
+   "input": 0.5,
+   "output": 2.18
+  }
  },
  "deepseek/deepseek-v3.1-terminus": {
   "hf": "deepseek-ai/DeepSeek-V3.1-Terminus",
@@ -1183,7 +1502,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-v3.1-terminus"
+  "permaslug": "deepseek/deepseek-v3.1-terminus",
+  "price": {
+   "input": 0.27,
+   "output": 1
+  }
  },
  "deepseek/deepseek-v3.2": {
   "hf": "deepseek-ai/DeepSeek-V3.2",
@@ -1194,7 +1517,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-v3.2-20251201"
+  "permaslug": "deepseek/deepseek-v3.2-20251201",
+  "price": {
+   "cache_read": 0.13,
+   "input": 0.26,
+   "output": 0.38
+  }
  },
  "deepseek/deepseek-v3.2-exp": {
   "hf": "deepseek-ai/DeepSeek-V3.2-Exp",
@@ -1205,7 +1533,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-v3.2-exp"
+  "permaslug": "deepseek/deepseek-v3.2-exp",
+  "price": {
+   "input": 0.27,
+   "output": 0.41
+  }
  },
  "deepseek/deepseek-v4-flash": {
   "hf": "deepseek-ai/DeepSeek-V4-Flash",
@@ -1216,7 +1548,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-v4-flash-20260423"
+  "permaslug": "deepseek/deepseek-v4-flash-20260423",
+  "price": {
+   "cache_read": 0.018,
+   "input": 0.09,
+   "output": 0.18
+  }
  },
  "deepseek/deepseek-v4-flash-0731": {
   "hf": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -1227,7 +1564,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-v4-flash-20260731"
+  "permaslug": "deepseek/deepseek-v4-flash-20260731",
+  "price": {
+   "cache_read": 0.035,
+   "input": 0.0456,
+   "output": 0.27
+  }
  },
  "deepseek/deepseek-v4-flash-vision-exp": {
   "hf": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
@@ -1239,7 +1581,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-v4-flash-vision-exp-20260821"
+  "permaslug": "deepseek/deepseek-v4-flash-vision-exp-20260821",
+  "price": {
+   "cache_read": 0.00686,
+   "input": 0.2156,
+   "output": 0.6468
+  }
  },
  "deepseek/deepseek-v4-pro": {
   "hf": "deepseek-ai/DeepSeek-V4-Pro",
@@ -1250,7 +1597,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-v4-pro-20260423"
+  "permaslug": "deepseek/deepseek-v4-pro-20260423",
+  "price": {
+   "cache_read": 0.2,
+   "input": 0.89,
+   "output": 1.5069
+  }
  },
  "deepseek/deepseek-v4-pro-0813": {
   "hf": "deepseek-ai/DeepSeek-V4-Pro-0813",
@@ -1261,7 +1613,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-v4-pro-20260813"
+  "permaslug": "deepseek/deepseek-v4-pro-20260813",
+  "price": {
+   "cache_read": 0.0999,
+   "input": 0.0999,
+   "output": 5
+  }
  },
  "deepseek/deepseek-v4.1-flash": {
   "hf": "deepseek-ai/DeepSeek-V4.1-Flash",
@@ -1273,7 +1630,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-v4.1-flash-20260910"
+  "permaslug": "deepseek/deepseek-v4.1-flash-20260910",
+  "price": {
+   "cache_read": 0.018,
+   "input": 0.051,
+   "output": 0.567
+  }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
   "hf": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -1285,7 +1647,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "deepseek/deepseek-v4.1-flash-20261017"
+  "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
+  "price": {
+   "cache_read": 0.003,
+   "input": 0.15,
+   "output": 0.6
+  }
  },
  "dots-studio/dots-3-note-preview": {
   "delisted": "2026-11-25",
@@ -1311,7 +1678,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "elevenlabs/eleven-flash-v2-20260930"
+  "permaslug": "elevenlabs/eleven-flash-v2-20260930",
+  "price": {
+   "input": 40,
+   "output": 0
+  }
  },
  "elevenlabs/eleven-flash-v2.5": {
   "input": [
@@ -1321,7 +1692,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "elevenlabs/eleven-flash-v2.5-20260930"
+  "permaslug": "elevenlabs/eleven-flash-v2.5-20260930",
+  "price": {
+   "input": 40,
+   "output": 0
+  }
  },
  "elevenlabs/eleven-multilingual-v2": {
   "input": [
@@ -1331,7 +1706,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "elevenlabs/eleven-multilingual-v2-20260930"
+  "permaslug": "elevenlabs/eleven-multilingual-v2-20260930",
+  "price": {
+   "input": 80,
+   "output": 0
+  }
  },
  "elevenlabs/eleven-turbo-v2": {
   "input": [
@@ -1341,7 +1720,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "elevenlabs/eleven-turbo-v2-20260930"
+  "permaslug": "elevenlabs/eleven-turbo-v2-20260930",
+  "price": {
+   "input": 40,
+   "output": 0
+  }
  },
  "elevenlabs/eleven-turbo-v2.5": {
   "input": [
@@ -1351,7 +1734,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "elevenlabs/eleven-turbo-v2.5-20260930"
+  "permaslug": "elevenlabs/eleven-turbo-v2.5-20260930",
+  "price": {
+   "input": 40,
+   "output": 0
+  }
  },
  "elevenlabs/eleven-v3": {
   "input": [
@@ -1361,7 +1748,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "elevenlabs/eleven-v3-20260930"
+  "permaslug": "elevenlabs/eleven-v3-20260930",
+  "price": {
+   "input": 80,
+   "output": 0
+  }
  },
  "elevenlabs/eleven-v3-conversational": {
   "input": [
@@ -1371,7 +1762,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "elevenlabs/eleven-v3-conversational-20260930"
+  "permaslug": "elevenlabs/eleven-v3-conversational-20260930",
+  "price": {
+   "input": 40,
+   "output": 0
+  }
  },
  "elevenlabs/eleven-v4": {
   "input": [
@@ -1381,7 +1776,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "elevenlabs/eleven-v4-20260930"
+  "permaslug": "elevenlabs/eleven-v4-20260930",
+  "price": {
+   "input": 80,
+   "output": 0
+  }
  },
  "elevenlabs/eleven-v4-turbo": {
   "input": [
@@ -1391,7 +1790,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "elevenlabs/eleven-v4-turbo-20260930"
+  "permaslug": "elevenlabs/eleven-v4-turbo-20260930",
+  "price": {
+   "input": 40,
+   "output": 0
+  }
  },
  "elevenlabs/scribe-v2": {
   "input": [
@@ -1401,7 +1804,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "elevenlabs/scribe-v2-20260929"
+  "permaslug": "elevenlabs/scribe-v2-20260929",
+  "price": {
+   "input": 61.11111111,
+   "output": 0
+  }
  },
  "elevenlabs/scribe-v2-medical": {
   "input": [
@@ -1411,7 +1818,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "elevenlabs/scribe-v2-medical-20260929"
+  "permaslug": "elevenlabs/scribe-v2-medical-20260929",
+  "price": {
+   "input": 61.11111111,
+   "output": 0
+  }
  },
  "elorian/glimpse": {
   "input": [
@@ -1423,7 +1834,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "elorian/glimpse-20261016"
+  "permaslug": "elorian/glimpse-20261016",
+  "price": {
+   "cache_read": 0.06,
+   "input": 0.6,
+   "output": 3
+  }
  },
  "fireworks/ember-1": {
   "input": [
@@ -1434,7 +1850,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "fireworks/ember-1-20260923"
+  "permaslug": "fireworks/ember-1-20260923",
+  "price": {
+   "cache_read": 0.3,
+   "input": 3,
+   "output": 15
+  }
  },
  "fish-audio/drama-3": {
   "input": [
@@ -1444,7 +1865,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "fish-audio/drama-3-20261013"
+  "permaslug": "fish-audio/drama-3-20261013",
+  "price": {
+   "input": 10,
+   "output": 0
+  }
  },
  "fish-audio/s1": {
   "input": [
@@ -1454,7 +1879,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "fish-audio/s1-20260729"
+  "permaslug": "fish-audio/s1-20260729",
+  "price": {
+   "input": 15,
+   "output": 0
+  }
  },
  "fish-audio/s2-pro": {
   "input": [
@@ -1464,7 +1893,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "fish-audio/s2-pro-20260729"
+  "permaslug": "fish-audio/s2-pro-20260729",
+  "price": {
+   "input": 15,
+   "output": 0
+  }
  },
  "fish-audio/s2.1-pro": {
   "input": [
@@ -1474,7 +1907,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "fish-audio/s2.1-pro-20260729"
+  "permaslug": "fish-audio/s2.1-pro-20260729",
+  "price": {
+   "input": 15,
+   "output": 0
+  }
  },
  "fish-audio/s2.1-pro-free": {
   "formerly": [
@@ -1497,7 +1934,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "fish-audio/transcribe-1-20260729"
+  "permaslug": "fish-audio/transcribe-1-20260729",
+  "price": {
+   "input": 100,
+   "output": 0
+  }
  },
  "fish-audio/transcribe-1-pro": {
   "input": [
@@ -1507,7 +1948,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "fish-audio/transcribe-1-pro-20260924"
+  "permaslug": "fish-audio/transcribe-1-pro-20260924",
+  "price": {
+   "input": 100,
+   "output": 0
+  }
  },
  "google/chirp-3": {
   "input": [
@@ -1517,7 +1962,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "google/chirp-3"
+  "permaslug": "google/chirp-3",
+  "price": {
+   "input": 266.6666667,
+   "output": 0
+  }
  },
  "google/gemini-2.5-flash": {
   "input": [
@@ -1531,7 +1980,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-2.5-flash"
+  "permaslug": "google/gemini-2.5-flash",
+  "price": {
+   "cache_read": 0.03,
+   "cache_write": 0.08333333333,
+   "input": 0.3,
+   "output": 2.5
+  }
  },
  "google/gemini-2.5-flash-image": {
   "input": [
@@ -1543,7 +1998,13 @@
    "image",
    "text"
   ],
-  "permaslug": "google/gemini-2.5-flash-image"
+  "permaslug": "google/gemini-2.5-flash-image",
+  "price": {
+   "cache_read": 0.03,
+   "cache_write": 0.08333333333,
+   "input": 0.3,
+   "output": 2.5
+  }
  },
  "google/gemini-2.5-flash-lite": {
   "input": [
@@ -1557,7 +2018,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-2.5-flash-lite"
+  "permaslug": "google/gemini-2.5-flash-lite",
+  "price": {
+   "cache_read": 0.01,
+   "cache_write": 0.08333333333,
+   "input": 0.1,
+   "output": 0.4
+  }
  },
  "google/gemini-2.5-flash-tts": {
   "input": [
@@ -1567,7 +2034,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "google/gemini-2.5-flash-tts"
+  "permaslug": "google/gemini-2.5-flash-tts",
+  "price": {
+   "input": 0.5,
+   "output": 10
+  }
  },
  "google/gemini-2.5-pro": {
   "input": [
@@ -1581,7 +2052,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-2.5-pro"
+  "permaslug": "google/gemini-2.5-pro",
+  "price": {
+   "cache_read": 0.125,
+   "cache_write": 0.375,
+   "input": 1.25,
+   "output": 10
+  }
  },
  "google/gemini-2.5-pro-preview": {
   "input": [
@@ -1594,7 +2071,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-2.5-pro-preview-06-05"
+  "permaslug": "google/gemini-2.5-pro-preview-06-05",
+  "price": {
+   "cache_read": 0.125,
+   "cache_write": 0.375,
+   "input": 1.25,
+   "output": 10
+  }
  },
  "google/gemini-2.5-pro-tts": {
   "input": [
@@ -1604,7 +2087,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "google/gemini-2.5-pro-tts"
+  "permaslug": "google/gemini-2.5-pro-tts",
+  "price": {
+   "input": 1,
+   "output": 20
+  }
  },
  "google/gemini-3-flash-preview": {
   "input": [
@@ -1618,7 +2105,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-3-flash-preview-20251217"
+  "permaslug": "google/gemini-3-flash-preview-20251217",
+  "price": {
+   "cache_read": 0.05,
+   "cache_write": 0.08333333333,
+   "input": 0.5,
+   "output": 3
+  }
  },
  "google/gemini-3-pro-image": {
   "input": [
@@ -1630,7 +2123,13 @@
    "image",
    "text"
   ],
-  "permaslug": "google/gemini-3-pro-image-20260528"
+  "permaslug": "google/gemini-3-pro-image-20260528",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 0.375,
+   "input": 2,
+   "output": 12
+  }
  },
  "google/gemini-3-pro-image-preview": {
   "input": [
@@ -1642,7 +2141,13 @@
    "image",
    "text"
   ],
-  "permaslug": "google/gemini-3-pro-image-preview-20251120"
+  "permaslug": "google/gemini-3-pro-image-preview-20251120",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 0.375,
+   "input": 2,
+   "output": 12
+  }
  },
  "google/gemini-3.1-flash-image": {
   "input": [
@@ -1654,7 +2159,11 @@
    "image",
    "text"
   ],
-  "permaslug": "google/gemini-3.1-flash-image-20260528"
+  "permaslug": "google/gemini-3.1-flash-image-20260528",
+  "price": {
+   "input": 0.5,
+   "output": 3
+  }
  },
  "google/gemini-3.1-flash-image-preview": {
   "input": [
@@ -1666,7 +2175,11 @@
    "image",
    "text"
   ],
-  "permaslug": "google/gemini-3.1-flash-image-preview-20260226"
+  "permaslug": "google/gemini-3.1-flash-image-preview-20260226",
+  "price": {
+   "input": 0.5,
+   "output": 3
+  }
  },
  "google/gemini-3.1-flash-lite": {
   "input": [
@@ -1680,7 +2193,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-3.1-flash-lite-20260507"
+  "permaslug": "google/gemini-3.1-flash-lite-20260507",
+  "price": {
+   "cache_read": 0.025,
+   "cache_write": 0.08333333333,
+   "input": 0.25,
+   "output": 1.5
+  }
  },
  "google/gemini-3.1-flash-lite-image": {
   "input": [
@@ -1692,7 +2211,11 @@
    "image",
    "text"
   ],
-  "permaslug": "google/gemini-3.1-flash-lite-image-20260630"
+  "permaslug": "google/gemini-3.1-flash-lite-image-20260630",
+  "price": {
+   "input": 0.25,
+   "output": 1.5
+  }
  },
  "google/gemini-3.1-flash-lite-preview": {
   "input": [
@@ -1706,7 +2229,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-3.1-flash-lite-preview-20260303"
+  "permaslug": "google/gemini-3.1-flash-lite-preview-20260303",
+  "price": {
+   "cache_read": 0.025,
+   "cache_write": 0.08333333333,
+   "input": 0.25,
+   "output": 1.5
+  }
  },
  "google/gemini-3.1-flash-tts-preview": {
   "input": [
@@ -1716,7 +2245,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "google/gemini-3.1-flash-tts-preview"
+  "permaslug": "google/gemini-3.1-flash-tts-preview",
+  "price": {
+   "input": 1,
+   "output": 20
+  }
  },
  "google/gemini-3.1-pro-preview": {
   "input": [
@@ -1730,7 +2263,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-3.1-pro-preview-20260219"
+  "permaslug": "google/gemini-3.1-pro-preview-20260219",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 0.375,
+   "input": 2,
+   "output": 12
+  }
  },
  "google/gemini-3.1-pro-preview-customtools": {
   "input": [
@@ -1744,7 +2283,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-3.1-pro-preview-customtools-20260219"
+  "permaslug": "google/gemini-3.1-pro-preview-customtools-20260219",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 0.375,
+   "input": 2,
+   "output": 12
+  }
  },
  "google/gemini-3.5-flash": {
   "input": [
@@ -1758,7 +2303,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-3.5-flash-20260519"
+  "permaslug": "google/gemini-3.5-flash-20260519",
+  "price": {
+   "cache_read": 0.15,
+   "cache_write": 0.08333333333,
+   "input": 1.5,
+   "output": 9
+  }
  },
  "google/gemini-3.5-flash-lite": {
   "input": [
@@ -1772,7 +2323,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-3.5-flash-lite-20260721"
+  "permaslug": "google/gemini-3.5-flash-lite-20260721",
+  "price": {
+   "cache_read": 0.03,
+   "cache_write": 0.08333333333,
+   "input": 0.3,
+   "output": 2.5
+  }
  },
  "google/gemini-3.5-transcribe": {
   "input": [
@@ -1782,7 +2339,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "google/gemini-3.5-transcribe-20260827"
+  "permaslug": "google/gemini-3.5-transcribe-20260827",
+  "price": {
+   "input": 2,
+   "output": 12
+  }
  },
  "google/gemini-3.6-flash": {
   "input": [
@@ -1796,7 +2357,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-3.6-flash-20260721"
+  "permaslug": "google/gemini-3.6-flash-20260721",
+  "price": {
+   "cache_read": 0.075,
+   "cache_write": 0.04166666667,
+   "input": 0.75,
+   "output": 3.75
+  }
  },
  "google/gemini-3.7-flash": {
   "input": [
@@ -1810,7 +2377,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-3.7-flash-20260813"
+  "permaslug": "google/gemini-3.7-flash-20260813",
+  "price": {
+   "cache_read": 0.075,
+   "cache_write": 0.04166666667,
+   "input": 0.75,
+   "output": 3.75
+  }
  },
  "google/gemini-3.8-flash": {
   "input": [
@@ -1824,7 +2397,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-3.8-flash-20260902"
+  "permaslug": "google/gemini-3.8-flash-20260902",
+  "price": {
+   "cache_read": 0.0825,
+   "cache_write": 0.04166666667,
+   "input": 0.825,
+   "output": 4.125
+  }
  },
  "google/gemini-3.8-flash-lite-tts": {
   "input": [
@@ -1834,7 +2413,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "google/gemini-3.8-flash-lite-tts-20260922"
+  "permaslug": "google/gemini-3.8-flash-lite-tts-20260922",
+  "price": {
+   "input": 0.5,
+   "output": 6
+  }
  },
  "google/gemini-3.8-flash-tts": {
   "input": [
@@ -1844,7 +2427,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "google/gemini-3.8-flash-tts-20260922"
+  "permaslug": "google/gemini-3.8-flash-tts-20260922",
+  "price": {
+   "input": 0.5,
+   "output": 9
+  }
  },
  "google/gemini-4-argon": {
   "input": [
@@ -1858,7 +2445,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-4-argon-20261013"
+  "permaslug": "google/gemini-4-argon-20261013",
+  "price": {
+   "cache_read": 0.1,
+   "cache_write": 0.1875,
+   "input": 2,
+   "output": 10
+  }
  },
  "google/gemini-4-carbon": {
   "input": [
@@ -1872,7 +2465,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-4-carbon-20261110"
+  "permaslug": "google/gemini-4-carbon-20261110",
+  "price": {
+   "cache_read": 0.1,
+   "cache_write": 0.1875,
+   "input": 2,
+   "output": 10
+  }
  },
  "google/gemini-4-hydrogen": {
   "input": [
@@ -1886,7 +2485,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-4-hydrogen-20261112"
+  "permaslug": "google/gemini-4-hydrogen-20261112",
+  "price": {
+   "cache_read": 0.075,
+   "cache_write": 0.08333333333,
+   "input": 1.5,
+   "output": 7.5
+  }
  },
  "google/gemini-4-neon": {
   "input": [
@@ -1900,7 +2505,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemini-4-neon-20261118"
+  "permaslug": "google/gemini-4-neon-20261118",
+  "price": {
+   "cache_read": 0.15,
+   "cache_write": 0.08333333333,
+   "input": 3,
+   "output": 15
+  }
  },
  "google/gemini-decision-1": {
   "input": [
@@ -1914,7 +2525,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "google/gemini-decision-1-20261111"
+  "permaslug": "google/gemini-decision-1-20261111",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
  },
  "google/gemini-embedding-001": {
   "input": [
@@ -1924,7 +2539,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "google/gemini-embedding-001"
+  "permaslug": "google/gemini-embedding-001",
+  "price": {
+   "input": 0.15,
+   "output": 0
+  }
  },
  "google/gemini-embedding-2": {
   "input": [
@@ -1938,7 +2557,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "google/gemini-embedding-2"
+  "permaslug": "google/gemini-embedding-2",
+  "price": {
+   "input": 0.2,
+   "output": 0
+  }
  },
  "google/gemini-embedding-2-preview": {
   "input": [
@@ -1952,7 +2575,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "google/gemini-embedding-2-preview"
+  "permaslug": "google/gemini-embedding-2-preview",
+  "price": {
+   "input": 0.2,
+   "output": 0
+  }
  },
  "google/gemini-nano-banana-2.1": {
   "input": [
@@ -1964,7 +2591,11 @@
    "image",
    "text"
   ],
-  "permaslug": "google/gemini-nano-banana-2.1-20261006"
+  "permaslug": "google/gemini-nano-banana-2.1-20261006",
+  "price": {
+   "input": 1.5,
+   "output": 7.5
+  }
  },
  "google/gemini-omni-1.1-flash": {
   "input": [
@@ -1977,7 +2608,11 @@
    "text",
    "video"
   ],
-  "permaslug": "google/gemini-omni-1.1-flash-20260911"
+  "permaslug": "google/gemini-omni-1.1-flash-20260911",
+  "price": {
+   "input": 1.5,
+   "output": 9
+  }
  },
  "google/gemini-omni-1.2-flash": {
   "input": [
@@ -1990,7 +2625,11 @@
    "text",
    "video"
   ],
-  "permaslug": "google/gemini-omni-1.2-flash-20261105"
+  "permaslug": "google/gemini-omni-1.2-flash-20261105",
+  "price": {
+   "input": 1.5,
+   "output": 9
+  }
  },
  "google/gemma-2-27b-it": {
   "hf": "google/gemma-2-27b-it",
@@ -2001,7 +2640,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemma-2-27b-it"
+  "permaslug": "google/gemma-2-27b-it",
+  "price": {
+   "input": 0.65,
+   "output": 0.65
+  }
  },
  "google/gemma-3-12b-it": {
   "hf": "google/gemma-3-12b-it",
@@ -2013,7 +2656,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemma-3-12b-it"
+  "permaslug": "google/gemma-3-12b-it",
+  "price": {
+   "input": 0.05,
+   "output": 0.15
+  }
  },
  "google/gemma-3-27b-it": {
   "hf": "google/gemma-3-27b-it",
@@ -2025,7 +2672,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemma-3-27b-it"
+  "permaslug": "google/gemma-3-27b-it",
+  "price": {
+   "input": 0.08,
+   "output": 0.16
+  }
  },
  "google/gemma-3-4b-it": {
   "hf": "google/gemma-3-4b-it",
@@ -2037,7 +2688,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemma-3-4b-it"
+  "permaslug": "google/gemma-3-4b-it",
+  "price": {
+   "cache_read": 0.02,
+   "input": 0.04,
+   "output": 0.05
+  }
  },
  "google/gemma-4-26b-a4b-it": {
   "hf": "google/gemma-4-26B-A4B-it",
@@ -2050,7 +2706,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemma-4-26b-a4b-it-20260403"
+  "permaslug": "google/gemma-4-26b-a4b-it-20260403",
+  "price": {
+   "cache_read": 0.0375,
+   "input": 0.0675,
+   "output": 0.225
+  }
  },
  "google/gemma-4-31b-it": {
   "hf": "google/gemma-4-31B-it",
@@ -2063,7 +2724,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "google/gemma-4-31b-it-20260402"
+  "permaslug": "google/gemma-4-31b-it-20260402",
+  "price": {
+   "input": 0.2,
+   "output": 0.4
+  }
  },
  "google/lyria-3-clip-preview": {
   "input": [
@@ -2131,7 +2796,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "gryphe/mythomax-l2-13b"
+  "permaslug": "gryphe/mythomax-l2-13b",
+  "price": {
+   "cache_read": 0.2,
+   "input": 0.3,
+   "output": 0.5
+  }
  },
  "hexgrad/kokoro-82m": {
   "input": [
@@ -2141,7 +2811,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "hexgrad/kokoro-82m"
+  "permaslug": "hexgrad/kokoro-82m",
+  "price": {
+   "input": 0.99,
+   "output": 0
+  }
  },
  "heygen/avatar-iv": {
   "input": [
@@ -2192,7 +2866,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "heygen/heygen-decision-1-20261112"
+  "permaslug": "heygen/heygen-decision-1-20261112",
+  "price": {
+   "input": 0.07,
+   "output": 0
+  }
  },
  "heygen/heygen-decision-1-turbo": {
   "input": [
@@ -2205,7 +2883,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "heygen/heygen-decision-1-turbo-20261112"
+  "permaslug": "heygen/heygen-decision-1-turbo-20261112",
+  "price": {
+   "input": 0.042,
+   "output": 0
+  }
  },
  "heygen/heygen-video-1": {
   "input": [
@@ -2228,7 +2910,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "heygen/heygen-voice-1-20261009"
+  "permaslug": "heygen/heygen-voice-1-20261009",
+  "price": {
+   "input": 15,
+   "output": 0
+  }
  },
  "heygen/heygen-voice-1-turbo": {
   "input": [
@@ -2238,7 +2924,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "heygen/heygen-voice-1-turbo-20261009"
+  "permaslug": "heygen/heygen-voice-1-turbo-20261009",
+  "price": {
+   "input": 4,
+   "output": 0
+  }
  },
  "ibm-granite/granite-4.2-8b": {
   "hf": "ibm-granite/granite-4.2-8b",
@@ -2249,7 +2939,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "ibm-granite/granite-4.2-8b-20260831"
+  "permaslug": "ibm-granite/granite-4.2-8b-20260831",
+  "price": {
+   "cache_read": 0.015,
+   "input": 0.06,
+   "output": 0.15
+  }
  },
  "inclusionai/ling-3.0-flash": {
   "hf": "inclusionAI/Ling-3.0-flash",
@@ -2260,7 +2955,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "inclusionai/ling-3.0-flash-20260723"
+  "permaslug": "inclusionai/ling-3.0-flash-20260723",
+  "price": {
+   "cache_read": 0.0042,
+   "input": 0.021,
+   "output": 0.063
+  }
  },
  "inclusionai/ling-3.0-flash-fin": {
   "delisted": "2026-11-13",
@@ -2295,7 +2995,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "inclusionai/ling-3.0-flash-vl-20260910"
+  "permaslug": "inclusionai/ling-3.0-flash-vl-20260910",
+  "price": {
+   "cache_read": 0.012,
+   "input": 0.06,
+   "output": 0.18
+  }
  },
  "inclusionai/ling-3.0-tiny": {
   "hf": "inclusionAI/Ling-3.0-tiny",
@@ -2306,7 +3011,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "inclusionai/ling-3.0-tiny-20260806"
+  "permaslug": "inclusionai/ling-3.0-tiny-20260806",
+  "price": {
+   "cache_read": 0.003,
+   "input": 0.015,
+   "output": 0.045
+  }
  },
  "inclusionai/ling-3.1-flash": {
   "hf": "inclusionAI/Ling-3.1-flash",
@@ -2317,7 +3027,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "inclusionai/ling-3.1-flash-20261002"
+  "permaslug": "inclusionai/ling-3.1-flash-20261002",
+  "price": {
+   "cache_read": 0.015,
+   "input": 0.075,
+   "output": 0.225
+  }
  },
  "inclusionai/ling-3.2-flash": {
   "formerly": [
@@ -2332,7 +3047,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "inclusionai/ling-3.2-flash-20261113"
+  "permaslug": "inclusionai/ling-3.2-flash-20261113",
+  "price": {
+   "cache_read": 0.06,
+   "input": 0.3,
+   "output": 0.9
+  }
  },
  "inclusionai/lingsante-3.1-air-vl": {
   "hf": "inclusionAI/LingSante-3.1-air-VL",
@@ -2344,7 +3064,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "inclusionai/lingsante-3.1-air-vl-20261126"
+  "permaslug": "inclusionai/lingsante-3.1-air-vl-20261126",
+  "price": {
+   "cache_read": 0.012,
+   "input": 0.06,
+   "output": 0.18
+  }
  },
  "inference-net/schematron-v2-small": {
   "hf": "inference-net/schematron-v2-llama-3.2-3b",
@@ -2355,7 +3080,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "inference-net/schematron-v2-small-20260902"
+  "permaslug": "inference-net/schematron-v2-small-20260902",
+  "price": {
+   "cache_read": 0.05,
+   "input": 0.05,
+   "output": 0.23
+  }
  },
  "inference-net/schematron-v2-turbo": {
   "hf": "inference-net/schematron-v2-granite-4.0-h-micro",
@@ -2366,7 +3096,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "inference-net/schematron-v2-turbo-20260902"
+  "permaslug": "inference-net/schematron-v2-turbo-20260902",
+  "price": {
+   "cache_read": 0.03,
+   "input": 0.03,
+   "output": 0.15
+  }
  },
  "intfloat/e5-base-v2": {
   "hf": "intfloat/e5-base-v2",
@@ -2377,7 +3112,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "intfloat/e5-base-v2-20251117"
+  "permaslug": "intfloat/e5-base-v2-20251117",
+  "price": {
+   "input": 0.005,
+   "output": 0
+  }
  },
  "intfloat/e5-large-v2": {
   "hf": "intfloat/e5-large-v2",
@@ -2388,7 +3127,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "intfloat/e5-large-v2-20251117"
+  "permaslug": "intfloat/e5-large-v2-20251117",
+  "price": {
+   "input": 0.01,
+   "output": 0
+  }
  },
  "intfloat/multilingual-e5-large": {
   "hf": "intfloat/multilingual-e5-large",
@@ -2399,7 +3142,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "intfloat/multilingual-e5-large-20251117"
+  "permaslug": "intfloat/multilingual-e5-large-20251117",
+  "price": {
+   "input": 0.01,
+   "output": 0
+  }
  },
  "jaredpalmer/kev-4b": {
   "hf": "jaredpalmer/kev-4b",
@@ -2410,7 +3157,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "jaredpalmer/kev-4b-20260924"
+  "permaslug": "jaredpalmer/kev-4b-20260924",
+  "price": {
+   "input": 0.042,
+   "output": 0
+  }
  },
  "krea/k3-edit": {
   "input": [
@@ -2464,7 +3215,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "kt/midm-k-3.0-pro"
+  "permaslug": "kt/midm-k-3.0-pro",
+  "price": {
+   "cache_read": 0.04,
+   "input": 0.2,
+   "output": 0.8
+  }
  },
  "kwaivgi/kling-v3.0-pro": {
   "delisted": "2026-11-25",
@@ -2523,7 +3279,12 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "liquid/d1-ultra-20261015"
+  "permaslug": "liquid/d1-ultra-20261015",
+  "price": {
+   "cache_read": 0.042,
+   "input": 0.042,
+   "output": 0
+  }
  },
  "liquid/d1.1": {
   "delisted": "2026-11-24",
@@ -2546,7 +3307,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "liquid/d1.2-20261116"
+  "permaslug": "liquid/d1.2-20261116",
+  "price": {
+   "input": 0.02,
+   "output": 0
+  }
  },
  "liquid/d1.2-ultra": {
   "input": [
@@ -2557,7 +3322,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "liquid/d1.2-ultra-20261116"
+  "permaslug": "liquid/d1.2-ultra-20261116",
+  "price": {
+   "input": 0.042,
+   "output": 0
+  }
  },
  "liquid/lfm-2.5-2.6b": {
   "delisted": "2026-11-13",
@@ -2580,7 +3349,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "liquid/lfm-2.5-24b-a2b-20261012"
+  "permaslug": "liquid/lfm-2.5-24b-a2b-20261012",
+  "price": {
+   "cache_read": 0.025,
+   "input": 0.05,
+   "output": 0.7
+  }
  },
  "liquid/lfm-2.5-embedding-350m": {
   "delisted": "2026-11-13",
@@ -2606,7 +3380,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "liquid/lfm-3-1.7b-20261106"
+  "permaslug": "liquid/lfm-3-1.7b-20261106",
+  "price": {
+   "cache_read": 0.02,
+   "input": 0.08,
+   "output": 0.2
+  }
  },
  "mancer/weaver": {
   "input": [
@@ -2616,7 +3395,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mancer/weaver"
+  "permaslug": "mancer/weaver",
+  "price": {
+   "cache_read": 0.3,
+   "input": 0.3,
+   "output": 0.5
+  }
  },
  "meituan/longcat-2.0": {
   "delisted": "2026-11-21",
@@ -2639,7 +3423,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta-llama/llama-3.1-70b-instruct"
+  "permaslug": "meta-llama/llama-3.1-70b-instruct",
+  "price": {
+   "input": 0.72,
+   "output": 0.72
+  }
  },
  "meta-llama/llama-3.1-8b-instruct": {
   "hf": "meta-llama/Meta-Llama-3.1-8B-Instruct",
@@ -2650,7 +3438,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta-llama/llama-3.1-8b-instruct"
+  "permaslug": "meta-llama/llama-3.1-8b-instruct",
+  "price": {
+   "cache_read": 0.025,
+   "input": 0.05,
+   "output": 0.08
+  }
  },
  "meta-llama/llama-3.2-1b-instruct": {
   "delisted": "2026-11-20",
@@ -2673,7 +3466,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta-llama/llama-3.2-3b-instruct"
+  "permaslug": "meta-llama/llama-3.2-3b-instruct",
+  "price": {
+   "input": 0.05,
+   "output": 0.33
+  }
  },
  "meta-llama/llama-3.3-70b-instruct": {
   "hf": "meta-llama/Llama-3.3-70B-Instruct",
@@ -2684,7 +3481,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta-llama/llama-3.3-70b-instruct"
+  "permaslug": "meta-llama/llama-3.3-70b-instruct",
+  "price": {
+   "cache_read": 0.295,
+   "input": 0.59,
+   "output": 0.79
+  }
  },
  "meta-llama/llama-4-maverick": {
   "hf": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
@@ -2696,7 +3498,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta-llama/llama-4-maverick-17b-128e-instruct"
+  "permaslug": "meta-llama/llama-4-maverick-17b-128e-instruct",
+  "price": {
+   "cache_read": 0.17,
+   "input": 0.35,
+   "output": 1
+  }
  },
  "meta-llama/llama-4-scout": {
   "hf": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
@@ -2708,7 +3515,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta-llama/llama-4-scout-17b-16e-instruct"
+  "permaslug": "meta-llama/llama-4-scout-17b-16e-instruct",
+  "price": {
+   "input": 0.1,
+   "output": 0.3
+  }
  },
  "meta-llama/llama-guard-4-12b": {
   "hf": "meta-llama/Llama-Guard-4-12B",
@@ -2720,7 +3531,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta-llama/llama-guard-4-12b"
+  "permaslug": "meta-llama/llama-guard-4-12b",
+  "price": {
+   "input": 0.18,
+   "output": 0.18
+  }
  },
  "meta/muse-ember": {
   "input": [
@@ -2734,7 +3549,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta/muse-ember-20261109"
+  "permaslug": "meta/muse-ember-20261109",
+  "price": {
+   "cache_read": 0.004,
+   "cache_write": 0.125,
+   "input": 0.1,
+   "output": 0.5
+  }
  },
  "meta/muse-glimmer-30b": {
   "hf": "meta-models/Muse-Glimmer-30B",
@@ -2746,7 +3567,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta/muse-glimmer-30b-20260810"
+  "permaslug": "meta/muse-glimmer-30b-20260810",
+  "price": {
+   "cache_read": 0.04,
+   "input": 0.3,
+   "output": 1.2
+  }
  },
  "meta/muse-image": {
   "input": [
@@ -2770,7 +3596,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta/muse-spark-1.1-20260709"
+  "permaslug": "meta/muse-spark-1.1-20260709",
+  "price": {
+   "cache_read": 0.15,
+   "input": 1.25,
+   "output": 4.25
+  }
  },
  "meta/muse-spark-1.2": {
   "input": [
@@ -2783,7 +3614,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta/muse-spark-1.2-20260805"
+  "permaslug": "meta/muse-spark-1.2-20260805",
+  "price": {
+   "cache_read": 0.15,
+   "input": 1.25,
+   "output": 4.25
+  }
  },
  "meta/muse-spark-1.2-contributor": {
   "input": [
@@ -2796,7 +3632,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta/muse-spark-1.2-contributor-20260805"
+  "permaslug": "meta/muse-spark-1.2-contributor-20260805",
+  "price": {
+   "cache_read": 0.002,
+   "input": 0.1,
+   "output": 0.2
+  }
  },
  "meta/muse-spark-1.3": {
   "input": [
@@ -2809,7 +3650,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta/muse-spark-1.3-20260902"
+  "permaslug": "meta/muse-spark-1.3-20260902",
+  "price": {
+   "cache_read": 0.15,
+   "input": 1.25,
+   "output": 4.25
+  }
  },
  "meta/muse-spark-1.3-contributor": {
   "input": [
@@ -2822,7 +3668,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta/muse-spark-1.3-contributor-20260902"
+  "permaslug": "meta/muse-spark-1.3-contributor-20260902",
+  "price": {
+   "cache_read": 0.002,
+   "input": 0.1,
+   "output": 0.2
+  }
  },
  "meta/muse-spark-open": {
   "hf": "meta-models/Muse-Spark-Open-816B-A42B",
@@ -2837,7 +3688,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta/muse-spark-open-20261015"
+  "permaslug": "meta/muse-spark-open-20261015",
+  "price": {
+   "cache_read": 0.15,
+   "input": 1.25,
+   "output": 4.25
+  }
  },
  "meta/muse-voice-transcribe-1.0": {
   "input": [
@@ -2847,7 +3703,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "meta/muse-voice-transcribe-1.0-20260903"
+  "permaslug": "meta/muse-voice-transcribe-1.0-20260903",
+  "price": {
+   "input": 50,
+   "output": 0
+  }
  },
  "meta/muse-wonder": {
   "input": [
@@ -2861,7 +3721,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta/muse-wonder-20261012"
+  "permaslug": "meta/muse-wonder-20261012",
+  "price": {
+   "cache_read": 0.2,
+   "input": 4,
+   "output": 20
+  }
  },
  "microsoft/mai-image-2.5": {
   "delisted": "2026-11-27",
@@ -2896,7 +3761,11 @@
   "output": [
    "image"
   ],
-  "permaslug": "microsoft/mai-image-2.6-20260904"
+  "permaslug": "microsoft/mai-image-2.6-20260904",
+  "price": {
+   "input": 5,
+   "output": 0
+  }
  },
  "microsoft/mai-image-2.6-flash": {
   "input": [
@@ -2907,7 +3776,11 @@
   "output": [
    "image"
   ],
-  "permaslug": "microsoft/mai-image-2.6-flash-20260904"
+  "permaslug": "microsoft/mai-image-2.6-flash-20260904",
+  "price": {
+   "input": 1.75,
+   "output": 0
+  }
  },
  "microsoft/mai-image-2.7": {
   "input": [
@@ -2918,7 +3791,11 @@
   "output": [
    "image"
   ],
-  "permaslug": "microsoft/mai-image-2.7-20261117"
+  "permaslug": "microsoft/mai-image-2.7-20261117",
+  "price": {
+   "input": 5,
+   "output": 0
+  }
  },
  "microsoft/mai-image-2.7-flash": {
   "input": [
@@ -2929,7 +3806,11 @@
   "output": [
    "image"
   ],
-  "permaslug": "microsoft/mai-image-2.7-flash-20261117"
+  "permaslug": "microsoft/mai-image-2.7-flash-20261117",
+  "price": {
+   "input": 1.75,
+   "output": 0
+  }
  },
  "microsoft/mai-transcribe-1.5": {
   "input": [
@@ -2939,7 +3820,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "microsoft/mai-transcribe-1.5"
+  "permaslug": "microsoft/mai-transcribe-1.5",
+  "price": {
+   "input": 360000,
+   "output": 0
+  }
  },
  "microsoft/mai-transcribe-2": {
   "input": [
@@ -2949,7 +3834,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "microsoft/mai-transcribe-2-20260903"
+  "permaslug": "microsoft/mai-transcribe-2-20260903",
+  "price": {
+   "input": 100000,
+   "output": 0
+  }
  },
  "microsoft/mai-voice-2": {
   "input": [
@@ -2959,7 +3848,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "microsoft/mai-voice-2"
+  "permaslug": "microsoft/mai-voice-2",
+  "price": {
+   "input": 22,
+   "output": 0
+  }
  },
  "microsoft/mai-voice-2-flash": {
   "input": [
@@ -2969,7 +3862,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "microsoft/mai-voice-2-flash-20260723"
+  "permaslug": "microsoft/mai-voice-2-flash-20260723",
+  "price": {
+   "input": 15,
+   "output": 0
+  }
  },
  "microsoft/mai-voice-2.1": {
   "input": [
@@ -2979,7 +3876,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "microsoft/mai-voice-2.1-20261001"
+  "permaslug": "microsoft/mai-voice-2.1-20261001",
+  "price": {
+   "input": 22,
+   "output": 0
+  }
  },
  "microsoft/mai-voice-2.1-flash": {
   "input": [
@@ -2989,7 +3890,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "microsoft/mai-voice-2.1-flash-20261001"
+  "permaslug": "microsoft/mai-voice-2.1-flash-20261001",
+  "price": {
+   "input": 15,
+   "output": 0
+  }
  },
  "microsoft/microsoft-decision-1": {
   "input": [
@@ -2999,7 +3904,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "microsoft/microsoft-decision-1-20261009"
+  "permaslug": "microsoft/microsoft-decision-1-20261009",
+  "price": {
+   "input": 0.042,
+   "output": 0
+  }
  },
  "microsoft/microsoft-decision-1.1": {
   "input": [
@@ -3010,7 +3919,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "microsoft/microsoft-decision-1.1-20261117"
+  "permaslug": "microsoft/microsoft-decision-1.1-20261117",
+  "price": {
+   "input": 0.042,
+   "output": 0
+  }
  },
  "microsoft/phi-4": {
   "hf": "microsoft/phi-4",
@@ -3021,7 +3934,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "microsoft/phi-4"
+  "permaslug": "microsoft/phi-4",
+  "price": {
+   "input": 0.07,
+   "output": 0.14
+  }
  },
  "minimax/hailuo-2.3": {
   "input": [
@@ -3068,7 +3985,11 @@
   "output": [
    "image"
   ],
-  "permaslug": "minimax/minimax-h3-image-20261110"
+  "permaslug": "minimax/minimax-h3-image-20261110",
+  "price": {
+   "input": 2.3,
+   "output": 0
+  }
  },
  "minimax/minimax-h3-image-highspeed": {
   "input": [
@@ -3079,7 +4000,11 @@
   "output": [
    "image"
   ],
-  "permaslug": "minimax/minimax-h3-image-highspeed-20261110"
+  "permaslug": "minimax/minimax-h3-image-highspeed-20261110",
+  "price": {
+   "input": 2.3,
+   "output": 0
+  }
  },
  "minimax/minimax-m2.5": {
   "hf": "MiniMaxAI/MiniMax-M2.5",
@@ -3090,7 +4015,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "minimax/minimax-m2.5-20260211"
+  "permaslug": "minimax/minimax-m2.5-20260211",
+  "price": {
+   "cache_read": 0.06,
+   "input": 0.3,
+   "output": 1.2
+  }
  },
  "minimax/minimax-m2.7": {
   "hf": "MiniMaxAI/MiniMax-M2.7",
@@ -3101,7 +4031,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "minimax/minimax-m2.7-20260318"
+  "permaslug": "minimax/minimax-m2.7-20260318",
+  "price": {
+   "input": 0.6,
+   "output": 1.8
+  }
  },
  "minimax/minimax-m3": {
   "hf": "MiniMaxAI/Minimax-M3",
@@ -3114,7 +4048,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "minimax/minimax-m3-20260531"
+  "permaslug": "minimax/minimax-m3-20260531",
+  "price": {
+   "cache_read": 0.06,
+   "input": 0.3,
+   "output": 1.2
+  }
  },
  "minimax/minimax-m3.1-flash": {
   "hf": "MiniMaxAI/MiniMax-M3.1-Flash",
@@ -3127,7 +4066,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "minimax/minimax-m3.1-flash-20261019"
+  "permaslug": "minimax/minimax-m3.1-flash-20261019",
+  "price": {
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
+  }
  },
  "minimax/speech-2.8-hd": {
   "input": [
@@ -3137,7 +4081,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "minimax/speech-2.8-hd-20260716"
+  "permaslug": "minimax/speech-2.8-hd-20260716",
+  "price": {
+   "input": 100,
+   "output": 0
+  }
  },
  "minimax/speech-2.8-turbo": {
   "input": [
@@ -3147,7 +4095,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "minimax/speech-2.8-turbo-20260716"
+  "permaslug": "minimax/speech-2.8-turbo-20260716",
+  "price": {
+   "input": 60,
+   "output": 0
+  }
  },
  "mistralai/codestral-2508": {
   "input": [
@@ -3158,7 +4110,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/codestral-2508"
+  "permaslug": "mistralai/codestral-2508",
+  "price": {
+   "cache_read": 0.03,
+   "input": 0.3,
+   "output": 0.9
+  }
  },
  "mistralai/codestral-embed-2505": {
   "input": [
@@ -3168,7 +4125,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "mistralai/codestral-embed-2505"
+  "permaslug": "mistralai/codestral-embed-2505",
+  "price": {
+   "input": 0.15,
+   "output": 0
+  }
  },
  "mistralai/devstral-2512": {
   "hf": "mistralai/Devstral-2-123B-Instruct-2512",
@@ -3180,7 +4141,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/devstral-2512"
+  "permaslug": "mistralai/devstral-2512",
+  "price": {
+   "cache_read": 0.04,
+   "input": 0.4,
+   "output": 2
+  }
  },
  "mistralai/ministral-14b-2512": {
   "hf": "mistralai/Ministral-3-14B-Instruct-2512",
@@ -3192,7 +4158,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/ministral-14b-2512"
+  "permaslug": "mistralai/ministral-14b-2512",
+  "price": {
+   "cache_read": 0.02,
+   "input": 0.2,
+   "output": 0.2
+  }
  },
  "mistralai/ministral-3b-2512": {
   "hf": "mistralai/Ministral-3-3B-Instruct-2512",
@@ -3204,7 +4175,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/ministral-3b-2512"
+  "permaslug": "mistralai/ministral-3b-2512",
+  "price": {
+   "cache_read": 0.01,
+   "input": 0.1,
+   "output": 0.1
+  }
  },
  "mistralai/ministral-8b-2512": {
   "hf": "mistralai/Ministral-3-8B-Instruct-2512",
@@ -3216,7 +4192,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/ministral-8b-2512"
+  "permaslug": "mistralai/ministral-8b-2512",
+  "price": {
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.15
+  }
  },
  "mistralai/mistral-embed-2312": {
   "input": [
@@ -3226,7 +4207,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "mistralai/mistral-embed-2312"
+  "permaslug": "mistralai/mistral-embed-2312",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
  },
  "mistralai/mistral-large": {
   "input": [
@@ -3237,7 +4222,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-large"
+  "permaslug": "mistralai/mistral-large",
+  "price": {
+   "cache_read": 0.2,
+   "input": 2,
+   "output": 6
+  }
  },
  "mistralai/mistral-large-2407": {
   "hf": "mistralai/Mistral-Large-Instruct-2407",
@@ -3249,7 +4239,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-large-2407"
+  "permaslug": "mistralai/mistral-large-2407",
+  "price": {
+   "cache_read": 0.2,
+   "input": 2,
+   "output": 6
+  }
  },
  "mistralai/mistral-large-2512": {
   "hf": "mistralai/Mistral-Large-3-675B-Instruct-2512",
@@ -3262,7 +4257,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-large-2512"
+  "permaslug": "mistralai/mistral-large-2512",
+  "price": {
+   "cache_read": 0.05,
+   "input": 0.5,
+   "output": 1.5
+  }
  },
  "mistralai/mistral-large-4-0": {
   "hf": "mistralai/Mistral-Large-4-1T-A52B",
@@ -3274,7 +4274,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-large-4-0-20261006"
+  "permaslug": "mistralai/mistral-large-4-0-20261006",
+  "price": {
+   "cache_read": 0.07,
+   "input": 0.7,
+   "output": 2.1
+  }
  },
  "mistralai/mistral-medium-3": {
   "delisted": "2026-11-25",
@@ -3300,7 +4305,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-medium-3.5-20260430"
+  "permaslug": "mistralai/mistral-medium-3.5-20260430",
+  "price": {
+   "input": 1.5,
+   "output": 7.5
+  }
  },
  "mistralai/mistral-medium-3.1": {
   "delisted": "2026-11-25",
@@ -3324,7 +4333,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-nemo"
+  "permaslug": "mistralai/mistral-nemo",
+  "price": {
+   "input": 0.029,
+   "output": 0.03
+  }
  },
  "mistralai/mistral-saba": {
   "input": [
@@ -3335,7 +4348,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-saba-2502"
+  "permaslug": "mistralai/mistral-saba-2502",
+  "price": {
+   "cache_read": 0.02,
+   "input": 0.2,
+   "output": 0.6
+  }
  },
  "mistralai/mistral-small-24b-instruct-2501": {
   "hf": "mistralai/Mistral-Small-24B-Instruct-2501",
@@ -3346,7 +4364,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-small-24b-instruct-2501"
+  "permaslug": "mistralai/mistral-small-24b-instruct-2501",
+  "price": {
+   "input": 0.05,
+   "output": 0.08
+  }
  },
  "mistralai/mistral-small-2603": {
   "hf": "mistralai/Mistral-Small-4-119B-2603",
@@ -3358,7 +4380,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-small-2603"
+  "permaslug": "mistralai/mistral-small-2603",
+  "price": {
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
+  }
  },
  "mistralai/mistral-small-3.1-24b-instruct": {
   "hf": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
@@ -3370,7 +4397,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-small-3.1-24b-instruct-2503"
+  "permaslug": "mistralai/mistral-small-3.1-24b-instruct-2503",
+  "price": {
+   "input": 0.351,
+   "output": 0.555
+  }
  },
  "mistralai/mistral-small-3.2-24b-instruct": {
   "hf": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
@@ -3382,7 +4413,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mistral-small-3.2-24b-instruct-2506"
+  "permaslug": "mistralai/mistral-small-3.2-24b-instruct-2506",
+  "price": {
+   "input": 0.075,
+   "output": 0.2
+  }
  },
  "mistralai/mixtral-8x22b-instruct": {
   "hf": "mistralai/Mixtral-8x22B-Instruct-v0.1",
@@ -3394,7 +4429,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/mixtral-8x22b-instruct"
+  "permaslug": "mistralai/mixtral-8x22b-instruct",
+  "price": {
+   "cache_read": 0.2,
+   "input": 2,
+   "output": 6
+  }
  },
  "mistralai/pixtral-large-2502": {
   "input": [
@@ -3405,7 +4445,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/pixtral-large-2502"
+  "permaslug": "mistralai/pixtral-large-2502",
+  "price": {
+   "input": 2,
+   "output": 6
+  }
  },
  "mistralai/voxtral-mini-3b-2507": {
   "hf": "mistralai/Voxtral-Mini-3B-2507",
@@ -3416,7 +4460,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "mistralai/voxtral-mini-3b-2507-20260813"
+  "permaslug": "mistralai/voxtral-mini-3b-2507-20260813",
+  "price": {
+   "input": 16.6667,
+   "output": 0
+  }
  },
  "mistralai/voxtral-mini-transcribe": {
   "input": [
@@ -3426,7 +4474,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "mistralai/voxtral-mini-transcribe-2602"
+  "permaslug": "mistralai/voxtral-mini-transcribe-2602",
+  "price": {
+   "input": 50,
+   "output": 0
+  }
  },
  "mistralai/voxtral-mini-transcribe-3-0": {
   "input": [
@@ -3436,7 +4488,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "mistralai/voxtral-mini-transcribe-3-0-20261020"
+  "permaslug": "mistralai/voxtral-mini-transcribe-3-0-20261020",
+  "price": {
+   "input": 58.3333,
+   "output": 0
+  }
  },
  "mistralai/voxtral-mini-tts-2603": {
   "input": [
@@ -3446,7 +4502,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "mistralai/voxtral-mini-tts-2603"
+  "permaslug": "mistralai/voxtral-mini-tts-2603",
+  "price": {
+   "input": 16,
+   "output": 0
+  }
  },
  "mistralai/voxtral-mini-tts-3-0": {
   "input": [
@@ -3456,7 +4516,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "mistralai/voxtral-mini-tts-3-0-20261020"
+  "permaslug": "mistralai/voxtral-mini-tts-3-0-20261020",
+  "price": {
+   "input": 13,
+   "output": 0
+  }
  },
  "mistralai/voxtral-small-24b-2507": {
   "hf": "mistralai/Voxtral-Small-24B-2507",
@@ -3469,7 +4533,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "mistralai/voxtral-small-24b-2507"
+  "permaslug": "mistralai/voxtral-small-24b-2507",
+  "price": {
+   "cache_read": 0.01,
+   "input": 0.1,
+   "output": 0.3
+  }
  },
  "mistralai/voxtral-small-24b-2507-stt": {
   "hf": "mistralai/Voxtral-Small-24B-2507",
@@ -3480,7 +4549,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "mistralai/voxtral-small-24b-2507-stt-20260813"
+  "permaslug": "mistralai/voxtral-small-24b-2507-stt-20260813",
+  "price": {
+   "input": 50,
+   "output": 0
+  }
  },
  "mistralai/voxtral-small-transcribe-3-0": {
   "input": [
@@ -3490,7 +4563,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "mistralai/voxtral-small-transcribe-3-0-20261020"
+  "permaslug": "mistralai/voxtral-small-transcribe-3-0-20261020",
+  "price": {
+   "input": 66.6667,
+   "output": 0
+  }
  },
  "mongodb/rerank-2.5": {
   "input": [
@@ -3540,7 +4617,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "voyageai/voyage-4-20260727"
+  "permaslug": "voyageai/voyage-4-20260727",
+  "price": {
+   "input": 0.06,
+   "output": 0
+  }
  },
  "mongodb/voyage-4-large": {
   "input": [
@@ -3550,7 +4631,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "voyageai/voyage-4-large-20260727"
+  "permaslug": "voyageai/voyage-4-large-20260727",
+  "price": {
+   "input": 0.12,
+   "output": 0
+  }
  },
  "mongodb/voyage-4-lite": {
   "input": [
@@ -3560,7 +4645,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "voyageai/voyage-4-lite-20260727"
+  "permaslug": "voyageai/voyage-4-lite-20260727",
+  "price": {
+   "input": 0.02,
+   "output": 0
+  }
  },
  "mongodb/voyage-code-4": {
   "input": [
@@ -3570,7 +4659,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "voyageai/voyage-code-4-20260812"
+  "permaslug": "voyageai/voyage-code-4-20260812",
+  "price": {
+   "input": 0.12,
+   "output": 0
+  }
  },
  "mongodb/voyage-multimodal-3.5": {
   "input": [
@@ -3581,7 +4674,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "voyageai/voyage-multimodal-3.5-20260727"
+  "permaslug": "voyageai/voyage-multimodal-3.5-20260727",
+  "price": {
+   "input": 0.12,
+   "output": 0
+  }
  },
  "moondream/moondream3-preview": {
   "hf": "moondream/moondream3-preview",
@@ -3593,7 +4690,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "moondream/moondream3-preview-20261013"
+  "permaslug": "moondream/moondream3-preview-20261013",
+  "price": {
+   "input": 0.3,
+   "output": 2.5
+  }
  },
  "moondream/moondream3.1-9b-a2b": {
   "hf": "moondream/moondream3.1-9B-A2B",
@@ -3605,7 +4706,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "moondream/moondream3.1-9b-a2b-20261013"
+  "permaslug": "moondream/moondream3.1-9b-a2b-20261013",
+  "price": {
+   "input": 0.3,
+   "output": 2.5
+  }
  },
  "moondream/parakeet-ultra": {
   "hf": "moondream/parakeet-ultra",
@@ -3616,7 +4721,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "moondream/parakeet-ultra-20261102"
+  "permaslug": "moondream/parakeet-ultra-20261102",
+  "price": {
+   "input": 16.6667,
+   "output": 0
+  }
  },
  "moonshotai/kimi-k2": {
   "hf": "moonshotai/Kimi-K2-Instruct",
@@ -3627,7 +4736,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "moonshotai/kimi-k2"
+  "permaslug": "moonshotai/kimi-k2",
+  "price": {
+   "input": 0.57,
+   "output": 2.3
+  }
  },
  "moonshotai/kimi-k2-0905": {
   "hf": "moonshotai/Kimi-K2-Instruct-0905",
@@ -3638,7 +4751,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "moonshotai/kimi-k2-0905"
+  "permaslug": "moonshotai/kimi-k2-0905",
+  "price": {
+   "input": 0.6,
+   "output": 2.5
+  }
  },
  "moonshotai/kimi-k2-thinking": {
   "delisted": "2026-11-24",
@@ -3662,7 +4779,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "moonshotai/kimi-k2.5-0127"
+  "permaslug": "moonshotai/kimi-k2.5-0127",
+  "price": {
+   "input": 0.6,
+   "output": 3
+  }
  },
  "moonshotai/kimi-k2.6": {
   "hf": "moonshotai/Kimi-K2.6",
@@ -3674,7 +4795,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "moonshotai/kimi-k2.6-20260420"
+  "permaslug": "moonshotai/kimi-k2.6-20260420",
+  "price": {
+   "cache_read": 0.15,
+   "input": 0.65,
+   "output": 3.41
+  }
  },
  "moonshotai/kimi-k2.7-code": {
   "hf": "moonshotai/Kimi-K2.7-Code",
@@ -3686,7 +4812,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "moonshotai/kimi-k2.7-code-20260612"
+  "permaslug": "moonshotai/kimi-k2.7-code-20260612",
+  "price": {
+   "cache_read": 0.12,
+   "input": 0.6,
+   "output": 3
+  }
  },
  "moonshotai/kimi-k3": {
   "hf": "moonshotai/Kimi-K3",
@@ -3699,7 +4830,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "moonshotai/kimi-k3-20260715"
+  "permaslug": "moonshotai/kimi-k3-20260715",
+  "price": {
+   "cache_read": 0.182,
+   "input": 0.192,
+   "output": 16
+  }
  },
  "moonshotai/kimi-k3.1-pro": {
   "hf": "moonshotai/Kimi-K3.1-Pro",
@@ -3712,7 +4848,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "moonshotai/kimi-k3.1-pro-20261023"
+  "permaslug": "moonshotai/kimi-k3.1-pro-20261023",
+  "price": {
+   "cache_read": 0.18,
+   "input": 0.253,
+   "output": 8.8
+  }
  },
  "morph/morph-v3-fast": {
   "input": [
@@ -3722,7 +4863,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "morph/morph-v3-fast"
+  "permaslug": "morph/morph-v3-fast",
+  "price": {
+   "input": 0.8,
+   "output": 1.2
+  }
  },
  "morph/morph-v3-large": {
   "input": [
@@ -3732,7 +4877,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "morph/morph-v3-large"
+  "permaslug": "morph/morph-v3-large",
+  "price": {
+   "input": 0.9,
+   "output": 1.9
+  }
  },
  "morph/reflex": {
   "input": [
@@ -3743,7 +4892,12 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "morph/reflex-20261103"
+  "permaslug": "morph/reflex-20261103",
+  "price": {
+   "cache_read": 0.002,
+   "input": 0.042,
+   "output": 0
+  }
  },
  "motif-technologies/motif-3": {
   "hf": "Motif-Technologies/Motif-3",
@@ -3754,7 +4908,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "motif-technologies/motif-3"
+  "permaslug": "motif-technologies/motif-3",
+  "price": {
+   "cache_read": 0.06,
+   "input": 0.3,
+   "output": 1.2
+  }
  },
  "nace-ai/drex-max": {
   "input": [
@@ -3765,7 +4924,12 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "nace-ai/drex-max-20261016"
+  "permaslug": "nace-ai/drex-max-20261016",
+  "price": {
+   "cache_read": 0.06,
+   "input": 0.06,
+   "output": 0
+  }
  },
  "nace-ai/drex-max-finance": {
   "input": [
@@ -3776,7 +4940,12 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "nace-ai/drex-max-finance-20261110"
+  "permaslug": "nace-ai/drex-max-finance-20261110",
+  "price": {
+   "cache_read": 0.06,
+   "input": 0.06,
+   "output": 0
+  }
  },
  "nace-ai/drex-v1.5": {
   "hf": "nace-ai/drex-v1.5",
@@ -3787,7 +4956,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "nace-ai/drex-v1.5-20261009"
+  "permaslug": "nace-ai/drex-v1.5-20261009",
+  "price": {
+   "input": 0.04,
+   "output": 0
+  }
  },
  "nace-ai/drex-v2.0": {
   "input": [
@@ -3797,7 +4970,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "nace-ai/drex-v2.0-20261009"
+  "permaslug": "nace-ai/drex-v2.0-20261009",
+  "price": {
+   "input": 0.06,
+   "output": 0
+  }
  },
  "nex-agi/nex-n2.5-mini": {
   "hf": "nex-agi/Nex-N2.5-mini",
@@ -3809,7 +4986,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "nex-agi/nex-n2.5-mini-20260908"
+  "permaslug": "nex-agi/nex-n2.5-mini-20260908",
+  "price": {
+   "cache_read": 0.0025,
+   "input": 0.025,
+   "output": 0.1
+  }
  },
  "nex-agi/nex-n2.5-pro": {
   "hf": "nex-agi/Nex-N2.5-Pro",
@@ -3821,7 +5003,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "nex-agi/nex-n2.5-pro-20260907"
+  "permaslug": "nex-agi/nex-n2.5-pro-20260907",
+  "price": {
+   "cache_read": 0.015,
+   "input": 0.075,
+   "output": 0.25
+  }
  },
  "nex-agi/nex-n2.6": {
   "hf": "nex-agi/Nex-N2.6",
@@ -3833,7 +5020,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "nex-agi/nex-n2.6-20261110"
+  "permaslug": "nex-agi/nex-n2.6-20261110",
+  "price": {
+   "cache_read": 0.024,
+   "input": 0.12,
+   "output": 0.4
+  }
  },
  "nousresearch/hermes-4-405b": {
   "hf": "NousResearch/Hermes-4-405B",
@@ -3844,7 +5036,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "nousresearch/hermes-4-405b"
+  "permaslug": "nousresearch/hermes-4-405b",
+  "price": {
+   "cache_read": 0.2,
+   "input": 1,
+   "output": 3
+  }
  },
  "nvidia/llama-nemotron-embed-vl-1b-v2": {
   "delisted": "2026-11-16",
@@ -3899,7 +5096,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "nvidia/nemotron-3-nano-30b-a3b"
+  "permaslug": "nvidia/nemotron-3-nano-30b-a3b",
+  "price": {
+   "cache_read": 0.012,
+   "input": 0.06,
+   "output": 0.24
+  }
  },
  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
   "formerly": [
@@ -3927,7 +5129,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "nvidia/nemotron-3-super-120b-a12b-20230311"
+  "permaslug": "nvidia/nemotron-3-super-120b-a12b-20230311",
+  "price": {
+   "input": 0.075,
+   "output": 0.4
+  }
  },
  "nvidia/nemotron-3-ultra-550b-a55b": {
   "hf": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
@@ -3938,7 +5144,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "nvidia/nemotron-3-ultra-550b-a55b-20260604"
+  "permaslug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+  "price": {
+   "cache_read": 0.1,
+   "input": 0.5,
+   "output": 2.15
+  }
  },
  "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b": {
   "hf": "nvidia/Nemotron-3.5-ASR-Streaming-Multilingual-0.6b",
@@ -3949,7 +5160,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b-20260813"
+  "permaslug": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b-20260813",
+  "price": {
+   "input": 3.33,
+   "output": 0
+  }
  },
  "nvidia/nemotron-3.5-content-safety": {
   "hf": "nvidia/Nemotron-3.5-Content-Safety",
@@ -3961,7 +5176,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "nvidia/nemotron-3.5-content-safety-20260604"
+  "permaslug": "nvidia/nemotron-3.5-content-safety-20260604",
+  "price": {
+   "input": 0.2,
+   "output": 0.2
+  }
  },
  "nvidia/nemotron-3.5-embed-1b": {
   "formerly": [
@@ -4000,7 +5219,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "nvidia/nemotron-3.5-lightning-20260807"
+  "permaslug": "nvidia/nemotron-3.5-lightning-20260807",
+  "price": {
+   "cache_read": 0.04,
+   "input": 0.07,
+   "output": 0.2
+  }
  },
  "nvidia/nemotron-3.5-rerank-8b": {
   "formerly": [
@@ -4027,7 +5251,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "nvidia/nemotron-3.5-super-vl-20261015"
+  "permaslug": "nvidia/nemotron-3.5-super-vl-20261015",
+  "price": {
+   "cache_read": 0.02,
+   "input": 0.15,
+   "output": 0.45
+  }
  },
  "nvidia/nemotron-3.5-transcribe": {
   "hf": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
@@ -4038,7 +5267,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "nvidia/nemotron-3.5-transcribe-20261028"
+  "permaslug": "nvidia/nemotron-3.5-transcribe-20261028",
+  "price": {
+   "input": 16.6667,
+   "output": 0
+  }
  },
  "nvidia/parakeet-tdt-0.6b-v3": {
   "input": [
@@ -4048,7 +5281,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "nvidia/parakeet-tdt-0.6b-v3"
+  "permaslug": "nvidia/parakeet-tdt-0.6b-v3",
+  "price": {
+   "input": 16.6667,
+   "output": 0
+  }
  },
  "nvidia/switchyard": {
   "input": [
@@ -4068,7 +5305,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-3.5-turbo-0613"
+  "permaslug": "openai/gpt-3.5-turbo-0613",
+  "price": {
+   "input": 1,
+   "output": 2
+  }
  },
  "openai/gpt-3.5-turbo-16k": {
   "input": [
@@ -4078,7 +5319,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-3.5-turbo-16k"
+  "permaslug": "openai/gpt-3.5-turbo-16k",
+  "price": {
+   "input": 3,
+   "output": 4
+  }
  },
  "openai/gpt-4": {
   "input": [
@@ -4088,7 +5333,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-4"
+  "permaslug": "openai/gpt-4",
+  "price": {
+   "input": 30,
+   "output": 60
+  }
  },
  "openai/gpt-4-turbo": {
   "formerly": [
@@ -4114,7 +5363,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-4.1-2025-04-14"
+  "permaslug": "openai/gpt-4.1-2025-04-14",
+  "price": {
+   "cache_read": 0.5,
+   "input": 2,
+   "output": 8
+  }
  },
  "openai/gpt-4.1-mini": {
   "input": [
@@ -4126,7 +5380,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-4.1-mini-2025-04-14"
+  "permaslug": "openai/gpt-4.1-mini-2025-04-14",
+  "price": {
+   "cache_read": 0.1,
+   "input": 0.4,
+   "output": 1.6
+  }
  },
  "openai/gpt-4.1-nano": {
   "input": [
@@ -4138,7 +5397,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-4.1-nano-2025-04-14"
+  "permaslug": "openai/gpt-4.1-nano-2025-04-14",
+  "price": {
+   "cache_read": 0.03,
+   "input": 0.1,
+   "output": 0.4
+  }
  },
  "openai/gpt-4o": {
   "input": [
@@ -4150,7 +5414,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-4o"
+  "permaslug": "openai/gpt-4o",
+  "price": {
+   "cache_read": 1.25,
+   "input": 2.5,
+   "output": 10
+  }
  },
  "openai/gpt-4o-2024-05-13": {
   "input": [
@@ -4162,7 +5431,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-4o-2024-05-13"
+  "permaslug": "openai/gpt-4o-2024-05-13",
+  "price": {
+   "input": 5,
+   "output": 15
+  }
  },
  "openai/gpt-4o-2024-08-06": {
   "input": [
@@ -4174,7 +5447,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-4o-2024-08-06"
+  "permaslug": "openai/gpt-4o-2024-08-06",
+  "price": {
+   "cache_read": 1.25,
+   "input": 2.5,
+   "output": 10
+  }
  },
  "openai/gpt-4o-2024-11-20": {
   "input": [
@@ -4186,7 +5464,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-4o-2024-11-20"
+  "permaslug": "openai/gpt-4o-2024-11-20",
+  "price": {
+   "cache_read": 1.25,
+   "input": 2.5,
+   "output": 10
+  }
  },
  "openai/gpt-4o-mini": {
   "input": [
@@ -4198,7 +5481,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-4o-mini"
+  "permaslug": "openai/gpt-4o-mini",
+  "price": {
+   "cache_read": 0.075,
+   "input": 0.15,
+   "output": 0.6
+  }
  },
  "openai/gpt-4o-mini-2024-07-18": {
   "input": [
@@ -4210,7 +5498,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-4o-mini-2024-07-18"
+  "permaslug": "openai/gpt-4o-mini-2024-07-18",
+  "price": {
+   "cache_read": 0.075,
+   "input": 0.15,
+   "output": 0.6
+  }
  },
  "openai/gpt-4o-mini-transcribe": {
   "input": [
@@ -4220,7 +5513,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "openai/gpt-4o-mini-transcribe"
+  "permaslug": "openai/gpt-4o-mini-transcribe",
+  "price": {
+   "input": 1.25,
+   "output": 5
+  }
  },
  "openai/gpt-4o-transcribe": {
   "input": [
@@ -4230,7 +5527,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "openai/gpt-4o-transcribe"
+  "permaslug": "openai/gpt-4o-transcribe",
+  "price": {
+   "input": 2.5,
+   "output": 10
+  }
  },
  "openai/gpt-5": {
   "input": [
@@ -4242,7 +5543,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5-2025-08-07"
+  "permaslug": "openai/gpt-5-2025-08-07",
+  "price": {
+   "cache_read": 0.125,
+   "input": 1.25,
+   "output": 10
+  }
  },
  "openai/gpt-5-image": {
   "input": [
@@ -4255,7 +5561,12 @@
    "image",
    "text"
   ],
-  "permaslug": "openai/gpt-5-image"
+  "permaslug": "openai/gpt-5-image",
+  "price": {
+   "cache_read": 1.25,
+   "input": 10,
+   "output": 10
+  }
  },
  "openai/gpt-5-image-mini": {
   "input": [
@@ -4268,7 +5579,12 @@
    "image",
    "text"
   ],
-  "permaslug": "openai/gpt-5-image-mini"
+  "permaslug": "openai/gpt-5-image-mini",
+  "price": {
+   "cache_read": 0.25,
+   "input": 2.5,
+   "output": 2
+  }
  },
  "openai/gpt-5-mini": {
   "input": [
@@ -4280,7 +5596,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5-mini-2025-08-07"
+  "permaslug": "openai/gpt-5-mini-2025-08-07",
+  "price": {
+   "cache_read": 0.025,
+   "input": 0.25,
+   "output": 2
+  }
  },
  "openai/gpt-5-nano": {
   "input": [
@@ -4292,7 +5613,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5-nano-2025-08-07"
+  "permaslug": "openai/gpt-5-nano-2025-08-07",
+  "price": {
+   "cache_read": 0.005,
+   "input": 0.05,
+   "output": 0.4
+  }
  },
  "openai/gpt-5-pro": {
   "input": [
@@ -4304,7 +5630,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5-pro-2025-10-06"
+  "permaslug": "openai/gpt-5-pro-2025-10-06",
+  "price": {
+   "input": 15,
+   "output": 120
+  }
  },
  "openai/gpt-5.1": {
   "input": [
@@ -4316,7 +5646,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.1-20251113"
+  "permaslug": "openai/gpt-5.1-20251113",
+  "price": {
+   "cache_read": 0.125,
+   "input": 1.25,
+   "output": 10
+  }
  },
  "openai/gpt-5.1-codex": {
   "input": [
@@ -4327,7 +5662,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.1-codex-20251113"
+  "permaslug": "openai/gpt-5.1-codex-20251113",
+  "price": {
+   "cache_read": 0.13,
+   "input": 1.25,
+   "output": 10
+  }
  },
  "openai/gpt-5.1-codex-max": {
   "input": [
@@ -4338,7 +5678,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.1-codex-max-20251204"
+  "permaslug": "openai/gpt-5.1-codex-max-20251204",
+  "price": {
+   "cache_read": 0.125,
+   "input": 1.25,
+   "output": 10
+  }
  },
  "openai/gpt-5.1-codex-mini": {
   "input": [
@@ -4349,7 +5694,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.1-codex-mini-20251113"
+  "permaslug": "openai/gpt-5.1-codex-mini-20251113",
+  "price": {
+   "cache_read": 0.03,
+   "input": 0.25,
+   "output": 2
+  }
  },
  "openai/gpt-5.2": {
   "input": [
@@ -4361,7 +5711,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.2-20251211"
+  "permaslug": "openai/gpt-5.2-20251211",
+  "price": {
+   "cache_read": 0.175,
+   "input": 1.75,
+   "output": 14
+  }
  },
  "openai/gpt-5.2-chat": {
   "input": [
@@ -4373,7 +5728,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.2-chat-20251211"
+  "permaslug": "openai/gpt-5.2-chat-20251211",
+  "price": {
+   "cache_read": 0.175,
+   "input": 1.75,
+   "output": 14
+  }
  },
  "openai/gpt-5.2-codex": {
   "input": [
@@ -4384,7 +5744,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.2-codex-20260114"
+  "permaslug": "openai/gpt-5.2-codex-20260114",
+  "price": {
+   "cache_read": 0.175,
+   "input": 1.75,
+   "output": 14
+  }
  },
  "openai/gpt-5.2-pro": {
   "input": [
@@ -4396,7 +5761,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.2-pro-20251211"
+  "permaslug": "openai/gpt-5.2-pro-20251211",
+  "price": {
+   "input": 21,
+   "output": 168
+  }
  },
  "openai/gpt-5.3-codex": {
   "input": [
@@ -4408,7 +5777,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.3-codex-20260224"
+  "permaslug": "openai/gpt-5.3-codex-20260224",
+  "price": {
+   "cache_read": 0.175,
+   "input": 1.75,
+   "output": 14
+  }
  },
  "openai/gpt-5.4": {
   "input": [
@@ -4420,7 +5794,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.4-20260305"
+  "permaslug": "openai/gpt-5.4-20260305",
+  "price": {
+   "cache_read": 0.25,
+   "input": 2.5,
+   "output": 15
+  }
  },
  "openai/gpt-5.4-image-2": {
   "input": [
@@ -4433,7 +5812,12 @@
    "image",
    "text"
   ],
-  "permaslug": "openai/gpt-5.4-image-2-20260421"
+  "permaslug": "openai/gpt-5.4-image-2-20260421",
+  "price": {
+   "cache_read": 2,
+   "input": 8,
+   "output": 15
+  }
  },
  "openai/gpt-5.4-mini": {
   "input": [
@@ -4445,7 +5829,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.4-mini-20260317"
+  "permaslug": "openai/gpt-5.4-mini-20260317",
+  "price": {
+   "cache_read": 0.075,
+   "input": 0.75,
+   "output": 4.5
+  }
  },
  "openai/gpt-5.4-nano": {
   "input": [
@@ -4457,7 +5846,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.4-nano-20260317"
+  "permaslug": "openai/gpt-5.4-nano-20260317",
+  "price": {
+   "cache_read": 0.02,
+   "input": 0.2,
+   "output": 1.25
+  }
  },
  "openai/gpt-5.4-pro": {
   "input": [
@@ -4469,7 +5863,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.4-pro-20260305"
+  "permaslug": "openai/gpt-5.4-pro-20260305",
+  "price": {
+   "input": 30,
+   "output": 180
+  }
  },
  "openai/gpt-5.5": {
   "input": [
@@ -4481,7 +5879,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.5-20260423"
+  "permaslug": "openai/gpt-5.5-20260423",
+  "price": {
+   "cache_read": 0.5,
+   "input": 5,
+   "output": 30
+  }
  },
  "openai/gpt-5.5-pro": {
   "input": [
@@ -4493,7 +5896,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.5-pro-20260423"
+  "permaslug": "openai/gpt-5.5-pro-20260423",
+  "price": {
+   "input": 30,
+   "output": 180
+  }
  },
  "openai/gpt-5.6-luna": {
   "input": [
@@ -4505,7 +5912,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.6-luna-20260709"
+  "permaslug": "openai/gpt-5.6-luna-20260709",
+  "price": {
+   "cache_read": 0.02,
+   "cache_write": 0.25,
+   "input": 0.2,
+   "output": 1.2
+  }
  },
  "openai/gpt-5.6-luna-pro": {
   "input": [
@@ -4517,7 +5930,14 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.6-luna-pro-20260709"
+  "permaslug": "openai/gpt-5.6-luna-pro-20260709",
+  "price": {
+   "cache_read": 0.02,
+   "cache_write": 0.25,
+   "input": 0.2,
+   "output": 1.2
+  },
+  "same_as": "openai/gpt-5.6-luna"
  },
  "openai/gpt-5.6-sol": {
   "input": [
@@ -4529,7 +5949,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.6-sol-20260709"
+  "permaslug": "openai/gpt-5.6-sol-20260709",
+  "price": {
+   "cache_read": 0.4,
+   "cache_write": 5,
+   "input": 4,
+   "output": 20
+  }
  },
  "openai/gpt-5.6-sol-pro": {
   "input": [
@@ -4541,7 +5967,14 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.6-sol-pro-20260709"
+  "permaslug": "openai/gpt-5.6-sol-pro-20260709",
+  "price": {
+   "cache_read": 0.4,
+   "cache_write": 5,
+   "input": 4,
+   "output": 20
+  },
+  "same_as": "openai/gpt-5.6-sol"
  },
  "openai/gpt-5.6-terra": {
   "input": [
@@ -4553,7 +5986,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.6-terra-20260709"
+  "permaslug": "openai/gpt-5.6-terra-20260709",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 2.5,
+   "input": 2,
+   "output": 12
+  }
  },
  "openai/gpt-5.6-terra-pro": {
   "input": [
@@ -4565,7 +6004,14 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-5.6-terra-pro-20260709"
+  "permaslug": "openai/gpt-5.6-terra-pro-20260709",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 2.5,
+   "input": 2,
+   "output": 12
+  },
+  "same_as": "openai/gpt-5.6-terra"
  },
  "openai/gpt-6-astra": {
   "input": [
@@ -4577,7 +6023,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6-astra-20260903"
+  "permaslug": "openai/gpt-6-astra-20260903",
+  "price": {
+   "cache_read": 1,
+   "cache_write": 12.5,
+   "input": 10,
+   "output": 50
+  }
  },
  "openai/gpt-6-astra-pro": {
   "input": [
@@ -4589,7 +6041,14 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6-astra-pro-20260903"
+  "permaslug": "openai/gpt-6-astra-pro-20260903",
+  "price": {
+   "cache_read": 1,
+   "cache_write": 12.5,
+   "input": 10,
+   "output": 50
+  },
+  "same_as": "openai/gpt-6-astra"
  },
  "openai/gpt-6-luna": {
   "input": [
@@ -4601,7 +6060,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6-luna-20260922"
+  "permaslug": "openai/gpt-6-luna-20260922",
+  "price": {
+   "cache_read": 0.01,
+   "cache_write": 0.125,
+   "input": 0.1,
+   "output": 0.5
+  }
  },
  "openai/gpt-6-luna-decisions": {
   "input": [
@@ -4612,7 +6077,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "openai/gpt-6-luna-decisions-20261006"
+  "permaslug": "openai/gpt-6-luna-decisions-20261006",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
  },
  "openai/gpt-6-luna-pro": {
   "input": [
@@ -4624,7 +6093,14 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6-luna-pro-20260922"
+  "permaslug": "openai/gpt-6-luna-pro-20260922",
+  "price": {
+   "cache_read": 0.01,
+   "cache_write": 0.125,
+   "input": 0.1,
+   "output": 0.5
+  },
+  "same_as": "openai/gpt-6-luna"
  },
  "openai/gpt-6-sol": {
   "input": [
@@ -4636,7 +6112,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6-sol-20260922"
+  "permaslug": "openai/gpt-6-sol-20260922",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 2.5,
+   "input": 2,
+   "output": 10
+  }
  },
  "openai/gpt-6-sol-pro": {
   "input": [
@@ -4648,7 +6130,14 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6-sol-pro-20260922"
+  "permaslug": "openai/gpt-6-sol-pro-20260922",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 2.5,
+   "input": 2,
+   "output": 10
+  },
+  "same_as": "openai/gpt-6-sol"
  },
  "openai/gpt-6.1-sol": {
   "input": [
@@ -4660,7 +6149,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6.1-sol-20260929"
+  "permaslug": "openai/gpt-6.1-sol-20260929",
+  "price": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "input": 2,
+   "output": 10
+  }
  },
  "openai/gpt-6.1-sol-pro": {
   "input": [
@@ -4672,7 +6167,14 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6.1-sol-pro-20260929"
+  "permaslug": "openai/gpt-6.1-sol-pro-20260929",
+  "price": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "input": 2,
+   "output": 10
+  },
+  "same_as": "openai/gpt-6.1-sol"
  },
  "openai/gpt-6.1-terra": {
   "input": [
@@ -4684,7 +6186,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6.1-terra-20261026"
+  "permaslug": "openai/gpt-6.1-terra-20261026",
+  "price": {
+   "cache_read": 0.05,
+   "cache_write": 1.25,
+   "input": 1,
+   "output": 5
+  }
  },
  "openai/gpt-6.1-terra-pro": {
   "input": [
@@ -4696,7 +6204,14 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6.1-terra-pro-20261026"
+  "permaslug": "openai/gpt-6.1-terra-pro-20261026",
+  "price": {
+   "cache_read": 0.05,
+   "cache_write": 1.25,
+   "input": 1,
+   "output": 5
+  },
+  "same_as": "openai/gpt-6.1-terra"
  },
  "openai/gpt-6.2-astra": {
   "input": [
@@ -4708,7 +6223,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6.2-astra-20261117"
+  "permaslug": "openai/gpt-6.2-astra-20261117",
+  "price": {
+   "cache_read": 0.4,
+   "cache_write": 10,
+   "input": 8,
+   "output": 40
+  }
  },
  "openai/gpt-6.2-astra-pro": {
   "input": [
@@ -4720,7 +6241,14 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6.2-astra-pro-20261117"
+  "permaslug": "openai/gpt-6.2-astra-pro-20261117",
+  "price": {
+   "cache_read": 0.4,
+   "cache_write": 10,
+   "input": 8,
+   "output": 40
+  },
+  "same_as": "openai/gpt-6.2-astra"
  },
  "openai/gpt-6.2-sol": {
   "input": [
@@ -4732,7 +6260,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6.2-sol-20261117"
+  "permaslug": "openai/gpt-6.2-sol-20261117",
+  "price": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "input": 2,
+   "output": 10
+  }
  },
  "openai/gpt-6.2-sol-pro": {
   "input": [
@@ -4744,7 +6278,14 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-6.2-sol-pro-20261117"
+  "permaslug": "openai/gpt-6.2-sol-pro-20261117",
+  "price": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "input": 2,
+   "output": 10
+  },
+  "same_as": "openai/gpt-6.2-sol"
  },
  "openai/gpt-audio": {
   "input": [
@@ -4756,7 +6297,11 @@
    "audio",
    "text"
   ],
-  "permaslug": "openai/gpt-audio"
+  "permaslug": "openai/gpt-audio",
+  "price": {
+   "input": 2.5,
+   "output": 10
+  }
  },
  "openai/gpt-audio-mini": {
   "input": [
@@ -4768,7 +6313,11 @@
    "audio",
    "text"
   ],
-  "permaslug": "openai/gpt-audio-mini"
+  "permaslug": "openai/gpt-audio-mini",
+  "price": {
+   "input": 0.6,
+   "output": 2.4
+  }
  },
  "openai/gpt-chat-latest": {
   "input": [
@@ -4780,7 +6329,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-chat-latest-20260505"
+  "permaslug": "openai/gpt-chat-latest-20260505",
+  "price": {
+   "cache_read": 0.5,
+   "input": 5,
+   "output": 30
+  }
  },
  "openai/gpt-image-1": {
   "input": [
@@ -4791,7 +6345,12 @@
   "output": [
    "image"
   ],
-  "permaslug": "openai/gpt-image-1"
+  "permaslug": "openai/gpt-image-1",
+  "price": {
+   "cache_read": 1.25,
+   "input": 10,
+   "output": 10
+  }
  },
  "openai/gpt-image-1-mini": {
   "input": [
@@ -4802,7 +6361,12 @@
   "output": [
    "image"
   ],
-  "permaslug": "openai/gpt-image-1-mini"
+  "permaslug": "openai/gpt-image-1-mini",
+  "price": {
+   "cache_read": 0.25,
+   "input": 2.5,
+   "output": 2.5
+  }
  },
  "openai/gpt-image-2": {
   "input": [
@@ -4813,7 +6377,12 @@
   "output": [
    "image"
   ],
-  "permaslug": "openai/gpt-image-2"
+  "permaslug": "openai/gpt-image-2",
+  "price": {
+   "cache_read": 2,
+   "input": 8,
+   "output": 8
+  }
  },
  "openai/gpt-image-2.5-flare": {
   "input": [
@@ -4824,7 +6393,12 @@
   "output": [
    "image"
   ],
-  "permaslug": "openai/gpt-image-2.5-flare-20260908"
+  "permaslug": "openai/gpt-image-2.5-flare-20260908",
+  "price": {
+   "cache_read": 2,
+   "input": 8,
+   "output": 8
+  }
  },
  "openai/gpt-image-2.5-sunburst": {
   "input": [
@@ -4835,7 +6409,12 @@
   "output": [
    "image"
   ],
-  "permaslug": "openai/gpt-image-2.5-sunburst-20260908"
+  "permaslug": "openai/gpt-image-2.5-sunburst-20260908",
+  "price": {
+   "cache_read": 2,
+   "input": 8,
+   "output": 8
+  }
  },
  "openai/gpt-image-2.6-flare": {
   "input": [
@@ -4846,7 +6425,13 @@
   "output": [
    "image"
   ],
-  "permaslug": "openai/gpt-image-2.6-flare-20261104"
+  "permaslug": "openai/gpt-image-2.6-flare-20261104",
+  "price": {
+   "cache_read": 2,
+   "cache_write": 10,
+   "input": 8,
+   "output": 8
+  }
  },
  "openai/gpt-image-2.6-sunburst": {
   "input": [
@@ -4857,7 +6442,13 @@
   "output": [
    "image"
   ],
-  "permaslug": "openai/gpt-image-2.6-sunburst-20261104"
+  "permaslug": "openai/gpt-image-2.6-sunburst-20261104",
+  "price": {
+   "cache_read": 2,
+   "cache_write": 10,
+   "input": 8,
+   "output": 8
+  }
  },
  "openai/gpt-oss-120b": {
   "hf": "openai/gpt-oss-120b",
@@ -4868,7 +6459,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-oss-120b"
+  "permaslug": "openai/gpt-oss-120b",
+  "price": {
+   "cache_read": 0.05,
+   "input": 0.05,
+   "output": 0.25
+  }
  },
  "openai/gpt-oss-20b": {
   "hf": "openai/gpt-oss-20b",
@@ -4879,7 +6475,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-oss-20b"
+  "permaslug": "openai/gpt-oss-20b",
+  "price": {
+   "cache_read": 0.0375,
+   "input": 0.075,
+   "output": 0.3
+  }
  },
  "openai/gpt-oss-safeguard-20b": {
   "hf": "openai/gpt-oss-safeguard-20b",
@@ -4890,7 +6491,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/gpt-oss-safeguard-20b"
+  "permaslug": "openai/gpt-oss-safeguard-20b",
+  "price": {
+   "cache_read": 0.0375,
+   "input": 0.075,
+   "output": 0.3
+  }
  },
  "openai/gpt-transcribe": {
   "input": [
@@ -4900,7 +6506,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "openai/gpt-transcribe-20260805"
+  "permaslug": "openai/gpt-transcribe-20260805",
+  "price": {
+   "input": 75,
+   "output": 0
+  }
  },
  "openai/o3": {
   "input": [
@@ -4912,7 +6522,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/o3-2025-04-16"
+  "permaslug": "openai/o3-2025-04-16",
+  "price": {
+   "cache_read": 0.5,
+   "input": 2,
+   "output": 8
+  }
  },
  "openai/o3-mini": {
   "formerly": [
@@ -4938,7 +6553,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "openai/o3-pro-2025-06-10"
+  "permaslug": "openai/o3-pro-2025-06-10",
+  "price": {
+   "input": 20,
+   "output": 80
+  }
  },
  "openai/o4-mini": {
   "formerly": [
@@ -4963,7 +6582,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "openai/text-embedding-3-large"
+  "permaslug": "openai/text-embedding-3-large",
+  "price": {
+   "input": 0.13,
+   "output": 0
+  }
  },
  "openai/text-embedding-3-small": {
   "input": [
@@ -4973,7 +6596,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "openai/text-embedding-3-small"
+  "permaslug": "openai/text-embedding-3-small",
+  "price": {
+   "input": 0.02,
+   "output": 0
+  }
  },
  "openai/text-embedding-ada-002": {
   "input": [
@@ -4983,7 +6610,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "openai/text-embedding-ada-002"
+  "permaslug": "openai/text-embedding-ada-002",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
  },
  "openai/whisper-1": {
   "input": [
@@ -4993,7 +6624,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "openai/whisper-1"
+  "permaslug": "openai/whisper-1",
+  "price": {
+   "input": 100,
+   "output": 0
+  }
  },
  "openai/whisper-large-v3": {
   "hf": "openai/whisper-large-v3",
@@ -5004,7 +6639,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "openai/whisper-large-v3"
+  "permaslug": "openai/whisper-large-v3",
+  "price": {
+   "input": 7.5,
+   "output": 0
+  }
  },
  "openai/whisper-large-v3-turbo": {
   "hf": "openai/whisper-large-v3-turbo",
@@ -5015,7 +6654,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "openai/whisper-large-v3-turbo"
+  "permaslug": "openai/whisper-large-v3-turbo",
+  "price": {
+   "input": 3.33,
+   "output": 0
+  }
  },
  "parallel/decisions-fast": {
   "formerly": [
@@ -5039,7 +6682,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "particle-ai/particle-1-20261027"
+  "permaslug": "particle-ai/particle-1-20261027",
+  "price": {
+   "cache_read": 0.03,
+   "input": 0.07,
+   "output": 0.5
+  }
  },
  "perceptron/perceptron-mk1": {
   "input": [
@@ -5051,7 +6699,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "perceptron/perceptron-mk1-20260512"
+  "permaslug": "perceptron/perceptron-mk1-20260512",
+  "price": {
+   "input": 0.15,
+   "output": 1.5
+  }
  },
  "perceptron/perceptron-mk1.5": {
   "input": [
@@ -5064,7 +6716,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "perceptron/perceptron-mk1.5-20260925"
+  "permaslug": "perceptron/perceptron-mk1.5-20260925",
+  "price": {
+   "input": 0.15,
+   "output": 1.5
+  }
  },
  "perplexity/pplx-decider-flash-v1.2": {
   "hf": "perplexity-ai/pplx-decider-flash-v1.2",
@@ -5076,7 +6732,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "perplexity/pplx-decider-flash-v1.2-20261016"
+  "permaslug": "perplexity/pplx-decider-flash-v1.2-20261016",
+  "price": {
+   "input": 0.01,
+   "output": 0
+  }
  },
  "perplexity/pplx-decider-flash-v1.3": {
   "formerly": [
@@ -5102,7 +6762,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "perplexity/pplx-decider-v1.2-20261016"
+  "permaslug": "perplexity/pplx-decider-v1.2-20261016",
+  "price": {
+   "input": 0.02,
+   "output": 0
+  }
  },
  "perplexity/pplx-decider-v1.3": {
   "formerly": [
@@ -5126,7 +6790,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "perplexity/pplx-embed-v1-0.6B"
+  "permaslug": "perplexity/pplx-embed-v1-0.6B",
+  "price": {
+   "input": 0.004,
+   "output": 0
+  }
  },
  "perplexity/pplx-embed-v1-4b": {
   "input": [
@@ -5136,7 +6804,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "perplexity/pplx-embed-v1-4B"
+  "permaslug": "perplexity/pplx-embed-v1-4B",
+  "price": {
+   "input": 0.03,
+   "output": 0
+  }
  },
  "perplexity/pplx-embed-v2-context-0.6b": {
   "hf": "perplexity-ai/pplx-embed-v2-context-0.6b",
@@ -5148,7 +6820,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "perplexity/pplx-embed-v2-context-0.6b-20261120"
+  "permaslug": "perplexity/pplx-embed-v2-context-0.6b-20261120",
+  "price": {
+   "input": 0.02,
+   "output": 0
+  }
  },
  "perplexity/pplx-embed-v2-context-9b": {
   "hf": "perplexity-ai/pplx-embed-v2-context-9b",
@@ -5160,7 +6836,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "perplexity/pplx-embed-v2-context-9b-20261120"
+  "permaslug": "perplexity/pplx-embed-v2-context-9b-20261120",
+  "price": {
+   "input": 0.12,
+   "output": 0
+  }
  },
  "perplexity/sonar": {
   "input": [
@@ -5171,7 +6851,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "perplexity/sonar"
+  "permaslug": "perplexity/sonar",
+  "price": {
+   "input": 1,
+   "output": 1
+  }
  },
  "perplexity/sonar-deep-research": {
   "input": [
@@ -5181,7 +6865,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "perplexity/sonar-deep-research"
+  "permaslug": "perplexity/sonar-deep-research",
+  "price": {
+   "input": 2,
+   "output": 8
+  }
  },
  "perplexity/sonar-pro": {
   "input": [
@@ -5192,7 +6880,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "perplexity/sonar-pro"
+  "permaslug": "perplexity/sonar-pro",
+  "price": {
+   "input": 3,
+   "output": 15
+  }
  },
  "perplexity/sonar-pro-search": {
   "input": [
@@ -5203,7 +6895,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "perplexity/sonar-pro-search"
+  "permaslug": "perplexity/sonar-pro-search",
+  "price": {
+   "input": 3,
+   "output": 15
+  }
  },
  "perplexity/sonar-reasoning-pro": {
   "input": [
@@ -5214,7 +6910,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "perplexity/sonar-reasoning-pro"
+  "permaslug": "perplexity/sonar-reasoning-pro",
+  "price": {
+   "input": 2,
+   "output": 8
+  }
  },
  "prism-ml/ternary-bonsai-2-27b": {
   "hf": "prism-ml/Ternary-Bonsai-2-27B-gguf",
@@ -5226,7 +6926,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "prism-ml/ternary-bonsai-2-27b-20260918"
+  "permaslug": "prism-ml/ternary-bonsai-2-27b-20260918",
+  "price": {
+   "cache_read": 0.0375,
+   "input": 0.075,
+   "output": 0.5
+  }
  },
  "prism-ml/ternary-bonsai-2-9b": {
   "hf": "prism-ml/Ternary-Bonsai-2-9B-gguf",
@@ -5238,7 +6943,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "prism-ml/ternary-bonsai-2-9b-20261015"
+  "permaslug": "prism-ml/ternary-bonsai-2-9b-20261015",
+  "price": {
+   "cache_read": 0.04,
+   "input": 0.08,
+   "output": 0.13
+  }
  },
  "qwen/qwen-2.5-72b-instruct": {
   "hf": "Qwen/Qwen2.5-72B-Instruct",
@@ -5249,7 +6959,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen-2.5-72b-instruct"
+  "permaslug": "qwen/qwen-2.5-72b-instruct",
+  "price": {
+   "input": 0.36,
+   "output": 0.4
+  }
  },
  "qwen/qwen-2.5-coder-32b-instruct": {
   "hf": "Qwen/Qwen2.5-Coder-32B-Instruct",
@@ -5260,7 +6974,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen-2.5-coder-32b-instruct"
+  "permaslug": "qwen/qwen-2.5-coder-32b-instruct",
+  "price": {
+   "input": 0.66,
+   "output": 1
+  }
  },
  "qwen/qwen-audio-3.0-tts-flash": {
   "input": [
@@ -5270,7 +6988,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "qwen/qwen-audio-3.0-tts-flash-20260723"
+  "permaslug": "qwen/qwen-audio-3.0-tts-flash-20260723",
+  "price": {
+   "input": 15,
+   "output": 0
+  }
  },
  "qwen/qwen-audio-3.0-tts-plus": {
   "input": [
@@ -5280,7 +7002,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "qwen/qwen-audio-3.0-tts-plus-20260723"
+  "permaslug": "qwen/qwen-audio-3.0-tts-plus-20260723",
+  "price": {
+   "input": 20,
+   "output": 0
+  }
  },
  "qwen/qwen-image-2.1-pro": {
   "input": [
@@ -5334,7 +7060,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen-plus-2025-01-25"
+  "permaslug": "qwen/qwen-plus-2025-01-25",
+  "price": {
+   "cache_read": 0.052,
+   "cache_write": 0.325,
+   "input": 0.26,
+   "output": 0.78
+  }
  },
  "qwen/qwen2.5-vl-72b-instruct": {
   "hf": "Qwen/Qwen2.5-VL-72B-Instruct",
@@ -5346,7 +7078,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen2.5-vl-72b-instruct"
+  "permaslug": "qwen/qwen2.5-vl-72b-instruct",
+  "price": {
+   "cache_read": 0.4,
+   "input": 0.8,
+   "output": 1
+  }
  },
  "qwen/qwen3-14b": {
   "hf": "Qwen/Qwen3-14B",
@@ -5357,7 +7094,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-14b-04-28"
+  "permaslug": "qwen/qwen3-14b-04-28",
+  "price": {
+   "input": 0.12,
+   "output": 0.24
+  }
  },
  "qwen/qwen3-235b-a22b-2507": {
   "hf": "Qwen/Qwen3-235B-A22B-Instruct-2507",
@@ -5368,7 +7109,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-235b-a22b-07-25"
+  "permaslug": "qwen/qwen3-235b-a22b-07-25",
+  "price": {
+   "cache_read": 0.05,
+   "input": 0.14,
+   "output": 0.8
+  }
  },
  "qwen/qwen3-235b-a22b-thinking-2507": {
   "delisted": "2026-11-27",
@@ -5391,7 +7137,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-30b-a3b-04-28"
+  "permaslug": "qwen/qwen3-30b-a3b-04-28",
+  "price": {
+   "input": 0.12,
+   "output": 0.5
+  }
  },
  "qwen/qwen3-30b-a3b-instruct-2507": {
   "hf": "Qwen/Qwen3-30B-A3B-Instruct-2507",
@@ -5402,7 +7152,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-30b-a3b-instruct-2507"
+  "permaslug": "qwen/qwen3-30b-a3b-instruct-2507",
+  "price": {
+   "cache_read": 0.1,
+   "input": 0.1,
+   "output": 0.3
+  }
  },
  "qwen/qwen3-32b": {
   "hf": "Qwen/Qwen3-32B",
@@ -5413,7 +7168,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-32b-04-28"
+  "permaslug": "qwen/qwen3-32b-04-28",
+  "price": {
+   "input": 0.08,
+   "output": 0.28
+  }
  },
  "qwen/qwen3-asr-0.6b": {
   "hf": "Qwen/Qwen3-ASR-0.6B",
@@ -5424,7 +7183,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "qwen/qwen3-asr-0.6b-20260813"
+  "permaslug": "qwen/qwen3-asr-0.6b-20260813",
+  "price": {
+   "input": 3.33,
+   "output": 0
+  }
  },
  "qwen/qwen3-asr-1.7b": {
   "hf": "Qwen/Qwen3-ASR-1.7B",
@@ -5435,7 +7198,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "qwen/qwen3-asr-1.7b-20260813"
+  "permaslug": "qwen/qwen3-asr-1.7b-20260813",
+  "price": {
+   "input": 7.5,
+   "output": 0
+  }
  },
  "qwen/qwen3-coder": {
   "hf": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
@@ -5446,7 +7213,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-coder-480b-a35b-07-25"
+  "permaslug": "qwen/qwen3-coder-480b-a35b-07-25",
+  "price": {
+   "cache_read": 0.1,
+   "input": 0.3,
+   "output": 1
+  }
  },
  "qwen/qwen3-coder-30b-a3b-instruct": {
   "hf": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
@@ -5457,7 +7229,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-coder-30b-a3b-instruct"
+  "permaslug": "qwen/qwen3-coder-30b-a3b-instruct",
+  "price": {
+   "input": 0.07,
+   "output": 0.28
+  }
  },
  "qwen/qwen3-coder-flash": {
   "input": [
@@ -5467,7 +7243,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-coder-flash"
+  "permaslug": "qwen/qwen3-coder-flash",
+  "price": {
+   "cache_read": 0.039,
+   "cache_write": 0.24375,
+   "input": 0.195,
+   "output": 0.975
+  }
  },
  "qwen/qwen3-coder-next": {
   "hf": "Qwen/Qwen3-Coder-Next",
@@ -5478,7 +7260,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-coder-next-2025-02-03"
+  "permaslug": "qwen/qwen3-coder-next-2025-02-03",
+  "price": {
+   "cache_read": 0.07,
+   "input": 0.12,
+   "output": 0.8
+  }
  },
  "qwen/qwen3-embedding-4b": {
   "hf": "Qwen/Qwen3-Embedding-4B",
@@ -5489,7 +7276,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "qwen/qwen3-embedding-4b"
+  "permaslug": "qwen/qwen3-embedding-4b",
+  "price": {
+   "input": 0.02,
+   "output": 0
+  }
  },
  "qwen/qwen3-embedding-8b": {
   "hf": "Qwen/Qwen3-Embedding-8B",
@@ -5500,7 +7291,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "qwen/qwen3-embedding-8b"
+  "permaslug": "qwen/qwen3-embedding-8b",
+  "price": {
+   "input": 0.01,
+   "output": 0
+  }
  },
  "qwen/qwen3-next-80b-a3b-instruct": {
   "hf": "Qwen/Qwen3-Next-80B-A3B-Instruct",
@@ -5511,7 +7306,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-next-80b-a3b-instruct-2509"
+  "permaslug": "qwen/qwen3-next-80b-a3b-instruct-2509",
+  "price": {
+   "cache_read": 0.07,
+   "input": 0.1,
+   "output": 1.1
+  }
  },
  "qwen/qwen3-reranker-0.6b": {
   "hf": "Qwen/Qwen3-Reranker-0.6B",
@@ -5543,7 +7343,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "qwen/qwen3-tts-1.7b"
+  "permaslug": "qwen/qwen3-tts-1.7b",
+  "price": {
+   "input": 20,
+   "output": 0
+  }
  },
  "qwen/qwen3-vl-235b-a22b-instruct": {
   "hf": "Qwen/Qwen3-VL-235B-A22B-Instruct",
@@ -5555,7 +7359,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-vl-235b-a22b-instruct"
+  "permaslug": "qwen/qwen3-vl-235b-a22b-instruct",
+  "price": {
+   "cache_read": 0.1,
+   "input": 0.21,
+   "output": 1.9
+  }
  },
  "qwen/qwen3-vl-30b-a3b-instruct": {
   "hf": "Qwen/Qwen3-VL-30B-A3B-Instruct",
@@ -5567,7 +7376,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-vl-30b-a3b-instruct"
+  "permaslug": "qwen/qwen3-vl-30b-a3b-instruct",
+  "price": {
+   "input": 0.15,
+   "output": 0.6
+  }
  },
  "qwen/qwen3-vl-30b-a3b-thinking": {
   "delisted": "2026-11-15",
@@ -5592,7 +7405,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3-vl-8b-instruct"
+  "permaslug": "qwen/qwen3-vl-8b-instruct",
+  "price": {
+   "cache_read": 0.12,
+   "input": 0.25,
+   "output": 0.75
+  }
  },
  "qwen/qwen3.5-122b-a10b": {
   "hf": "Qwen/Qwen3.5-122B-A10B",
@@ -5605,7 +7423,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.5-122b-a10b-20260224"
+  "permaslug": "qwen/qwen3.5-122b-a10b-20260224",
+  "price": {
+   "input": 0.26,
+   "output": 2.08
+  }
  },
  "qwen/qwen3.5-27b": {
   "hf": "Qwen/Qwen3.5-27B",
@@ -5618,7 +7440,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.5-27b-20260224"
+  "permaslug": "qwen/qwen3.5-27b-20260224",
+  "price": {
+   "input": 0.26,
+   "output": 2.6
+  }
  },
  "qwen/qwen3.5-35b-a3b": {
   "hf": "Qwen/Qwen3.5-35B-A3B",
@@ -5631,7 +7457,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.5-35b-a3b-20260224"
+  "permaslug": "qwen/qwen3.5-35b-a3b-20260224",
+  "price": {
+   "cache_read": 0.05,
+   "input": 0.14,
+   "output": 1
+  }
  },
  "qwen/qwen3.5-397b-a17b": {
   "hf": "Qwen/Qwen3.5-397B-A17B",
@@ -5644,7 +7475,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.5-397b-a17b-20260216"
+  "permaslug": "qwen/qwen3.5-397b-a17b-20260216",
+  "price": {
+   "cache_read": 0.3,
+   "input": 0.5,
+   "output": 3.6
+  }
  },
  "qwen/qwen3.5-9b": {
   "hf": "Qwen/Qwen3.5-9B",
@@ -5657,7 +7493,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.5-9b-20260310"
+  "permaslug": "qwen/qwen3.5-9b-20260310",
+  "price": {
+   "cache_read": 0.0765,
+   "input": 0.085,
+   "output": 0.125
+  }
  },
  "qwen/qwen3.5-flash-02-23": {
   "input": [
@@ -5669,7 +7510,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.5-flash-20260224"
+  "permaslug": "qwen/qwen3.5-flash-20260224",
+  "price": {
+   "input": 0.065,
+   "output": 0.26
+  }
  },
  "qwen/qwen3.5-plus-02-15": {
   "input": [
@@ -5681,7 +7526,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.5-plus-20260216"
+  "permaslug": "qwen/qwen3.5-plus-20260216",
+  "price": {
+   "input": 0.26,
+   "output": 1.56
+  }
  },
  "qwen/qwen3.5-plus-20260420": {
   "input": [
@@ -5693,7 +7542,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.5-plus-20260420"
+  "permaslug": "qwen/qwen3.5-plus-20260420",
+  "price": {
+   "cache_write": 0.375,
+   "input": 0.3,
+   "output": 1.8
+  }
  },
  "qwen/qwen3.6-27b": {
   "hf": "Qwen/Qwen3.6-27B",
@@ -5706,7 +7560,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.6-27b-20260422"
+  "permaslug": "qwen/qwen3.6-27b-20260422",
+  "price": {
+   "input": 0.32,
+   "output": 3.2
+  }
  },
  "qwen/qwen3.6-35b-a3b": {
   "hf": "Qwen/Qwen3.6-35B-A3B",
@@ -5719,7 +7577,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.6-35b-a3b-20260415"
+  "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
+  "price": {
+   "cache_read": 0.035,
+   "input": 0.1,
+   "output": 0.89
+  }
  },
  "qwen/qwen3.6-flash": {
   "input": [
@@ -5731,7 +7594,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.6-flash"
+  "permaslug": "qwen/qwen3.6-flash",
+  "price": {
+   "cache_write": 0.234375,
+   "input": 0.1875,
+   "output": 1.125
+  }
  },
  "qwen/qwen3.6-plus": {
   "input": [
@@ -5743,7 +7611,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.6-plus-04-02"
+  "permaslug": "qwen/qwen3.6-plus-04-02",
+  "price": {
+   "cache_write": 0.40625,
+   "input": 0.325,
+   "output": 1.95
+  }
  },
  "qwen/qwen3.7-flash": {
   "input": [
@@ -5755,7 +7628,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.7-flash-20260727"
+  "permaslug": "qwen/qwen3.7-flash-20260727",
+  "price": {
+   "cache_read": 0.006,
+   "cache_write": 0.038,
+   "input": 0.03,
+   "output": 0.13
+  }
  },
  "qwen/qwen3.7-max": {
   "input": [
@@ -5765,7 +7644,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.7-max-20260520"
+  "permaslug": "qwen/qwen3.7-max-20260520",
+  "price": {
+   "cache_read": 0.295,
+   "cache_write": 1.84375,
+   "input": 1.475,
+   "output": 4.425
+  }
  },
  "qwen/qwen3.7-plus": {
   "input": [
@@ -5776,7 +7661,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.7-plus-20260602"
+  "permaslug": "qwen/qwen3.7-plus-20260602",
+  "price": {
+   "cache_read": 0.064,
+   "cache_write": 0.4,
+   "input": 0.32,
+   "output": 1.28
+  }
  },
  "qwen/qwen3.8-2.4t-a95b": {
   "hf": "Qwen/Qwen3.8-2.4T-A95B",
@@ -5787,7 +7678,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.8-2.4t-a95b-20260812"
+  "permaslug": "qwen/qwen3.8-2.4t-a95b-20260812",
+  "price": {
+   "cache_read": 0.25,
+   "input": 2,
+   "output": 6
+  }
  },
  "qwen/qwen3.8-27b": {
   "hf": "Qwen/Qwen3.8-27B",
@@ -5800,7 +7696,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.8-27b-20260814"
+  "permaslug": "qwen/qwen3.8-27b-20260814",
+  "price": {
+   "cache_read": 0.059,
+   "input": 0.06,
+   "output": 1.96
+  }
  },
  "qwen/qwen3.8-flash": {
   "hf": "Qwen/Qwen3.8-Flash-Next",
@@ -5813,7 +7714,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.8-flash-20260826"
+  "permaslug": "qwen/qwen3.8-flash-20260826",
+  "price": {
+   "cache_read": 0.016,
+   "input": 0.15,
+   "output": 0.47
+  }
  },
  "qwen/qwen3.8-max-0902": {
   "input": [
@@ -5825,7 +7731,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.8-max-20260902"
+  "permaslug": "qwen/qwen3.8-max-20260902",
+  "price": {
+   "cache_read": 0.25,
+   "input": 2,
+   "output": 6
+  }
  },
  "qwen/qwen3.8-max-prime": {
   "input": [
@@ -5837,7 +7748,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.8-max-prime-20260923"
+  "permaslug": "qwen/qwen3.8-max-prime-20260923",
+  "price": {
+   "cache_read": 0.5,
+   "input": 4,
+   "output": 12
+  }
  },
  "qwen/qwen3.8-omni-flash": {
   "input": [
@@ -5850,7 +7766,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen3.8-omni-flash-20260918"
+  "permaslug": "qwen/qwen3.8-omni-flash-20260918",
+  "price": {
+   "cache_read": 0.016,
+   "input": 0.15,
+   "output": 0.47
+  }
  },
  "qwen/qwen4-max": {
   "input": [
@@ -5862,7 +7783,13 @@
   "output": [
    "text"
   ],
-  "permaslug": "qwen/qwen4-max-20261115"
+  "permaslug": "qwen/qwen4-max-20261115",
+  "price": {
+   "cache_read": 0.07125,
+   "cache_write": 1.78125,
+   "input": 1.425,
+   "output": 4.275
+  }
  },
  "radixark/daisyrose-27b": {
   "hf": "RadixArk/DaisyRose-27B",
@@ -5874,7 +7801,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "radixark/daisyrose-27b-20261120"
+  "permaslug": "radixark/daisyrose-27b-20261120",
+  "price": {
+   "cache_read": 0.0375,
+   "input": 0.15,
+   "output": 1.875
+  }
  },
  "recraft/recraft-v3": {
   "input": [
@@ -6084,7 +8016,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "reflection/beam-1.0-501b-a23b-20261016"
+  "permaslug": "reflection/beam-1.0-501b-a23b-20261016",
+  "price": {
+   "cache_read": 0.04,
+   "input": 0.3,
+   "output": 1
+  }
  },
  "rekaai/reka-edge": {
   "hf": "RekaAI/reka-edge-2603",
@@ -6097,7 +8034,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "rekaai/reka-edge-2603"
+  "permaslug": "rekaai/reka-edge-2603",
+  "price": {
+   "input": 0.1,
+   "output": 0.1
+  }
  },
  "rekaai/reka-flash-3": {
   "hf": "RekaAI/reka-flash-3",
@@ -6108,7 +8049,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "rekaai/reka-flash-3"
+  "permaslug": "rekaai/reka-flash-3",
+  "price": {
+   "input": 0.1,
+   "output": 0.2
+  }
  },
  "relace/relace-apply-3": {
   "input": [
@@ -6118,7 +8063,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "relace/relace-apply-3"
+  "permaslug": "relace/relace-apply-3",
+  "price": {
+   "input": 0.85,
+   "output": 1.25
+  }
  },
  "relace/relace-search": {
   "input": [
@@ -6128,7 +8077,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "relace/relace-search-20251208"
+  "permaslug": "relace/relace-search-20251208",
+  "price": {
+   "input": 1,
+   "output": 3
+  }
  },
  "respan/span-01": {
   "input": [
@@ -6138,7 +8091,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "respan/span-01-20260925"
+  "permaslug": "respan/span-01-20260925",
+  "price": {
+   "input": 0.02,
+   "output": 0
+  }
  },
  "respan/span-01-lite": {
   "input": [
@@ -6159,7 +8116,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "respan/span-02-20261015"
+  "permaslug": "respan/span-02-20261015",
+  "price": {
+   "input": 0.01,
+   "output": 0
+  }
  },
  "ricursiveai/ripple-65b-preview": {
   "hf": "ricursiveAI/Ripple-65B-Preview",
@@ -6170,7 +8131,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "ricursiveai/ripple-65b-preview-20261104"
+  "permaslug": "ricursiveai/ripple-65b-preview-20261104",
+  "price": {
+   "cache_read": 0.025,
+   "input": 0.1,
+   "output": 0.3
+  }
  },
  "runway/aleph-2": {
   "input": [
@@ -6205,7 +8171,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "sakana/fugu-max-20260911"
+  "permaslug": "sakana/fugu-max-20260911",
+  "price": {
+   "cache_read": 0.25,
+   "input": 2,
+   "output": 6
+  }
  },
  "sakana/fugu-ultra": {
   "input": [
@@ -6216,7 +8187,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "sakana/fugu-ultra-20260615"
+  "permaslug": "sakana/fugu-ultra-20260615",
+  "price": {
+   "cache_read": 0.5,
+   "input": 5,
+   "output": 30
+  }
  },
  "sakana/fugu-ultra-v2": {
   "input": [
@@ -6228,7 +8204,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "sakana/fugu-ultra-v2-20260911"
+  "permaslug": "sakana/fugu-ultra-v2-20260911",
+  "price": {
+   "cache_read": 0.5,
+   "input": 5,
+   "output": 30
+  }
  },
  "sakana/sakana-namazu": {
   "input": [
@@ -6240,7 +8221,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "sakana/namazu-20260811"
+  "permaslug": "sakana/namazu-20260811",
+  "price": {
+   "cache_read": 0.15,
+   "input": 0.95,
+   "output": 4
+  }
  },
  "sao10k/l3-lunaris-8b": {
   "hf": "Sao10K/L3-8B-Lunaris-v1",
@@ -6251,7 +8237,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "sao10k/l3-lunaris-8b"
+  "permaslug": "sao10k/l3-lunaris-8b",
+  "price": {
+   "input": 0.04,
+   "output": 0.05
+  }
  },
  "sao10k/l3.1-euryale-70b": {
   "hf": "Sao10K/L3.1-70B-Euryale-v2.2",
@@ -6262,7 +8252,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "sao10k/l3.1-euryale-70b"
+  "permaslug": "sao10k/l3.1-euryale-70b",
+  "price": {
+   "input": 0.85,
+   "output": 0.85
+  }
  },
  "scaledown/classify-1": {
   "input": [
@@ -6274,7 +8268,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "scaledown/classify-1-20260928"
+  "permaslug": "scaledown/classify-1-20260928",
+  "price": {
+   "input": 0.04,
+   "output": 0
+  }
  },
  "scaledown/extract": {
   "input": [
@@ -6286,7 +8284,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "scaledown/extract-20260928"
+  "permaslug": "scaledown/extract-20260928",
+  "price": {
+   "input": 0.04,
+   "output": 0
+  }
  },
  "scaledown/summarize": {
   "input": [
@@ -6298,7 +8300,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "scaledown/summarize-20260928"
+  "permaslug": "scaledown/summarize-20260928",
+  "price": {
+   "input": 0.04,
+   "output": 0
+  }
  },
  "sentence-transformers/all-minilm-l12-v2": {
   "hf": "sentence-transformers/all-MiniLM-L12-v2",
@@ -6309,7 +8315,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "sentence-transformers/all-minilm-l12-v2-20251117"
+  "permaslug": "sentence-transformers/all-minilm-l12-v2-20251117",
+  "price": {
+   "input": 0.005,
+   "output": 0
+  }
  },
  "sentence-transformers/all-minilm-l6-v2": {
   "hf": "sentence-transformers/all-MiniLM-L6-v2",
@@ -6320,7 +8330,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "sentence-transformers/all-minilm-l6-v2-20251117"
+  "permaslug": "sentence-transformers/all-minilm-l6-v2-20251117",
+  "price": {
+   "input": 0.005,
+   "output": 0
+  }
  },
  "sentence-transformers/all-mpnet-base-v2": {
   "hf": "sentence-transformers/all-mpnet-base-v2",
@@ -6331,7 +8345,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "sentence-transformers/all-mpnet-base-v2-20251117"
+  "permaslug": "sentence-transformers/all-mpnet-base-v2-20251117",
+  "price": {
+   "input": 0.005,
+   "output": 0
+  }
  },
  "sentence-transformers/multi-qa-mpnet-base-dot-v1": {
   "hf": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
@@ -6342,7 +8360,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "sentence-transformers/multi-qa-mpnet-base-dot-v1-20251117"
+  "permaslug": "sentence-transformers/multi-qa-mpnet-base-dot-v1-20251117",
+  "price": {
+   "input": 0.005,
+   "output": 0
+  }
  },
  "sentence-transformers/paraphrase-minilm-l6-v2": {
   "hf": "sentence-transformers/paraphrase-MiniLM-L6-v2",
@@ -6353,7 +8375,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "sentence-transformers/paraphrase-minilm-l6-v2-20251117"
+  "permaslug": "sentence-transformers/paraphrase-minilm-l6-v2-20251117",
+  "price": {
+   "input": 0.005,
+   "output": 0
+  }
  },
  "sesame/csm-1b": {
   "input": [
@@ -6363,7 +8389,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "sesame/csm-1b"
+  "permaslug": "sesame/csm-1b",
+  "price": {
+   "input": 7,
+   "output": 0
+  }
  },
  "sourceful/riverflow-v2-fast": {
   "input": [
@@ -6428,7 +8458,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "speechify/simba-3.5-20261111"
+  "permaslug": "speechify/simba-3.5-20261111",
+  "price": {
+   "input": 11.25,
+   "output": 0
+  }
  },
  "stepfun/step-3.5-flash": {
   "delisted": "2026-11-15",
@@ -6453,7 +8487,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "stepfun/step-3.7-flash-20260528"
+  "permaslug": "stepfun/step-3.7-flash-20260528",
+  "price": {
+   "cache_read": 0.04,
+   "input": 0.2,
+   "output": 1.15
+  }
  },
  "stepfun/step-5-preview": {
   "hf": "stepfun-ai/Step-5-Preview",
@@ -6466,7 +8505,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "stepfun/step-5-preview-20261008"
+  "permaslug": "stepfun/step-5-preview-20261008",
+  "price": {
+   "cache_read": 0.1,
+   "input": 1,
+   "output": 2.7
+  }
  },
  "tbc/mischief-1": {
   "input": [
@@ -6511,7 +8555,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "tencent/hy-mt2-1.8b-20260521"
+  "permaslug": "tencent/hy-mt2-1.8b-20260521",
+  "price": {
+   "input": 0.044,
+   "output": 0.177
+  }
  },
  "tencent/hy-mt2-30b-a3b": {
   "hf": "tencent/Hy-MT2-30B-A3B",
@@ -6522,7 +8570,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "tencent/hy-mt2-30b-a3b-20260521"
+  "permaslug": "tencent/hy-mt2-30b-a3b-20260521",
+  "price": {
+   "input": 0.074,
+   "output": 0.295
+  }
  },
  "tencent/hy-mt2-7b": {
   "hf": "tencent/Hy-MT2-7B",
@@ -6533,7 +8585,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "tencent/hy-mt2-7b-20260521"
+  "permaslug": "tencent/hy-mt2-7b-20260521",
+  "price": {
+   "input": 0.074,
+   "output": 0.295
+  }
  },
  "tencent/hy-world-2.1-panorama": {
   "input": [
@@ -6554,7 +8610,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "tencent/hy3-20260706"
+  "permaslug": "tencent/hy3-20260706",
+  "price": {
+   "cache_read": 0.033,
+   "input": 0.132,
+   "output": 0.528
+  }
  },
  "tencent/hy3-preview": {
   "delisted": "2026-11-20",
@@ -6578,7 +8639,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "tencent/hy4-20261104"
+  "permaslug": "tencent/hy4-20261104",
+  "price": {
+   "cache_read": 0.021,
+   "input": 0.417,
+   "output": 1.2505
+  }
  },
  "tencent/hy4-flash": {
   "hf": "tencent/Hy4-flash",
@@ -6590,7 +8656,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "tencent/hy4-flash-20261116"
+  "permaslug": "tencent/hy4-flash-20261116",
+  "price": {
+   "cache_read": 0.0015,
+   "input": 0.035,
+   "output": 0.1405
+  }
  },
  "tencent/hy4-preview": {
   "hf": "tencent/Hy4-preview",
@@ -6601,7 +8672,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "tencent/hy4-preview-20260827"
+  "permaslug": "tencent/hy4-preview-20260827",
+  "price": {
+   "cache_read": 0.042,
+   "input": 0.834,
+   "output": 2.501
+  }
  },
  "thedrummer/cydonia-24b-v4.1": {
   "hf": "thedrummer/cydonia-24b-v4.1",
@@ -6612,7 +8688,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "thedrummer/cydonia-24b-v4.1"
+  "permaslug": "thedrummer/cydonia-24b-v4.1",
+  "price": {
+   "cache_read": 0.15,
+   "input": 0.3,
+   "output": 0.5
+  }
  },
  "thedrummer/skyfall-36b-v2": {
   "hf": "TheDrummer/Skyfall-36B-v2",
@@ -6623,7 +8704,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "thedrummer/skyfall-36b-v2"
+  "permaslug": "thedrummer/skyfall-36b-v2",
+  "price": {
+   "cache_read": 0.25,
+   "input": 0.55,
+   "output": 0.8
+  }
  },
  "thedrummer/unslopnemo-12b": {
   "hf": "TheDrummer/UnslopNemo-12B-v4.1",
@@ -6634,7 +8720,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "thedrummer/unslopnemo-12b"
+  "permaslug": "thedrummer/unslopnemo-12b",
+  "price": {
+   "input": 0.4,
+   "output": 0.4
+  }
  },
  "thenlper/gte-base": {
   "hf": "thenlper/gte-base",
@@ -6645,7 +8735,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "thenlper/gte-base-20251117"
+  "permaslug": "thenlper/gte-base-20251117",
+  "price": {
+   "input": 0.005,
+   "output": 0
+  }
  },
  "thenlper/gte-large": {
   "hf": "thenlper/gte-large",
@@ -6656,7 +8750,11 @@
   "output": [
    "embeddings"
   ],
-  "permaslug": "thenlper/gte-large-20251117"
+  "permaslug": "thenlper/gte-large-20251117",
+  "price": {
+   "input": 0.01,
+   "output": 0
+  }
  },
  "thinkingmachines/inkling": {
   "hf": "thinkingmachines/Inkling",
@@ -6669,7 +8767,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "thinkingmachines/inkling-20260715"
+  "permaslug": "thinkingmachines/inkling-20260715",
+  "price": {
+   "cache_read": 0.17,
+   "input": 1,
+   "output": 4.05
+  }
  },
  "thinkingmachines/inkling-2-mini": {
   "hf": "thinkingmachines/Inkling-2-Mini",
@@ -6681,7 +8784,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "thinkingmachines/inkling-2-mini-20261120"
+  "permaslug": "thinkingmachines/inkling-2-mini-20261120",
+  "price": {
+   "cache_read": 0.012,
+   "input": 0.06,
+   "output": 0.24
+  }
  },
  "thinkingmachines/inkling-2-small": {
   "formerly": [
@@ -6696,7 +8804,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "thinkingmachines/inkling-2-small-20261107"
+  "permaslug": "thinkingmachines/inkling-2-small-20261107",
+  "price": {
+   "cache_read": 0.03,
+   "input": 0.15,
+   "output": 0.5
+  }
  },
  "thinkingmachines/inkling-small": {
   "hf": "thinkingmachines/Inkling-Small",
@@ -6709,7 +8822,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "thinkingmachines/inkling-small-20260730"
+  "permaslug": "thinkingmachines/inkling-small-20260730",
+  "price": {
+   "cache_read": 0.1,
+   "input": 0.45,
+   "output": 1.2
+  }
  },
  "tngtech/deepseek-r1t2-chimera": {
   "hf": "tngtech/DeepSeek-TNG-R1T2-Chimera",
@@ -6720,7 +8838,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "tngtech/deepseek-r1t2-chimera"
+  "permaslug": "tngtech/deepseek-r1t2-chimera",
+  "price": {
+   "cache_read": 0.02,
+   "input": 1,
+   "output": 2.625
+  }
  },
  "togethercomputer/tev1-4b-experimental": {
   "hf": "togethercomputer/Tev1-4B-experimental",
@@ -6731,7 +8854,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "togethercomputer/tev1-4b-experimental-20260923"
+  "permaslug": "togethercomputer/tev1-4b-experimental-20260923",
+  "price": {
+   "input": 0.042,
+   "output": 0
+  }
  },
  "typesafe/jev-1.13": {
   "input": [
@@ -6742,7 +8869,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "typesafe/jev-1.13-20260917"
+  "permaslug": "typesafe/jev-1.13-20260917",
+  "price": {
+   "input": 0.042,
+   "output": 0
+  }
  },
  "typesafe/jev-1.14": {
   "input": [
@@ -6753,7 +8884,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "typesafe/jev-1.14-20261014"
+  "permaslug": "typesafe/jev-1.14-20261014",
+  "price": {
+   "input": 0.042,
+   "output": 0
+  }
  },
  "unbiased/pareto-26.10": {
   "delisted": "2026-11-25",
@@ -6800,7 +8935,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "undi95/remm-slerp-l2-13b"
+  "permaslug": "undi95/remm-slerp-l2-13b",
+  "price": {
+   "cache_read": 0.2,
+   "input": 0.3,
+   "output": 0.5
+  }
  },
  "upstage/solar-decide": {
   "input": [
@@ -6810,7 +8950,12 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "upstage/solar-decide-20260928"
+  "permaslug": "upstage/solar-decide-20260928",
+  "price": {
+   "cache_read": 0.05,
+   "input": 0.05,
+   "output": 0
+  }
  },
  "upstage/solar-decide-flash": {
   "input": [
@@ -6820,7 +8965,12 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "upstage/solar-decide-flash-20261008"
+  "permaslug": "upstage/solar-decide-flash-20261008",
+  "price": {
+   "cache_read": 0.05,
+   "input": 0.05,
+   "output": 0
+  }
  },
  "upstage/solar-mini-4-5": {
   "input": [
@@ -6830,7 +8980,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "upstage/solar-mini-4-5-20261125"
+  "permaslug": "upstage/solar-mini-4-5-20261125",
+  "price": {
+   "cache_read": 0.001,
+   "input": 0.01,
+   "output": 0.04
+  }
  },
  "upstage/solar-mini4": {
   "input": [
@@ -6840,7 +8995,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "upstage/solar-mini4-20260922"
+  "permaslug": "upstage/solar-mini4-20260922",
+  "price": {
+   "cache_read": 0.005,
+   "input": 0.05,
+   "output": 0.2
+  }
  },
  "upstage/solar-pro-4-contributor": {
   "input": [
@@ -6850,7 +9010,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "upstage/solar-pro-4-contributor-20261125"
+  "permaslug": "upstage/solar-pro-4-contributor-20261125",
+  "price": {
+   "cache_read": 0.018,
+   "input": 0.09,
+   "output": 0.36
+  }
  },
  "upstage/solar-pro4": {
   "input": [
@@ -6860,7 +9025,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "upstage/solar-pro4-20260810"
+  "permaslug": "upstage/solar-pro4-20260810",
+  "price": {
+   "cache_read": 0.03,
+   "input": 0.15,
+   "output": 0.6
+  }
  },
  "writer/palmyra-x5": {
   "input": [
@@ -6870,7 +9040,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "writer/palmyra-x5-20250428"
+  "permaslug": "writer/palmyra-x5-20250428",
+  "price": {
+   "input": 0.6,
+   "output": 6
+  }
  },
  "x-ai/grok-4.20": {
   "input": [
@@ -6882,7 +9056,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "x-ai/grok-4.20-20260309"
+  "permaslug": "x-ai/grok-4.20-20260309",
+  "price": {
+   "cache_read": 0.2,
+   "input": 1.25,
+   "output": 2.5
+  }
  },
  "x-ai/grok-4.20-multi-agent": {
   "input": [
@@ -6894,7 +9073,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "x-ai/grok-4.20-multi-agent-20260309"
+  "permaslug": "x-ai/grok-4.20-multi-agent-20260309",
+  "price": {
+   "cache_read": 0.2,
+   "input": 1.25,
+   "output": 2.5
+  }
  },
  "x-ai/grok-4.3": {
   "input": [
@@ -6906,7 +9090,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "x-ai/grok-4.3-20260430"
+  "permaslug": "x-ai/grok-4.3-20260430",
+  "price": {
+   "cache_read": 0.2,
+   "input": 1.25,
+   "output": 2.5
+  }
  },
  "x-ai/grok-4.5": {
   "input": [
@@ -6918,7 +9107,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "x-ai/grok-4.5-20260708"
+  "permaslug": "x-ai/grok-4.5-20260708",
+  "price": {
+   "cache_read": 0.3,
+   "input": 2,
+   "output": 6
+  }
  },
  "x-ai/grok-4.6": {
   "input": [
@@ -6930,7 +9124,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "x-ai/grok-4.6-20260810"
+  "permaslug": "x-ai/grok-4.6-20260810",
+  "price": {
+   "cache_read": 0.5,
+   "input": 2,
+   "output": 6
+  }
  },
  "x-ai/grok-4.7": {
   "input": [
@@ -6942,7 +9141,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "x-ai/grok-4.7-20260916"
+  "permaslug": "x-ai/grok-4.7-20260916",
+  "price": {
+   "cache_read": 0.5,
+   "input": 2,
+   "output": 6
+  }
  },
  "x-ai/grok-build-0.1": {
   "delisted": "2026-11-20",
@@ -7020,7 +9224,11 @@
   "output": [
    "transcription"
   ],
-  "permaslug": "x-ai/grok-stt-2.0-20260918"
+  "permaslug": "x-ai/grok-stt-2.0-20260918",
+  "price": {
+   "input": 27.77777778,
+   "output": 0
+  }
  },
  "x-ai/grok-voice-tts-1.0": {
   "input": [
@@ -7030,7 +9238,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "x-ai/grok-voice-tts-1.0"
+  "permaslug": "x-ai/grok-voice-tts-1.0",
+  "price": {
+   "input": 15,
+   "output": 0
+  }
  },
  "xiaomi/mimo-v2.5": {
   "delisted": "2026-11-25",
@@ -7071,7 +9283,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "xiaomi/mimo-v2.6-flash-20260921"
+  "permaslug": "xiaomi/mimo-v2.6-flash-20260921",
+  "price": {
+   "cache_read": 0.0028,
+   "input": 0.14,
+   "output": 0.28
+  }
  },
  "xiaomi/mimo-v2.6-flash-mopd": {
   "hf": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
@@ -7085,7 +9302,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "xiaomi/mimo-v2.6-flash-mopd-20260927"
+  "permaslug": "xiaomi/mimo-v2.6-flash-mopd-20260927",
+  "price": {
+   "cache_read": 0.05,
+   "input": 0.5,
+   "output": 1
+  }
  },
  "xiaomi/mimo-v2.6-pro": {
   "hf": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
@@ -7099,7 +9321,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "xiaomi/mimo-v2.6-pro-20260921"
+  "permaslug": "xiaomi/mimo-v2.6-pro-20260921",
+  "price": {
+   "cache_read": 0.0036,
+   "input": 0.435,
+   "output": 0.87
+  }
  },
  "xiaomi/mimo-v2.6-pro-ultraspeed": {
   "input": [
@@ -7112,7 +9339,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "xiaomi/mimo-v2.6-pro-ultraspeed-20260921"
+  "permaslug": "xiaomi/mimo-v2.6-pro-ultraspeed-20260921",
+  "price": {
+   "cache_read": 0.036,
+   "input": 4.35,
+   "output": 8.7
+  }
  },
  "z-ai/glm-4.5": {
   "hf": "zai-org/GLM-4.5",
@@ -7123,7 +9355,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-4.5"
+  "permaslug": "z-ai/glm-4.5",
+  "price": {
+   "cache_read": 0.11,
+   "input": 0.6,
+   "output": 2.2
+  }
  },
  "z-ai/glm-4.5-air": {
   "hf": "zai-org/GLM-4.5-Air",
@@ -7134,7 +9371,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-4.5-air"
+  "permaslug": "z-ai/glm-4.5-air",
+  "price": {
+   "cache_read": 0.03,
+   "input": 0.2,
+   "output": 1.1
+  }
  },
  "z-ai/glm-4.5v": {
   "hf": "zai-org/GLM-4.5V",
@@ -7146,7 +9388,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-4.5v"
+  "permaslug": "z-ai/glm-4.5v",
+  "price": {
+   "cache_read": 0.11,
+   "input": 0.6,
+   "output": 1.8
+  }
  },
  "z-ai/glm-4.6": {
   "hf": "zai-org/GLM-4.6",
@@ -7157,7 +9404,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-4.6"
+  "permaslug": "z-ai/glm-4.6",
+  "price": {
+   "cache_read": 0.1,
+   "input": 0.5,
+   "output": 2
+  }
  },
  "z-ai/glm-4.6v": {
   "hf": "zai-org/GLM-4.6V",
@@ -7170,7 +9422,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-4.6-20251208"
+  "permaslug": "z-ai/glm-4.6-20251208",
+  "price": {
+   "cache_read": 0.05,
+   "input": 0.3,
+   "output": 0.9
+  }
  },
  "z-ai/glm-4.7": {
   "hf": "zai-org/GLM-4.7",
@@ -7181,7 +9438,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-4.7-20251222"
+  "permaslug": "z-ai/glm-4.7-20251222",
+  "price": {
+   "cache_read": 0.11,
+   "input": 0.6,
+   "output": 2.2
+  }
  },
  "z-ai/glm-4.7-flash": {
   "hf": "zai-org/GLM-4.7-Flash",
@@ -7192,7 +9454,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-4.7-flash-20260119"
+  "permaslug": "z-ai/glm-4.7-flash-20260119",
+  "price": {
+   "input": 0.0605,
+   "output": 0.4
+  }
  },
  "z-ai/glm-5": {
   "hf": "zai-org/GLM-5",
@@ -7203,7 +9469,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-5-20260211"
+  "permaslug": "z-ai/glm-5-20260211",
+  "price": {
+   "cache_read": 0.2,
+   "input": 1,
+   "output": 3.2
+  }
  },
  "z-ai/glm-5-turbo": {
   "input": [
@@ -7213,7 +9484,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-5-turbo-20260315"
+  "permaslug": "z-ai/glm-5-turbo-20260315",
+  "price": {
+   "cache_read": 0.24,
+   "input": 1.2,
+   "output": 4
+  }
  },
  "z-ai/glm-5.1": {
   "hf": "zai-org/GLM-5.1",
@@ -7224,7 +9500,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-5.1-20260406"
+  "permaslug": "z-ai/glm-5.1-20260406",
+  "price": {
+   "cache_read": 0.26,
+   "input": 1.4,
+   "output": 4.4
+  }
  },
  "z-ai/glm-5.2": {
   "hf": "zai-org/GLM-5.2",
@@ -7235,7 +9516,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-5.2-20260616"
+  "permaslug": "z-ai/glm-5.2-20260616",
+  "price": {
+   "cache_read": 0.006,
+   "input": 0.007,
+   "output": 6.8
+  }
  },
  "z-ai/glm-5.3": {
   "hf": "zai-org/GLM-5.3",
@@ -7246,7 +9532,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-5.3-20260816"
+  "permaslug": "z-ai/glm-5.3-20260816",
+  "price": {
+   "cache_read": 0.0689,
+   "input": 0.0699,
+   "output": 1.4
+  }
  },
  "z-ai/glm-5.3-flash": {
   "hf": "zai-org/GLM-5.3-Flash",
@@ -7259,7 +9550,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-5.3-flash-20260826"
+  "permaslug": "z-ai/glm-5.3-flash-20260826",
+  "price": {
+   "cache_read": 0.03,
+   "input": 0.15,
+   "output": 0.5
+  }
  },
  "z-ai/glm-5.3-flashx": {
   "input": [
@@ -7271,7 +9567,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-5.3-flashx-20260918"
+  "permaslug": "z-ai/glm-5.3-flashx-20260918",
+  "price": {
+   "cache_read": 0.075,
+   "input": 0.37,
+   "output": 1.25
+  }
  },
  "z-ai/glm-5.3-flashx-legal": {
   "input": [
@@ -7283,7 +9584,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-5.3-flashx-legal-20261102"
+  "permaslug": "z-ai/glm-5.3-flashx-legal-20261102",
+  "price": {
+   "cache_read": 0.075,
+   "input": 0.37,
+   "output": 1.25
+  }
  },
  "z-ai/glm-5.3-prime": {
   "input": [
@@ -7293,7 +9599,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-5.3-prime-20260921"
+  "permaslug": "z-ai/glm-5.3-prime-20260921",
+  "price": {
+   "cache_read": 0.336,
+   "input": 1.68,
+   "output": 5.28
+  }
  },
  "z-ai/glm-5v-turbo": {
   "input": [
@@ -7305,7 +9616,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "z-ai/glm-5v-turbo-20260401"
+  "permaslug": "z-ai/glm-5v-turbo-20260401",
+  "price": {
+   "cache_read": 0.24,
+   "input": 1.2,
+   "output": 4
+  }
  },
  "~anthropic/claude-fable-latest": {
   "floating": true,

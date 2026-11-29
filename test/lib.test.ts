@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { Matcher, Registry, isFree, operationOf, settlePin, shortName, splitVariant, tierMismatch, toCatalog, undecorate, variantRoot, withOperation } from '../lib/models.ts'
+import { Matcher, Registry, isFree, operationOf, registryMatcher, settlePin, shortName, splitVariant, tierMismatch, toCatalog, toPrice, undecorate, variantRoot, withOperation } from '../lib/models.ts'
 import { parseBaseUrl } from '../lib/host.ts'
 import { formatRows, guessPin, readRowsText, type RowsFile } from '../lib/rows.ts'
 import { formatServed, merge, readServedText, undatedAlias, type HostFiles } from '../lib/store.ts'
@@ -68,6 +68,47 @@ test('tier words block heuristic folding', () => {
   assert.equal(tierMismatch('glm-5v-turbo', 'glm-5v-turbo'), undefined)
   assert.equal(tierMismatch('deepseek-v4-1-flash-economy-261017', 'deepseek/deepseek-v4.1-flash-1017'), 'economy')
   assert.equal(tierMismatch('infer/claude-opus-5-5:low-cost', 'anthropic/claude-opus-5.5'), 'cost')
+})
+
+test('a reasoning mode OpenRouter lists as a model is that model', () => {
+  const m = (id: string, description: string) => ({ id, canonical_slug: `${id}-20261117`, description, pricing: { prompt: '0.000002', completion: '0.00001', input_cache_read: '0.0000001' } }) as Parameters<typeof toCatalog>[0][number]
+  const c = toCatalog([
+    m('openai/gpt-6.2-sol', 'GPT-6.2 Sol is an upgrade to GPT-6.1 Sol.'),
+    m('openai/gpt-6.2-sol-pro', 'GPT-6.2 Sol Pro is the same underlying model as [GPT-6.2 Sol](https://openrouter.ai/openai/gpt-6.2-sol), served with `reasoning.mode` set to `pro`.'),
+    m('openai/gpt-5.5', 'GPT-5.5.'),
+    m('openai/gpt-5.5-pro', 'GPT-5.5 Pro is OpenAI’s high-capability model.'), // a model of its own
+    m('a/orphan-pro', 'Orphan Pro is the same underlying model as [Orphan](https://openrouter.ai/a/orphan).'), // of a model nobody lists
+  ])
+  assert.equal(c['openai/gpt-6.2-sol-pro']?.same_as, 'openai/gpt-6.2-sol')
+  assert.equal(c['openai/gpt-5.5-pro']?.same_as, undefined)
+  assert.equal(c['a/orphan-pro']?.same_as, undefined)
+  assert.deepEqual(c['openai/gpt-6.2-sol']?.price, { input: 2, output: 10, cache_read: 0.1 })
+  const reg = new Registry(c)
+  for (const n of ['openai/gpt-6.2-sol-pro', 'gpt-6.2-sol-pro', 'openai/gpt-6.2-sol-pro-20261117']) assert.equal(reg.resolve(n), 'openai/gpt-6.2-sol')
+  assert.equal(reg.resolve('gpt-5.5-pro'), 'openai/gpt-5.5-pro')
+  assert.ok(!reg.ids().includes('openai/gpt-6.2-sol-pro') && reg.ids().includes('openai/gpt-5.5-pro'))
+  assert.deepEqual(reg.aliasesOf().get('openai/gpt-6.2-sol'), ['gpt-6.2-sol', 'gpt-6.2-sol-pro', 'openai/gpt-6.2-sol-pro'])
+  // "pro" is that model's mode, however the host spells the id; on GPT-5.5 it is another model.
+  assert.equal(reg.tierMismatch('openai-gpt-62-sol-pro', 'openai/gpt-6.2-sol'), undefined)
+  assert.ok(reg.tierMismatch('gpt-6.2-sol-pro-fast', 'openai/gpt-6.2-sol')) // a tier of the mode is still a tier
+  assert.equal(reg.tierMismatch('gpt-5.5-pro', 'openai/gpt-5.5'), 'pro')
+  const out = mapEntries({ reg, matcher: registryMatcher(reg) }, undefined, [{ id: 'openai-gpt-62-sol-pro' }, { id: 'gpt-6.2-sol-pro' }, { id: 'openai-gpt-55-pro' }])
+  assert.deepEqual([...out.rows].map(([id, r]) => [id, r.model]), [['openai-gpt-62-sol-pro', 'openai/gpt-6.2-sol'], ['gpt-6.2-sol-pro', 'openai/gpt-6.2-sol'], ['openai-gpt-55-pro', 'openai/gpt-5.5-pro']])
+  // The row says which mode the id is fixed to; the plain id and a real Pro model say nothing.
+  assert.deepEqual([...out.rows.values()].map((r) => r.mode), ['pro', 'pro', undefined])
+  const more = mapEntries({ reg, matcher: registryMatcher(reg) }, undefined, [{ id: 'gpt-6.2-sol' }, { id: 'GPT-6.2 Sol Pro' }, { id: 'openai/gpt-6.2-sol-pro:free' }])
+  assert.deepEqual([...more.rows].map(([id, r]) => [id, r.model, r.mode, r.free]), [['gpt-6.2-sol', 'openai/gpt-6.2-sol', undefined, undefined], ['GPT-6.2 Sol Pro', 'openai/gpt-6.2-sol', 'pro', undefined], ['openai/gpt-6.2-sol-pro:free', 'openai/gpt-6.2-sol', 'pro', true]])
+  const text = formatRows([], { rows: out.rows, review: new Map() })
+  assert.match(text, /\["gpt-6.2-sol-pro"\]\nmodel = "openai\/gpt-6.2-sol"\npin = "pinned"\nmode = "pro"\n/)
+  assert.equal(readRowsText(text).rows.get('gpt-6.2-sol-pro')?.mode, 'pro')
+})
+
+test('prices are USD per 1M tokens, and only token prices', () => {
+  assert.deepEqual(toPrice({ input: '0.0000001453', output: '0.0000122894' }, 1e6), { input: 0.1453, output: 12.2894 })
+  assert.deepEqual(toPrice({ input: 0.13, output: 0, cache_read: 0 }), { input: 0.13, output: 0 }) // embeddings
+  assert.equal(toPrice({ input: 0, output: 0 }), undefined) // free, a subscription plan, or priced per image
+  assert.equal(toPrice({ input: '-1', output: '-1' }, 1e6), undefined) // OpenRouter's routers
+  assert.equal(toPrice(undefined), undefined)
 })
 
 test('pin guess', () => {
@@ -172,6 +213,7 @@ test('fine-tunes and host variants are not their base model', () => {
   assert.equal(tierMismatch('glm-4.7:web', 'z-ai/glm-4.7'), 'web')
   assert.equal(tierMismatch('minimax/minimax-m2.1-lightning', 'minimax/minimax-m2.1'), 'lightning')
   assert.equal(tierMismatch('nvidia/nemotron-3.5-lightning', 'nvidia/nemotron-3.5-lightning'), undefined)
+  assert.equal(tierMismatch('kimi-k3.1-pro-prime', 'moonshotai/kimi-k3.1-pro'), 'prime')
 })
 
 test('an undated name one host resolves to a checkpoint is not evidence for others', () => {

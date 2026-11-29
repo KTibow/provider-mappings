@@ -56,6 +56,9 @@ To view it locally, run `pnpm preview`.
   the same model at no charge, usually with tighter limits or prompt logging. A
   free tier is never a model id of its own, so every way to call a model is
   under that model.
+- **`mode`**: the reasoning mode the id is fixed to (`pro` for a host's
+  "gpt-6.2-sol-pro"). It is the same model, but it spends several times the
+  reasoning tokens of the plain id, so don't route a plain request to it.
 
 `models.json` lists every model id: OpenRouter's whole catalog plus models only
 other sources know. `source` says where an id comes from: `openrouter`,
@@ -71,9 +74,26 @@ several are joined by commas.
   "permaslug": "moonshotai/kimi-k3-20260715",  // the checkpoint behind the id right now
   "source": "openrouter",
   "output": ["text"],                          // what it returns; not every model is a chat model
+  "reference_price": {                         // USD per 1M tokens; see below
+    "from": "official", "host": "api.moonshot.ai", "id": "kimi-k3",
+    "input": 3, "output": 15, "cache_read": 0.3, "cache_write": 3
+  },
   "hosts": 26
 }
 ```
+
+`reference_price` is what to measure a discount against, in USD per 1M tokens.
+`from` says which price it is, and `host` and `id` which route charges it. It is
+the first of these that exists:
+- `official`: the price on the maker's own API (`api.openai.com` for `openai/…`),
+  as models.dev lists it: the published pay-as-you-go price at the shortest
+  prompt tier, on the international US-dollar list where a maker has two;
+- `openrouter`: OpenRouter's listed price for the model, which is roughly its
+  cheapest endpoint;
+- `cheapest`: the lowest price any models.dev provider lists (counting 3 input
+  tokens per output token).
+
+Media models have none: they are not priced per token. Nor do floating `~…` ids.
 
 `input` and `output` say which API a model needs: a model whose `output` is
 `["embeddings"]` or `["decisions"]` (Gemini Decision 1) is not called through chat
@@ -119,6 +139,7 @@ state/catalog.json            OpenRouter catalog snapshot: ids, permaslugs, name
 state/<source>.json           what each sync could not map (feeds unmapped.json)
 state/host-lists.json         every host with a keyless /models, and the URL it answers at
 state/health.json             hosts whose list has stopped answering, since when
+state/prices.json             what models.dev says each model costs: on its maker's API, and at the cheapest
 sync/host-config.ts           list URLs discovery can't guess; hosts' quirks
 upstream.lock                 sha256 of the models.dev snapshot in use
 ```
@@ -139,6 +160,7 @@ model = "moonshotai/kimi-k3"
 pin = "pinned"   # optional in manual.toml: "~" model ids are floating, the rest pinned
 quant = "fp8"    # optional
 free = true      # optional: the host's free tier of the model
+mode = "pro"     # optional: the id is the model fixed to this reasoning mode
 ```
 
 Rows that need a person to check them are written commented out, with the reason
@@ -172,6 +194,14 @@ default, so "claude-opus-4-5:thinking" is `anthropic/claude-opus-4.5`, and an id
 with reasoning switched off ("glm-5.1-non-thinking", "grok-4.20-0309-non-reasoning")
 is not the model and stays unmapped.
 
+A reasoning mode OpenRouter lists as a model is not a model either. From GPT-5.6
+on, OpenAI has no "pro" model to call: you send `reasoning.mode: "pro"` to the
+model itself. OpenRouter still lists `openai/gpt-6.2-sol-pro`, and says it "is the
+same underlying model as GPT-6.2 Sol". Such an id is a name of that model
+(`aliases` in `models.json`), and a host's "gpt-6.2-sol-pro" maps to
+`openai/gpt-6.2-sol` on a row marked `mode = "pro"`. `openai/gpt-5.5-pro` and
+earlier are models of their own.
+
 Rows are keyed by the id, not the permaslug. Permaslugs change whenever OpenRouter
 swaps the checkpoint behind an id, so keying by them would rewrite every row with
 no routing change. `models.json` publishes each id's current permaslug instead.
@@ -180,6 +210,7 @@ Each model id also resolves from these names, case-insensitively:
 - its short name (`kimi-k3`), when only one model has it;
 - its permaslug;
 - any id OpenRouter renamed it from (detected automatically);
+- any OpenRouter id that is it in a reasoning mode (`openai/gpt-6.2-sol-pro`);
 - names listed in `model-aliases.toml`.
 
 `model-aliases.toml` holds only:
@@ -249,6 +280,10 @@ OpenRouter's naming but not always (`mistralai/mistral-medium-2604` is OpenRoute
      `-uncensored`, `-distill` (also checked against a host's display name where
      configured, so Venice's "Qwen 3.6 Plus Uncensored" is not Qwen 3.6 Plus);
    - moving aliases that have no `~` model to sit under.
+
+   An OpenRouter endpoint whose id is another model's own name is held for review
+   too: Azure's "gpt-6-luna" under GPT-6 Luna Decisions, which is OpenRouter's
+   product on another API of that model.
 
    Anything unmapped goes to `unmapped.json`; nothing is guessed.
 4. **Manual**: pull requests.

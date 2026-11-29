@@ -100,24 +100,27 @@ model = "openai/gpt-5.6-luna"
 pin = "pinned"
 
 ["openai-gpt-5.6-luna-pro"]
-model = "openai/gpt-5.6-luna-pro"
+model = "openai/gpt-5.6-luna"
 pin = "pinned"
+mode = "pro"
 
 ["openai-gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
 
 ["openai-gpt-5.6-sol-pro"]
-model = "openai/gpt-5.6-sol-pro"
+model = "openai/gpt-5.6-sol"
 pin = "pinned"
+mode = "pro"
 
 ["openai-gpt-5.6-terra"]
 model = "openai/gpt-5.6-terra"
 pin = "pinned"
 
 ["openai-gpt-5.6-terra-pro"]
-model = "openai/gpt-5.6-terra-pro"
+model = "openai/gpt-5.6-terra"
 pin = "pinned"
+mode = "pro"
 
 ["openai-gpt-6-astra"]
 model = "openai/gpt-6-astra"

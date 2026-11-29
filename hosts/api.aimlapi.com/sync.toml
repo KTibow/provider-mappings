@@ -247,6 +247,10 @@ pin = "pinned"
 model = "~anthropic/claude-fable-latest"
 pin = "floating"
 
+["anthropic/claude-haiku-4-5-20251001"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
 ["anthropic/claude-haiku-4.5"]
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
@@ -262,6 +266,10 @@ pin = "pinned"
 ["anthropic/claude-haiku-latest"]
 model = "~anthropic/claude-haiku-latest"
 pin = "floating"
+
+["anthropic/claude-opus-4-5-20251101"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
 
 ["anthropic/claude-opus-4-6"]
 model = "anthropic/claude-opus-4.6"
@@ -306,6 +314,10 @@ pin = "pinned"
 ["anthropic/claude-opus-latest"]
 model = "~anthropic/claude-opus-latest"
 pin = "floating"
+
+["anthropic/claude-sonnet-4-5-20250929"]
+model = "anthropic/claude-sonnet-4.5"
+pin = "pinned"
 
 ["anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
@@ -1296,24 +1308,27 @@ model = "openai/gpt-5.6-luna"
 pin = "pinned"
 
 ["openai/gpt-5.6-luna-pro"]
-model = "openai/gpt-5.6-luna-pro"
+model = "openai/gpt-5.6-luna"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
 
 ["openai/gpt-5.6-sol-pro"]
-model = "openai/gpt-5.6-sol-pro"
+model = "openai/gpt-5.6-sol"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-5.6-terra"]
 model = "openai/gpt-5.6-terra"
 pin = "pinned"
 
 ["openai/gpt-5.6-terra-pro"]
-model = "openai/gpt-5.6-terra-pro"
+model = "openai/gpt-5.6-terra"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-6-astra"]
 model = "openai/gpt-6-astra"
@@ -1336,8 +1351,9 @@ model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
 ["openai/gpt-6.1-terra-pro"]
-model = "openai/gpt-6.1-terra-pro"
+model = "openai/gpt-6.1-terra"
 pin = "pinned"
+mode = "pro"
 
 ["openai/gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"

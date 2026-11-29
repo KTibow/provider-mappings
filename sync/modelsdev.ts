@@ -11,18 +11,24 @@
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import { parse } from 'smol-toml'
-import { isFree, loadRegistry, reasoningOff, splitFree, registryMatcher, settlePin, splitVariant, tierMismatch, withOperation } from '../lib/models.ts'
+import { isFree, loadRegistry, reasoningOff, shortName, splitFree, registryMatcher, settlePin, splitVariant, toPrice, withOperation, type Price } from '../lib/models.ts'
 import { loadAliases, parseBaseUrl, resolveHost } from '../lib/host.ts'
 import { NO_HOST, SDK_DEFAULT_BASE, fillHostVariables } from '../lib/sdk-hosts.ts'
 import { getText } from '../lib/http.ts'
 import { HOSTS_DIR, LOCK_FILE, hostFile } from '../lib/paths.ts'
-import { byKey, emptyRows, formatRows, guessPin, readRowsFile, tomlString, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
-import { writeReport, writeState, type Conflict, type Drop } from '../lib/state.ts'
+import { byKey, emptyRows, formatRows, guessPin, readRowsFile, stableJson, tomlString, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
+import { PRICES_FILE, writeReport, writeState, type Conflict, type Drop, type Prices } from '../lib/state.ts'
 import { addRowEvidence, loadHostFiles } from '../lib/store.ts'
 
 /** A run that would remove more than this share of rows writes nothing. */
 const MAX_DROP_SHARE = 0.25
 const URL_ = 'https://models.dev/api.json'
+/**
+ * The models.dev provider that is a vendor's own international API, where it is
+ * not the one named like the vendor: Qwen is Alibaba's, and "stepfun" is StepFun's
+ * China list (yuan, converted), "stepfun-ai" its dollar one.
+ */
+const OWN_API: Record<string, string> = { qwen: 'alibaba', stepfun: 'stepfun-ai' }
 
 /** True when the URL's path contains the model's own name, i.e. the endpoint is for that one model. */
 function perModelPath(api: string, key: string): boolean {
@@ -34,6 +40,8 @@ function perModelPath(api: string, key: string): boolean {
 interface MdModel {
   id: string
   canonical_model_id?: string
+  /** USD per 1M tokens. */
+  cost?: { input?: unknown; output?: unknown; cache_read?: unknown; cache_write?: unknown }
   provider?: { api?: string }
 }
 interface MdProvider {
@@ -82,6 +90,8 @@ async function main() {
   const unmapped: Record<string, string[]> = {}
   /** host\0id -> provider that wrote it and how, for intra-source conflicts. */
   const owner = new Map<string, { provider: string; declared: boolean }>()
+  /** host\0id -> what the provider that wrote the row charges for it. */
+  const priced = new Map<string, Price>()
   const conflicts = new Map<string, Conflict>()
   const skipped = new Map<string, string>()
 
@@ -122,13 +132,13 @@ async function main() {
         // A declared slug nothing knows becomes its own id, unless it names a moving
         // alias ("mistralai/codestral-latest"): that is only ever a "~" id.
         // Nor does one with reasoning switched off ("xai/grok-4.20-0309-non-reasoning").
-        model = hit && !tierMismatch(cmi, hit) ? hit : reasoningOff(cmi) ? undefined : guessPin(cmi) === 'floating' ? reg.floatingFor(cmi) : reg.ofSlug(cmi)
+        model = hit && !reg.tierMismatch(cmi, hit) ? hit : reasoningOff(cmi) ? undefined : guessPin(cmi) === 'floating' ? reg.floatingFor(cmi) : reg.ofSlug(cmi)
         declared = true
         // A tier ("-highspeed") declared as its base model: use the tier's own
         // model id if OpenRouter has exactly that (vendor of the declared id +
         // native id), otherwise leave it unmapped. Never override a declaration
         // on a looser match.
-        if (model && tierMismatch(nativeId, model)) {
+        if (model && reg.tierMismatch(nativeId, model)) {
           const vendor = model.replace(/^~/, '').split('/')[0]
           model = reg.explicit(`${vendor}/${nativeId}`)
         }
@@ -138,7 +148,7 @@ async function main() {
       model ??= reg.explicit(nativeId)
       if (!model) {
         const hit = matcher.match([nativeId])?.model
-        if (hit && !tierMismatch(nativeId, hit)) model = hit
+        if (hit && !reg.tierMismatch(nativeId, hit)) model = hit
       }
       if (!model) {
         ;(unmapped[host] ??= []).push(nativeId)
@@ -156,7 +166,9 @@ async function main() {
         continue
       }
       model = settled.model
-      const row: Row = isFree(nativeId) ? { ...settled, free: true } : settled
+      const mode = reg.modeOf(nativeId, model)
+      const row: Row = { ...settled, ...(isFree(nativeId) ? { free: true as const } : {}), ...(mode ? { mode } : {}) }
+      const price = row.pin === 'pinned' && !row.free && !row.mode ? toPrice(m.cost) : undefined
       if (!next.has(host)) next.set(host, emptyRows())
       const f = next.get(host)!
       const k = `${host}\0${nativeId}`
@@ -169,6 +181,7 @@ async function main() {
           c.chosen = { source: 'modelsdev', model, note: pid }
           f.rows.set(nativeId, row)
           owner.set(k, { provider: pid, declared })
+          price ? priced.set(k, price) : priced.delete(k)
         } else c.others.push({ source: 'modelsdev', model, note: pid })
         conflicts.set(k, c)
         continue
@@ -176,6 +189,7 @@ async function main() {
       if (!existing) {
         f.rows.set(nativeId, row)
         owner.set(k, { provider: pid, declared })
+        if (price) priced.set(k, price)
       }
     }
   }
@@ -194,6 +208,31 @@ async function main() {
     writeIfChanged(hostFile(host, 'modelsdev'), f && (f.rows.size || f.review.size) ? formatRows(HEADER, f) : null)
   }
   writeState('modelsdev', { unmapped, conflicts: [...conflicts.values()] })
+
+  // Reference prices. Official: the row on the maker's own API ("openai" for
+  // "openai/…"), preferring its international list (OWN_API, else the provider
+  // named exactly like the vendor: "zai", not its China region "zhipuai") and the
+  // native id that is the model's own name.
+  // Cheapest: the lowest any provider lists, at 3 input tokens per output token.
+  const alnum = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
+  const blend = (p: Price) => 3 * p.input + p.output
+  const prices: Prices = {}
+  const rank = new Map<string, number>()
+  for (const [k, price] of [...priced].sort(([a], [b]) => byKey(a, b))) {
+    const [host, id] = k.split('\0') as [string, string]
+    const model = next.get(host)!.rows.get(id)!.model
+    const e = (prices[model] ??= {})
+    if (!e.cheapest || blend(price) < blend(e.cheapest)) e.cheapest = { ...price, host, id }
+    const vendor = model.split('/')[0]!
+    const pid = owner.get(k)!.provider
+    if (pid !== OWN_API[vendor] && reg.vendorSpelling().get(alnum(pid)) !== vendor) continue
+    const r = (pid === OWN_API[vendor] ? 0 : alnum(pid) === alnum(vendor) ? 2 : 4) + (id.toLowerCase() === shortName(model) ? 0 : 1)
+    if (r < (rank.get(model) ?? Infinity)) {
+      rank.set(model, r)
+      e.official = { ...price, host, id }
+    }
+  }
+  writeIfChanged(PRICES_FILE, stableJson(prices, 1))
 
   // Only move the lock when the content changed, so an unchanged upstream makes no commit.
   const lock = readLock()

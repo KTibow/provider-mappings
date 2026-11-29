@@ -10,6 +10,12 @@ export interface Row {
   quant?: string
   /** The host's free tier of the model ("gemma-4-31b-it:free"): same model, no charge, usually tighter limits. */
   free?: true
+  /**
+   * The reasoning mode this id is fixed to ("pro" for a host's "gpt-6.2-sol-pro"):
+   * the same model, called the way the maker's API does with `reasoning.mode`. It
+   * spends several times the reasoning tokens of the plain id.
+   */
+  mode?: string
 }
 /** A row written commented out because a person should look at it first. */
 export interface ReviewRow extends Row {
@@ -23,8 +29,9 @@ export interface RowsFile {
 /** Canonical id: "vendor/slug" as OpenRouter writes it, "~" prefix for floating aliases. */
 export const MODEL_RE = /^~?[A-Za-z0-9][A-Za-z0-9._-]*\/[A-Za-z0-9][A-Za-z0-9._:-]*$/
 export const QUANT_RE = /^[a-z0-9]+$/
+export const MODE_RE = /^[a-z0-9][a-z0-9-]*$/
 export const PINS: readonly Pin[] = ['pinned', 'floating']
-const ROW_KEYS = new Set(['model', 'pin', 'quant', 'free'])
+const ROW_KEYS = new Set(['model', 'pin', 'quant', 'free', 'mode'])
 
 /** Quantization labels that carry no information. */
 export function cleanQuant(q: unknown): string | undefined {
@@ -58,6 +65,7 @@ export function rowProblems(id: string, v: unknown, { requirePin = true } = {}):
   if (r.quant !== undefined && (typeof r.quant !== 'string' || !QUANT_RE.test(r.quant))) p.push(`${JSON.stringify(id)}: quant ${JSON.stringify(r.quant)} must be lowercase alphanumeric`)
   if (typeof r.model === 'string' && /:free(:|$)/i.test(r.model)) p.push(`${JSON.stringify(id)}: model ${JSON.stringify(r.model)} names a free tier; a free tier is the model itself, so drop ":free" and set free = true`)
   if (r.free !== undefined && r.free !== true) p.push(`${JSON.stringify(id)}: free must be true or left out`)
+  if (r.mode !== undefined && (typeof r.mode !== 'string' || !MODE_RE.test(r.mode))) p.push(`${JSON.stringify(id)}: mode ${JSON.stringify(r.mode)} must be a lowercase word such as "pro"`)
   return p
 }
 
@@ -66,6 +74,7 @@ function toRow(v: Record<string, unknown>): Row {
   const row: Row = { model, pin: (v.pin as Pin | undefined) ?? (model.startsWith('~') ? 'floating' : 'pinned') }
   if (typeof v.quant === 'string') row.quant = v.quant
   if (v.free === true) row.free = true
+  if (typeof v.mode === 'string') row.mode = v.mode
   return row
 }
 
@@ -121,6 +130,7 @@ function rowLines(id: string, r: Row): string[] {
   const l = [`[${tomlString(id)}]`, `model = ${tomlString(r.model)}`, `pin = ${tomlString(r.pin)}`]
   if (r.quant) l.push(`quant = ${tomlString(r.quant)}`)
   if (r.free) l.push('free = true')
+  if (r.mode) l.push(`mode = ${tomlString(r.mode)}`)
   return l
 }
 
@@ -156,7 +166,7 @@ export function writeIfChanged(file: string, text: string | null): boolean {
   return true
 }
 
-export const sameRow = (a: Row, b: Row) => a.model === b.model && a.pin === b.pin && a.quant === b.quant && a.free === b.free
+export const sameRow = (a: Row, b: Row) => a.model === b.model && a.pin === b.pin && a.quant === b.quant && a.free === b.free && a.mode === b.mode
 
 /** Stable JSON: object keys sorted recursively. */
 export function stableJson(v: unknown, indent?: number): string {

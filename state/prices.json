@@ -1,0 +1,6531 @@
+{
+ "abliteration-ai/abliterated-model-large-flash": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "host": "api.abliteration.ai",
+   "id": "abliterated-model-large-flash",
+   "input": 1,
+   "output": 2
+  }
+ },
+ "abliteration-ai/abliterated-model-large-v2": {
+  "cheapest": {
+   "cache_read": 0.3,
+   "host": "api.venice.ai",
+   "id": "abliteration-abliterated-model-large-v2",
+   "input": 3,
+   "output": 5
+  }
+ },
+ "ai21/jamba-large": {
+  "cheapest": {
+   "host": "api.ai21.com",
+   "id": "jamba-large",
+   "input": 2,
+   "output": 8
+  }
+ },
+ "ai21/jamba-mini": {
+  "cheapest": {
+   "host": "api.ai21.com",
+   "id": "jamba-mini",
+   "input": 0.2,
+   "output": 0.4
+  }
+ },
+ "aion-labs/aion-2.0": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "ai-gateway.kilo.ai",
+   "id": "aion-labs/aion-2.0",
+   "input": 0.8,
+   "output": 1.6
+  }
+ },
+ "aion-labs/aion-3.0": {
+  "cheapest": {
+   "cache_read": 0.75,
+   "host": "ai-gateway.kilo.ai",
+   "id": "aion-labs/aion-3.0",
+   "input": 3,
+   "output": 6
+  }
+ },
+ "aion-labs/aion-3.0-mini": {
+  "cheapest": {
+   "cache_read": 0.18,
+   "host": "ai-gateway.kilo.ai",
+   "id": "aion-labs/aion-3.0-mini",
+   "input": 0.7,
+   "output": 1.4
+  }
+ },
+ "aion-labs/aion-3.5": {
+  "cheapest": {
+   "cache_read": 0.75,
+   "host": "ai-gateway.kilo.ai",
+   "id": "aion-labs/aion-3.5",
+   "input": 3,
+   "output": 6
+  }
+ },
+ "aion-labs/aion-3.5-mini": {
+  "cheapest": {
+   "cache_read": 0.18,
+   "host": "ai-gateway.kilo.ai",
+   "id": "aion-labs/aion-3.5-mini",
+   "input": 0.7,
+   "output": 1.4
+  }
+ },
+ "aion-labs/aion-rp-llama-3.1-8b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "aion-labs/aion-rp-llama-3.1-8b",
+   "input": 0.8,
+   "output": 1.6
+  }
+ },
+ "aisingapore/gemma-sea-lion-v4-27b-it": {
+  "cheapest": {
+   "cache_read": 0.12,
+   "host": "nano-gpt.com",
+   "id": "aisingapore/gemma-sea-lion-v4-27b-it",
+   "input": 0.24,
+   "output": 0.48
+  }
+ },
+ "aleph-alpha/kolibri-1": {
+  "cheapest": {
+   "cache_read": 0.078,
+   "host": "api.munito.ai",
+   "id": "aleph-alpha/kolibri-1",
+   "input": 0.13,
+   "output": 0.51
+  }
+ },
+ "alibaba/qwen-flash": {
+  "cheapest": {
+   "cache_read": 0.0044,
+   "cache_write": 0.0275,
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen-flash",
+   "input": 0.022,
+   "output": 0.216
+  }
+ },
+ "alibaba/qwen-max": {
+  "cheapest": {
+   "cache_read": 0.069,
+   "host": "api.ofox.ai",
+   "id": "bailian/qwen-max",
+   "input": 0.35,
+   "output": 1.38
+  }
+ },
+ "alibaba/qwen-mt-plus": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "qwen/qwen-mt-plus",
+   "input": 0.259,
+   "output": 0.775
+  }
+ },
+ "alibaba/qwen-turbo": {
+  "cheapest": {
+   "host": "api.qnaigc.com",
+   "id": "qwen-turbo",
+   "input": 0.04347826,
+   "output": 0.08695652
+  }
+ },
+ "alibaba/qwen-vl-max": {
+  "cheapest": {
+   "cache_read": 0.046,
+   "host": "api.ofox.ai",
+   "id": "bailian/qwen-vl-max",
+   "input": 0.23,
+   "output": 0.58
+  }
+ },
+ "alibaba/qwen2.5-7b-instruct": {
+  "cheapest": {
+   "host": "api.siliconflow.com",
+   "id": "Qwen/Qwen2.5-7B-Instruct",
+   "input": 0.05,
+   "output": 0.05
+  }
+ },
+ "alibaba/qwen3-235b-a22b": {
+  "cheapest": {
+   "host": "api.jiekou.ai",
+   "id": "qwen/qwen3-235b-a22b-fp8",
+   "input": 0.2,
+   "output": 0.8
+  }
+ },
+ "alibaba/qwen3-8b": {
+  "cheapest": {
+   "host": "api.siliconflow.com",
+   "id": "Qwen/Qwen3-8B",
+   "input": 0.06,
+   "output": 0.06
+  }
+ },
+ "alibaba/qwen3-coder-plus": {
+  "cheapest": {
+   "cache_read": 0.1148,
+   "cache_write": 0.7175,
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen3-coder-plus",
+   "input": 0.574,
+   "output": 2.294
+  }
+ },
+ "alibaba/qwen3-embedding-0.6b": {
+  "cheapest": {
+   "host": "cloud-api.near.ai",
+   "id": "Qwen/Qwen3-Embedding-0.6B",
+   "input": 0.01,
+   "output": 0.01
+  }
+ },
+ "alibaba/qwen3-max": {
+  "cheapest": {
+   "cache_read": 0.072,
+   "host": "api.ofox.ai",
+   "id": "bailian/qwen3-max",
+   "input": 0.36,
+   "output": 1.43
+  }
+ },
+ "alibaba/qwen3-max-preview": {
+  "cheapest": {
+   "host": "api.qnaigc.com",
+   "id": "qwen3-max-preview",
+   "input": 0.86956522,
+   "output": 3.47826087
+  }
+ },
+ "alibaba/qwen3-next-80b-a3b-thinking": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen3-next-80b-a3b-thinking",
+   "input": 0.15,
+   "output": 1.2
+  }
+ },
+ "alibaba/qwen3-omni-30b-a3b-thinking": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "qwen/qwen3-omni-30b-a3b-thinking",
+   "input": 0.25,
+   "output": 0.97
+  }
+ },
+ "alibaba/qwen3-vl-235b-a22b-thinking": {
+  "cheapest": {
+   "cache_read": 0.0574,
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen3-vl-235b-a22b-thinking",
+   "input": 0.287,
+   "output": 2.867
+  }
+ },
+ "alibaba/qwen3-vl-flash": {
+  "cheapest": {
+   "cache_read": 0.0044,
+   "cache_write": 0.0275,
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen3-vl-flash",
+   "input": 0.022,
+   "output": 0.215
+  }
+ },
+ "alibaba/qwen3-vl-plus": {
+  "cheapest": {
+   "host": "aihubmix.com",
+   "id": "qwen3-vl-plus",
+   "input": 0.137,
+   "output": 1.37
+  }
+ },
+ "alibaba/qwen3.5-2b": {
+  "cheapest": {
+   "host": "router.requesty.ai",
+   "id": "qwen3.5-2b",
+   "input": 0.02,
+   "output": 0.1
+  }
+ },
+ "alibaba/qwen3.5-35b-a3b-base": {
+  "cheapest": {
+   "cache_read": 0.108,
+   "host": "tinker.thinkingmachines.dev",
+   "id": "Qwen/Qwen3.5-35B-A3B-Base",
+   "input": 0.54,
+   "output": 1.335
+  }
+ },
+ "alibaba/qwen3.5-4b": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen3.5-4b",
+   "input": 0.04,
+   "output": 0.07
+  }
+ },
+ "alibaba/qwen3.5-9b-base": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "tinker.thinkingmachines.dev",
+   "id": "Qwen/Qwen3.5-9B-Base",
+   "input": 0.3,
+   "output": 0.807
+  }
+ },
+ "alibaba/qwen3.5-flash": {
+  "cheapest": {
+   "cache_read": 0.00282,
+   "cache_write": 0.03525,
+   "host": "aihubmix.com",
+   "id": "qwen3.5-flash",
+   "input": 0.0282,
+   "output": 0.282
+  },
+  "official": {
+   "cache_read": 0.01,
+   "cache_write": 0.125,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.5-flash",
+   "input": 0.1,
+   "output": 0.4
+  }
+ },
+ "alibaba/qwen3.5-plus": {
+  "cheapest": {
+   "cache_read": 0.01096,
+   "cache_write": 0.137,
+   "host": "aihubmix.com",
+   "id": "qwen3.5-plus",
+   "input": 0.1096,
+   "output": 0.6576
+  },
+  "official": {
+   "cache_write": 0.5,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.5-plus",
+   "input": 0.4,
+   "output": 2.4
+  }
+ },
+ "alibaba/qwen3.6-max-preview": {
+  "cheapest": {
+   "cache_read": 0.52,
+   "host": "nano-gpt.com",
+   "id": "qwen/qwen3.6-max-preview",
+   "input": 1.04,
+   "output": 6.24
+  }
+ },
+ "alibaba/qwen3.8-max-preview": {
+  "cheapest": {
+   "cache_read": 0.0676,
+   "cache_write": 0.4225,
+   "host": "aihubmix.com",
+   "id": "qwen3.8-max-preview",
+   "input": 0.338,
+   "output": 1.014
+  }
+ },
+ "alibaba/qwq-32b": {
+  "cheapest": {
+   "host": "routellm.abacus.ai",
+   "id": "Qwen/QwQ-32B",
+   "input": 0.4,
+   "output": 0.4
+  }
+ },
+ "allenai/olmocr-2-7b": {
+  "cheapest": {
+   "cache_read": 0.0107,
+   "host": "llm.stoney-cloud.com",
+   "id": "allenai/olmOCR-2-7B",
+   "input": 0.0714,
+   "output": 0.3451
+  }
+ },
+ "amazon/nova-2-lite-v1": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "amazon/nova-2-lite-v1",
+   "input": 0.3,
+   "output": 2.5
+  }
+ },
+ "amazon/nova-lite-v1": {
+  "cheapest": {
+   "cache_read": 0.02975,
+   "host": "nano-gpt.com",
+   "id": "amazon/nova-lite-v1",
+   "input": 0.0595,
+   "output": 0.238
+  }
+ },
+ "amazon/nova-micro-v1": {
+  "cheapest": {
+   "cache_read": 0.0087,
+   "host": "ai-gateway.kilo.ai",
+   "id": "amazon/nova-micro",
+   "input": 0.035,
+   "output": 0.14
+  }
+ },
+ "amazon/nova-premier-v1": {
+  "cheapest": {
+   "cache_read": 0.625,
+   "host": "ai-gateway.kilo.ai",
+   "id": "amazon/nova-premier-v1",
+   "input": 2.5,
+   "output": 12.5
+  }
+ },
+ "amazon/nova-pro-v1": {
+  "cheapest": {
+   "cache_read": 0.3995,
+   "host": "nano-gpt.com",
+   "id": "amazon/nova-pro-v1",
+   "input": 0.799,
+   "output": 3.196
+  }
+ },
+ "anthracite-org/magnum-v4-72b": {
+  "cheapest": {
+   "cache_read": 2.5,
+   "host": "ai-gateway.kilo.ai",
+   "id": "anthracite-org/magnum-v4-72b",
+   "input": 2.5,
+   "output": 5
+  }
+ },
+ "anthropic/claude-3-5-haiku-20241022": {
+  "cheapest": {
+   "cache_read": 0.068,
+   "cache_write": 0.85,
+   "host": "api.poe.com",
+   "id": "anthropic/claude-haiku-3.5",
+   "input": 0.68,
+   "output": 3.4
+  }
+ },
+ "anthropic/claude-3-5-sonnet-20241022": {
+  "cheapest": {
+   "cache_read": 0.26,
+   "cache_write": 3.2,
+   "host": "api.poe.com",
+   "id": "anthropic/claude-sonnet-3.5",
+   "input": 2.6,
+   "output": 13
+  }
+ },
+ "anthropic/claude-3-7-sonnet-20250219": {
+  "cheapest": {
+   "cache_read": 0.26,
+   "cache_write": 3.2,
+   "host": "api.poe.com",
+   "id": "anthropic/claude-sonnet-3.7",
+   "input": 2.6,
+   "output": 13
+  }
+ },
+ "anthropic/claude-3-haiku-20240307": {
+  "cheapest": {
+   "cache_read": 0.021,
+   "cache_write": 0.26,
+   "host": "api.poe.com",
+   "id": "anthropic/claude-haiku-3",
+   "input": 0.21,
+   "output": 1.1
+  }
+ },
+ "anthropic/claude-fable-5": {
+  "cheapest": {
+   "cache_read": 0.3,
+   "host": "www.xpersona.co",
+   "id": "claude-fable-5",
+   "input": 3,
+   "output": 18.5
+  },
+  "official": {
+   "cache_read": 1,
+   "cache_write": 12.5,
+   "host": "api.anthropic.com",
+   "id": "claude-fable-5",
+   "input": 10,
+   "output": 50
+  }
+ },
+ "anthropic/claude-fable-5.1": {
+  "cheapest": {
+   "cache_read": 0.09615,
+   "cache_write": 4.808,
+   "host": "xxapi.ai",
+   "id": "claude-fable-5-1",
+   "input": 3.846,
+   "output": 19.23
+  },
+  "official": {
+   "cache_read": 0.25,
+   "cache_write": 12.5,
+   "host": "api.anthropic.com",
+   "id": "claude-fable-5-1",
+   "input": 10,
+   "output": 50
+  }
+ },
+ "anthropic/claude-fable-5.2": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "cache_write": 6.4,
+   "host": "aigrow.gg",
+   "id": "claude-fable-5.2",
+   "input": 3.2,
+   "output": 16
+  },
+  "official": {
+   "cache_read": 0.2,
+   "cache_write": 10,
+   "host": "api.anthropic.com",
+   "id": "claude-fable-5-2",
+   "input": 8,
+   "output": 40
+  }
+ },
+ "anthropic/claude-haiku-4.5": {
+  "cheapest": {
+   "cache_read": 0.0078,
+   "cache_write": 0.1168,
+   "host": "jzstoken.com",
+   "id": "claude-haiku-4-5-20251001",
+   "input": 0.0778,
+   "output": 0.3892
+  },
+  "official": {
+   "cache_read": 0.1,
+   "cache_write": 1.25,
+   "host": "api.anthropic.com",
+   "id": "claude-haiku-4-5",
+   "input": 1,
+   "output": 5
+  }
+ },
+ "anthropic/claude-haiku-5.5": {
+  "cheapest": {
+   "cache_read": 0.005,
+   "cache_write": 0.0625,
+   "host": "api.iteracompute.com",
+   "id": "anthropic/claude-haiku-5-5",
+   "input": 0.05,
+   "output": 0.25
+  },
+  "official": {
+   "cache_read": 0.01,
+   "cache_write": 0.125,
+   "host": "api.anthropic.com",
+   "id": "claude-haiku-5-5",
+   "input": 0.1,
+   "output": 0.5
+  }
+ },
+ "anthropic/claude-opus-4-0": {
+  "cheapest": {
+   "cache_read": 1.3,
+   "cache_write": 16,
+   "host": "api.poe.com",
+   "id": "anthropic/claude-opus-4",
+   "input": 13,
+   "output": 64
+  }
+ },
+ "anthropic/claude-opus-4-20250514": {
+  "cheapest": {
+   "host": "api.jiekou.ai",
+   "id": "claude-opus-4-20250514",
+   "input": 13.5,
+   "output": 67.5
+  }
+ },
+ "anthropic/claude-opus-4.1": {
+  "cheapest": {
+   "cache_read": 1.3,
+   "cache_write": 16,
+   "host": "api.poe.com",
+   "id": "anthropic/claude-opus-4.1",
+   "input": 13,
+   "output": 64
+  }
+ },
+ "anthropic/claude-opus-4.5": {
+  "cheapest": {
+   "host": "api.qhaigc.net",
+   "id": "claude-opus-4-5-20251101",
+   "input": 0.71,
+   "output": 3.57
+  },
+  "official": {
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "host": "api.anthropic.com",
+   "id": "claude-opus-4-5",
+   "input": 5,
+   "output": 25
+  }
+ },
+ "anthropic/claude-opus-4.6": {
+  "cheapest": {
+   "cache_read": 0.325,
+   "cache_write": 4.06,
+   "host": "korouter.ai",
+   "id": "claude-opus-4-6",
+   "input": 3.25,
+   "output": 16.25
+  },
+  "official": {
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "host": "api.anthropic.com",
+   "id": "claude-opus-4-6",
+   "input": 5,
+   "output": 25
+  }
+ },
+ "anthropic/claude-opus-4.7": {
+  "cheapest": {
+   "cache_read": 0.1168,
+   "cache_write": 1.46,
+   "host": "jzstoken.com",
+   "id": "claude-opus-4-7",
+   "input": 1.17,
+   "output": 5.84
+  },
+  "official": {
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "host": "api.anthropic.com",
+   "id": "claude-opus-4-7",
+   "input": 5,
+   "output": 25
+  }
+ },
+ "anthropic/claude-opus-4.8": {
+  "cheapest": {
+   "host": "api.unorouter.com",
+   "id": "claude-opus-4-8",
+   "input": 0.425,
+   "output": 2.125
+  },
+  "official": {
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "host": "api.anthropic.com",
+   "id": "claude-opus-4-8",
+   "input": 5,
+   "output": 25
+  }
+ },
+ "anthropic/claude-opus-4.8-fast": {
+  "cheapest": {
+   "cache_read": 1,
+   "cache_write": 12.5,
+   "host": "ai-gateway.vercel.sh",
+   "id": "anthropic/claude-opus-4.8-fast",
+   "input": 10,
+   "output": 50
+  }
+ },
+ "anthropic/claude-opus-5": {
+  "cheapest": {
+   "cache_read": 0.1168,
+   "cache_write": 1.46,
+   "host": "jzstoken.com",
+   "id": "claude-opus-5",
+   "input": 1.17,
+   "output": 5.84
+  },
+  "official": {
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "host": "api.anthropic.com",
+   "id": "claude-opus-5",
+   "input": 5,
+   "output": 25
+  }
+ },
+ "anthropic/claude-opus-5-fast": {
+  "cheapest": {
+   "cache_read": 1,
+   "cache_write": 12.5,
+   "host": "ai-gateway.vercel.sh",
+   "id": "anthropic/claude-opus-5-fast",
+   "input": 10,
+   "output": 50
+  }
+ },
+ "anthropic/claude-opus-5.5": {
+  "cheapest": {
+   "cache_read": 0.045,
+   "host": "api.apiko.app",
+   "id": "claude-opus-5-5",
+   "input": 0.8999,
+   "output": 4.4996
+  },
+  "official": {
+   "cache_read": 0.2,
+   "cache_write": 5,
+   "host": "api.anthropic.com",
+   "id": "claude-opus-5-5",
+   "input": 4,
+   "output": 20
+  }
+ },
+ "anthropic/claude-sonnet-4-0": {
+  "cheapest": {
+   "cache_read": 0.26,
+   "cache_write": 3.2,
+   "host": "api.poe.com",
+   "id": "anthropic/claude-sonnet-4",
+   "input": 2.6,
+   "output": 13
+  }
+ },
+ "anthropic/claude-sonnet-4-20250514": {
+  "cheapest": {
+   "host": "api.jiekou.ai",
+   "id": "claude-sonnet-4-20250514",
+   "input": 2.7,
+   "output": 13.5
+  }
+ },
+ "anthropic/claude-sonnet-4.5": {
+  "cheapest": {
+   "host": "api.qhaigc.net",
+   "id": "claude-sonnet-4-5-20250929",
+   "input": 0.43,
+   "output": 2.14
+  },
+  "official": {
+   "cache_read": 0.3,
+   "cache_write": 3.75,
+   "host": "api.anthropic.com",
+   "id": "claude-sonnet-4-5",
+   "input": 3,
+   "output": 15
+  }
+ },
+ "anthropic/claude-sonnet-4.6": {
+  "cheapest": {
+   "cache_read": 0.09,
+   "host": "www.xpersona.co",
+   "id": "claude-sonnet-4-6",
+   "input": 0.9,
+   "output": 5.55
+  },
+  "official": {
+   "cache_read": 0.3,
+   "cache_write": 3.75,
+   "host": "api.anthropic.com",
+   "id": "claude-sonnet-4-6",
+   "input": 3,
+   "output": 15
+  }
+ },
+ "anthropic/claude-sonnet-5": {
+  "cheapest": {
+   "host": "api.teapotrouter.com",
+   "id": "claude-sonnet-5",
+   "input": 0.7,
+   "output": 3.5
+  },
+  "official": {
+   "cache_read": 0.2,
+   "cache_write": 2.5,
+   "host": "api.anthropic.com",
+   "id": "claude-sonnet-5",
+   "input": 2,
+   "output": 10
+  }
+ },
+ "anthropic/claude-sonnet-5.5": {
+  "cheapest": {
+   "host": "api.teapotrouter.com",
+   "id": "claude-sonnet-5-5",
+   "input": 0.7,
+   "output": 3.5
+  },
+  "official": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "host": "api.anthropic.com",
+   "id": "claude-sonnet-5-5",
+   "input": 2,
+   "output": 10
+  }
+ },
+ "arcee-ai/trinity-large-thinking": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "api.arcee.ai",
+   "id": "trinity-large-thinking",
+   "input": 0.25,
+   "output": 0.8
+  }
+ },
+ "arcee-ai/trinity-mini": {
+  "cheapest": {
+   "host": "api.clarifai.com",
+   "id": "arcee_ai/AFM/models/trinity-mini",
+   "input": 0.045,
+   "output": 0.15
+  }
+ },
+ "baai/bge-m3": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "baai/bge-m3",
+   "input": 0.01,
+   "output": 0
+  }
+ },
+ "baai/bge-multilingual-gemma2": {
+  "cheapest": {
+   "host": "api.scaleway.ai",
+   "id": "bge-multilingual-gemma2",
+   "input": 0.11215,
+   "output": 0
+  }
+ },
+ "baai/bge-reranker-v2-m3": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "baai/bge-reranker-v2-m3",
+   "input": 0.01,
+   "output": 0
+  }
+ },
+ "baichuan/baichuan-m2-32b": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "baichuan/baichuan-m2-32b",
+   "input": 0.07,
+   "output": 0.07
+  }
+ },
+ "baidu/cobuddy": {
+  "cheapest": {
+   "cache_read": 0.07,
+   "host": "api.novita.ai",
+   "id": "baidu/cobuddy",
+   "input": 0.28,
+   "output": 1.13
+  }
+ },
+ "baidu/ernie-4.5-21b-a3b": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "baidu/ernie-4.5-21B-a3b",
+   "input": 0.07,
+   "output": 0.28
+  }
+ },
+ "baidu/ernie-4.5-300b-a47b": {
+  "cheapest": {
+   "host": "api.jiekou.ai",
+   "id": "baidu/ernie-4.5-300b-a47b-paddle",
+   "input": 0.28,
+   "output": 1.1
+  }
+ },
+ "baidu/ernie-4.5-vl-424b-a47b": {
+  "cheapest": {
+   "host": "api.jiekou.ai",
+   "id": "baidu/ernie-4.5-vl-424b-a47b",
+   "input": 0.42,
+   "output": 1.25
+  }
+ },
+ "baidu/ernie-light-dt-1.0-intl": {
+  "cheapest": {
+   "cache_read": 0.113,
+   "host": "ai-gateway.kilo.ai",
+   "id": "baidu/ernie-light-dt-1.0-intl",
+   "input": 1.13,
+   "output": 3.94
+  }
+ },
+ "bytedance-seed/seed-1-6": {
+  "cheapest": {
+   "host": "api.qnaigc.com",
+   "id": "doubao-seed-1.6",
+   "input": 0.11594203,
+   "output": 1.15942029
+  }
+ },
+ "bytedance-seed/seed-1-6-flash": {
+  "cheapest": {
+   "host": "api.qnaigc.com",
+   "id": "doubao-seed-1.6-flash",
+   "input": 0.02173913,
+   "output": 0.2173913
+  }
+ },
+ "bytedance-seed/seed-1-6-vision": {
+  "cheapest": {
+   "host": "api.302.ai",
+   "id": "doubao-seed-1-6-vision-250815",
+   "input": 0.114,
+   "output": 1.143
+  }
+ },
+ "bytedance-seed/seed-1-8": {
+  "cheapest": {
+   "cache_read": 0.023,
+   "host": "zenmux.ai",
+   "id": "bytedance/doubao-seed-1.8",
+   "input": 0.11,
+   "output": 0.28
+  }
+ },
+ "bytedance-seed/seed-2-1-turbo": {
+  "cheapest": {
+   "cache_read": 0.068,
+   "cache_write": 0.0019,
+   "host": "api.ofox.ai",
+   "id": "volcengine/doubao-seed-2.1-turbo",
+   "input": 0.3536,
+   "output": 1.7696
+  }
+ },
+ "bytedance-seed/seed-2.0-code": {
+  "cheapest": {
+   "cache_read": 0.09,
+   "host": "zenmux.ai",
+   "id": "bytedance/doubao-seed-2.0-code",
+   "input": 0.45,
+   "output": 2.24
+  }
+ },
+ "bytedance-seed/seed-2.0-lite": {
+  "cheapest": {
+   "cache_read": 0.02,
+   "host": "zenmux.ai",
+   "id": "bytedance/doubao-seed-2.0-lite",
+   "input": 0.09,
+   "output": 0.51
+  }
+ },
+ "bytedance-seed/seed-2.0-mini": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "zenmux.ai",
+   "id": "bytedance/doubao-seed-2.0-mini",
+   "input": 0.03,
+   "output": 0.28
+  }
+ },
+ "bytedance-seed/seed-2.0-pro": {
+  "cheapest": {
+   "cache_read": 0.09,
+   "host": "zenmux.ai",
+   "id": "bytedance/doubao-seed-2.0-pro",
+   "input": 0.45,
+   "output": 2.24
+  }
+ },
+ "bytedance-seed/seed-2.1-lite": {
+  "cheapest": {
+   "cache_read": 0.02395,
+   "host": "ark.cn-beijing.volces.com",
+   "id": "doubao-seed-2-1-lite-260915",
+   "input": 0.11977,
+   "output": 0.40423
+  }
+ },
+ "bytedance-seed/seed-2.1-pro": {
+  "cheapest": {
+   "cache_read": 0.1416,
+   "cache_write": 0.002,
+   "host": "api.ofox.ai",
+   "id": "volcengine/doubao-seed-2.1-pro",
+   "input": 0.7072,
+   "output": 3.536
+  }
+ },
+ "bytedance-seed/seed-character": {
+  "cheapest": {
+   "cache_read": 0.02375,
+   "host": "ark.cn-beijing.volces.com",
+   "id": "doubao-seed-character-260628",
+   "input": 0.11875,
+   "output": 0.29687
+  }
+ },
+ "bytedance-seed/seed-evolving": {
+  "cheapest": {
+   "cache_read": 0.177,
+   "cache_write": 0.0025,
+   "host": "api.ofox.ai",
+   "id": "volcengine/doubao-seed-evolving",
+   "input": 0.884,
+   "output": 4.42
+  }
+ },
+ "bytedance-seed/seed-translation": {
+  "cheapest": {
+   "host": "ark.cn-beijing.volces.com",
+   "id": "doubao-seed-translation-250915",
+   "input": 0.17989,
+   "output": 0.53966
+  }
+ },
+ "bytedance/ui-tars-1.5-7b": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "host": "ai-gateway.kilo.ai",
+   "id": "bytedance/ui-tars-1.5-7b",
+   "input": 0.1,
+   "output": 0.2
+  }
+ },
+ "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+   "input": 0.2,
+   "output": 0.9
+  }
+ },
+ "cohere/c4ai-aya-expanse-32b": {
+  "cheapest": {
+   "host": "api.cohere.com",
+   "id": "c4ai-aya-expanse-32b",
+   "input": 0.5,
+   "output": 1.5
+  },
+  "official": {
+   "host": "api.cohere.com",
+   "id": "c4ai-aya-expanse-32b",
+   "input": 0.5,
+   "output": 1.5
+  }
+ },
+ "cohere/command-a": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "cohere/command-a",
+   "input": 2.5,
+   "output": 10
+  },
+  "official": {
+   "host": "api.cohere.com",
+   "id": "command-a-03-2025",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "cohere/command-a-plus": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "ai-gateway.kilo.ai",
+   "id": "cohere/command-a-plus",
+   "input": 0.3,
+   "output": 1.5
+  }
+ },
+ "cohere/command-a-reasoning-08-2025": {
+  "cheapest": {
+   "host": "api.cohere.com",
+   "id": "command-a-reasoning-08-2025",
+   "input": 2.5,
+   "output": 10
+  },
+  "official": {
+   "host": "api.cohere.com",
+   "id": "command-a-reasoning-08-2025",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "cohere/command-a-translate-08-2025": {
+  "cheapest": {
+   "host": "api.cohere.com",
+   "id": "command-a-translate-08-2025",
+   "input": 2.5,
+   "output": 10
+  },
+  "official": {
+   "host": "api.cohere.com",
+   "id": "command-a-translate-08-2025",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "cohere/command-a-vision-07-2025": {
+  "cheapest": {
+   "host": "api.cohere.com",
+   "id": "command-a-vision-07-2025",
+   "input": 2.5,
+   "output": 10
+  },
+  "official": {
+   "host": "api.cohere.com",
+   "id": "command-a-vision-07-2025",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "cohere/command-r-08-2024": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "cohere/command-r-08-2024",
+   "input": 0.15,
+   "output": 0.6
+  },
+  "official": {
+   "host": "api.cohere.com",
+   "id": "command-r-08-2024",
+   "input": 0.15,
+   "output": 0.6
+  }
+ },
+ "cohere/command-r-plus-08-2024": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "cohere/command-r-plus-08-2024",
+   "input": 2.5,
+   "output": 10
+  },
+  "official": {
+   "host": "api.cohere.com",
+   "id": "command-r-plus-08-2024",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "cohere/command-r7b-12-2024": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "cohere/command-r7b-12-2024",
+   "input": 0.0375,
+   "output": 0.15
+  },
+  "official": {
+   "host": "api.cohere.com",
+   "id": "command-r7b-12-2024",
+   "input": 0.0375,
+   "output": 0.15
+  }
+ },
+ "cohere/command-r7b-arabic-02-2025": {
+  "cheapest": {
+   "host": "api.cohere.com",
+   "id": "command-r7b-arabic-02-2025",
+   "input": 0.0375,
+   "output": 0.15
+  },
+  "official": {
+   "host": "api.cohere.com",
+   "id": "command-r7b-arabic-02-2025",
+   "input": 0.0375,
+   "output": 0.15
+  }
+ },
+ "deepreinforce/ornith-1.5-122b": {
+  "cheapest": {
+   "cache_read": 0.02,
+   "host": "api.commandcode.ai",
+   "id": "ornith/ornith-1.5-122b",
+   "input": 0.16,
+   "output": 0.64
+  }
+ },
+ "deepreinforce/ornith-1.5-35b-a3b": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "api.runinfra.ai",
+   "id": "ornith-ai/Ornith-1.5-35B-A3B",
+   "input": 0.1,
+   "output": 0.4
+  }
+ },
+ "deepseek/deepseek-chat": {
+  "cheapest": {
+   "cache_read": 0.003,
+   "host": "api.edenai.run",
+   "id": "deepseek-chat",
+   "input": 0.15,
+   "output": 0.6
+  }
+ },
+ "deepseek/deepseek-chat-v3-0324": {
+  "cheapest": {
+   "host": "llm.submodel.ai",
+   "id": "deepseek-ai/DeepSeek-V3-0324",
+   "input": 0.2,
+   "output": 0.8
+  }
+ },
+ "deepseek/deepseek-chat-v3.1": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "api.tokengo.com",
+   "id": "deepseek/deepseek-v3.1",
+   "input": 0.19,
+   "output": 0.71
+  }
+ },
+ "deepseek/deepseek-ocr-2": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "deepseek/deepseek-ocr-2",
+   "input": 0.03,
+   "output": 0.03
+  }
+ },
+ "deepseek/deepseek-r1": {
+  "cheapest": {
+   "host": "chat.d.run",
+   "id": "public/deepseek-r1",
+   "input": 0.55,
+   "output": 2.2
+  }
+ },
+ "deepseek/deepseek-r1-0528": {
+  "cheapest": {
+   "host": "llm.submodel.ai",
+   "id": "deepseek-ai/DeepSeek-R1-0528",
+   "input": 0.2,
+   "output": 0.8
+  }
+ },
+ "deepseek/deepseek-r1-0528-qwen3-8b": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "deepseek/deepseek-r1-0528-qwen3-8b",
+   "input": 0.06,
+   "output": 0.09
+  }
+ },
+ "deepseek/deepseek-reasoner": {
+  "cheapest": {
+   "cache_read": 0.0077,
+   "host": "api.orcarouter.ai",
+   "id": "deepseek/deepseek-reasoner",
+   "input": 0.242,
+   "output": 0.726
+  }
+ },
+ "deepseek/deepseek-v3.1-terminus": {
+  "cheapest": {
+   "cache_read": 0.216,
+   "host": "ai-gateway.helicone.ai",
+   "id": "deepseek-v3.1-terminus",
+   "input": 0.27,
+   "output": 1
+  }
+ },
+ "deepseek/deepseek-v3.2": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "api.tokengo.com",
+   "id": "deepseek/deepseek-v3.2",
+   "input": 0.2174,
+   "output": 0.326
+  }
+ },
+ "deepseek/deepseek-v3.2-exp": {
+  "cheapest": {
+   "host": "zenmux.ai",
+   "id": "deepseek/deepseek-v3.2-exp",
+   "input": 0.22,
+   "output": 0.33
+  }
+ },
+ "deepseek/deepseek-v4-flash": {
+  "cheapest": {
+   "host": "api.unorouter.com",
+   "id": "deepseek-v4-flash",
+   "input": 0.0625,
+   "output": 0.125
+  }
+ },
+ "deepseek/deepseek-v4-flash-0423": {
+  "cheapest": {
+   "cache_read": 0.018,
+   "host": "api.concentrate.ai",
+   "id": "deepseek-v4-flash-0423",
+   "input": 0.09,
+   "output": 0.18
+  }
+ },
+ "deepseek/deepseek-v4-flash-0731": {
+  "cheapest": {
+   "host": "gate.joingonka.ai",
+   "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+   "input": 0.006171,
+   "output": 0.018513
+  }
+ },
+ "deepseek/deepseek-v4-flash-0731-fast": {
+  "cheapest": {
+   "cache_read": 0.028,
+   "host": "pass.wafer.ai",
+   "id": "DeepSeek-V4-Flash-0731-Fast",
+   "input": 0.13,
+   "output": 0.23
+  }
+ },
+ "deepseek/deepseek-v4-flash-vision-exp": {
+  "cheapest": {
+   "cache_read": 0.028,
+   "host": "opencode.ai",
+   "id": "deepseek-v4-flash-vision-exp",
+   "input": 0.14,
+   "output": 0.28
+  }
+ },
+ "deepseek/deepseek-v4-pro": {
+  "cheapest": {
+   "host": "api.routing.run",
+   "id": "deepseek-v4-pro",
+   "input": 0.348,
+   "output": 0.696
+  }
+ },
+ "deepseek/deepseek-v4-pro-0423": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "deepseek/deepseek-v4-pro-0423",
+   "input": 1.65,
+   "output": 3.3
+  }
+ },
+ "deepseek/deepseek-v4-pro-0813": {
+  "cheapest": {
+   "cache_read": 0.0429,
+   "host": "api.edenai.run",
+   "id": "deepseek-v4-pro-0813",
+   "input": 0.429,
+   "output": 1.287
+  },
+  "official": {
+   "cache_read": 0.022,
+   "host": "api.deepseek.com",
+   "id": "deepseek-v4-pro",
+   "input": 0.66,
+   "output": 1.98
+  }
+ },
+ "deepseek/deepseek-v4.1-flash": {
+  "cheapest": {
+   "cache_read": 0.0054,
+   "host": "api.ezkielyna.store",
+   "id": "deepseek-v4.1-flash",
+   "input": 0.04,
+   "output": 0.16
+  }
+ },
+ "deepseek/deepseek-v4.1-flash-1017": {
+  "cheapest": {
+   "host": "router.huggingface.co",
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "input": 0.04,
+   "output": 0.1
+  },
+  "official": {
+   "cache_read": 0.003,
+   "host": "api.deepseek.com",
+   "id": "deepseek-flash",
+   "input": 0.15,
+   "output": 0.6
+  }
+ },
+ "deepseek/deepseek-v4.1-flash-1017-uncensored": {
+  "cheapest": {
+   "host": "api.moneo.one",
+   "id": "deepseek-v4-1-flash-1017-uncensored",
+   "input": 0.33,
+   "output": 1.32
+  }
+ },
+ "deepseek/deepseek-v4.1-flash-uncensored": {
+  "cheapest": {
+   "cache_read": 0.05,
+   "host": "api.unrestricted.sh",
+   "id": "deepseek-v4.1-flash-uncensored",
+   "input": 0.15,
+   "output": 0.6
+  }
+ },
+ "elorian/glimpse": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "ai-gateway.kilo.ai",
+   "id": "elorian/glimpse",
+   "input": 0.6,
+   "output": 3
+  }
+ },
+ "fireworks/ember-1": {
+  "cheapest": {
+   "cache_read": 0.27,
+   "host": "api.abliteratedllm.dev",
+   "id": "ember-1",
+   "input": 2.7,
+   "output": 13.5
+  }
+ },
+ "google/deep-research-max-preview-04-2026": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "deep-research-max-preview-04-2026",
+   "input": 2,
+   "output": 12
+  },
+  "official": {
+   "cache_read": 0.2,
+   "host": "generativelanguage.googleapis.com",
+   "id": "deep-research-max-preview-04-2026",
+   "input": 2,
+   "output": 12
+  }
+ },
+ "google/deep-research-preview-04-2026": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "deep-research-preview-04-2026",
+   "input": 2,
+   "output": 12
+  },
+  "official": {
+   "cache_read": 0.2,
+   "host": "generativelanguage.googleapis.com",
+   "id": "deep-research-preview-04-2026",
+   "input": 2,
+   "output": 12
+  }
+ },
+ "google/diffusiongemma-26b-a4b-it": {
+  "cheapest": {
+   "cache_read": 0.025,
+   "host": "nano-gpt.com",
+   "id": "google/diffusiongemma",
+   "input": 0.05,
+   "output": 0.15
+  }
+ },
+ "google/gemini-2.0-flash": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "google/gemini-2.0-flash",
+   "input": 0.1,
+   "output": 0.42
+  }
+ },
+ "google/gemini-2.0-flash-lite": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "google/gemini-2.0-flash-lite",
+   "input": 0.052,
+   "output": 0.21
+  }
+ },
+ "google/gemini-2.5-computer-use-preview-10-2025": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "google/gemini-2.5-computer-use-preview-10-2025",
+   "input": 1.25,
+   "output": 10
+  }
+ },
+ "google/gemini-2.5-flash": {
+  "cheapest": {
+   "host": "api.qhaigc.net",
+   "id": "gemini-2.5-flash",
+   "input": 0.09,
+   "output": 0.71
+  },
+  "official": {
+   "cache_read": 0.03,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-2.5-flash",
+   "input": 0.3,
+   "output": 2.5
+  }
+ },
+ "google/gemini-2.5-flash-image": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "aihubmix.com",
+   "id": "gemini-2.5-flash-image",
+   "input": 0.3,
+   "output": 2.499
+  },
+  "official": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-2.5-flash-image",
+   "input": 0.3,
+   "output": 2.5
+  }
+ },
+ "google/gemini-2.5-flash-lite": {
+  "cheapest": {
+   "host": "llmtr.com",
+   "id": "google/gemini-2.5-flash-lite",
+   "input": 0.1,
+   "output": 0.1
+  },
+  "official": {
+   "cache_read": 0.01,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-2.5-flash-lite",
+   "input": 0.1,
+   "output": 0.4
+  }
+ },
+ "google/gemini-2.5-flash-lite-preview-06-17": {
+  "cheapest": {
+   "host": "api.jiekou.ai",
+   "id": "gemini-2.5-flash-lite-preview-06-17",
+   "input": 0.09,
+   "output": 0.36
+  }
+ },
+ "google/gemini-2.5-flash-lite-preview-09-2025": {
+  "cheapest": {
+   "host": "api.jiekou.ai",
+   "id": "gemini-2.5-flash-lite-preview-09-2025",
+   "input": 0.09,
+   "output": 0.36
+  }
+ },
+ "google/gemini-2.5-flash-preview-05-20": {
+  "cheapest": {
+   "cache_read": 0.0285,
+   "host": "api.jiekou.ai",
+   "id": "gemini-2.5-flash-preview-05-20",
+   "input": 0.1425,
+   "output": 3.325
+  }
+ },
+ "google/gemini-2.5-flash-tts": {
+  "cheapest": {
+   "host": "aiplatform.googleapis.com",
+   "id": "gemini-2.5-flash-tts",
+   "input": 0.5,
+   "output": 10
+  }
+ },
+ "google/gemini-2.5-pro": {
+  "cheapest": {
+   "cache_read": 0.087,
+   "host": "api.poe.com",
+   "id": "google/gemini-2.5-pro",
+   "input": 0.87,
+   "output": 7
+  },
+  "official": {
+   "cache_read": 0.125,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-2.5-pro",
+   "input": 1.25,
+   "output": 10
+  }
+ },
+ "google/gemini-2.5-pro-preview": {
+  "cheapest": {
+   "cache_read": 0.0625,
+   "cache_write": 0.1875,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-2.5-pro-preview",
+   "input": 0.625,
+   "output": 5
+  }
+ },
+ "google/gemini-2.5-pro-tts": {
+  "cheapest": {
+   "host": "aiplatform.googleapis.com",
+   "id": "gemini-2.5-pro-tts",
+   "input": 1,
+   "output": 20
+  }
+ },
+ "google/gemini-3-flash-preview": {
+  "cheapest": {
+   "host": "api.qhaigc.net",
+   "id": "gemini-3-flash-preview",
+   "input": 0.07,
+   "output": 0.43
+  },
+  "official": {
+   "cache_read": 0.05,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3-flash-preview",
+   "input": 0.5,
+   "output": 3
+  }
+ },
+ "google/gemini-3-pro-image": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "cache_write": 0.375,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-3-pro-image",
+   "input": 2,
+   "output": 12
+  },
+  "official": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3-pro-image",
+   "input": 2,
+   "output": 12
+  }
+ },
+ "google/gemini-3-pro-image-preview": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "cache_write": 0.1875,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-3-pro-image-preview",
+   "input": 1,
+   "output": 6
+  }
+ },
+ "google/gemini-3-pro-preview": {
+  "cheapest": {
+   "host": "api.qhaigc.net",
+   "id": "gemini-3-pro-preview",
+   "input": 0.57,
+   "output": 3.43
+  }
+ },
+ "google/gemini-3.1-flash-image": {
+  "cheapest": {
+   "host": "router.requesty.ai",
+   "id": "gemini-3.1-flash-image",
+   "input": 0.5,
+   "output": 2
+  },
+  "official": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.1-flash-image",
+   "input": 0.5,
+   "output": 3
+  }
+ },
+ "google/gemini-3.1-flash-image-preview": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-3.1-flash-image-preview",
+   "input": 0.5,
+   "output": 3
+  }
+ },
+ "google/gemini-3.1-flash-lite": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "cache_write": 0.041667,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-3.1-flash-lite",
+   "input": 0.25,
+   "output": 1.5
+  },
+  "official": {
+   "cache_read": 0.025,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.1-flash-lite",
+   "input": 0.25,
+   "output": 1.5
+  }
+ },
+ "google/gemini-3.1-flash-lite-image": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-3.1-flash-lite-image",
+   "input": 0.25,
+   "output": 1.5
+  },
+  "official": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.1-flash-lite-image",
+   "input": 0.25,
+   "output": 1.5
+  }
+ },
+ "google/gemini-3.1-flash-lite-preview": {
+  "cheapest": {
+   "cache_read": 0.0125,
+   "cache_write": 0.041667,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-3.1-flash-lite-preview",
+   "input": 0.125,
+   "output": 0.75
+  }
+ },
+ "google/gemini-3.1-flash-live-preview": {
+  "cheapest": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.1-flash-live-preview",
+   "input": 0.75,
+   "output": 4.5
+  },
+  "official": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.1-flash-live-preview",
+   "input": 0.75,
+   "output": 4.5
+  }
+ },
+ "google/gemini-3.1-flash-tts-preview": {
+  "cheapest": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.1-flash-tts-preview",
+   "input": 1,
+   "output": 20
+  },
+  "official": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.1-flash-tts-preview",
+   "input": 1,
+   "output": 20
+  }
+ },
+ "google/gemini-3.1-pro-preview": {
+  "cheapest": {
+   "cache_read": 0.12,
+   "cache_write": 0.2229,
+   "host": "kenari.id",
+   "id": "gemini-3-1-pro",
+   "input": 1.2,
+   "output": 7.14
+  },
+  "official": {
+   "cache_read": 0.2,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.1-pro-preview",
+   "input": 2,
+   "output": 12
+  }
+ },
+ "google/gemini-3.1-pro-preview-customtools": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "cache_write": 0.375,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-3.1-pro-preview-customtools",
+   "input": 2,
+   "output": 12
+  },
+  "official": {
+   "cache_read": 0.2,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.1-pro-preview-customtools",
+   "input": 2,
+   "output": 12
+  }
+ },
+ "google/gemini-3.5-flash": {
+  "cheapest": {
+   "host": "api.unorouter.com",
+   "id": "gemini-3.5-flash",
+   "input": 0.1857,
+   "output": 1.1142
+  },
+  "official": {
+   "cache_read": 0.15,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.5-flash",
+   "input": 1.5,
+   "output": 9
+  }
+ },
+ "google/gemini-3.5-flash-lite": {
+  "cheapest": {
+   "cache_read": 0.0225,
+   "host": "api.uplinkswitch.com",
+   "id": "gemini-3.5-flash-lite",
+   "input": 0.225,
+   "output": 1.875
+  },
+  "official": {
+   "cache_read": 0.03,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.5-flash-lite",
+   "input": 0.3,
+   "output": 2.5
+  }
+ },
+ "google/gemini-3.5-live-translate-preview": {
+  "cheapest": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.5-live-translate-preview",
+   "input": 3.5,
+   "output": 21
+  },
+  "official": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.5-live-translate-preview",
+   "input": 3.5,
+   "output": 21
+  }
+ },
+ "google/gemini-3.5-transcribe": {
+  "cheapest": {
+   "host": "ai-gateway.vercel.sh",
+   "id": "google/gemini-3.5-transcribe",
+   "input": 2,
+   "output": 12
+  }
+ },
+ "google/gemini-3.6-flash": {
+  "cheapest": {
+   "cache_read": 0.0343,
+   "cache_write": 0.0171,
+   "host": "kenari.id",
+   "id": "gemini-3-6-flash",
+   "input": 0.3429,
+   "output": 1.71
+  },
+  "official": {
+   "cache_read": 0.075,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.6-flash",
+   "input": 0.75,
+   "output": 3.75
+  }
+ },
+ "google/gemini-3.7-flash": {
+  "cheapest": {
+   "cache_read": 0.0343,
+   "cache_write": 0.0171,
+   "host": "kenari.id",
+   "id": "gemini-3-7-flash",
+   "input": 0.3429,
+   "output": 1.71
+  },
+  "official": {
+   "cache_read": 0.075,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.7-flash",
+   "input": 0.75,
+   "output": 3.75
+  }
+ },
+ "google/gemini-3.8-flash": {
+  "cheapest": {
+   "cache_read": 0.0343,
+   "cache_write": 0.0171,
+   "host": "kenari.id",
+   "id": "gemini-3-8-flash",
+   "input": 0.3429,
+   "output": 1.71
+  },
+  "official": {
+   "cache_read": 0.075,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-3.8-flash",
+   "input": 0.75,
+   "output": 3.75
+  }
+ },
+ "google/gemini-3.8-flash-lite-tts": {
+  "cheapest": {
+   "host": "ai-gateway.vercel.sh",
+   "id": "google/gemini-3.8-flash-lite-tts",
+   "input": 0.5,
+   "output": 6
+  }
+ },
+ "google/gemini-3.8-flash-tts": {
+  "cheapest": {
+   "host": "ai-gateway.vercel.sh",
+   "id": "google/gemini-3.8-flash-tts",
+   "input": 0.5,
+   "output": 9
+  }
+ },
+ "google/gemini-3.8-live": {
+  "cheapest": {
+   "host": "ai-gateway.vercel.sh",
+   "id": "google/gemini-3.8-live",
+   "input": 0.75,
+   "output": 4.5
+  }
+ },
+ "google/gemini-3.8-live-extended-thinking": {
+  "cheapest": {
+   "host": "ai-gateway.vercel.sh",
+   "id": "google/gemini-3.8-live-extended-thinking",
+   "input": 0.75,
+   "output": 4.5
+  }
+ },
+ "google/gemini-4-argon": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "api.uplinkswitch.com",
+   "id": "gemini-4-argon",
+   "input": 0.6,
+   "output": 3
+  },
+  "official": {
+   "cache_read": 0.1,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-4-argon",
+   "input": 2,
+   "output": 10
+  }
+ },
+ "google/gemini-4-carbon": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "cache_write": 0.1875,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-4-carbon",
+   "input": 2,
+   "output": 10
+  },
+  "official": {
+   "cache_read": 0.1,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-4-carbon",
+   "input": 2,
+   "output": 10
+  }
+ },
+ "google/gemini-4-hydrogen": {
+  "cheapest": {
+   "cache_read": 0.075,
+   "cache_write": 0.041667,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-4-hydrogen",
+   "input": 1.5,
+   "output": 7.5
+  },
+  "official": {
+   "cache_read": 0.075,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-4-hydrogen",
+   "input": 1.5,
+   "output": 7.5
+  }
+ },
+ "google/gemini-4-neon": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "cache_write": 0.041667,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-4-neon",
+   "input": 3,
+   "output": 15
+  },
+  "official": {
+   "cache_read": 0.15,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-4-neon",
+   "input": 3,
+   "output": 15
+  }
+ },
+ "google/gemini-embedding-001": {
+  "cheapest": {
+   "host": "aiplatform.googleapis.com",
+   "id": "gemini-embedding-001",
+   "input": 0.15,
+   "output": 0
+  },
+  "official": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-embedding-001",
+   "input": 0.15,
+   "output": 0
+  }
+ },
+ "google/gemini-embedding-2": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "google/gemini-embedding-2",
+   "input": 0.2,
+   "output": 0
+  },
+  "official": {
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-embedding-2",
+   "input": 0.2,
+   "output": 0
+  }
+ },
+ "google/gemini-nano-banana-2.1": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-nano-banana-2.1",
+   "input": 1.5,
+   "output": 7.5
+  }
+ },
+ "google/gemini-omni-1.1-flash": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-omni-1.1-flash",
+   "input": 1.5,
+   "output": 9
+  }
+ },
+ "google/gemini-omni-1.2-flash": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-omni-1.2-flash",
+   "input": 1.5,
+   "output": 9
+  }
+ },
+ "google/gemini-omni-flash-preview": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-omni-flash-preview",
+   "input": 1.5,
+   "output": 9
+  }
+ },
+ "google/gemini-robotics-er-1.6-preview": {
+  "cheapest": {
+   "host": "api.orcarouter.ai",
+   "id": "google/gemini-robotics-er-1.6-preview",
+   "input": 1,
+   "output": 5
+  }
+ },
+ "google/gemini-robotics-er-2-preview": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "host": "api.edenai.run",
+   "id": "gemini-robotics-er-2-preview",
+   "input": 1,
+   "output": 5
+  }
+ },
+ "google/gemma-2-27b-it": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemma-2-27b-it",
+   "input": 0.65,
+   "output": 0.65
+  }
+ },
+ "google/gemma-3-12b-it": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemma-3-12b-it",
+   "input": 0.04,
+   "output": 0.12
+  }
+ },
+ "google/gemma-3-27b-it": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemma-3-27b-it",
+   "input": 0.064,
+   "output": 0.128
+  }
+ },
+ "google/gemma-3-4b-it": {
+  "cheapest": {
+   "cache_read": 0.02,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemma-3-4b-it",
+   "input": 0.04,
+   "output": 0.05
+  }
+ },
+ "google/gemma-4-12b-it": {
+  "cheapest": {
+   "cache_read": 0.0225,
+   "host": "api.kitani.ai",
+   "id": "google/gemma-4-12b-it",
+   "input": 0.045,
+   "output": 0.23
+  }
+ },
+ "google/gemma-4-26b-a4b-it": {
+  "cheapest": {
+   "cache_read": 0.0177,
+   "host": "nano-gpt.com",
+   "id": "google/gemma-4-26b-a4b-it",
+   "input": 0.0354,
+   "output": 0.0943
+  }
+ },
+ "google/gemma-4-31b-it": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "api.llmgateway.io",
+   "id": "consensusprotocol/gemma-4-31b-it",
+   "input": 0.1,
+   "output": 0.25
+  }
+ },
+ "google/gemma-4-E2B-it": {
+  "cheapest": {
+   "host": "bedrock-mantle.{region}.api.aws",
+   "id": "google.gemma-4-e2b",
+   "input": 0.04,
+   "output": 0.08
+  }
+ },
+ "google/gemma-4-E4B-it": {
+  "cheapest": {
+   "host": "model.graphn.ai",
+   "id": "gemma-4-e4b",
+   "input": 0.15,
+   "output": 0.6
+  }
+ },
+ "google/gemma-4-uncensored": {
+  "cheapest": {
+   "host": "api.venice.ai",
+   "id": "gemma-4-uncensored",
+   "input": 0.1625,
+   "output": 0.5
+  }
+ },
+ "gryphe/mythomax-l2-13b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "gryphe/mythomax-l2-13b",
+   "input": 0.08,
+   "output": 0.11
+  }
+ },
+ "huawei/openpangu-2.0-flash": {
+  "cheapest": {
+   "cache_read": 0.02999,
+   "host": "api.modelarts-maas.com",
+   "id": "openpangu-2.0-flash",
+   "input": 0.11994,
+   "output": 0.23988
+  }
+ },
+ "huawei/openpangu-2.0-pro": {
+  "cheapest": {
+   "cache_read": 0.11994,
+   "host": "api.modelarts-maas.com",
+   "id": "openpangu-2.0-pro",
+   "input": 0.47976,
+   "output": 2.17391
+  }
+ },
+ "ibm-granite/granite-4.2-8b": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "ai-gateway.kilo.ai",
+   "id": "ibm-granite/granite-4.2-8b",
+   "input": 0.06,
+   "output": 0.15
+  }
+ },
+ "ibm/granite-4-h-micro": {
+  "cheapest": {
+   "host": "api.cloudflare.com",
+   "id": "@cf/ibm-granite/granite-4.0-h-micro",
+   "input": 0.017,
+   "output": 0.112
+  }
+ },
+ "ibm/granite-4-h-small": {
+  "cheapest": {
+   "host": "{region}.ml.cloud.ibm.com",
+   "id": "ibm/granite-4-h-small",
+   "input": 0.0636,
+   "output": 0.265
+  }
+ },
+ "inception/mercury-2": {
+  "cheapest": {
+   "cache_read": 0.025,
+   "host": "api.inceptionlabs.ai",
+   "id": "mercury-2",
+   "input": 0.25,
+   "output": 0.75
+  }
+ },
+ "inception/mercury-2.5": {
+  "cheapest": {
+   "cache_read": 0.02,
+   "host": "api.inceptionlabs.ai",
+   "id": "mercury-2.5",
+   "input": 0.2,
+   "output": 0.75
+  }
+ },
+ "inception/mercury-2.5-preview": {
+  "cheapest": {
+   "cache_read": 0.004,
+   "host": "nano-gpt.com",
+   "id": "inception/mercury-2.5-preview",
+   "input": 0.04,
+   "output": 0.15
+  }
+ },
+ "inception/mercury-3": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "ai-gateway.vercel.sh",
+   "id": "inception/mercury-3",
+   "input": 0.1,
+   "output": 0.35
+  }
+ },
+ "inception/mercury-edit-2": {
+  "cheapest": {
+   "cache_read": 0.025,
+   "host": "api.inceptionlabs.ai",
+   "id": "mercury-edit-2",
+   "input": 0.25,
+   "output": 0.75
+  }
+ },
+ "inclusionai/ling-3.0-flash": {
+  "cheapest": {
+   "cache_read": 0.0042,
+   "host": "ai-gateway.vercel.sh",
+   "id": "inclusionai/ling-3.0-flash",
+   "input": 0.021,
+   "output": 0.063
+  },
+  "official": {
+   "cache_read": 0.015,
+   "host": "api.ant-ling.com",
+   "id": "Ling-3.0-flash",
+   "input": 0.075,
+   "output": 0.224
+  }
+ },
+ "inclusionai/ling-3.0-flash-fin": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inclusionai/ling-3.0-flash-fin",
+   "input": 0.075,
+   "output": 0.22
+  }
+ },
+ "inclusionai/ling-3.0-flash-sante": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inclusionai/ling-3.0-flash-sante",
+   "input": 0.075,
+   "output": 0.22
+  }
+ },
+ "inclusionai/ling-3.0-flash-vl": {
+  "cheapest": {
+   "cache_read": 0.012,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inclusionai/ling-3.0-flash-vl",
+   "input": 0.06,
+   "output": 0.18
+  },
+  "official": {
+   "cache_read": 0.015,
+   "host": "api.ant-ling.com",
+   "id": "Ling-3.0-flash-VL",
+   "input": 0.075,
+   "output": 0.224
+  }
+ },
+ "inclusionai/ling-3.0-tiny": {
+  "cheapest": {
+   "cache_read": 0.003,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inclusionai/ling-3.0-tiny",
+   "input": 0.015,
+   "output": 0.045
+  }
+ },
+ "inclusionai/ling-3.1-flash": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "nano-gpt.com",
+   "id": "inclusionai/ling-3.1-flash",
+   "input": 0.075,
+   "output": 0.22
+  },
+  "official": {
+   "cache_read": 0.06,
+   "host": "api.ant-ling.com",
+   "id": "Ling-3.1-flash",
+   "input": 0.3,
+   "output": 0.9
+  }
+ },
+ "inclusionai/ling-3.2-flash": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inclusionai/ling-3.2-flash",
+   "input": 0.3,
+   "output": 0.9
+  }
+ },
+ "inclusionai/lingsante-3.1-air-vl": {
+  "cheapest": {
+   "cache_read": 0.012,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inclusionai/lingsante-3.1-air-vl",
+   "input": 0.06,
+   "output": 0.18
+  }
+ },
+ "inference-net/schematron-v2-small": {
+  "cheapest": {
+   "cache_read": 0.05,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inference-net/schematron-v2-small",
+   "input": 0.05,
+   "output": 0.23
+  }
+ },
+ "inference-net/schematron-v2-turbo": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inference-net/schematron-v2-turbo",
+   "input": 0.03,
+   "output": 0.15
+  }
+ },
+ "intfloat/e5-large-v2": {
+  "cheapest": {
+   "host": "inference.do-ai.run",
+   "id": "e5-large-v2",
+   "input": 0.02,
+   "output": 0
+  }
+ },
+ "kt/midm-k-3.0-pro": {
+  "cheapest": {
+   "cache_read": 0.04,
+   "host": "ai-gateway.kilo.ai",
+   "id": "kt/midm-k-3.0-pro",
+   "input": 0.2,
+   "output": 0.8
+  }
+ },
+ "lightonai/lightonocr-2-1b": {
+  "cheapest": {
+   "cache_read": 0.0036,
+   "host": "llm.stoney-cloud.com",
+   "id": "lightonai/LightOnOCR-2-1B",
+   "input": 0.0238,
+   "output": 0.0714
+  }
+ },
+ "lightonai/lightonocr-3-0.8b": {
+  "cheapest": {
+   "host": "api.scaleway.ai",
+   "id": "lightonocr-3-0.8b",
+   "input": 2.464,
+   "output": 0
+  }
+ },
+ "liquid/lfm-2.5-2.6b": {
+  "cheapest": {
+   "cache_read": 0.05,
+   "host": "nano-gpt.com",
+   "id": "liquid/lfm-2.5-2.6b",
+   "input": 0.1,
+   "output": 0.2
+  }
+ },
+ "liquid/lfm-2.5-24b-a2b": {
+  "cheapest": {
+   "cache_read": 0.025,
+   "host": "ai-gateway.kilo.ai",
+   "id": "liquid/lfm-2.5-24b-a2b",
+   "input": 0.05,
+   "output": 0.7
+  }
+ },
+ "liquid/lfm-3-1.7b": {
+  "cheapest": {
+   "cache_read": 0.02,
+   "host": "ai-gateway.kilo.ai",
+   "id": "liquid/lfm-3-1.7b",
+   "input": 0.08,
+   "output": 0.2
+  }
+ },
+ "mancer/weaver": {
+  "cheapest": {
+   "cache_read": 0.3,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mancer/weaver",
+   "input": 0.3,
+   "output": 0.5
+  }
+ },
+ "meituan/longcat-2.0": {
+  "cheapest": {
+   "cache_read": 0.006,
+   "host": "api.commandcode.ai",
+   "id": "meituan/LongCat-2.0",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "meituan/longcat-2.5": {
+  "cheapest": {
+   "cache_read": 0.006,
+   "host": "api.longcat.chat",
+   "id": "LongCat-2.5",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "meituan/longcat-2.5-preview": {
+  "cheapest": {
+   "cache_read": 0.01575,
+   "host": "nano-gpt.com",
+   "id": "meituan/longcat-2.5-preview",
+   "input": 0.7875,
+   "output": 3.0975
+  }
+ },
+ "meragpt/restyler-1": {
+  "cheapest": {
+   "host": "meragpt.com",
+   "id": "restyler-1",
+   "input": 0.04,
+   "output": 0.16
+  }
+ },
+ "meta-llama/llama-3.1-70b-instruct": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "llama-3.1-70b-instruct",
+   "input": 0.4,
+   "output": 0.4
+  }
+ },
+ "meta-llama/llama-3.1-8b-instruct": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "nano-gpt.com",
+   "id": "Meta-Llama-3-1-8B-Instruct-FP8",
+   "input": 0.02,
+   "output": 0.03
+  }
+ },
+ "meta-llama/llama-3.2-1b-instruct": {
+  "cheapest": {
+   "host": "api.inference.net",
+   "id": "meta/llama-3.2-1b-instruct",
+   "input": 0.01,
+   "output": 0.01
+  }
+ },
+ "meta-llama/llama-3.2-3b-instruct": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "llama-3.2-3b-instruct",
+   "input": 0.02,
+   "output": 0.02
+  }
+ },
+ "meta-llama/llama-3.3-70b-instruct": {
+  "cheapest": {
+   "cache_read": 0.025,
+   "host": "nano-gpt.com",
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "input": 0.05,
+   "output": 0.23
+  }
+ },
+ "meta-llama/llama-4-maverick": {
+  "cheapest": {
+   "host": "routellm.abacus.ai",
+   "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+   "input": 0.14,
+   "output": 0.59
+  }
+ },
+ "meta-llama/llama-4-scout": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "llama-4-scout",
+   "input": 0.08,
+   "output": 0.3
+  }
+ },
+ "meta-llama/llama-guard-4-12b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "meta-llama/llama-guard-4-12b",
+   "input": 0.144,
+   "output": 0.144
+  }
+ },
+ "meta/llama-3.2-11b-vision-instruct": {
+  "cheapest": {
+   "host": "api.inference.net",
+   "id": "meta/llama-3.2-11b-vision-instruct",
+   "input": 0.055,
+   "output": 0.055
+  }
+ },
+ "meta/llama-guard-3-8b": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "llama-guard-3-8b",
+   "input": 0.055,
+   "output": 0.055
+  }
+ },
+ "meta/llama-prompt-guard-2-22m": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "llama-prompt-guard-2-22m",
+   "input": 0.01,
+   "output": 0.01
+  }
+ },
+ "meta/llama-prompt-guard-2-86m": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "llama-prompt-guard-2-86m",
+   "input": 0.01,
+   "output": 0.01
+  }
+ },
+ "meta/muse-ember": {
+  "cheapest": {
+   "cache_read": 0.004,
+   "host": "ai-gateway.kilo.ai",
+   "id": "meta/muse-ember",
+   "input": 0.1,
+   "output": 0.5
+  },
+  "official": {
+   "cache_read": 0.004,
+   "host": "api.meta.ai",
+   "id": "muse-ember-1.0",
+   "input": 0.1,
+   "output": 0.5
+  }
+ },
+ "meta/muse-glimmer-30b": {
+  "cheapest": {
+   "cache_read": 0.0132,
+   "cache_write": 0.1375,
+   "host": "api.doubleword.ai",
+   "id": "meta-models/Muse-Glimmer-30B",
+   "input": 0.11,
+   "output": 0.32
+  }
+ },
+ "meta/muse-spark-1.1": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "ai-gateway.kilo.ai",
+   "id": "meta/muse-spark-1.1",
+   "input": 1.25,
+   "output": 4.25
+  },
+  "official": {
+   "cache_read": 0.15,
+   "host": "api.meta.ai",
+   "id": "muse-spark-1.1",
+   "input": 1.25,
+   "output": 4.25
+  }
+ },
+ "meta/muse-spark-1.2": {
+  "cheapest": {
+   "cache_read": 0.1143,
+   "host": "kenari.id",
+   "id": "muse-spark-1-2",
+   "input": 1.14,
+   "output": 4.57
+  },
+  "official": {
+   "cache_read": 0.15,
+   "host": "api.meta.ai",
+   "id": "muse-spark-1.2",
+   "input": 1.25,
+   "output": 4.25
+  }
+ },
+ "meta/muse-spark-1.2-contributor": {
+  "cheapest": {
+   "cache_read": 0.002,
+   "host": "ai-gateway.kilo.ai",
+   "id": "meta/muse-spark-1.2-contributor",
+   "input": 0.1,
+   "output": 0.2
+  },
+  "official": {
+   "cache_read": 0.002,
+   "host": "api.meta.ai",
+   "id": "muse-spark-1.2-contributor",
+   "input": 0.1,
+   "output": 0.2
+  }
+ },
+ "meta/muse-spark-1.3": {
+  "cheapest": {
+   "cache_read": 0.1143,
+   "host": "kenari.id",
+   "id": "muse-spark-1-3",
+   "input": 1.14,
+   "output": 4.57
+  },
+  "official": {
+   "cache_read": 0.15,
+   "host": "api.meta.ai",
+   "id": "muse-spark-1.3",
+   "input": 1.25,
+   "output": 4.25
+  }
+ },
+ "meta/muse-spark-1.3-contributor": {
+  "cheapest": {
+   "cache_read": 0.002,
+   "host": "ai-gateway.kilo.ai",
+   "id": "meta/muse-spark-1.3-contributor",
+   "input": 0.1,
+   "output": 0.2
+  },
+  "official": {
+   "cache_read": 0.002,
+   "host": "api.meta.ai",
+   "id": "muse-spark-1.3-contributor",
+   "input": 0.1,
+   "output": 0.2
+  }
+ },
+ "meta/muse-spark-open": {
+  "cheapest": {
+   "cache_read": 0.135,
+   "host": "api.abliteratedllm.dev",
+   "id": "muse-spark-open",
+   "input": 1.125,
+   "output": 3.825
+  }
+ },
+ "meta/muse-wonder": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "ai-gateway.kilo.ai",
+   "id": "meta/muse-wonder",
+   "input": 4,
+   "output": 20
+  },
+  "official": {
+   "cache_read": 0.2,
+   "host": "api.meta.ai",
+   "id": "muse-wonder-1.0",
+   "input": 4,
+   "output": 20
+  }
+ },
+ "microsoft/mai-code-1.1-flash": {
+  "cheapest": {
+   "cache_read": 0.02,
+   "host": "api.githubcopilot.com",
+   "id": "mai-code-1.1-flash",
+   "input": 0.2,
+   "output": 1.2
+  }
+ },
+ "microsoft/mai-code-2": {
+  "cheapest": {
+   "cache_read": 0.025,
+   "host": "api.githubcopilot.com",
+   "id": "mai-code-2",
+   "input": 0.5,
+   "output": 2.5
+  }
+ },
+ "microsoft/mai-code-2-flash": {
+  "cheapest": {
+   "cache_read": 0.005,
+   "host": "api.githubcopilot.com",
+   "id": "mai-code-2-flash",
+   "input": 0.05,
+   "output": 0.25
+  }
+ },
+ "microsoft/phi-4": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "microsoft/phi-4",
+   "input": 0.056,
+   "output": 0.112
+  }
+ },
+ "microsoft/phi-4-mini": {
+  "cheapest": {
+   "cache_read": 0.085,
+   "host": "nano-gpt.com",
+   "id": "phi-4-mini-instruct",
+   "input": 0.17,
+   "output": 0.68
+  }
+ },
+ "microsoft/phi-4-multimodal-instruct": {
+  "cheapest": {
+   "cache_read": 0.035,
+   "host": "nano-gpt.com",
+   "id": "phi-4-multimodal-instruct",
+   "input": 0.07,
+   "output": 0.11
+  }
+ },
+ "microsoft/wizardlm-2-8x22b": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "wizardlm-2-8x22b",
+   "input": 0.48,
+   "output": 0.48
+  }
+ },
+ "mindlab/macaron-v1-tall": {
+  "cheapest": {
+   "cache_read": 0.044,
+   "host": "api.novita.ai",
+   "id": "mindai/macaron-v1-tall",
+   "input": 0.2475,
+   "output": 1.43
+  }
+ },
+ "mindlab/macaron-v1-venti": {
+  "cheapest": {
+   "cache_read": 0.165,
+   "host": "api.novita.ai",
+   "id": "mindai/macaron-v1-venti",
+   "input": 0.825,
+   "output": 2.475
+  }
+ },
+ "mindlab/macaron-v1.1-venti": {
+  "cheapest": {
+   "cache_read": 0.22,
+   "cache_write": 0.22,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "mindlab/macaron-v1.1-coding-venti",
+   "input": 1.19,
+   "output": 3.74
+  }
+ },
+ "minimax/MiniMax-M2-Her": {
+  "cheapest": {
+   "host": "api.ofox.ai",
+   "id": "minimax/m2-her",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "minimax/minimax-m1-80k": {
+  "cheapest": {
+   "host": "api.jiekou.ai",
+   "id": "minimaxai/minimax-m1-80k",
+   "input": 0.55,
+   "output": 2.2
+  }
+ },
+ "minimax/minimax-m2": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "api.llmgateway.io",
+   "id": "minimax-m2",
+   "input": 0.2,
+   "output": 1
+  },
+  "official": {
+   "host": "api.minimax.io",
+   "id": "MiniMax-M2",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "minimax/minimax-m2.1": {
+  "cheapest": {
+   "host": "api.llmgateway.io",
+   "id": "minimax-m2.1",
+   "input": 0.27,
+   "output": 1.1
+  },
+  "official": {
+   "cache_read": 0.03,
+   "cache_write": 0.375,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M2.1",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "minimax/minimax-m2.5": {
+  "cheapest": {
+   "host": "api.dinference.com",
+   "id": "minimax-m2.5",
+   "input": 0.22,
+   "output": 0.88
+  },
+  "official": {
+   "cache_read": 0.03,
+   "cache_write": 0.375,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M2.5",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "minimax/minimax-m2.5-highspeed": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "cache_write": 0.375,
+   "host": "api.ofox.ai",
+   "id": "minimax/minimax-m2.5-lightning",
+   "input": 0.3,
+   "output": 2.4
+  },
+  "official": {
+   "cache_read": 0.03,
+   "cache_write": 0.375,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M2.5-highspeed",
+   "input": 0.6,
+   "output": 2.4
+  }
+ },
+ "minimax/minimax-m2.7": {
+  "cheapest": {
+   "host": "gate.joingonka.ai",
+   "id": "MiniMaxAI/MiniMax-M2.7",
+   "input": 0.006171,
+   "output": 0.018513
+  },
+  "official": {
+   "cache_read": 0.06,
+   "cache_write": 0.375,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M2.7",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "minimax/minimax-m2.7-highspeed": {
+  "cheapest": {
+   "host": "aihubmix.com",
+   "id": "coding-minimax-m2.7-highspeed",
+   "input": 0.2,
+   "output": 0.2
+  },
+  "official": {
+   "cache_read": 0.06,
+   "cache_write": 0.375,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M2.7-highspeed",
+   "input": 0.6,
+   "output": 2.4
+  }
+ },
+ "minimax/minimax-m3": {
+  "cheapest": {
+   "host": "api.vultrinference.com",
+   "id": "minimax-m3",
+   "input": 0.2,
+   "output": 0.9
+  },
+  "official": {
+   "cache_read": 0.06,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "minimax/minimax-m3.1-flash": {
+  "cheapest": {
+   "cache_read": 0.002,
+   "host": "api.refuseless.com",
+   "id": "minimax-m3.1-flash",
+   "input": 0.02,
+   "output": 0.08
+  },
+  "official": {
+   "cache_read": 0.015,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3.1-Flash",
+   "input": 0.15,
+   "output": 0.6
+  }
+ },
+ "mistralai/codestral-2508": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/codestral-2508",
+   "input": 0.3,
+   "output": 0.9
+  },
+  "official": {
+   "cache_read": 0.03,
+   "host": "api.mistral.ai",
+   "id": "codestral-2508",
+   "input": 0.3,
+   "output": 0.9
+  }
+ },
+ "mistralai/devstral-2512": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "nano-gpt.com",
+   "id": "mistralai/devstral-2-123b-instruct-2512",
+   "input": 0.4,
+   "output": 1.4
+  }
+ },
+ "mistralai/magistral-small-2506": {
+  "cheapest": {
+   "cache_read": 0.25,
+   "cache_write": 1,
+   "host": "api.intelligence.io.solutions",
+   "id": "mistralai/Magistral-Small-2506",
+   "input": 0.5,
+   "output": 1.5
+  }
+ },
+ "mistralai/magistral-small-2509": {
+  "cheapest": {
+   "host": "bedrock-runtime.{region}.amazonaws.com",
+   "id": "mistral.magistral-small-2509",
+   "input": 0.5,
+   "output": 1.5
+  }
+ },
+ "mistralai/ministral-14b": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "api.edenai.run",
+   "id": "ministral-14b",
+   "input": 0.15,
+   "output": 0.15
+  }
+ },
+ "mistralai/ministral-14b-2512": {
+  "cheapest": {
+   "cache_read": 0.02,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/ministral-14b-2512",
+   "input": 0.2,
+   "output": 0.2
+  },
+  "official": {
+   "cache_read": 0.02,
+   "host": "api.mistral.ai",
+   "id": "ministral-14b-2512",
+   "input": 0.2,
+   "output": 0.2
+  }
+ },
+ "mistralai/ministral-3b": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/ministral-3b",
+   "input": 0.1,
+   "output": 0.1
+  }
+ },
+ "mistralai/ministral-3b-2512": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/ministral-3b-2512",
+   "input": 0.1,
+   "output": 0.1
+  },
+  "official": {
+   "cache_read": 0.01,
+   "host": "api.mistral.ai",
+   "id": "ministral-3b-2512",
+   "input": 0.1,
+   "output": 0.1
+  }
+ },
+ "mistralai/ministral-8b-2512": {
+  "cheapest": {
+   "cache_read": 0.0675,
+   "host": "api.kitani.ai",
+   "id": "mistralai/ministral-8b-2512",
+   "input": 0.135,
+   "output": 0.135
+  },
+  "official": {
+   "cache_read": 0.015,
+   "host": "api.mistral.ai",
+   "id": "ministral-8b-2512",
+   "input": 0.15,
+   "output": 0.15
+  }
+ },
+ "mistralai/mistral-large": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/mistral-large",
+   "input": 2,
+   "output": 6
+  }
+ },
+ "mistralai/mistral-large-2407": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/mistral-large-2407",
+   "input": 2,
+   "output": 6
+  }
+ },
+ "mistralai/mistral-large-2411": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "mistral-large-2411",
+   "input": 2,
+   "output": 6
+  }
+ },
+ "mistralai/mistral-large-2512": {
+  "cheapest": {
+   "cache_read": 0.05,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/mistral-large-2512",
+   "input": 0.5,
+   "output": 1.5
+  },
+  "official": {
+   "cache_read": 0.05,
+   "host": "api.mistral.ai",
+   "id": "mistral-large-2512",
+   "input": 0.5,
+   "output": 1.5
+  }
+ },
+ "mistralai/mistral-large-4-0": {
+  "cheapest": {
+   "cache_read": 0.07,
+   "host": "api.edenai.run",
+   "id": "mistral-large-4",
+   "input": 0.68,
+   "output": 2.09
+  },
+  "official": {
+   "cache_read": 0.07,
+   "host": "api.mistral.ai",
+   "id": "mistral-large-4",
+   "input": 0.7,
+   "output": 2.1
+  }
+ },
+ "mistralai/mistral-medium-2604": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "api.edenai.run",
+   "id": "mistral-medium-2604",
+   "input": 1.5,
+   "output": 7.5
+  }
+ },
+ "mistralai/mistral-medium-3": {
+  "cheapest": {
+   "host": "aiplatform.googleapis.com",
+   "id": "mistral-medium-3",
+   "input": 0.4,
+   "output": 2
+  }
+ },
+ "mistralai/mistral-medium-3-5": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/mistral-medium-3-5",
+   "input": 1.5,
+   "output": 7.5
+  }
+ },
+ "mistralai/mistral-nemo": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/mistral-nemo",
+   "input": 0.023,
+   "output": 0.03
+  }
+ },
+ "mistralai/mistral-saba": {
+  "cheapest": {
+   "cache_read": 0.09945,
+   "host": "nano-gpt.com",
+   "id": "mistralai/mistral-saba",
+   "input": 0.1989,
+   "output": 0.595
+  }
+ },
+ "mistralai/mistral-small-24b-instruct-2501": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/mistral-small-24b-instruct-2501",
+   "input": 0.04,
+   "output": 0.064
+  }
+ },
+ "mistralai/mistral-small-2603": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/mistral-small-2603",
+   "input": 0.15,
+   "output": 0.6
+  },
+  "official": {
+   "cache_read": 0.015,
+   "host": "api.mistral.ai",
+   "id": "mistral-small-2603",
+   "input": 0.15,
+   "output": 0.6
+  }
+ },
+ "mistralai/mistral-small-3.1-24b-instruct": {
+  "cheapest": {
+   "host": "aiplatform.googleapis.com",
+   "id": "mistral-small-2503",
+   "input": 0.1,
+   "output": 0.3
+  }
+ },
+ "mistralai/mistral-small-3.2-24b-instruct": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/mistral-small-3.2-24b-instruct",
+   "input": 0.06,
+   "output": 0.16
+  }
+ },
+ "mistralai/mixtral-8x22b-instruct": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/mixtral-8x22b-instruct",
+   "input": 2,
+   "output": 6
+  }
+ },
+ "mistralai/mixtral-8x7b-instruct-v0.1": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "mixtral-8x7b-instruct-v0.1",
+   "input": 0.4,
+   "output": 0.4
+  }
+ },
+ "mistralai/pixtral-12b": {
+  "cheapest": {
+   "host": "api.greenpt.ai",
+   "id": "pixtral-12b-2409",
+   "input": 0.285,
+   "output": 0.285
+  }
+ },
+ "mistralai/pixtral-large-2502": {
+  "cheapest": {
+   "host": "api.cortecs.ai",
+   "id": "pixtral-large-2502",
+   "input": 1.993,
+   "output": 5.978
+  }
+ },
+ "mistralai/voxtral-mini-3b-2507": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "voxtral-mini-3b-2507",
+   "input": 0.04,
+   "output": 0.04
+  }
+ },
+ "mistralai/voxtral-small-24b-2507": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "ai-gateway.kilo.ai",
+   "id": "mistralai/voxtral-small-24b-2507",
+   "input": 0.1,
+   "output": 0.3
+  },
+  "official": {
+   "host": "api.mistral.ai",
+   "id": "voxtral-small-2507",
+   "input": 0.1,
+   "output": 0.4
+  }
+ },
+ "mixedbread/toast-1": {
+  "cheapest": {
+   "cache_read": 0.036,
+   "host": "ai-gateway.vercel.sh",
+   "id": "mixedbread/toast-1",
+   "input": 0.3,
+   "output": 0.72
+  }
+ },
+ "moondream/moondream3-preview": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "moondream/moondream3-preview",
+   "input": 0.3,
+   "output": 2.5
+  }
+ },
+ "moondream/moondream3.1-9b-a2b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "moondream/moondream3.1-9b-a2b",
+   "input": 0.3,
+   "output": 2.5
+  }
+ },
+ "moonshotai/kimi-k2": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "kimi-k2-instruct",
+   "input": 0.5,
+   "output": 2
+  }
+ },
+ "moonshotai/kimi-k2-0905": {
+  "cheapest": {
+   "cache_read": 0.4,
+   "host": "ai-gateway.helicone.ai",
+   "id": "kimi-k2-0905",
+   "input": 0.5,
+   "output": 2
+  }
+ },
+ "moonshotai/kimi-k2-thinking": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "kimi-k2-thinking",
+   "input": 0.48,
+   "output": 2
+  }
+ },
+ "moonshotai/kimi-k2.5": {
+  "cheapest": {
+   "cache_read": 0.07,
+   "host": "api.auriko.ai",
+   "id": "kimi-k2.5",
+   "input": 0.45,
+   "output": 2.25
+  }
+ },
+ "moonshotai/kimi-k2.6": {
+  "cheapest": {
+   "cache_read": 0.0156,
+   "cache_write": 0.1557,
+   "host": "jzstoken.com",
+   "id": "kimi-k2.6",
+   "input": 0.1557,
+   "output": 0.7784
+  },
+  "official": {
+   "cache_read": 0.16,
+   "host": "api.moonshot.ai",
+   "id": "kimi-k2.6",
+   "input": 0.95,
+   "output": 4
+  }
+ },
+ "moonshotai/kimi-k2.7-code": {
+  "cheapest": {
+   "host": "api.routing.run",
+   "id": "kimi-k2.7-code",
+   "input": 0.275,
+   "output": 1.1
+  },
+  "official": {
+   "cache_read": 0.19,
+   "host": "api.moonshot.ai",
+   "id": "kimi-k2.7-code",
+   "input": 0.95,
+   "output": 4
+  }
+ },
+ "moonshotai/kimi-k2.7-code-highspeed": {
+  "cheapest": {
+   "cache_read": 0.32167,
+   "host": "aihubmix.com",
+   "id": "kimi-k2.7-code-highspeed",
+   "input": 1.9,
+   "output": 7.999
+  }
+ },
+ "moonshotai/kimi-k2.8-preview": {
+  "cheapest": {
+   "cache_read": 0.25,
+   "host": "api.llmgateway.io",
+   "id": "kimi-k2.8-preview",
+   "input": 1,
+   "output": 4
+  }
+ },
+ "moonshotai/kimi-k3": {
+  "cheapest": {
+   "cache_read": 0.12,
+   "host": "api.uplinkswitch.com",
+   "id": "kimi-k3",
+   "input": 0.9,
+   "output": 4.5
+  },
+  "official": {
+   "cache_read": 0.3,
+   "cache_write": 3,
+   "host": "api.moonshot.ai",
+   "id": "kimi-k3",
+   "input": 3,
+   "output": 15
+  }
+ },
+ "moonshotai/kimi-k3-fast": {
+  "cheapest": {
+   "cache_read": 0.405,
+   "host": "api.abliteratedllm.dev",
+   "id": "kimi-k3-fast",
+   "input": 4.05,
+   "output": 20.25
+  }
+ },
+ "moonshotai/kimi-k3.1-pro": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "openrouter.ai",
+   "id": "moonshotai/kimi-k3.1-pro",
+   "input": 0.2403,
+   "output": 8.4023
+  },
+  "official": {
+   "cache_read": 0.2,
+   "cache_write": 2,
+   "host": "api.moonshot.ai",
+   "id": "kimi-k3.1-pro",
+   "input": 2,
+   "output": 10
+  }
+ },
+ "moonshotai/kimi-k3.1-pro-highspeed": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "cache_write": 5,
+   "host": "ai-gateway.kilo.ai",
+   "id": "moonshotai/kimi-k3.1-pro-highspeed",
+   "input": 4,
+   "output": 20
+  }
+ },
+ "morph/morph-v3-fast": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "morph/morph-v3-fast",
+   "input": 0.8,
+   "output": 1.2
+  },
+  "official": {
+   "host": "api.morphllm.com",
+   "id": "morph-v3-fast",
+   "input": 0.8,
+   "output": 1.2
+  }
+ },
+ "morph/morph-v3-large": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "morph/morph-v3-large",
+   "input": 0.9,
+   "output": 1.9
+  },
+  "official": {
+   "host": "api.morphllm.com",
+   "id": "morph-v3-large",
+   "input": 0.9,
+   "output": 1.9
+  }
+ },
+ "motif-technologies/motif-3": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "ai-gateway.kilo.ai",
+   "id": "motif-technologies/motif-3",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "nex-agi/nex-n2-pro": {
+  "cheapest": {
+   "cache_read": 0.25,
+   "host": "api.siliconflow.com",
+   "id": "nex-agi/Nex-N2-Pro",
+   "input": 0.5,
+   "output": 2.5
+  }
+ },
+ "nex-agi/nex-n2.5-mini": {
+  "cheapest": {
+   "cache_read": 0.0025,
+   "host": "ai-gateway.kilo.ai",
+   "id": "nex-agi/nex-n2.5-mini",
+   "input": 0.025,
+   "output": 0.1
+  }
+ },
+ "nex-agi/nex-n2.5-pro": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "ai-gateway.kilo.ai",
+   "id": "nex-agi/nex-n2.5-pro",
+   "input": 0.075,
+   "output": 0.25
+  }
+ },
+ "nex-agi/nex-n2.6": {
+  "cheapest": {
+   "cache_read": 0.024,
+   "host": "openrouter.ai",
+   "id": "nex-agi/nex-n2.6",
+   "input": 0.12,
+   "output": 0.4
+  }
+ },
+ "nousresearch/hermes-2-pro-llama-3-8b": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "hermes-2-pro-llama-3-8b",
+   "input": 0.14,
+   "output": 0.14
+  }
+ },
+ "nousresearch/hermes-3-llama-3.1-405b": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "hermes-3-llama-3.1-405b",
+   "input": 1,
+   "output": 1
+  }
+ },
+ "nousresearch/hermes-3-llama-3.1-70b": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "hermes-3-llama-3.1-70b",
+   "input": 0.7,
+   "output": 0.7
+  }
+ },
+ "nousresearch/hermes-4-405b": {
+  "cheapest": {
+   "host": "api.cortecs.ai",
+   "id": "hermes-4-405b",
+   "input": 0.996,
+   "output": 2.989
+  }
+ },
+ "nvidia/llama-3.1-nemotron-70b-instruct": {
+  "cheapest": {
+   "cache_read": 0.1785,
+   "host": "nano-gpt.com",
+   "id": "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF",
+   "input": 0.357,
+   "output": 0.408
+  }
+ },
+ "nvidia/nemotron-3-nano-30b-a3b": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "nvidia/nemotron-3-nano-30b-a3b",
+   "input": 0.05,
+   "output": 0.2
+  }
+ },
+ "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "cheapest": {
+   "host": "api.vultrinference.com",
+   "id": "nemotron-3-nano-omni-30b-a3b-reasoning",
+   "input": 0.1,
+   "output": 0.25
+  }
+ },
+ "nvidia/nemotron-3-super-120b-a12b": {
+  "cheapest": {
+   "cache_read": 0.025,
+   "host": "nano-gpt.com",
+   "id": "nvidia/nemotron-3-super-120b-a12b",
+   "input": 0.05,
+   "output": 0.25
+  }
+ },
+ "nvidia/nemotron-3-ultra-550b-a55b": {
+  "cheapest": {
+   "host": "api.routing.run",
+   "id": "nemotron-3-ultra",
+   "input": 0.1,
+   "output": 0.1
+  }
+ },
+ "nvidia/nemotron-3.5-content-safety": {
+  "cheapest": {
+   "host": "api.vultrinference.com",
+   "id": "nemotron-3.5-content-safety",
+   "input": 0.05,
+   "output": 0.15
+  }
+ },
+ "nvidia/nemotron-3.5-lightning": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "ai-gateway.kilo.ai",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "input": 0.02,
+   "output": 0.096
+  }
+ },
+ "nvidia/nemotron-3.5-super-120b-a12b": {
+  "cheapest": {
+   "cache_read": 0.04,
+   "host": "api.perplexity.ai",
+   "id": "perplexity/nemotron-3.5-super-120b-a12b",
+   "input": 0.2,
+   "output": 0.5
+  }
+ },
+ "nvidia/nemotron-3.5-super-vl": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "ai-gateway.kilo.ai",
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "input": 0.06,
+   "output": 0.35
+  }
+ },
+ "nvidia/nemotron-nano-12b-v2-vl": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "nvidia/nemotron-nano-12b-v2-vl",
+   "input": 0.2,
+   "output": 0.6
+  }
+ },
+ "nvidia/nemotron-nano-9b-v2": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "nvidia/nemotron-nano-9b-v2",
+   "input": 0.06,
+   "output": 0.23
+  }
+ },
+ "olafangensan/glm-4.7-flash-heretic": {
+  "cheapest": {
+   "cache_read": 0.035,
+   "host": "api.venice.ai",
+   "id": "olafangensan-glm-4.7-flash-heretic",
+   "input": 0.07,
+   "output": 0.4
+  }
+ },
+ "openai/gpt-3.5-turbo": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "openai/gpt-3.5-turbo",
+   "input": 0.45,
+   "output": 1.4
+  }
+ },
+ "openai/gpt-3.5-turbo-0613": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-3.5-turbo-0613",
+   "input": 1,
+   "output": 2
+  }
+ },
+ "openai/gpt-3.5-turbo-16k": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-3.5-turbo-16k",
+   "input": 3,
+   "output": 4
+  }
+ },
+ "openai/gpt-4": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-4",
+   "input": 30,
+   "output": 60
+  }
+ },
+ "openai/gpt-4-turbo": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "openai/gpt-4-turbo",
+   "input": 9,
+   "output": 27
+  }
+ },
+ "openai/gpt-4.1": {
+  "cheapest": {
+   "cache_read": 0.4545,
+   "host": "api.poe.com",
+   "id": "openai/gpt-4.1",
+   "input": 1.8182,
+   "output": 7.2727
+  },
+  "official": {
+   "cache_read": 0.5,
+   "host": "api.openai.com",
+   "id": "gpt-4.1",
+   "input": 2,
+   "output": 8
+  }
+ },
+ "openai/gpt-4.1-mini": {
+  "cheapest": {
+   "cache_read": 0.0909,
+   "host": "api.poe.com",
+   "id": "openai/gpt-4.1-mini",
+   "input": 0.3636,
+   "output": 1.4545
+  },
+  "official": {
+   "cache_read": 0.1,
+   "host": "api.openai.com",
+   "id": "gpt-4.1-mini",
+   "input": 0.4,
+   "output": 1.6
+  }
+ },
+ "openai/gpt-4.1-nano": {
+  "cheapest": {
+   "cache_read": 0.022,
+   "host": "api.poe.com",
+   "id": "openai/gpt-4.1-nano",
+   "input": 0.09,
+   "output": 0.36
+  }
+ },
+ "openai/gpt-4o": {
+  "cheapest": {
+   "cache_read": 0.625,
+   "host": "gateway.ai.cloudflare.com",
+   "id": "openai/gpt-4o",
+   "input": 1.25,
+   "output": 5
+  },
+  "official": {
+   "cache_read": 1.25,
+   "host": "api.openai.com",
+   "id": "gpt-4o",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "openai/gpt-4o-2024-05-13": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-4o-2024-05-13",
+   "input": 5,
+   "output": 15
+  }
+ },
+ "openai/gpt-4o-2024-08-06": {
+  "cheapest": {
+   "cache_read": 1.1364,
+   "host": "api.poe.com",
+   "id": "openai/gpt-4o-aug",
+   "input": 2.2727,
+   "output": 9.0909
+  },
+  "official": {
+   "cache_read": 1.25,
+   "host": "api.openai.com",
+   "id": "gpt-4o-2024-08-06",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "openai/gpt-4o-2024-11-20": {
+  "cheapest": {
+   "cache_read": 1.25,
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-4o-2024-11-20",
+   "input": 2.5,
+   "output": 10
+  },
+  "official": {
+   "cache_read": 1.25,
+   "host": "api.openai.com",
+   "id": "gpt-4o-2024-11-20",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "openai/gpt-4o-mini": {
+  "cheapest": {
+   "cache_read": 0.0375,
+   "host": "gateway.ai.cloudflare.com",
+   "id": "openai/gpt-4o-mini",
+   "input": 0.075,
+   "output": 0.3
+  },
+  "official": {
+   "cache_read": 0.075,
+   "host": "api.openai.com",
+   "id": "gpt-4o-mini",
+   "input": 0.15,
+   "output": 0.6
+  }
+ },
+ "openai/gpt-4o-mini-transcribe": {
+  "cheapest": {
+   "host": "ai-gateway.vercel.sh",
+   "id": "openai/gpt-4o-mini-transcribe",
+   "input": 1.25,
+   "output": 5
+  }
+ },
+ "openai/gpt-4o-transcribe": {
+  "cheapest": {
+   "host": "ai-gateway.vercel.sh",
+   "id": "openai/gpt-4o-transcribe",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "openai/gpt-5": {
+  "cheapest": {
+   "cache_read": 0.107,
+   "host": "opencode.ai",
+   "id": "gpt-5",
+   "input": 1.07,
+   "output": 8.5
+  },
+  "official": {
+   "cache_read": 0.125,
+   "host": "api.openai.com",
+   "id": "gpt-5",
+   "input": 1.25,
+   "output": 10
+  }
+ },
+ "openai/gpt-5-codex": {
+  "cheapest": {
+   "cache_read": 0.107,
+   "host": "opencode.ai",
+   "id": "gpt-5-codex",
+   "input": 1.07,
+   "output": 8.5
+  }
+ },
+ "openai/gpt-5-image": {
+  "cheapest": {
+   "cache_read": 1.25,
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-5-image",
+   "input": 10,
+   "output": 10
+  }
+ },
+ "openai/gpt-5-image-mini": {
+  "cheapest": {
+   "cache_read": 0.25,
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-5-image-mini",
+   "input": 2.5,
+   "output": 2
+  }
+ },
+ "openai/gpt-5-mini": {
+  "cheapest": {
+   "host": "api.qhaigc.net",
+   "id": "gpt-5-mini",
+   "input": 0.04,
+   "output": 0.29
+  },
+  "official": {
+   "cache_read": 0.025,
+   "host": "api.openai.com",
+   "id": "gpt-5-mini",
+   "input": 0.25,
+   "output": 2
+  }
+ },
+ "openai/gpt-5-nano": {
+  "cheapest": {
+   "cache_read": 0.0045,
+   "host": "api.poe.com",
+   "id": "openai/gpt-5-nano",
+   "input": 0.0455,
+   "output": 0.3636
+  },
+  "official": {
+   "cache_read": 0.005,
+   "host": "api.openai.com",
+   "id": "gpt-5-nano",
+   "input": 0.05,
+   "output": 0.4
+  }
+ },
+ "openai/gpt-5-pro": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "openai/gpt-5-pro",
+   "input": 13.6364,
+   "output": 109.0909
+  },
+  "official": {
+   "host": "api.openai.com",
+   "id": "gpt-5-pro",
+   "input": 15,
+   "output": 120
+  }
+ },
+ "openai/gpt-5-search-api": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "openai/gpt-5-search-api",
+   "input": 1.25,
+   "output": 10
+  }
+ },
+ "openai/gpt-5.1": {
+  "cheapest": {
+   "cache_read": 0.107,
+   "host": "opencode.ai",
+   "id": "gpt-5.1",
+   "input": 1.07,
+   "output": 8.5
+  },
+  "official": {
+   "cache_read": 0.125,
+   "host": "api.openai.com",
+   "id": "gpt-5.1",
+   "input": 1.25,
+   "output": 10
+  }
+ },
+ "openai/gpt-5.1-codex": {
+  "cheapest": {
+   "cache_read": 0.107,
+   "host": "opencode.ai",
+   "id": "gpt-5.1-codex",
+   "input": 1.07,
+   "output": 8.5
+  }
+ },
+ "openai/gpt-5.1-codex-max": {
+  "cheapest": {
+   "cache_read": 0.11,
+   "host": "api.poe.com",
+   "id": "openai/gpt-5.1-codex-max",
+   "input": 1.1,
+   "output": 9
+  }
+ },
+ "openai/gpt-5.1-codex-mini": {
+  "cheapest": {
+   "cache_read": 0.022,
+   "host": "api.poe.com",
+   "id": "openai/gpt-5.1-codex-mini",
+   "input": 0.22,
+   "output": 1.8
+  }
+ },
+ "openai/gpt-5.2": {
+  "cheapest": {
+   "host": "api.qhaigc.net",
+   "id": "gpt-5.2",
+   "input": 0.25,
+   "output": 2
+  },
+  "official": {
+   "cache_read": 0.175,
+   "host": "api.openai.com",
+   "id": "gpt-5.2",
+   "input": 1.75,
+   "output": 14
+  }
+ },
+ "openai/gpt-5.2-codex": {
+  "cheapest": {
+   "host": "api.qhaigc.net",
+   "id": "gpt-5.2-codex",
+   "input": 0.14,
+   "output": 1.14
+  }
+ },
+ "openai/gpt-5.2-pro": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "openai/gpt-5.2-pro",
+   "input": 19.0909,
+   "output": 152.7273
+  },
+  "official": {
+   "host": "api.openai.com",
+   "id": "gpt-5.2-pro",
+   "input": 21,
+   "output": 168
+  }
+ },
+ "openai/gpt-5.3-codex": {
+  "cheapest": {
+   "cache_read": 0.5,
+   "host": "api.commandcode.ai",
+   "id": "gpt-5.3-codex",
+   "input": 2,
+   "output": 8
+  },
+  "official": {
+   "cache_read": 0.175,
+   "host": "api.openai.com",
+   "id": "gpt-5.3-codex",
+   "input": 1.75,
+   "output": 14
+  }
+ },
+ "openai/gpt-5.3-codex-spark": {
+  "cheapest": {
+   "cache_read": 0.175,
+   "host": "opencode.ai",
+   "id": "gpt-5.3-codex-spark",
+   "input": 1.75,
+   "output": 14
+  }
+ },
+ "openai/gpt-5.4": {
+  "cheapest": {
+   "cache_read": 0.075,
+   "host": "www.xpersona.co",
+   "id": "gpt-5.4",
+   "input": 0.75,
+   "output": 6
+  },
+  "official": {
+   "cache_read": 0.25,
+   "host": "api.openai.com",
+   "id": "gpt-5.4",
+   "input": 2.5,
+   "output": 15
+  }
+ },
+ "openai/gpt-5.4-image-2": {
+  "cheapest": {
+   "cache_read": 2,
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-5.4-image-2",
+   "input": 8,
+   "output": 15
+  }
+ },
+ "openai/gpt-5.4-mini": {
+  "cheapest": {
+   "cache_read": 0.0375,
+   "host": "www.xpersona.co",
+   "id": "gpt-5.4-mini",
+   "input": 0.375,
+   "output": 4
+  },
+  "official": {
+   "cache_read": 0.075,
+   "host": "api.openai.com",
+   "id": "gpt-5.4-mini",
+   "input": 0.75,
+   "output": 4.5
+  }
+ },
+ "openai/gpt-5.4-nano": {
+  "cheapest": {
+   "cache_read": 0.0182,
+   "host": "api.poe.com",
+   "id": "openai/gpt-5.4-nano",
+   "input": 0.1818,
+   "output": 1.1364
+  },
+  "official": {
+   "cache_read": 0.02,
+   "host": "api.openai.com",
+   "id": "gpt-5.4-nano",
+   "input": 0.2,
+   "output": 1.25
+  }
+ },
+ "openai/gpt-5.4-pro": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "openai/gpt-5.4-pro",
+   "input": 27.2727,
+   "output": 163.6364
+  },
+  "official": {
+   "host": "api.openai.com",
+   "id": "gpt-5.4-pro",
+   "input": 30,
+   "output": 180
+  }
+ },
+ "openai/gpt-5.5": {
+  "cheapest": {
+   "host": "api.unorouter.com",
+   "id": "gpt-5.5",
+   "input": 0.1875,
+   "output": 1.125
+  },
+  "official": {
+   "cache_read": 0.5,
+   "host": "api.openai.com",
+   "id": "gpt-5.5",
+   "input": 5,
+   "output": 30
+  }
+ },
+ "openai/gpt-5.5-pro": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "openai/gpt-5.5-pro",
+   "input": 27.2727,
+   "output": 163.6364
+  },
+  "official": {
+   "host": "api.openai.com",
+   "id": "gpt-5.5-pro",
+   "input": 30,
+   "output": 180
+  }
+ },
+ "openai/gpt-5.6-luna": {
+  "cheapest": {
+   "cache_read": 0.001231,
+   "cache_write": 0.01538,
+   "host": "xxapi.ai",
+   "id": "gpt-5.6-luna",
+   "input": 0.01231,
+   "output": 0.07385
+  },
+  "official": {
+   "cache_read": 0.02,
+   "cache_write": 0.25,
+   "host": "api.openai.com",
+   "id": "gpt-5.6-luna",
+   "input": 0.2,
+   "output": 1.2
+  }
+ },
+ "openai/gpt-5.6-sol": {
+  "cheapest": {
+   "cache_read": 0.02462,
+   "cache_write": 0.3077,
+   "host": "xxapi.ai",
+   "id": "gpt-5.6-sol",
+   "input": 0.2462,
+   "output": 1.231
+  },
+  "official": {
+   "cache_read": 0.4,
+   "cache_write": 5,
+   "host": "api.openai.com",
+   "id": "gpt-5.6-sol",
+   "input": 4,
+   "output": 20
+  }
+ },
+ "openai/gpt-5.6-terra": {
+  "cheapest": {
+   "cache_read": 0.01231,
+   "cache_write": 0.1538,
+   "host": "xxapi.ai",
+   "id": "gpt-5.6-terra",
+   "input": 0.1231,
+   "output": 0.7385
+  },
+  "official": {
+   "cache_read": 0.2,
+   "cache_write": 2.5,
+   "host": "api.openai.com",
+   "id": "gpt-5.6-terra",
+   "input": 2,
+   "output": 12
+  }
+ },
+ "openai/gpt-6-astra": {
+  "cheapest": {
+   "cache_read": 0.06154,
+   "cache_write": 0.7692,
+   "host": "xxapi.ai",
+   "id": "gpt-6-astra",
+   "input": 0.6154,
+   "output": 3.077
+  },
+  "official": {
+   "cache_read": 1,
+   "cache_write": 12.5,
+   "host": "api.openai.com",
+   "id": "gpt-6-astra",
+   "input": 10,
+   "output": 50
+  }
+ },
+ "openai/gpt-6-astra-fast": {
+  "cheapest": {
+   "cache_read": 2,
+   "cache_write": 25,
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-6-astra-fast",
+   "input": 20,
+   "output": 100
+  }
+ },
+ "openai/gpt-6-astra-healthcare": {
+  "cheapest": {
+   "cache_read": 1,
+   "host": "api.edenai.run",
+   "id": "gpt-6-astra-healthcare",
+   "input": 10,
+   "output": 50
+  },
+  "official": {
+   "cache_read": 1,
+   "host": "api.openai.com",
+   "id": "gpt-6-astra-healthcare",
+   "input": 10,
+   "output": 50
+  }
+ },
+ "openai/gpt-6-luna": {
+  "cheapest": {
+   "cache_read": 0.004,
+   "cache_write": 0.05,
+   "host": "api.kunavo.com",
+   "id": "gpt-6-luna",
+   "input": 0.04,
+   "output": 0.2
+  },
+  "official": {
+   "cache_read": 0.01,
+   "cache_write": 0.125,
+   "host": "api.openai.com",
+   "id": "gpt-6-luna",
+   "input": 0.1,
+   "output": 0.5
+  }
+ },
+ "openai/gpt-6-sol": {
+  "cheapest": {
+   "cache_read": 0.01231,
+   "cache_write": 0.1538,
+   "host": "xxapi.ai",
+   "id": "gpt-6-sol",
+   "input": 0.1231,
+   "output": 0.6154
+  },
+  "official": {
+   "cache_read": 0.2,
+   "cache_write": 2.5,
+   "host": "api.openai.com",
+   "id": "gpt-6-sol",
+   "input": 2,
+   "output": 10
+  }
+ },
+ "openai/gpt-6.1-sol": {
+  "cheapest": {
+   "cache_read": 0.006154,
+   "cache_write": 0.1538,
+   "host": "xxapi.ai",
+   "id": "gpt-6.1-sol",
+   "input": 0.1231,
+   "output": 0.6154
+  },
+  "official": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "host": "api.openai.com",
+   "id": "gpt-6.1-sol",
+   "input": 2,
+   "output": 10
+  }
+ },
+ "openai/gpt-6.1-sol-healthcare": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "host": "api.edenai.run",
+   "id": "gpt-6.1-sol-healthcare",
+   "input": 2,
+   "output": 10
+  },
+  "official": {
+   "cache_read": 0.1,
+   "host": "api.openai.com",
+   "id": "gpt-6.1-sol-healthcare",
+   "input": 2,
+   "output": 10
+  }
+ },
+ "openai/gpt-6.1-terra": {
+  "cheapest": {
+   "cache_read": 0.0156,
+   "cache_write": 0.1557,
+   "host": "jzstoken.com",
+   "id": "gpt-6.1-terra",
+   "input": 0.1557,
+   "output": 0.7784
+  },
+  "official": {
+   "cache_read": 0.05,
+   "cache_write": 1.25,
+   "host": "api.openai.com",
+   "id": "gpt-6.1-terra",
+   "input": 1,
+   "output": 5
+  }
+ },
+ "openai/gpt-6.2-astra": {
+  "cheapest": {
+   "cache_read": 0.4,
+   "cache_write": 10,
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-6.2-astra",
+   "input": 8,
+   "output": 40
+  },
+  "official": {
+   "cache_read": 0.4,
+   "cache_write": 10,
+   "host": "api.openai.com",
+   "id": "gpt-6.2-astra",
+   "input": 8,
+   "output": 40
+  }
+ },
+ "openai/gpt-6.2-astra-healthcare": {
+  "cheapest": {
+   "cache_read": 0.4,
+   "cache_write": 10,
+   "host": "api.edenai.run",
+   "id": "gpt-6.2-astra-healthcare",
+   "input": 8,
+   "output": 40
+  },
+  "official": {
+   "cache_read": 0.4,
+   "cache_write": 10,
+   "host": "api.openai.com",
+   "id": "gpt-6.2-astra-healthcare",
+   "input": 8,
+   "output": 40
+  }
+ },
+ "openai/gpt-6.2-sol": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-6.2-sol",
+   "input": 2,
+   "output": 10
+  },
+  "official": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "host": "api.openai.com",
+   "id": "gpt-6.2-sol",
+   "input": 2,
+   "output": 10
+  }
+ },
+ "openai/gpt-6.2-sol-healthcare": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "host": "api.edenai.run",
+   "id": "gpt-6.2-sol-healthcare",
+   "input": 2,
+   "output": 10
+  },
+  "official": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "host": "api.openai.com",
+   "id": "gpt-6.2-sol-healthcare",
+   "input": 2,
+   "output": 10
+  }
+ },
+ "openai/gpt-audio": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-audio",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "openai/gpt-audio-mini": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-audio-mini",
+   "input": 0.6,
+   "output": 2.4
+  }
+ },
+ "openai/gpt-image-1.5": {
+  "cheapest": {
+   "host": "aihubmix.com",
+   "id": "gpt-image-1.5",
+   "input": 5,
+   "output": 10
+  },
+  "official": {
+   "cache_read": 1.25,
+   "host": "api.openai.com",
+   "id": "gpt-image-1.5",
+   "input": 5,
+   "output": 10
+  }
+ },
+ "openai/gpt-image-2": {
+  "cheapest": {
+   "cache_read": 1.25,
+   "host": "inference.do-ai.run",
+   "id": "openai-gpt-image-2",
+   "input": 5,
+   "output": 0
+  }
+ },
+ "openai/gpt-image-2.5-flare": {
+  "cheapest": {
+   "cache_read": 1.25,
+   "host": "aihubmix.com",
+   "id": "gpt-image-2.5-flare",
+   "input": 5,
+   "output": 10
+  }
+ },
+ "openai/gpt-image-2.5-sunburst": {
+  "cheapest": {
+   "cache_read": 1.25,
+   "host": "aihubmix.com",
+   "id": "gpt-image-2.5-sunburst",
+   "input": 5,
+   "output": 10
+  }
+ },
+ "openai/gpt-oss-120b": {
+  "cheapest": {
+   "cache_read": 0.004365,
+   "host": "api.llmgateway.io",
+   "id": "flexai/gpt-oss-120b",
+   "input": 0.0291,
+   "output": 0.1455
+  }
+ },
+ "openai/gpt-oss-20b": {
+  "cheapest": {
+   "cache_read": 0.0045,
+   "host": "api.edenai.run",
+   "id": "gpt-oss-20b",
+   "input": 0.009,
+   "output": 0.045
+  }
+ },
+ "openai/gpt-oss-safeguard-120b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-oss-safeguard-120b",
+   "input": 0.15,
+   "output": 0.6
+  }
+ },
+ "openai/gpt-oss-safeguard-20b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-oss-safeguard-20b",
+   "input": 0.07,
+   "output": 0.2
+  }
+ },
+ "openai/gpt-realtime-1.5": {
+  "cheapest": {
+   "cache_read": 0.4,
+   "host": "ai-gateway.vercel.sh",
+   "id": "openai/gpt-realtime-1.5",
+   "input": 4,
+   "output": 16
+  }
+ },
+ "openai/gpt-realtime-2": {
+  "cheapest": {
+   "cache_read": 0.4,
+   "host": "ai-gateway.vercel.sh",
+   "id": "openai/gpt-realtime-2",
+   "input": 4,
+   "output": 24
+  }
+ },
+ "openai/gpt-realtime-2.1": {
+  "cheapest": {
+   "cache_read": 0.4,
+   "host": "ai-gateway.vercel.sh",
+   "id": "openai/gpt-realtime-2.1",
+   "input": 4,
+   "output": 24
+  }
+ },
+ "openai/gpt-realtime-mini": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "ai-gateway.vercel.sh",
+   "id": "openai/gpt-realtime-mini",
+   "input": 0.6,
+   "output": 2.4
+  }
+ },
+ "openai/o1": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "openai/o1",
+   "input": 14,
+   "output": 54
+  }
+ },
+ "openai/o1-pro": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "openai/o1-pro",
+   "input": 140,
+   "output": 540
+  }
+ },
+ "openai/o3": {
+  "cheapest": {
+   "cache_read": 0.4545,
+   "host": "api.poe.com",
+   "id": "openai/o3",
+   "input": 1.8182,
+   "output": 7.2727
+  },
+  "official": {
+   "cache_read": 0.5,
+   "host": "api.openai.com",
+   "id": "o3",
+   "input": 2,
+   "output": 8
+  }
+ },
+ "openai/o3-deep-research": {
+  "cheapest": {
+   "cache_read": 2.2,
+   "host": "api.poe.com",
+   "id": "openai/o3-deep-research",
+   "input": 9,
+   "output": 36
+  }
+ },
+ "openai/o3-mini": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "openai/o3-mini",
+   "input": 0.99,
+   "output": 4
+  }
+ },
+ "openai/o3-pro": {
+  "cheapest": {
+   "host": "api.poe.com",
+   "id": "openai/o3-pro",
+   "input": 18.1818,
+   "output": 72.7273
+  },
+  "official": {
+   "host": "api.openai.com",
+   "id": "o3-pro",
+   "input": 20,
+   "output": 80
+  }
+ },
+ "openai/o4-mini": {
+  "cheapest": {
+   "cache_read": 0.25,
+   "host": "api.poe.com",
+   "id": "openai/o4-mini",
+   "input": 0.99,
+   "output": 4
+  }
+ },
+ "openai/o4-mini-deep-research": {
+  "cheapest": {
+   "cache_read": 0.45,
+   "host": "api.poe.com",
+   "id": "openai/o4-mini-deep-research",
+   "input": 1.8,
+   "output": 7.2
+  }
+ },
+ "openai/text-embedding-3-large": {
+  "cheapest": {
+   "host": "api.openai.com",
+   "id": "text-embedding-3-large",
+   "input": 0.13,
+   "output": 0
+  },
+  "official": {
+   "host": "api.openai.com",
+   "id": "text-embedding-3-large",
+   "input": 0.13,
+   "output": 0
+  }
+ },
+ "openai/text-embedding-3-small": {
+  "cheapest": {
+   "host": "api.openai.com",
+   "id": "text-embedding-3-small",
+   "input": 0.02,
+   "output": 0
+  },
+  "official": {
+   "host": "api.openai.com",
+   "id": "text-embedding-3-small",
+   "input": 0.02,
+   "output": 0
+  }
+ },
+ "openai/text-embedding-ada-002": {
+  "cheapest": {
+   "host": "api.openai.com",
+   "id": "text-embedding-ada-002",
+   "input": 0.1,
+   "output": 0
+  },
+  "official": {
+   "host": "api.openai.com",
+   "id": "text-embedding-ada-002",
+   "input": 0.1,
+   "output": 0
+  }
+ },
+ "openai/whisper-large-v3": {
+  "cheapest": {
+   "host": "models.think.evroc.com",
+   "id": "openai/whisper-large-v3",
+   "input": 0.0023,
+   "output": 0.0023
+  }
+ },
+ "openai/whisper-large-v3-turbo": {
+  "cheapest": {
+   "host": "models.think.evroc.com",
+   "id": "openai/whisper-large-v3-turbo",
+   "input": 0.0023,
+   "output": 0.0023
+  }
+ },
+ "opendatalab/mineru2.5-2509-1.2b": {
+  "cheapest": {
+   "cache_read": 0.0036,
+   "host": "llm.stoney-cloud.com",
+   "id": "opendatalab/MinerU2.5-2509-1.2B",
+   "input": 0.0238,
+   "output": 0.0714
+  }
+ },
+ "orcacyber/orcacyber-flash-1.0": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "nano-gpt.com",
+   "id": "orca/orcacyber-flash-1.0",
+   "input": 0.8,
+   "output": 1.6
+  }
+ },
+ "orcacyber/orcacyber-glm-5.3-flash": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "nano-gpt.com",
+   "id": "orca/orcacyber-glm-5.3-flash",
+   "input": 0.8,
+   "output": 1.6
+  }
+ },
+ "orcacyber/orcacyber-mimo-flash": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "nano-gpt.com",
+   "id": "orca/orcacyber-mimo-flash",
+   "input": 0.8,
+   "output": 1.6
+  }
+ },
+ "orcacyber/orcacyber-minimax-m3.1-flash": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "nano-gpt.com",
+   "id": "orca/orcacyber-minimax-m3.1-flash",
+   "input": 0.8,
+   "output": 1.6
+  }
+ },
+ "orcacyber/orcacyber-qwen3.8-flash-next": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "nano-gpt.com",
+   "id": "orca/orcacyber-qwen3.8-flash-next",
+   "input": 0.8,
+   "output": 1.6
+  }
+ },
+ "orcacyber/orcacyber-ultra-1.0": {
+  "cheapest": {
+   "cache_read": 0.75,
+   "host": "nano-gpt.com",
+   "id": "orca/orcacyber-ultra-1.0",
+   "input": 5,
+   "output": 10
+  }
+ },
+ "orcacyber/orcacyber-zero-1.0": {
+  "cheapest": {
+   "cache_read": 0.75,
+   "host": "nano-gpt.com",
+   "id": "orca/orcacyber-zero-1.0",
+   "input": 3,
+   "output": 7.5
+  }
+ },
+ "orcacyber/orcacyber-zero-1.5": {
+  "cheapest": {
+   "cache_read": 0.75,
+   "host": "nano-gpt.com",
+   "id": "orca/orcacyber-zero-1.5",
+   "input": 3,
+   "output": 7.5
+  }
+ },
+ "paddlepaddle/paddleocr-vl": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "paddlepaddle/paddleocr-vl",
+   "input": 0.02,
+   "output": 0.02
+  }
+ },
+ "paperinstruments/ultramarine-1-flash": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "ai-gateway.kilo.ai",
+   "id": "paperinstruments/ultramarine-1-flash",
+   "input": 0.15,
+   "output": 0.5
+  }
+ },
+ "particle-ai/particle-1": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "ai-gateway.kilo.ai",
+   "id": "particle-ai/particle-1",
+   "input": 0.07,
+   "output": 0.5
+  }
+ },
+ "perceptron/perceptron-mk1": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "perceptron/perceptron-mk1",
+   "input": 0.15,
+   "output": 1.5
+  }
+ },
+ "perceptron/perceptron-mk1.5": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "perceptron/perceptron-mk1.5",
+   "input": 0.15,
+   "output": 1.5
+  }
+ },
+ "perplexity/sonar": {
+  "cheapest": {
+   "cache_write": 0.0625,
+   "host": "ai-gateway.vercel.sh",
+   "id": "perplexity/sonar",
+   "input": 0.25,
+   "output": 2.5
+  },
+  "official": {
+   "host": "api.perplexity.ai",
+   "id": "sonar",
+   "input": 1,
+   "output": 1
+  }
+ },
+ "perplexity/sonar-deep-research": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "sonar-deep-research",
+   "input": 2,
+   "output": 8
+  },
+  "official": {
+   "host": "api.perplexity.ai",
+   "id": "sonar-deep-research",
+   "input": 2,
+   "output": 8
+  }
+ },
+ "perplexity/sonar-pro": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "sonar-pro",
+   "input": 3,
+   "output": 15
+  },
+  "official": {
+   "host": "api.perplexity.ai",
+   "id": "sonar-pro",
+   "input": 3,
+   "output": 15
+  }
+ },
+ "perplexity/sonar-pro-search": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "perplexity/sonar-pro-search",
+   "input": 3,
+   "output": 15
+  }
+ },
+ "perplexity/sonar-reasoning-pro": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "sonar-reasoning-pro",
+   "input": 2,
+   "output": 8
+  },
+  "official": {
+   "host": "api.perplexity.ai",
+   "id": "sonar-reasoning-pro",
+   "input": 2,
+   "output": 8
+  }
+ },
+ "pipecat-ai/phonellm-mini-alpha-2": {
+  "cheapest": {
+   "host": "api.cloudflare.com",
+   "id": "@cf/daily-co/phonellm-mini-alpha-2",
+   "input": 0.06,
+   "output": 0.24
+  }
+ },
+ "poolside/laguna-s-2.1": {
+  "cheapest": {
+   "host": "api.vultrinference.com",
+   "id": "laguna-s-2.1",
+   "input": 0.09,
+   "output": 0.18
+  }
+ },
+ "poolside/laguna-xs-2.1": {
+  "cheapest": {
+   "host": "oai.endpoints.kepler.ai.cloud.ovh.net",
+   "id": "laguna-xs-2.1",
+   "input": 0.06,
+   "output": 0.12
+  }
+ },
+ "prism-ml/ternary-bonsai-2-27b": {
+  "cheapest": {
+   "cache_read": 0.0375,
+   "host": "ai-gateway.kilo.ai",
+   "id": "prism-ml/ternary-bonsai-2-27b",
+   "input": 0.075,
+   "output": 0.5
+  }
+ },
+ "prism-ml/ternary-bonsai-2-9b": {
+  "cheapest": {
+   "cache_read": 0.04,
+   "host": "ai-gateway.kilo.ai",
+   "id": "prism-ml/ternary-bonsai-2-9b",
+   "input": 0.08,
+   "output": 0.13
+  }
+ },
+ "quiverai/arrow-2": {
+  "cheapest": {
+   "cache_read": 0.4,
+   "cache_write": 5,
+   "host": "ai-gateway.vercel.sh",
+   "id": "quiverai/arrow-2",
+   "input": 4,
+   "output": 20
+  }
+ },
+ "quiverai/arrow-2-telos": {
+  "cheapest": {
+   "cache_read": 0.6,
+   "cache_write": 7.5,
+   "host": "ai-gateway.vercel.sh",
+   "id": "quiverai/arrow-2-telos",
+   "input": 6,
+   "output": 30
+  }
+ },
+ "qwen/qwen-2.5-72b-instruct": {
+  "cheapest": {
+   "host": "routellm.abacus.ai",
+   "id": "Qwen/Qwen2.5-72B-Instruct",
+   "input": 0.11,
+   "output": 0.38
+  }
+ },
+ "qwen/qwen-2.5-coder-32b-instruct": {
+  "cheapest": {
+   "cache_read": 0.1003,
+   "host": "nano-gpt.com",
+   "id": "qwen/qwen2.5-coder-32b-instruct",
+   "input": 0.2006,
+   "output": 0.2006
+  }
+ },
+ "qwen/qwen-image": {
+  "cheapest": {
+   "host": "api.regolo.ai",
+   "id": "qwen-image",
+   "input": 0.5,
+   "output": 2
+  }
+ },
+ "qwen/qwen-plus": {
+  "cheapest": {
+   "cache_read": 0.023,
+   "cache_write": 0.14375,
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen-plus",
+   "input": 0.115,
+   "output": 0.287
+  },
+  "official": {
+   "cache_read": 0.08,
+   "cache_write": 0.5,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen-plus",
+   "input": 0.4,
+   "output": 1.2
+  }
+ },
+ "qwen/qwen2.5-vl-72b-instruct": {
+  "cheapest": {
+   "cache_read": 0.349945,
+   "host": "nano-gpt.com",
+   "id": "qwen/qwen2.5-vl-72b-instruct",
+   "input": 0.69989,
+   "output": 0.69989
+  }
+ },
+ "qwen/qwen3-14b": {
+  "cheapest": {
+   "host": "api.llmgateway.io",
+   "id": "greenference/qwen3-14b",
+   "input": 0.0608,
+   "output": 0.1824
+  }
+ },
+ "qwen/qwen3-235b-a22b-2507": {
+  "cheapest": {
+   "host": "api.meganova.ai",
+   "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+   "input": 0.09,
+   "output": 0.1
+  }
+ },
+ "qwen/qwen3-235b-a22b-thinking-2507": {
+  "cheapest": {
+   "cache_read": 0.055,
+   "cache_write": 0.22,
+   "host": "api.intelligence.io.solutions",
+   "id": "Qwen/Qwen3-235B-A22B-Thinking-2507",
+   "input": 0.11,
+   "output": 0.6
+  }
+ },
+ "qwen/qwen3-30b-a3b": {
+  "cheapest": {
+   "host": "api.llmgateway.io",
+   "id": "greenference/qwen3-30b-a3b",
+   "input": 0.076,
+   "output": 0.228
+  }
+ },
+ "qwen/qwen3-30b-a3b-instruct-2507": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen3-30b-a3b-instruct-2507",
+   "input": 0.09,
+   "output": 0.3
+  }
+ },
+ "qwen/qwen3-32b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen3-32b",
+   "input": 0.08,
+   "output": 0.28
+  }
+ },
+ "qwen/qwen3-coder": {
+  "cheapest": {
+   "host": "llm.submodel.ai",
+   "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8",
+   "input": 0.2,
+   "output": 0.8
+  }
+ },
+ "qwen/qwen3-coder-30b-a3b-instruct": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen3-coder-30b-a3b-instruct",
+   "input": 0.07,
+   "output": 0.28
+  }
+ },
+ "qwen/qwen3-coder-flash": {
+  "cheapest": {
+   "cache_read": 0.0288,
+   "cache_write": 0.18,
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen3-coder-flash",
+   "input": 0.144,
+   "output": 0.574
+  },
+  "official": {
+   "cache_read": 0.06,
+   "cache_write": 0.375,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3-coder-flash",
+   "input": 0.3,
+   "output": 1.5
+  }
+ },
+ "qwen/qwen3-coder-next": {
+  "cheapest": {
+   "host": "aihubmix.com",
+   "id": "qwen3-coder-next",
+   "input": 0.137,
+   "output": 0.548
+  }
+ },
+ "qwen/qwen3-embedding-4b": {
+  "cheapest": {
+   "host": "api.inference.net",
+   "id": "qwen/qwen3-embedding-4b",
+   "input": 0.01,
+   "output": 0
+  }
+ },
+ "qwen/qwen3-embedding-8b": {
+  "cheapest": {
+   "host": "api.tokenfactory.nebius.com",
+   "id": "Qwen/Qwen3-Embedding-8B",
+   "input": 0.01,
+   "output": 0
+  }
+ },
+ "qwen/qwen3-next-80b-a3b-instruct": {
+  "cheapest": {
+   "host": "api.qnaigc.com",
+   "id": "qwen3-next-80b-a3b-instruct",
+   "input": 0.14492754,
+   "output": 0.57971014
+  }
+ },
+ "qwen/qwen3-reranker-0.6b": {
+  "cheapest": {
+   "host": "cloud-api.near.ai",
+   "id": "Qwen/Qwen3-Reranker-0.6B",
+   "input": 0.01,
+   "output": 0.01
+  }
+ },
+ "qwen/qwen3-reranker-8b": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "qwen/qwen3-reranker-8b",
+   "input": 0.05,
+   "output": 0
+  }
+ },
+ "qwen/qwen3-vl-235b-a22b-instruct": {
+  "cheapest": {
+   "cache_read": 0.11,
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen3-vl-235b-a22b-instruct",
+   "input": 0.2,
+   "output": 0.88
+  }
+ },
+ "qwen/qwen3-vl-30b-a3b-instruct": {
+  "cheapest": {
+   "host": "api.siliconflow.cn",
+   "id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+   "input": 0.10461323,
+   "output": 0.41845294
+  }
+ },
+ "qwen/qwen3-vl-30b-a3b-thinking": {
+  "cheapest": {
+   "host": "api.siliconflow.cn",
+   "id": "Qwen/Qwen3-VL-30B-A3B-Thinking",
+   "input": 0.10461323,
+   "output": 0.41845294
+  }
+ },
+ "qwen/qwen3-vl-8b-instruct": {
+  "cheapest": {
+   "host": "api.siliconflow.cn",
+   "id": "Qwen/Qwen3-VL-8B-Instruct",
+   "input": 0.07472374,
+   "output": 0.29889496
+  }
+ },
+ "qwen/qwen3.5-122b-a10b": {
+  "cheapest": {
+   "host": "aihubmix.com",
+   "id": "qwen3.5-122b-a10b",
+   "input": 0.1126,
+   "output": 0.9008
+  },
+  "official": {
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.5-122b-a10b",
+   "input": 0.4,
+   "output": 3.2
+  }
+ },
+ "qwen/qwen3.5-27b": {
+  "cheapest": {
+   "host": "aihubmix.com",
+   "id": "qwen3.5-27b",
+   "input": 0.0846,
+   "output": 0.6768
+  },
+  "official": {
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.5-27b",
+   "input": 0.3,
+   "output": 2.4
+  }
+ },
+ "qwen/qwen3.5-35b-a3b": {
+  "cheapest": {
+   "host": "aihubmix.com",
+   "id": "qwen3.5-35b-a3b",
+   "input": 0.0564,
+   "output": 0.4512
+  },
+  "official": {
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.5-35b-a3b",
+   "input": 0.25,
+   "output": 2
+  }
+ },
+ "qwen/qwen3.5-397b-a17b": {
+  "cheapest": {
+   "host": "aihubmix.com",
+   "id": "qwen3.5-397b-a17b",
+   "input": 0.1644,
+   "output": 0.9864
+  },
+  "official": {
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.5-397b-a17b",
+   "input": 0.6,
+   "output": 3.6
+  }
+ },
+ "qwen/qwen3.5-9b": {
+  "cheapest": {
+   "cache_read": 0.03825,
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen3.5-9b",
+   "input": 0.0425,
+   "output": 0.0625
+  }
+ },
+ "qwen/qwen3.5-flash-02-23": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen3.5-flash-02-23",
+   "input": 0.065,
+   "output": 0.26
+  }
+ },
+ "qwen/qwen3.5-plus-02-15": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen3.5-plus-02-15",
+   "input": 0.26,
+   "output": 1.56
+  }
+ },
+ "qwen/qwen3.5-plus-20260420": {
+  "cheapest": {
+   "cache_write": 0.375,
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen3.5-plus-20260420",
+   "input": 0.3,
+   "output": 1.8
+  }
+ },
+ "qwen/qwen3.6-27b": {
+  "cheapest": {
+   "host": "api.llmgateway.io",
+   "id": "greenference/qwen3.6-27b",
+   "input": 0.12,
+   "output": 1.08
+  },
+  "official": {
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.6-27b",
+   "input": 0.6,
+   "output": 3.6
+  }
+ },
+ "qwen/qwen3.6-35b-a3b": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "api.engy.ai",
+   "id": "qwen3.6-35b-a3b",
+   "input": 0.045,
+   "output": 0.3
+  },
+  "official": {
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.6-35b-a3b",
+   "input": 0.375,
+   "output": 2.25
+  }
+ },
+ "qwen/qwen3.6-flash": {
+  "cheapest": {
+   "cache_read": 0.0163,
+   "host": "ai.zenifra.com",
+   "id": "zenifra/qwen3.6-flash",
+   "input": 0.1541,
+   "output": 0.9248
+  },
+  "official": {
+   "cache_read": 0.025,
+   "cache_write": 0.3125,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.6-flash",
+   "input": 0.25,
+   "output": 1.5
+  }
+ },
+ "qwen/qwen3.6-plus": {
+  "cheapest": {
+   "cache_read": 0.0272,
+   "host": "ai.zenifra.com",
+   "id": "zenifra/qwen3.6-plus",
+   "input": 0.2593,
+   "output": 1.5432
+  },
+  "official": {
+   "cache_read": 0.05,
+   "cache_write": 0.625,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.6-plus",
+   "input": 0.5,
+   "output": 3
+  }
+ },
+ "qwen/qwen3.7-flash": {
+  "cheapest": {
+   "cache_read": 0.006,
+   "host": "api.concentrate.ai",
+   "id": "qwen3.7-flash",
+   "input": 0.028,
+   "output": 0.11
+  },
+  "official": {
+   "cache_read": 0.006,
+   "cache_write": 0.0375,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.7-flash",
+   "input": 0.03,
+   "output": 0.13
+  }
+ },
+ "qwen/qwen3.7-max": {
+  "cheapest": {
+   "cache_read": 0.165,
+   "cache_write": 1.03125,
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen3.7-max",
+   "input": 0.825,
+   "output": 2.4755
+  },
+  "official": {
+   "cache_read": 0.5,
+   "cache_write": 3.125,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.7-max",
+   "input": 2.5,
+   "output": 7.5
+  }
+ },
+ "qwen/qwen3.7-plus": {
+  "cheapest": {
+   "cache_read": 0.023,
+   "cache_write": 0.286,
+   "host": "api.302.ai",
+   "id": "qwen3.7-plus",
+   "input": 0.228,
+   "output": 0.92
+  },
+  "official": {
+   "cache_read": 0.08,
+   "cache_write": 0.5,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.7-plus",
+   "input": 0.4,
+   "output": 1.6
+  }
+ },
+ "qwen/qwen3.8-2.4t-a95b": {
+  "cheapest": {
+   "cache_read": 0.1625,
+   "cache_write": 1.625,
+   "host": "api.edenai.run",
+   "id": "qwen3.8-2.4t-a95b",
+   "input": 1.3,
+   "output": 3.9
+  }
+ },
+ "qwen/qwen3.8-27b": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "api.engy.ai",
+   "id": "qwen3.8-27b",
+   "input": 0.045,
+   "output": 0.32
+  }
+ },
+ "qwen/qwen3.8-flash": {
+  "cheapest": {
+   "host": "api.vultrinference.com",
+   "id": "qwen3.8-flash-next",
+   "input": 0.1,
+   "output": 0.2
+  },
+  "official": {
+   "cache_read": 0.016,
+   "cache_write": 0.2,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.8-flash",
+   "input": 0.15,
+   "output": 0.47
+  }
+ },
+ "qwen/qwen3.8-max-0902": {
+  "cheapest": {
+   "cache_read": 0.1625,
+   "cache_write": 1.625,
+   "host": "api.edenai.run",
+   "id": "qwen3.8-max-0902",
+   "input": 1.3,
+   "output": 3.9
+  }
+ },
+ "qwen/qwen3.8-max-prime": {
+  "cheapest": {
+   "cache_read": 0.5,
+   "cache_write": 5,
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen3.8-max-prime",
+   "input": 4,
+   "output": 12
+  }
+ },
+ "qwen/qwen3.8-omni-flash": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "qwen3.8-omni-flash",
+   "input": 0.0975,
+   "output": 0.3055
+  },
+  "official": {
+   "cache_read": 0.016,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.8-omni-flash",
+   "input": 0.15,
+   "output": 0.47
+  }
+ },
+ "qwen/qwen4-max": {
+  "cheapest": {
+   "cache_read": 0.04875,
+   "cache_write": 1.21875,
+   "host": "api.edenai.run",
+   "id": "qwen4-max",
+   "input": 0.975,
+   "output": 2.925
+  },
+  "official": {
+   "cache_read": 0.075,
+   "cache_write": 1.875,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen4-max",
+   "input": 1.5,
+   "output": 4.5
+  }
+ },
+ "radixark/daisyrose-27b": {
+  "cheapest": {
+   "cache_read": 0.0375,
+   "host": "nano-gpt.com",
+   "id": "radixark/daisyrose-27b",
+   "input": 0.15,
+   "output": 1.875
+  }
+ },
+ "reflection/beam-1.0-501b-a23b": {
+  "cheapest": {
+   "cache_read": 0.05,
+   "host": "ai-gateway.kilo.ai",
+   "id": "reflection/beam-1.0-501b-a23b",
+   "input": 0.25,
+   "output": 1
+  }
+ },
+ "rekaai/reka-edge": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "rekaai/reka-edge",
+   "input": 0.1,
+   "output": 0.1
+  }
+ },
+ "rekaai/reka-flash-3": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "rekaai/reka-flash-3",
+   "input": 0.1,
+   "output": 0.2
+  }
+ },
+ "relace/relace-apply-3": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "relace/relace-apply-3",
+   "input": 0.85,
+   "output": 1.25
+  }
+ },
+ "relace/relace-search": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "relace/relace-search",
+   "input": 1,
+   "output": 3
+  }
+ },
+ "ricursiveai/ripple-65b-preview": {
+  "cheapest": {
+   "cache_read": 0.025,
+   "host": "ai-gateway.kilo.ai",
+   "id": "ricursiveai/ripple-65b-preview",
+   "input": 0.1,
+   "output": 0.3
+  }
+ },
+ "sakana/fugu-max": {
+  "cheapest": {
+   "cache_read": 0.25,
+   "host": "ai-gateway.kilo.ai",
+   "id": "sakana/fugu-max",
+   "input": 2,
+   "output": 6
+  }
+ },
+ "sakana/fugu-ultra": {
+  "cheapest": {
+   "cache_read": 0.5,
+   "host": "ai-gateway.kilo.ai",
+   "id": "sakana/fugu-ultra",
+   "input": 5,
+   "output": 30
+  },
+  "official": {
+   "cache_read": 0.5,
+   "host": "api.sakana.ai",
+   "id": "fugu-ultra",
+   "input": 5,
+   "output": 30
+  }
+ },
+ "sakana/fugu-ultra-v2": {
+  "cheapest": {
+   "cache_read": 0.5,
+   "host": "ai-gateway.kilo.ai",
+   "id": "sakana/fugu-ultra-v2",
+   "input": 5,
+   "output": 30
+  }
+ },
+ "sakana/sakana-namazu": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "ai-gateway.kilo.ai",
+   "id": "sakana/sakana-namazu",
+   "input": 0.95,
+   "output": 4
+  },
+  "official": {
+   "cache_read": 0.15,
+   "host": "api.sakana.ai",
+   "id": "sakana-namazu",
+   "input": 0.95,
+   "output": 4
+  }
+ },
+ "sao10k/l3-lunaris-8b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "sao10k/l3-lunaris-8b",
+   "input": 0.04,
+   "output": 0.05
+  }
+ },
+ "sao10k/l3.1-euryale-70b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "sao10k/l3.1-euryale-70b",
+   "input": 0.68,
+   "output": 0.68
+  }
+ },
+ "sao10k/l3.3-euryale-70b": {
+  "cheapest": {
+   "cache_read": 0.2465,
+   "host": "nano-gpt.com",
+   "id": "Sao10K/L3.3-70B-Euryale-v2.3",
+   "input": 0.493,
+   "output": 0.493
+  }
+ },
+ "sarvam/sarvam-105b": {
+  "cheapest": {
+   "cache_read": 0.025,
+   "host": "go.fastrouter.ai",
+   "id": "sarvam/sarvam-105b",
+   "input": 0.04,
+   "output": 0.16
+  }
+ },
+ "scaledown/extract": {
+  "cheapest": {
+   "host": "openrouter.ai",
+   "id": "scaledown/extract",
+   "input": 0.04,
+   "output": 0
+  }
+ },
+ "scaledown/summarize": {
+  "cheapest": {
+   "host": "openrouter.ai",
+   "id": "scaledown/summarize",
+   "input": 0.04,
+   "output": 0
+  }
+ },
+ "sentence-transformers/multi-qa-mpnet-base-dot-v1": {
+  "cheapest": {
+   "host": "inference.do-ai.run",
+   "id": "multi-qa-mpnet-base-dot-v1",
+   "input": 0.009,
+   "output": 0
+  }
+ },
+ "stepfun/step-1o-turbo-vision": {
+  "cheapest": {
+   "cache_read": 0.07,
+   "host": "api.stepfun.ai",
+   "id": "step-1o-turbo-vision",
+   "input": 0.36,
+   "output": 1.15
+  },
+  "official": {
+   "cache_read": 0.07,
+   "host": "api.stepfun.ai",
+   "id": "step-1o-turbo-vision",
+   "input": 0.36,
+   "output": 1.15
+  }
+ },
+ "stepfun/step-3.5-flash": {
+  "cheapest": {
+   "cache_read": 0.02,
+   "host": "api.commandcode.ai",
+   "id": "stepfun/Step-3.5-Flash",
+   "input": 0.09,
+   "output": 0.3
+  },
+  "official": {
+   "cache_read": 0.02,
+   "host": "api.stepfun.ai",
+   "id": "step-3.5-flash",
+   "input": 0.1,
+   "output": 0.3
+  }
+ },
+ "stepfun/step-3.5-flash-2603": {
+  "cheapest": {
+   "cache_read": 0.02,
+   "host": "api.empiriolabs.ai",
+   "id": "step-3-5-flash-2603",
+   "input": 0.1,
+   "output": 0.3
+  },
+  "official": {
+   "cache_read": 0.02,
+   "host": "api.stepfun.ai",
+   "id": "step-3.5-flash-2603",
+   "input": 0.1,
+   "output": 0.3
+  }
+ },
+ "stepfun/step-3.7-flash": {
+  "cheapest": {
+   "cache_read": 0.04,
+   "host": "ai-gateway.kilo.ai",
+   "id": "stepfun/step-3.7-flash",
+   "input": 0.2,
+   "output": 1.15
+  },
+  "official": {
+   "cache_read": 0.04,
+   "host": "api.stepfun.ai",
+   "id": "step-3.7-flash",
+   "input": 0.2,
+   "output": 1.15
+  }
+ },
+ "stepfun/step-5-preview": {
+  "cheapest": {
+   "cache_read": 0.04579,
+   "host": "api.ezkielyna.store",
+   "id": "step-5-preview",
+   "input": 0.4579,
+   "output": 1.236
+  },
+  "official": {
+   "cache_read": 0.1,
+   "host": "api.stepfun.ai",
+   "id": "step-5-preview",
+   "input": 1,
+   "output": 2.7
+  }
+ },
+ "stepfun/stepaudio-2.5-chat": {
+  "cheapest": {
+   "cache_read": 0.3,
+   "host": "api.stepfun.ai",
+   "id": "stepaudio-2.5-chat",
+   "input": 1.5,
+   "output": 3.5
+  },
+  "official": {
+   "cache_read": 0.3,
+   "host": "api.stepfun.ai",
+   "id": "stepaudio-2.5-chat",
+   "input": 1.5,
+   "output": 3.5
+  }
+ },
+ "swiss-ai/apertus-70b": {
+  "cheapest": {
+   "host": "api.regolo.ai",
+   "id": "apertus-70b",
+   "input": 0.46,
+   "output": 2.42
+  }
+ },
+ "swiss-ai/apertus-8b": {
+  "cheapest": {
+   "host": "llmtr.com",
+   "id": "publicai/apertus-8b-instruct",
+   "input": 0.1,
+   "output": 0.2
+  }
+ },
+ "swiss-ai/apertus-v1.5-70b": {
+  "cheapest": {
+   "host": "gateway.inference.coop",
+   "id": "regolo/apertus-70b",
+   "input": 1.16,
+   "output": 3.94
+  }
+ },
+ "swiss-ai/apertus-v1.5-8b": {
+  "cheapest": {
+   "cache_read": 0.0036,
+   "host": "llm.stoney-cloud.com",
+   "id": "apertus-ai/Apertus-v1.5-8B",
+   "input": 0.0238,
+   "output": 0.119
+  }
+ },
+ "tencent/hunyuan-a13b-instruct": {
+  "cheapest": {
+   "host": "api.siliconflow.com",
+   "id": "tencent/Hunyuan-A13B-Instruct",
+   "input": 0.14,
+   "output": 0.57
+  }
+ },
+ "tencent/hy-mt2-1.8b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "tencent/hy-mt2-1.8b",
+   "input": 0.044,
+   "output": 0.177
+  }
+ },
+ "tencent/hy-mt2-30b-a3b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "tencent/hy-mt2-30b-a3b",
+   "input": 0.074,
+   "output": 0.295
+  }
+ },
+ "tencent/hy-mt2-7b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "tencent/hy-mt2-7b",
+   "input": 0.074,
+   "output": 0.295
+  }
+ },
+ "tencent/hy3": {
+  "cheapest": {
+   "cache_read": 0.029,
+   "host": "nano-gpt.com",
+   "id": "tencent/hy3",
+   "input": 0.066,
+   "output": 0.26
+  }
+ },
+ "tencent/hy3-preview": {
+  "cheapest": {
+   "cache_read": 0.051,
+   "host": "aihubmix.com",
+   "id": "hy3-preview",
+   "input": 0.17,
+   "output": 0.566661
+  }
+ },
+ "tencent/hy4": {
+  "cheapest": {
+   "cache_read": 0.0343,
+   "host": "kenari.id",
+   "id": "hy4",
+   "input": 0.3429,
+   "output": 1.2
+  }
+ },
+ "tencent/hy4-flash": {
+  "cheapest": {
+   "cache_read": 0.0015,
+   "host": "ai-gateway.vercel.sh",
+   "id": "tencent/hy4-flash",
+   "input": 0.035,
+   "output": 0.1405
+  }
+ },
+ "tencent/hy4-preview": {
+  "cheapest": {
+   "cache_read": 0.034,
+   "host": "vancine.com",
+   "id": "hy4-preview",
+   "input": 0.67,
+   "output": 2
+  }
+ },
+ "thedrummer/cydonia-24b-v4.1": {
+  "cheapest": {
+   "cache_read": 0.15,
+   "host": "ai-gateway.kilo.ai",
+   "id": "thedrummer/cydonia-24b-v4.1",
+   "input": 0.3,
+   "output": 0.5
+  }
+ },
+ "thedrummer/skyfall-36b-v2": {
+  "cheapest": {
+   "cache_read": 0.25,
+   "host": "ai-gateway.kilo.ai",
+   "id": "thedrummer/skyfall-36b-v2",
+   "input": 0.55,
+   "output": 0.8
+  }
+ },
+ "thedrummer/unslopnemo-12b": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "thedrummer/unslopnemo-12b",
+   "input": 0.4,
+   "output": 0.4
+  }
+ },
+ "thinkingmachines/inkling": {
+  "cheapest": {
+   "cache_read": 0.16,
+   "host": "api.edenai.run",
+   "id": "inkling",
+   "input": 0.95,
+   "output": 4.05
+  },
+  "official": {
+   "cache_read": 0.374,
+   "host": "tinker.thinkingmachines.dev",
+   "id": "thinkingmachines/Inkling",
+   "input": 1.87,
+   "output": 4.68
+  }
+ },
+ "thinkingmachines/inkling-2-mini": {
+  "cheapest": {
+   "cache_read": 0.013125,
+   "host": "ai-gateway.kilo.ai",
+   "id": "thinkingmachines/inkling-2-mini",
+   "input": 0.02625,
+   "output": 0.105
+  },
+  "official": {
+   "cache_read": 0.015,
+   "host": "tinker.thinkingmachines.dev",
+   "id": "thinkingmachines/Inkling-2-Mini",
+   "input": 0.15,
+   "output": 0.5
+  }
+ },
+ "thinkingmachines/inkling-2-small": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "ai-gateway.kilo.ai",
+   "id": "thinkingmachines/inkling-2-small",
+   "input": 0.075,
+   "output": 0.25
+  },
+  "official": {
+   "cache_read": 0.03,
+   "host": "tinker.thinkingmachines.dev",
+   "id": "thinkingmachines/Inkling-2-Small",
+   "input": 0.3,
+   "output": 1
+  }
+ },
+ "thinkingmachines/inkling-small": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "tinker.thinkingmachines.dev",
+   "id": "thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4",
+   "input": 0.3,
+   "output": 1.2
+  },
+  "official": {
+   "cache_read": 0.116,
+   "host": "tinker.thinkingmachines.dev",
+   "id": "thinkingmachines/Inkling-Small",
+   "input": 0.58,
+   "output": 1.44
+  }
+ },
+ "tngtech/deepseek-r1t2-chimera": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "deepseek-tng-r1t2-chimera",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "trendyol/asure-12b": {
+  "cheapest": {
+   "cache_read": 0.025,
+   "host": "llmtr.com",
+   "id": "trendyol-asure-12b",
+   "input": 0.1,
+   "output": 0.5
+  }
+ },
+ "unbiased/pareto": {
+  "cheapest": {
+   "cache_read": 0.25,
+   "host": "gateway.ai.cloudflare.com",
+   "id": "unbiased/pareto",
+   "input": 2.5,
+   "output": 7.5
+  }
+ },
+ "unbiased/pareto-26.10": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "api.unbiased.ai",
+   "id": "pareto",
+   "input": 0.8,
+   "output": 3.2
+  },
+  "official": {
+   "cache_read": 0.03,
+   "host": "api.unbiased.ai",
+   "id": "pareto",
+   "input": 0.8,
+   "output": 3.2
+  }
+ },
+ "undi95/remm-slerp-l2-13b": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "ai-gateway.kilo.ai",
+   "id": "undi95/remm-slerp-l2-13b",
+   "input": 0.3,
+   "output": 0.5
+  }
+ },
+ "upstage/solar-mini-4-5": {
+  "cheapest": {
+   "cache_read": 0.001,
+   "host": "nano-gpt.com",
+   "id": "upstage/solar-mini-4-5",
+   "input": 0.01,
+   "output": 0.04
+  }
+ },
+ "upstage/solar-mini4": {
+  "cheapest": {
+   "cache_read": 0.005,
+   "host": "nano-gpt.com",
+   "id": "upstage/solar-mini4",
+   "input": 0.05,
+   "output": 0.2
+  },
+  "official": {
+   "cache_read": 0.01,
+   "host": "api.upstage.ai",
+   "id": "solar-mini4",
+   "input": 0.1,
+   "output": 0.4
+  }
+ },
+ "upstage/solar-pro-4-contributor": {
+  "cheapest": {
+   "cache_read": 0.018,
+   "host": "nano-gpt.com",
+   "id": "upstage/solar-pro-4-contributor",
+   "input": 0.09,
+   "output": 0.36
+  }
+ },
+ "upstage/solar-pro2": {
+  "cheapest": {
+   "host": "api.upstage.ai",
+   "id": "solar-pro2",
+   "input": 0.25,
+   "output": 0.25
+  },
+  "official": {
+   "host": "api.upstage.ai",
+   "id": "solar-pro2",
+   "input": 0.25,
+   "output": 0.25
+  }
+ },
+ "upstage/solar-pro3": {
+  "cheapest": {
+   "host": "api.upstage.ai",
+   "id": "solar-pro3",
+   "input": 0.25,
+   "output": 0.25
+  },
+  "official": {
+   "host": "api.upstage.ai",
+   "id": "solar-pro3",
+   "input": 0.25,
+   "output": 0.25
+  }
+ },
+ "upstage/solar-pro4": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "llmtr.com",
+   "id": "upstage/solar-pro4",
+   "input": 0.15,
+   "output": 0.6
+  },
+  "official": {
+   "cache_read": 0.06,
+   "host": "api.upstage.ai",
+   "id": "solar-pro4",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
+ "venice/qwen3.6-plus-uncensored": {
+  "cheapest": {
+   "cache_read": 0.0625,
+   "cache_write": 0.78,
+   "host": "api.venice.ai",
+   "id": "qwen-3-6-plus",
+   "input": 0.625,
+   "output": 3.75
+  }
+ },
+ "venice/venice-uncensored-1.2": {
+  "cheapest": {
+   "host": "api.venice.ai",
+   "id": "venice-uncensored-1-2",
+   "input": 0.2,
+   "output": 0.9
+  }
+ },
+ "venice/venice-uncensored-role-play": {
+  "cheapest": {
+   "host": "api.venice.ai",
+   "id": "venice-uncensored-role-play",
+   "input": 0.5,
+   "output": 2
+  }
+ },
+ "vispark/vision-large": {
+  "cheapest": {
+   "host": "api.lab.vispark.in",
+   "id": "vispark/vision-large",
+   "input": 7.37,
+   "output": 22.11
+  }
+ },
+ "vispark/vision-medium": {
+  "cheapest": {
+   "host": "api.lab.vispark.in",
+   "id": "vispark/vision-medium",
+   "input": 4.21,
+   "output": 12.63
+  }
+ },
+ "vispark/vision-small": {
+  "cheapest": {
+   "host": "api.lab.vispark.in",
+   "id": "vispark/vision-small",
+   "input": 1.05,
+   "output": 3.16
+  }
+ },
+ "vivgrid/viv-fast": {
+  "cheapest": {
+   "cache_read": 0.05,
+   "host": "api.vivgrid.com",
+   "id": "viv-fast",
+   "input": 0.13,
+   "output": 0.4
+  }
+ },
+ "writer/palmyra-vision-7b": {
+  "cheapest": {
+   "host": "api.edenai.run",
+   "id": "palmyra-vision-7b",
+   "input": 0.15,
+   "output": 0.6
+  }
+ },
+ "writer/palmyra-x4": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "writer/palmyra-x4",
+   "input": 2.5,
+   "output": 10
+  }
+ },
+ "writer/palmyra-x5": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "writer/palmyra-x5",
+   "input": 0.6,
+   "output": 6
+  }
+ },
+ "x-ai/grok-4": {
+  "cheapest": {
+   "cache_read": 0.75,
+   "host": "ai-gateway.helicone.ai",
+   "id": "grok-4",
+   "input": 3,
+   "output": 15
+  }
+ },
+ "x-ai/grok-4-fast": {
+  "cheapest": {
+   "host": "api.jiekou.ai",
+   "id": "grok-4-fast-reasoning",
+   "input": 0.18,
+   "output": 0.45
+  }
+ },
+ "x-ai/grok-4.1-fast": {
+  "cheapest": {
+   "host": "api.jiekou.ai",
+   "id": "grok-4-1-fast-reasoning",
+   "input": 0.19,
+   "output": 0.475
+  }
+ },
+ "x-ai/grok-4.20": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "ai-gateway.kilo.ai",
+   "id": "x-ai/grok-4.20",
+   "input": 1.25,
+   "output": 2.5
+  },
+  "official": {
+   "cache_read": 0.2,
+   "host": "api.x.ai",
+   "id": "grok-4.20-0309-reasoning",
+   "input": 1.25,
+   "output": 2.5
+  }
+ },
+ "x-ai/grok-4.20-multi-agent": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "ai-gateway.kilo.ai",
+   "id": "x-ai/grok-4.20-multi-agent",
+   "input": 1.25,
+   "output": 2.5
+  },
+  "official": {
+   "cache_read": 0.2,
+   "host": "api.x.ai",
+   "id": "grok-4.20-multi-agent-0309",
+   "input": 1.25,
+   "output": 2.5
+  }
+ },
+ "x-ai/grok-4.3": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "ai-gateway.kilo.ai",
+   "id": "x-ai/grok-4.3",
+   "input": 1.25,
+   "output": 2.5
+  },
+  "official": {
+   "cache_read": 0.2,
+   "host": "api.x.ai",
+   "id": "grok-4.3",
+   "input": 1.25,
+   "output": 2.5
+  }
+ },
+ "x-ai/grok-4.5": {
+  "cheapest": {
+   "cache_read": 0.3,
+   "host": "ai-gateway.kilo.ai",
+   "id": "x-ai/grok-4.5",
+   "input": 2,
+   "output": 6
+  },
+  "official": {
+   "cache_read": 0.3,
+   "host": "api.x.ai",
+   "id": "grok-4.5",
+   "input": 2,
+   "output": 6
+  }
+ },
+ "x-ai/grok-4.6": {
+  "cheapest": {
+   "cache_read": 0.5,
+   "host": "api.cheapest-token.com",
+   "id": "grok-4.6",
+   "input": 2,
+   "output": 4.5
+  },
+  "official": {
+   "cache_read": 0.5,
+   "host": "api.x.ai",
+   "id": "grok-4.6",
+   "input": 2,
+   "output": 6
+  }
+ },
+ "x-ai/grok-4.7": {
+  "cheapest": {
+   "cache_read": 0.049897,
+   "host": "api.cheapaimodel.ai",
+   "id": "grok-4.7",
+   "input": 0.199588,
+   "output": 0.598764
+  },
+  "official": {
+   "cache_read": 0.5,
+   "host": "api.x.ai",
+   "id": "grok-4.7",
+   "input": 2,
+   "output": 6
+  }
+ },
+ "x-ai/grok-build-0.1": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "aihubmix.com",
+   "id": "grok-build-0.1",
+   "input": 1,
+   "output": 2
+  }
+ },
+ "x-ai/grok-code-fast-1": {
+  "cheapest": {
+   "cache_read": 0.019,
+   "host": "api.jiekou.ai",
+   "id": "grok-code-fast-1",
+   "input": 0.19,
+   "output": 1.425
+  }
+ },
+ "xiaomi/mimo-v2-flash": {
+  "cheapest": {
+   "cache_read": 0.02,
+   "host": "api.jiekou.ai",
+   "id": "xiaomimimo/mimo-v2-flash",
+   "input": 0.1,
+   "output": 0.3
+  }
+ },
+ "xiaomi/mimo-v2-pro": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "host": "routellm.abacus.ai",
+   "id": "mimo-v2-pro",
+   "input": 1,
+   "output": 3
+  }
+ },
+ "xiaomi/mimo-v2.5": {
+  "cheapest": {
+   "cache_read": 0.0016,
+   "host": "aihubmix.com",
+   "id": "coding-xiaomi-mimo-v2.5",
+   "input": 0.08,
+   "output": 0.16
+  }
+ },
+ "xiaomi/mimo-v2.5-pro": {
+  "cheapest": {
+   "cache_read": 0.0016,
+   "host": "aihubmix.com",
+   "id": "coding-xiaomi-mimo-v2.5-pro",
+   "input": 0.2,
+   "output": 0.4
+  }
+ },
+ "xiaomi/mimo-v2.6-flash": {
+  "cheapest": {
+   "host": "api.vultrinference.com",
+   "id": "mimo-v2.6-flash-rl",
+   "input": 0.1,
+   "output": 0.25
+  },
+  "official": {
+   "cache_read": 0.0028,
+   "host": "api.xiaomimimo.com",
+   "id": "mimo-v2.6-flash",
+   "input": 0.14,
+   "output": 0.28
+  }
+ },
+ "xiaomi/mimo-v2.6-flash-mopd": {
+  "cheapest": {
+   "cache_read": 0.05,
+   "host": "ai-gateway.kilo.ai",
+   "id": "xiaomi/mimo-v2.6-flash-mopd",
+   "input": 0.5,
+   "output": 1
+  }
+ },
+ "xiaomi/mimo-v2.6-pro": {
+  "cheapest": {
+   "host": "router.huggingface.co",
+   "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+   "input": 0.387,
+   "output": 0.783
+  },
+  "official": {
+   "cache_read": 0.0036,
+   "host": "api.xiaomimimo.com",
+   "id": "mimo-v2.6-pro",
+   "input": 0.435,
+   "output": 0.87
+  }
+ },
+ "xiaomi/mimo-v2.6-pro-ultraspeed": {
+  "cheapest": {
+   "cache_read": 0.036,
+   "host": "ai-gateway.kilo.ai",
+   "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+   "input": 4.35,
+   "output": 8.7
+  },
+  "official": {
+   "cache_read": 0.036,
+   "host": "api.xiaomimimo.com",
+   "id": "mimo-v2.6-pro-ultraspeed",
+   "input": 4.35,
+   "output": 8.7
+  }
+ },
+ "z-ai/autoglm-phone-9b-multilingual": {
+  "cheapest": {
+   "host": "api.novita.ai",
+   "id": "zai-org/autoglm-phone-9b-multilingual",
+   "input": 0.035,
+   "output": 0.138
+  }
+ },
+ "z-ai/glm-4-32b-0414-128k": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "zai/glm-4-32b-0414-128k",
+   "input": 0.1,
+   "output": 0.1
+  },
+  "official": {
+   "host": "api.z.ai",
+   "id": "glm-4-32b-0414-128k",
+   "input": 0.1,
+   "output": 0.1
+  }
+ },
+ "z-ai/glm-4.5": {
+  "cheapest": {
+   "host": "llm.submodel.ai",
+   "id": "zai-org/GLM-4.5-FP8",
+   "input": 0.2,
+   "output": 0.8
+  },
+  "official": {
+   "cache_read": 0.11,
+   "host": "api.z.ai",
+   "id": "glm-4.5",
+   "input": 0.6,
+   "output": 2.2
+  }
+ },
+ "z-ai/glm-4.5-air": {
+  "cheapest": {
+   "cache_read": 0.0233,
+   "host": "zenmux.ai",
+   "id": "z-ai/glm-4.5-air",
+   "input": 0.1165,
+   "output": 0.2911
+  },
+  "official": {
+   "cache_read": 0.03,
+   "host": "api.z.ai",
+   "id": "glm-4.5-air",
+   "input": 0.2,
+   "output": 1.1
+  }
+ },
+ "z-ai/glm-4.5v": {
+  "cheapest": {
+   "host": "api.siliconflow.cn",
+   "id": "zai-org/GLM-4.5V",
+   "input": 0.14993479,
+   "output": 0.89960876
+  },
+  "official": {
+   "cache_read": 0.11,
+   "host": "api.z.ai",
+   "id": "glm-4.5v",
+   "input": 0.6,
+   "output": 1.8
+  }
+ },
+ "z-ai/glm-4.6": {
+  "cheapest": {
+   "cache_read": 0.0547948,
+   "host": "aihubmix.com",
+   "id": "glm-4.6",
+   "input": 0.273974,
+   "output": 1.095896
+  },
+  "official": {
+   "cache_read": 0.11,
+   "host": "api.z.ai",
+   "id": "glm-4.6",
+   "input": 0.6,
+   "output": 2.2
+  }
+ },
+ "z-ai/glm-4.6v": {
+  "cheapest": {
+   "cache_read": 0.0274,
+   "host": "aihubmix.com",
+   "id": "glm-4.6v",
+   "input": 0.137,
+   "output": 0.411
+  },
+  "official": {
+   "cache_read": 0.05,
+   "host": "api.z.ai",
+   "id": "glm-4.6v",
+   "input": 0.3,
+   "output": 0.9
+  }
+ },
+ "z-ai/glm-4.6v-flash": {
+  "cheapest": {
+   "cache_read": 0.0044,
+   "host": "zenmux.ai",
+   "id": "z-ai/glm-4.6v-flash",
+   "input": 0.0218,
+   "output": 0.2184
+  }
+ },
+ "z-ai/glm-4.7": {
+  "cheapest": {
+   "cache_read": 0.0547948,
+   "host": "aihubmix.com",
+   "id": "glm-4.7",
+   "input": 0.273974,
+   "output": 1.095896
+  },
+  "official": {
+   "cache_read": 0.11,
+   "host": "api.z.ai",
+   "id": "glm-4.7",
+   "input": 0.6,
+   "output": 2.2
+  }
+ },
+ "z-ai/glm-4.7-flash": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "api.edenai.run",
+   "id": "glm-4.7-flash",
+   "input": 0.06,
+   "output": 0.4
+  }
+ },
+ "z-ai/glm-4.7-flashx": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "ai-gateway.kilo.ai",
+   "id": "z-ai/glm-4.7-flashx",
+   "input": 0.06,
+   "output": 0.4
+  },
+  "official": {
+   "cache_read": 0.01,
+   "host": "api.z.ai",
+   "id": "glm-4.7-flashx",
+   "input": 0.07,
+   "output": 0.4
+  }
+ },
+ "z-ai/glm-5": {
+  "cheapest": {
+   "host": "api.vultrinference.com",
+   "id": "glm-5.x-menthol",
+   "input": 0.4,
+   "output": 1.75
+  },
+  "official": {
+   "cache_read": 0.2,
+   "host": "api.z.ai",
+   "id": "glm-5",
+   "input": 1,
+   "output": 3.2
+  }
+ },
+ "z-ai/glm-5-turbo": {
+  "cheapest": {
+   "host": "api.302.ai",
+   "id": "glm-5-turbo",
+   "input": 0.72,
+   "output": 3.2
+  },
+  "official": {
+   "cache_read": 0.24,
+   "host": "api.z.ai",
+   "id": "glm-5-turbo",
+   "input": 1.2,
+   "output": 4
+  }
+ },
+ "z-ai/glm-5.1": {
+  "cheapest": {
+   "cache_read": 0.013,
+   "host": "aihubmix.com",
+   "id": "coding-glm-5.1",
+   "input": 0.06,
+   "output": 0.22
+  },
+  "official": {
+   "cache_read": 0.26,
+   "host": "api.z.ai",
+   "id": "glm-5.1",
+   "input": 1.4,
+   "output": 4.4
+  }
+ },
+ "z-ai/glm-5.2": {
+  "cheapest": {
+   "cache_read": 0.0025,
+   "host": "api.ambient.xyz",
+   "id": "ambient/large",
+   "input": 0.045,
+   "output": 0.25
+  },
+  "official": {
+   "cache_read": 0.26,
+   "host": "api.z.ai",
+   "id": "glm-5.2",
+   "input": 1.4,
+   "output": 4.4
+  }
+ },
+ "z-ai/glm-5.3": {
+  "cheapest": {
+   "cache_read": 0.018,
+   "host": "api.edenai.run",
+   "id": "glm-5.3",
+   "input": 0.2,
+   "output": 0.64
+  },
+  "official": {
+   "cache_read": 0.26,
+   "host": "api.z.ai",
+   "id": "glm-5.3",
+   "input": 1.4,
+   "output": 4.4
+  }
+ },
+ "z-ai/glm-5.3-flash": {
+  "cheapest": {
+   "host": "gate.joingonka.ai",
+   "id": "zai-org/GLM-5.3-Flash",
+   "input": 0.006171,
+   "output": 0.018513
+  },
+  "official": {
+   "cache_read": 0.03,
+   "host": "api.z.ai",
+   "id": "glm-5.3-flash",
+   "input": 0.15,
+   "output": 0.5
+  }
+ },
+ "z-ai/glm-5.3-flashx": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "api.ofox.ai",
+   "id": "z-ai/glm-5.3-flashx",
+   "input": 0.15,
+   "output": 0.5
+  },
+  "official": {
+   "cache_read": 0.075,
+   "host": "api.z.ai",
+   "id": "glm-5.3-flashx",
+   "input": 0.37,
+   "output": 1.25
+  }
+ },
+ "z-ai/glm-5.3-flashx-legal": {
+  "cheapest": {
+   "cache_read": 0.08534,
+   "host": "open.bigmodel.cn",
+   "id": "glm-5.3-flashx-legal",
+   "input": 0.29943,
+   "output": 1.04801
+  },
+  "official": {
+   "cache_read": 0.075,
+   "host": "api.z.ai",
+   "id": "glm-5.3-flashx-legal",
+   "input": 0.37,
+   "output": 1.25
+  }
+ },
+ "z-ai/glm-5.3-prime": {
+  "cheapest": {
+   "cache_read": 0.336,
+   "host": "ai-gateway.kilo.ai",
+   "id": "z-ai/glm-5.3-prime",
+   "input": 1.68,
+   "output": 5.28
+  }
+ },
+ "z-ai/glm-5.3-uncensored": {
+  "cheapest": {
+   "cache_read": 0.3,
+   "host": "nano-gpt.com",
+   "id": "z-ai/glm-5.3-uncensored",
+   "input": 0.55,
+   "output": 1.4
+  }
+ },
+ "z-ai/glm-5.4": {
+  "cheapest": {
+   "cache_read": 0.299433,
+   "host": "tokenhub.tencentmaas.com",
+   "id": "glm-5.4",
+   "input": 1.19773,
+   "output": 4.192057
+  }
+ },
+ "z-ai/glm-5v-turbo": {
+  "cheapest": {
+   "cache_read": 0.169008,
+   "host": "aihubmix.com",
+   "id": "glm-5v-turbo",
+   "input": 0.7042,
+   "output": 3.09848
+  },
+  "official": {
+   "cache_read": 0.24,
+   "host": "api.z.ai",
+   "id": "glm-5v-turbo",
+   "input": 1.2,
+   "output": 4
+  }
+ }
+}

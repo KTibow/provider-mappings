@@ -495,7 +495,7 @@ model = "x-ai/grok-4.20"
 pin = "pinned"
 
 ["grok-4.20-multi-agent-0309"]
-model = "x-ai/grok-4.20-multi-agent-0309"
+model = "x-ai/grok-4.20-multi-agent"
 pin = "pinned"
 
 ["grok-4.3"]

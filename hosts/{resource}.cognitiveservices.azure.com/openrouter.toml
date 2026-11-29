@@ -110,11 +110,23 @@ pin = "pinned"
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
+["gpt-6.1-terra-dz"]
+model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
 ["gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
+["gpt-6.2-astra-dz"]
+model = "openai/gpt-6.2-astra"
+pin = "pinned"
+
 ["gpt-6.2-sol"]
+model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["gpt-6.2-sol-dz"]
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
@@ -137,22 +149,3 @@ pin = "pinned"
 ["text-embedding-3-small"]
 model = "openai/text-embedding-3-small"
 pin = "pinned"
-
-# ---------------------------------------------------------------------------
-# Rows below need a person to check them, so they are commented out.
-# Once verified, copy the row (uncommented) into manual.toml.
-
-# needs review: several OpenRouter models list this id (openai/gpt-6.1-terra, openai/gpt-6.1-terra-pro)
-# ["gpt-6.1-terra-dz"]
-# model = "openai/gpt-6.1-terra"
-# pin = "pinned"
-
-# needs review: several OpenRouter models list this id (openai/gpt-6.2-astra, openai/gpt-6.2-astra-pro)
-# ["gpt-6.2-astra-dz"]
-# model = "openai/gpt-6.2-astra"
-# pin = "pinned"
-
-# needs review: several OpenRouter models list this id (openai/gpt-6.2-sol, openai/gpt-6.2-sol-pro)
-# ["gpt-6.2-sol-dz"]
-# model = "openai/gpt-6.2-sol"
-# pin = "pinned"

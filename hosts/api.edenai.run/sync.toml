@@ -427,6 +427,10 @@ pin = "floating"
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
+["anthropic/claude-haiku-4-5-20251001"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
 ["anthropic/claude-haiku-5-5"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
@@ -436,6 +440,10 @@ model = "~anthropic/claude-haiku-latest"
 pin = "floating"
 
 ["anthropic/claude-opus-4-5"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
+["anthropic/claude-opus-4-5-20251101"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
@@ -462,6 +470,10 @@ pin = "pinned"
 ["anthropic/claude-opus-latest"]
 model = "~anthropic/claude-opus-latest"
 pin = "floating"
+
+["anthropic/claude-sonnet-4-5-20250929"]
+model = "anthropic/claude-sonnet-4.5"
+pin = "pinned"
 
 ["anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
@@ -3607,6 +3619,10 @@ model = "x-ai/grok-4.20"
 pin = "pinned"
 
 ["xai/grok-4.20-multi-agent"]
+model = "x-ai/grok-4.20-multi-agent"
+pin = "pinned"
+
+["xai/grok-4.20-multi-agent-0309"]
 model = "x-ai/grok-4.20-multi-agent"
 pin = "pinned"
 

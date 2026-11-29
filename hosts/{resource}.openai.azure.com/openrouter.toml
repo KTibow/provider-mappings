@@ -102,10 +102,15 @@ pin = "pinned"
 model = "openai/gpt-5-nano"
 pin = "pinned"
 
-["gpt-6-luna"]
-model = "openai/gpt-6-luna-decisions"
-pin = "pinned"
-
 ["openai/gpt-4o-mini"]
 model = "openai/gpt-4o-mini"
 pin = "pinned"
+
+# ---------------------------------------------------------------------------
+# Rows below need a person to check them, so they are commented out.
+# Once verified, copy the row (uncommented) into manual.toml.
+
+# needs review: native id is the name of openai/gpt-6-luna, not openai/gpt-6-luna-decisions
+# ["gpt-6-luna"]
+# model = "openai/gpt-6-luna-decisions"
+# pin = "pinned"

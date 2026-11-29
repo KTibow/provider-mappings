@@ -555,11 +555,11 @@ model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
 ["meta/llama-4-maverick"]
-model = "meta/llama-4-maverick-17b-instruct"
+model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
 ["meta/llama-4-scout"]
-model = "meta/llama-4-scout-17b-instruct"
+model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
 ["meta/muse-ember"]

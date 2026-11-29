@@ -150,6 +150,7 @@ aliases = ["x-ai/grok-4.20-0309-reasoning"]
 surplus_legacy = ["grok-4.20-beta"]
 
 ["x-ai/grok-4.20-multi-agent"]
+aliases = ["x-ai/grok-4.20-multi-agent-0309"]
 surplus_legacy = ["grok-4.20-multi-agent-beta"]
 
 # Moving aliases a host exposes that OpenRouter has no "~" router for.
@@ -198,6 +199,36 @@ aliases = ["amazon/nova-pro"]
 
 ["amazon/nova-2-lite-v1"]
 aliases = ["amazon/nova-2-lite"]
+
+["amazon/nova-premier-v1"]
+aliases = ["amazon/nova-premier"]
+
+# models.dev's ids for models OpenRouter lists under another name: Meta's own
+# vendor and size ("Llama-4-Maverick-17B-128E-Instruct"), Mistral's release dates
+# (Medium 3 is 2505, Small 3.2 is 2506).
+["meta-llama/llama-4-maverick"]
+aliases = ["meta/llama-4-maverick-17b-instruct"]
+
+["meta-llama/llama-4-scout"]
+aliases = ["meta/llama-4-scout-17b-instruct"]
+
+["mistralai/mistral-medium-3"]
+aliases = ["mistralai/mistral-medium-2505"]
+
+["mistralai/mistral-small-3.2-24b-instruct"]
+aliases = ["mistralai/mistral-small-2506"]
+
+# Anthropic's dated API ids, as resellers list them behind a vendor prefix
+# ("anthropic/claude-haiku-4-5-20251001"). OpenRouter's permaslug orders the name
+# differently (anthropic/claude-4.5-haiku-20251001), so nothing else matches them.
+["anthropic/claude-haiku-4.5"]
+aliases = ["claude-haiku-4-5-20251001"]
+
+["anthropic/claude-opus-4.5"]
+aliases = ["claude-opus-4-5-20251101"]
+
+["anthropic/claude-sonnet-4.5"]
+aliases = ["claude-sonnet-4-5-20250929"]
 
 # Models OpenRouter delisted before state/catalog.json started recording
 # delisted models (2026-11-11); other hosts still serve them. Later delistings

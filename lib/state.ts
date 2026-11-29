@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { REPORTS_DIR, STATE_DIR } from './paths.ts'
 import { byKey, stableJson, writeIfChanged } from './rows.ts'
+import type { Price } from './models.ts'
 
 /** A native id two sources (or one source, twice) map to different model ids. */
 export interface Conflict {
@@ -31,6 +32,17 @@ export const stateFile = (source: string) => path.join(STATE_DIR, `${source}.jso
 /** state/host-lists.json: host -> the keyless list URL the host sync reads. */
 export const LISTS_FILE = path.join(STATE_DIR, 'host-lists.json')
 export const readLists = (): Record<string, string> => (fs.existsSync(LISTS_FILE) ? (JSON.parse(fs.readFileSync(LISTS_FILE, 'utf8')) as Record<string, string>) : {})
+
+/** A price and the route that charges it. */
+export type PriceRef = Price & { host: string; id: string }
+/**
+ * state/prices.json: model id -> the prices models.dev lists for it (sync/modelsdev.ts):
+ * `official`, what the model's maker charges on its own API, and `cheapest`, the
+ * lowest any provider charges.
+ */
+export type Prices = Record<string, { official?: PriceRef; cheapest?: PriceRef }>
+export const PRICES_FILE = path.join(STATE_DIR, 'prices.json')
+export const readPrices = (): Prices => (fs.existsSync(PRICES_FILE) ? (JSON.parse(fs.readFileSync(PRICES_FILE, 'utf8')) as Prices) : {})
 
 export function readState(source: string): SourceState {
   const f = stateFile(source)

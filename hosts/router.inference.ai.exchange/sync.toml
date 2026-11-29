@@ -399,6 +399,10 @@ pin = "pinned"
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
+["gemini-4-neon"]
+model = "google/gemini-4-neon"
+pin = "pinned"
+
 ["gemini-embedding-001"]
 model = "google/gemini-embedding-001"
 pin = "pinned"
@@ -595,8 +599,16 @@ pin = "pinned"
 model = "openai/gpt-5.1"
 pin = "pinned"
 
+["gpt-5.1-2025-11-13"]
+model = "openai/gpt-5.1"
+pin = "pinned"
+
 ["gpt-5.1-codex"]
 model = "openai/gpt-5.1-codex"
+pin = "pinned"
+
+["gpt-5.1-codex-max"]
+model = "openai/gpt-5.1-codex-max"
 pin = "pinned"
 
 ["gpt-5.1-codex-mini"]
@@ -628,56 +640,63 @@ model = "openai/gpt-6-astra"
 pin = "pinned"
 
 ["gpt-6-astra-pro"]
-model = "openai/gpt-6-astra-pro"
+model = "openai/gpt-6-astra"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6-luna"]
 model = "openai/gpt-6-luna"
 pin = "pinned"
 
 ["gpt-6-luna-pro"]
-model = "openai/gpt-6-luna-pro"
+model = "openai/gpt-6-luna"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6-sol"]
 model = "openai/gpt-6-sol"
 pin = "pinned"
 
 ["gpt-6-sol-pro"]
-model = "openai/gpt-6-sol-pro"
+model = "openai/gpt-6-sol"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6.1-sol"]
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
 ["gpt-6.1-sol-pro"]
-model = "openai/gpt-6.1-sol-pro"
+model = "openai/gpt-6.1-sol"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6.1-terra"]
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
 ["gpt-6.1-terra-pro"]
-model = "openai/gpt-6.1-terra-pro"
+model = "openai/gpt-6.1-terra"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
 ["gpt-6.2-astra-pro"]
-model = "openai/gpt-6.2-astra-pro"
+model = "openai/gpt-6.2-astra"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
 ["gpt-6.2-sol-pro"]
-model = "openai/gpt-6.2-sol-pro"
+model = "openai/gpt-6.2-sol"
 pin = "pinned"
+mode = "pro"
 
 ["gpt-astra-latest"]
 model = "~openai/gpt-astra-latest"
@@ -716,10 +735,6 @@ model = "ibm-granite/granite-4.2-8b"
 pin = "pinned"
 
 ["grok-4.20"]
-model = "x-ai/grok-4.20"
-pin = "pinned"
-
-["grok-4.20-0309-reasoning"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
 
@@ -999,6 +1014,10 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
+["mistral-large-4.0"]
+model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
 ["mistral-medium-3.5"]
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
@@ -1077,10 +1096,6 @@ pin = "pinned"
 
 ["muse-spark-open"]
 model = "meta/muse-spark-open"
-pin = "pinned"
-
-["muse-wonder"]
-model = "meta/muse-wonder"
 pin = "pinned"
 
 ["mythomax-l2-13b"]

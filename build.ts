@@ -1,6 +1,6 @@
 /**
  * Merge every hosts/<host>/<source>.toml into dist/:
- *   model-hosts.json  { "<host>": { "<native id>": { model, pin, current?, quant?, free? } } }
+ *   model-hosts.json  { "<host>": { "<native id>": { model, pin, current?, quant?, free?, mode? } } }
  *   unmapped.json     { "<host>": { "<native id>": ["<source>", ...] } }
  *   conflicts.json    [{ host, id, chosen: { source, model }, others: [...] }]
  *   needs-review.json [{ host, id, model, reason, source }]
@@ -18,12 +18,12 @@ import { Registry, readCatalogFile, splitVariant, variantRoot, type Catalog } fr
 import { loadAliases, resolveHost } from './lib/host.ts'
 import { DIST_DIR, ROOT, SOURCES, STATE_DIR, isMain } from './lib/paths.ts'
 import { byKey, readRowsFile, stableJson } from './lib/rows.ts'
-import { readLists, readReports, readState, type Conflict } from './lib/state.ts'
+import { readLists, readPrices, readReports, readState, type Conflict, type PriceRef } from './lib/state.ts'
 import hostConfig from './sync/host-config.ts'
 import { loadHostFiles, merge, type HostFiles } from './lib/store.ts'
 
 export interface BuildOutput {
-  modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true }>>
+  modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true; mode?: string }>>
   unmapped: Record<string, Record<string, string[]>>
   conflicts: Conflict[]
   needsReview: { host: string; id: string; model: string; reason: string; source: string }[]
@@ -80,6 +80,13 @@ export interface ModelEntry {
   /** Input and output modalities, as OpenRouter lists them (e.g. ["text","image"] -> ["text"]). */
   input?: string[]
   output?: string[]
+  /**
+   * What to measure a discount against, in USD per 1M tokens: the price on the
+   * maker's own API ("official"), else OpenRouter's listed price ("openrouter"),
+   * else the lowest any models.dev provider lists ("cheapest"). `host` and `id`
+   * say which route charges it. Not for media models, which are not priced per token.
+   */
+  reference_price?: PriceRef & { from: 'official' | 'openrouter' | 'cheapest' }
   /** Hosts with at least one row for it. */
   hosts: number
 }
@@ -103,7 +110,7 @@ export function build(files: HostFiles): BuildOutput {
   const modelHosts: BuildOutput['modelHosts'] = {}
   for (const [host, m] of rows) {
     const out: BuildOutput['modelHosts'][string] = {}
-    for (const [id, r] of m) out[id] = { model: r.model, pin: r.pin, ...(r.current ? { current: r.current } : {}), ...(r.quant ? { quant: r.quant } : {}), ...(r.free ? { free: true as const } : {}) }
+    for (const [id, r] of m) out[id] = { model: r.model, pin: r.pin, ...(r.current ? { current: r.current } : {}), ...(r.quant ? { quant: r.quant } : {}), ...(r.free ? { free: true as const } : {}), ...(r.mode ? { mode: r.mode } : {}) }
     modelHosts[host] = out
   }
 
@@ -138,6 +145,7 @@ export function build(files: HostFiles): BuildOutput {
     }
   const reg = Registry.load(readCatalog(), undefined, used.keys())
   const aliasMap = reg.aliasesOf()
+  const prices = readPrices()
   const models: Record<string, ModelEntry> = {}
   const surplusLegacy: Record<string, string> = {}
   // "ByteDance: Seedance 2.0 (image-to-video)": a variant is named after its model.
@@ -164,6 +172,13 @@ export function build(files: HostFiles): BuildOutput {
     if (c?.floating || id.startsWith('~')) e.floating = true
     if (c?.input) e.input = c.input
     if (c?.output) e.output = c.output
+    const p = prices[id]
+    const listed = reg.catalog[id]?.price
+    if (!c?.output?.some((o) => ['image', 'video', 'audio'].includes(o))) {
+      if (p?.official) e.reference_price = { ...p.official, from: 'official' }
+      else if (listed) e.reference_price = { ...listed, host: 'openrouter.ai', id, from: 'openrouter' }
+      else if (p?.cheapest) e.reference_price = { ...p.cheapest, from: 'cheapest' }
+    }
     // Every catalog id that is this model.
     const legacy = new Set(d?.surplusLegacy ?? [])
     const other = (aliasMap.get(id) ?? []).filter((a) => a !== short && !legacy.has(a))

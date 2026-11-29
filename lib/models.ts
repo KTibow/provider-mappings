@@ -103,6 +103,7 @@ export interface OrModel {
   canonical_slug: string
   hugging_face_id?: string | null
   name?: string
+  description?: string
   created?: number
   pricing?: Record<string, unknown>
   architecture?: { input_modalities?: string[]; output_modalities?: string[] }
@@ -138,6 +139,26 @@ export function baseModels(models: OrModel[]): OrModel[] {
   return [...bySlug.values()]
 }
 
+/** A token price, in USD per 1M tokens. */
+export interface Price {
+  input: number
+  output: number
+  cache_read?: number
+  cache_write?: number
+}
+
+/**
+ * A price from an upstream's fields, times `scale` to make it USD per 1M tokens.
+ * Undefined when it is not a token price: nothing charged (media models, free
+ * tiers, subscription plans) or not a number (OpenRouter's "-1" for its routers).
+ */
+export function toPrice(p: { input?: unknown; output?: unknown; cache_read?: unknown; cache_write?: unknown } | undefined, scale = 1): Price | undefined {
+  const n = (v: unknown) => (v === undefined || v === null || v === '' ? NaN : +(Number(v) * scale).toPrecision(10))
+  const [input, output, read, write] = [n(p?.input), n(p?.output), n(p?.cache_read), n(p?.cache_write)]
+  if (!(input >= 0 && output >= 0 && input + output > 0)) return undefined
+  return { input, output, ...(read > 0 ? { cache_read: read } : {}), ...(write > 0 ? { cache_write: write } : {}) }
+}
+
 /** What we keep of the catalog (state/catalog.json), keyed by model id. */
 export interface CatalogEntry {
   /** OpenRouter's permaslug: the checkpoint behind the id. Absent for "~" aliases. */
@@ -156,6 +177,15 @@ export interface CatalogEntry {
   /** What goes in and comes out: ["text","image"] -> ["text"], ["text"] -> ["embeddings"], ... */
   input?: string[]
   output?: string[]
+  /**
+   * The model this id is a reasoning mode of, when OpenRouter says so itself:
+   * "GPT-6.2 Sol Pro is the same underlying model as [GPT-6.2 Sol](…), served with
+   * `reasoning.mode` set to `pro`". OpenAI has no "gpt-6.2-sol-pro" to call (unlike
+   * "gpt-5.5-pro", a model of its own), so the id is a name of that model, not a model.
+   */
+  same_as?: string
+  /** OpenRouter's listed price for the model (roughly its cheapest endpoint). */
+  price?: Price
 }
 export type Catalog = Record<string, CatalogEntry>
 
@@ -191,6 +221,10 @@ export function toCatalog(models: OrModel[], previous: Catalog = {}, today = new
     if (old && old !== id) for (const f of [old, ...(previous[old]?.formerly ?? [])]) formerly.add(f)
     formerly.delete(id)
     if (formerly.size) e.formerly = [...formerly].sort()
+    const same = m.description?.match(/ is the same underlying model as \[[^\]]*\]\(https:\/\/openrouter\.ai\/([^)\s]+)\)/)?.[1]
+    if (same && same !== id) e.same_as = same
+    const price = id === m.id ? toPrice({ input: m.pricing?.prompt, output: m.pricing?.completion, cache_read: m.pricing?.input_cache_read, cache_write: m.pricing?.input_cache_write }, 1e6) : undefined
+    if (price) e.price = price
     out[id] = e
   }
   for (const m of models) if (m.id.startsWith('~')) out[m.id] = { ...(m.name ? { name: m.name } : {}), floating: true }
@@ -198,6 +232,7 @@ export function toCatalog(models: OrModel[], previous: Catalog = {}, today = new
   const renamed = new Set(Object.values(out).flatMap((e) => e.formerly ?? []))
   for (const [id, e] of Object.entries(previous))
     if (!(id in out) && !renamed.has(id) && !isOpenRouterRouter(id)) out[id] = { ...e, delisted: e.delisted ?? today }
+  for (const e of Object.values(out)) if (e.same_as && (!out[e.same_as] || out[e.same_as]!.same_as)) delete e.same_as
   return out
 }
 
@@ -244,6 +279,8 @@ export class Registry {
   private exact = new Map<string, string>()
   private short = new Map<string, string | null>()
   private floatingShort = new Map<string, string | null>()
+  /** model id -> the OpenRouter ids that are it in a reasoning mode (same_as). */
+  private modes = new Map<string, string[]>()
 
   /** `extra`: model ids only seen in rows (e.g. from models.dev), so their short names resolve too. */
   constructor(catalog: Catalog, declared = new Map<string, Declared>(), problems?: string[], extra: Iterable<string> = []) {
@@ -259,6 +296,13 @@ export class Registry {
     for (const [id, d] of declared) {
       for (const a of d.aliases) put(a, id, `alias of ${id}`)
       for (const a of d.surplusLegacy) put(a, id, `legacy Surplus id of ${id}`)
+    }
+    // An OpenRouter id that is another model in a reasoning mode names that model (see same_as).
+    for (const [id, e] of Object.entries(catalog)) {
+      if (!e.same_as || this.exact.has(id.toLowerCase())) continue
+      const model = this.explicit(e.same_as) ?? e.same_as
+      this.exact.set(id.toLowerCase(), model)
+      this.modes.set(model, [...(this.modes.get(model) ?? []), id])
     }
     this.extra = [...extra].filter((id) => !(id in catalog) && !declared.has(id))
     const all = [...Object.keys(catalog), ...declared.keys(), ...this.extra]
@@ -375,8 +419,34 @@ export class Registry {
     return this.floatingShort.get(last) ?? this.floatingShort.get(shortName(n)) ?? (last.endsWith('-latest') ? undefined : this.floatingShort.get(`${last}-latest`)) ?? undefined
   }
 
+  /** Every model id. Not an OpenRouter id that names another model (same_as, or merged in model-aliases.toml). */
   ids(): string[] {
-    return [...new Set([...Object.keys(this.catalog), ...this.declared.keys(), ...this.extra])]
+    return [...new Set([...Object.keys(this.catalog), ...this.declared.keys(), ...this.extra])].filter((id) => this.explicit(id) === id)
+  }
+
+  /**
+   * The reasoning mode a native id is fixed to: "pro" for "openai-gpt-62-sol-pro"
+   * under openai/gpt-6.2-sol, from the OpenRouter id that is the model in that
+   * mode (same_as). The row says so (`mode`).
+   */
+  modeOf(nativeId: string, model: string): string | undefined {
+    const have = words(nativeId.slice(nativeId.lastIndexOf('/') + 1))
+    const base = `${shortName(model)}-`
+    for (const id of this.modes.get(model) ?? []) {
+      const mode = shortName(id).startsWith(base) ? shortName(id).slice(base.length) : undefined
+      if (mode && [...words(mode)].every((w) => have.has(w))) return mode
+    }
+    return undefined
+  }
+
+  /**
+   * tierMismatch against the model's id and the ids that are it in a reasoning
+   * mode (same_as): "openai-gpt-62-sol-pro" is openai/gpt-6.2-sol in pro mode,
+   * not a tier of it.
+   */
+  tierMismatch(nativeId: string, model: string): string | undefined {
+    const miss = tierMismatch(nativeId, model)
+    return miss && (this.modes.get(model) ?? []).every((mode) => tierMismatch(nativeId, mode)) ? miss : undefined
   }
 
   /** model id -> other names that resolve to it, for models.json. */
@@ -388,7 +458,7 @@ export class Registry {
       out.get(id)!.add(n)
     }
     for (const [id, d] of this.declared) for (const a of [...d.aliases, ...d.surplusLegacy]) add(id, a)
-    for (const [id, e] of Object.entries(this.catalog)) for (const f of e.formerly ?? []) add(this.explicit(id)!, f)
+    for (const [id, e] of Object.entries(this.catalog)) for (const f of [id, ...(e.formerly ?? [])]) add(this.explicit(id)!, f)
     for (const [s, id] of this.short) if (id && !this.exact.has(s)) add(id, s)
     return new Map([...out].map(([k, v]) => [k, [...v].sort()]))
   }
@@ -531,8 +601,12 @@ export async function loadRegistry(): Promise<{ reg: Registry; models: OrModel[]
  * it in manual.toml. "distill" is here too: "deepseek-r1-distill-qwen-32b" is a
  * different model from "deepseek-r1", and so are fine-tunes ("-abliterated",
  * "-uncensored", "-heretic"): models.dev links some of them to their base model.
+ * "pro" is usually a model of its own ("gpt-5.5-pro"); where it is only a
+ * reasoning mode, the registry knows the id as the model's name (Registry.tierMismatch).
  * "web" (a host's web-search offer, "glm-4.7:web") is a different product, and
  * so are "lightning" (MiniMax's highspeed tier), "flashx" (Z.ai's faster Flash),
+ * "prime" (Alibaba's faster tier, twice the price: "kimi-k3.1-pro-prime"; OpenRouter
+ * lists "glm-5.3-prime" as a model of its own),
  * "ultra", "spot" and "economy" (serving tiers; Volcengine and BytePlus sell
  * "deepseek-v4-1-flash-economy-261017" beside the plain id), "cost" (flow7's
  * "…:low-cost" routes, a tenth of its "…:official" price) and "contributor" (Meta's Muse Spark
@@ -540,7 +614,7 @@ export async function loadRegistry(): Promise<{ reg: Registry; models: OrModel[]
  * "-non-reasoning"): reasoning switched off is not the model, which reasons by default.
  * "free" is not one: a free tier is the same model (isFree).
  */
-const TIER_WORDS = new Set(['fast', 'faster', 'highspeed', 'ultrafast', 'ultraspeed', 'speed', 'flex', 'turbo', 'priority', 'batch', 'e2ee', 'lite', 'mini', 'nano', 'pro', 'max', 'distill', 'distilled', 'lightning', 'flashx', 'ultra', 'spot', 'economy', 'cost', 'contributor', 'abliterated', 'uncensored', 'heretic', 'web', 'non'])
+const TIER_WORDS = new Set(['fast', 'faster', 'highspeed', 'ultrafast', 'ultraspeed', 'speed', 'flex', 'turbo', 'priority', 'batch', 'e2ee', 'lite', 'mini', 'nano', 'pro', 'max', 'distill', 'distilled', 'lightning', 'flashx', 'prime', 'ultra', 'spot', 'economy', 'cost', 'contributor', 'abliterated', 'uncensored', 'heretic', 'web', 'non'])
 const words = (s: string) => new Set(s.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean))
 
 /** An id with reasoning switched off ("grok-4.20-0309-non-reasoning"): never a model id of its own. */

@@ -11,7 +11,7 @@ model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["glm-5.3-prime"]
-model = "z-ai/glm-5.3"
+model = "z-ai/glm-5.3-prime"
 pin = "pinned"
 
 ["kimi-k3"]
@@ -19,10 +19,6 @@ model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["kimi-k3.1-pro-prime"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 

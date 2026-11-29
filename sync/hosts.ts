@@ -35,7 +35,7 @@ import { candidates, listIds } from '../lib/discover.ts'
 import { loadAliases, resolveHost } from '../lib/host.ts'
 import { BIG_LIST, defaults, type HostDef, type Listed } from '../lib/hostsync.ts'
 import { getJson } from '../lib/http.ts'
-import { isFree, loadRegistry, registryMatcher, operationOf, settlePin, splitFree, splitVariant, tierMismatch, withOperation, type MatchVia, type Matcher, type Registry } from '../lib/models.ts'
+import { isFree, loadRegistry, registryMatcher, operationOf, settlePin, splitFree, splitVariant, withOperation, type MatchVia, type Matcher, type Registry } from '../lib/models.ts'
 import { HOSTS_DIR, STATE_DIR, hostFile, isMain, servedFile, type Source } from '../lib/paths.ts'
 import { byKey, formatRows, readRowsFile, stableJson, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
 import { LISTS_FILE, readLists, readState, writeReport, writeState, type Drop } from '../lib/state.ts'
@@ -127,6 +127,7 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     // "x:edit": the model x maps to, as that operation; "x:free": the model x maps
     // to, free. (Not when the id itself names a model: a model OpenRouter lists
     // only as ":free" is that model, and its row is free too.)
+    const moded = (model: string, known?: string) => { const mode = known ?? reg.modeOf(id, model); return mode ? { mode } : {} }
     const variant = reg.explicit(id) ? undefined : (splitVariant(id) ?? (splitFree(id) ? ([splitFree(id)!, 'free'] as const) : undefined))
     if (variant) {
       const [baseId, v] = variant
@@ -134,7 +135,7 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
       if (base && (v === 'free' || !base.model.startsWith('~'))) {
         via.exact++
         const quant = (def?.quant ?? defaults.quant)(m)
-        rows.set(id, { model: v === 'free' ? base.model : `${base.model}:${v}`, pin: base.pin, ...(quant ? { quant } : {}), ...(v === 'free' || base.free ? { free: true as const } : {}) })
+        rows.set(id, { model: v === 'free' ? base.model : `${base.model}:${v}`, pin: base.pin, ...(quant ? { quant } : {}), ...(v === 'free' || base.free ? { free: true as const } : {}), ...moded(base.model, base.mode) })
       } else unmapped.push(id)
       continue
     }
@@ -144,7 +145,7 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     if (up) {
       via.mirror++
       const quant = (def?.quant ?? defaults.quant)(m)
-      rows.set(id, { model: up.model, pin: up.pin, ...(quant ? { quant } : {}), ...free })
+      rows.set(id, { model: up.model, pin: up.pin, ...(quant ? { quant } : {}), ...free, ...moded(up.model, up.mode) })
       continue
     }
     const hints = [id, ...(def?.hints?.(m) ?? []).filter((h): h is string => typeof h === 'string' && h.length > 0)]
@@ -169,7 +170,7 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     }
     // Never let a heuristic fold a tier ("-fast", "e2ee-") into its base model.
     const name = def?.name?.(m)
-    if (model && !(how === 'explicit' && reg.explicit(id)) && (tierMismatch(id, model) || (name && tierMismatch(name.replace(/\s+/g, '-'), model)))) model = undefined
+    if (model && !(how === 'explicit' && reg.explicit(id)) && (reg.tierMismatch(id, model) || (name && reg.tierMismatch(name.replace(/\s+/g, '-'), model)))) model = undefined
     // A moving native id only goes live under a "~" model id.
     const settled = model ? settlePin(reg, id, model, (def?.pin ?? defaults.pin)(m)) : undefined
     if (!settled || !how) {
@@ -184,7 +185,7 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     // unless model-aliases.toml names the id ("runway-gen4-turbo": its model only
     // does image-to-video).
     const op = operationOf(id) ?? (how === 'explicit' ? undefined : def?.operation?.(m))
-    rows.set(id, { ...settled, model: withOperation(id, settled.model, op), ...(quant ? { quant } : {}), ...free })
+    rows.set(id, { ...settled, model: withOperation(id, settled.model, op), ...(quant ? { quant } : {}), ...free, ...moded(settled.model) })
   }
   return { rows, unmapped, via }
 }

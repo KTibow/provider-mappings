@@ -27,7 +27,7 @@ model = "meta/llama-3.2-11b-vision-instruct"
 pin = "pinned"
 
 ["@cf/meta/llama-4-scout-17b-16e-instruct"]
-model = "meta/llama-4-scout-17b-instruct"
+model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
 ["@cf/meta/llama-guard-3-8b"]

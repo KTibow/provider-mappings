@@ -15,8 +15,9 @@
  */
 import fs from 'node:fs'
 import path from 'node:path'
-import { Registry, baseModels, fetchOrModels, normalizedForms, settlePin, shortName, tierMismatch, toCatalog, type Catalog, type OrModel } from '../lib/models.ts'
+import { Registry, baseModels, fetchOrModels, normalizedForms, settlePin, shortName, toCatalog, type Catalog, type OrModel } from '../lib/models.ts'
 import { loadAliases, parseBaseUrl, resolveHost } from '../lib/host.ts'
+import { undatedAlias } from '../lib/store.ts'
 import { SDK_DEFAULT_BASE, fillHostVariables } from '../lib/sdk-hosts.ts'
 import { probeHour } from '../lib/discover.ts'
 import { getJson } from '../lib/http.ts'
@@ -217,7 +218,9 @@ async function main() {
   // Busy and new models every hour; every other model once a day, in an hour
   // picked by its name (rows of models not fetched this run are kept).
   const hour = new Date().getUTCHours()
+  // Not an id that is another model in a reasoning mode (same_as): its endpoints are that model's.
   const selected = catalog
+    .filter((m) => !newCatalog[m.id]?.same_as)
     .filter((m) => (spend.get(m.canonical_slug) ?? 0) >= MIN_MONTHLY_USD || (m.created ?? 0) >= newSince || probeHour(m.canonical_slug) === hour || (process.env.OPENROUTER_ALL === '1'))
     .sort((a, b) => (spend.get(b.canonical_slug) ?? 0) - (spend.get(a.canonical_slug) ?? 0) || byKey(a.canonical_slug, b.canonical_slug))
   console.log(`openrouter: ${catalog.length} models, ${selected.length} selected (>= $${MIN_MONTHLY_USD}/month, added in the last ${NEW_MODEL_DAYS} days, or due for their daily refresh)`)
@@ -281,9 +284,14 @@ async function main() {
       // The same rule the other syncs follow: OpenRouter files some tiers under the
       // base model ("kimi-k2.7-code-highspeed"); those wait for a person.
       // ...unless model-aliases.toml names the id explicitly (Tencent's "hy-mt2-lite" is its 1.8B).
-      const tier = reg.explicit(nativeId) === row.model ? undefined : tierMismatch(nativeId, row.model)
+      const tier = reg.explicit(nativeId) === row.model ? undefined : reg.tierMismatch(nativeId, row.model)
       const tierReason = tier ? `native id has "${tier}", which ${row.model} lacks: a tier or variant, not the model itself` : undefined
-      const reason = reviewReason(e) ?? movingReason ?? tierReason
+      // An id that is another model's own name: OpenRouter's product on another API
+      // of that model (Azure's "gpt-6-luna" under GPT-6 Luna Decisions), or another
+      // checkpoint. Not an undated name the host resolves to a dated checkpoint.
+      const named = reg.resolve(nativeId)
+      const nameReason = named && named !== row.model && !row.model.startsWith('~') && !undatedAlias(nativeId, row.model) ? `native id is the name of ${named}, not ${row.model}` : undefined
+      const reason = reviewReason(e) ?? movingReason ?? tierReason ?? nameReason
       const k = `${host}\0${nativeId}`
       if (!claims.has(k)) claims.set(k, { host, id: nativeId, list: [] })
       claims.get(k)!.list.push({ model: row.model, slug: m.canonical_slug, row, reason })

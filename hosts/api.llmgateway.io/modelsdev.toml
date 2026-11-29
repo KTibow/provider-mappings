@@ -295,11 +295,11 @@ model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"
 
 ["aws-bedrock/llama-4-maverick-17b-instruct"]
-model = "meta/llama-4-maverick-17b-instruct"
+model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
 ["aws-bedrock/llama-4-scout-17b-instruct"]
-model = "meta/llama-4-scout-17b-instruct"
+model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
 ["aws-bedrock/pixtral-large-2502"]
@@ -1514,10 +1514,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["kimi-k3.1-pro-prime"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
 ["ling-3.0-flash"]
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
@@ -1535,11 +1531,11 @@ model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"
 
 ["llama-4-maverick-17b-instruct"]
-model = "meta/llama-4-maverick-17b-instruct"
+model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
 ["llama-4-scout-17b-instruct"]
-model = "meta/llama-4-scout-17b-instruct"
+model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
 ["luminal/deepseek-v4.1-flash"]
@@ -1679,7 +1675,7 @@ model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
 
 ["mistral-small-2506"]
-model = "mistralai/mistral-small-2506"
+model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
 ["mistral-small-2603"]
@@ -1735,7 +1731,7 @@ model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
 
 ["mistral/mistral-small-2506"]
-model = "mistralai/mistral-small-2506"
+model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
 ["mistral/mistral-small-2603"]
@@ -1891,11 +1887,11 @@ model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
 ["novita/llama-4-maverick-17b-instruct"]
-model = "meta/llama-4-maverick-17b-instruct"
+model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
 ["novita/llama-4-scout-17b-instruct"]
-model = "meta/llama-4-scout-17b-instruct"
+model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
 ["novita/minimax-m2.5"]

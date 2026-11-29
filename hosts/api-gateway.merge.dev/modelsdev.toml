@@ -327,7 +327,7 @@ model = "~mistralai/mistral-large-latest"
 pin = "floating"
 
 ["mistral/mistral-medium-2505"]
-model = "mistralai/mistral-medium-2505"
+model = "mistralai/mistral-medium-3"
 pin = "pinned"
 
 ["mistral/mistral-small-latest"]
