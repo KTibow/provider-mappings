@@ -63,11 +63,13 @@ To view it locally, run `pnpm preview`.
   reasoning tokens of the plain id, so don't route a plain request to it.
 - **`main`**: on an id that is a variant of another id the host has for the same
   model, that other id. A router's `alibaba/deepseek-v4-pro` (one upstream),
-  `claude-opus-4-5:thinking`, Bedrock's `eu.amazon.nova-lite-v1:0` (one region)
+  Bedrock's `eu.amazon.nova-lite-v1:0` (one region)
   and `gpt-5-2025-08-07` (a snapshot) each have a plainer id beside them
-  (`deepseek-v4-pro`, `claude-opus-4-5`, `amazon.nova-lite-v1:0`, `gpt-5`), and
+  (`deepseek-v4-pro`, `amazon.nova-lite-v1:0`, `gpt-5`), and
   that is their `main`. So does a second spelling (`anthropic/claude-opus-4-6`
-  beside `claude-opus-4.6`). The build works it out from the host's own rows: an
+  beside `claude-opus-4.6`). A reasoning switch goes the other way: models
+  reason by default, so beside `claude-opus-4-5:thinking` it is the plain
+  `claude-opus-4-5` that is the variant (it may run with reasoning off). The build works it out from the host's own rows: an
   id is a variant only when the plainer id is there too. A row without `main`,
   `free` or `mode` is the model's main id on that host. A model has several such
   rows when the host has no id of its own for it, only one per upstream

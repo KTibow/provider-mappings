@@ -288,7 +288,9 @@ function elided(id, main, model) {
   // A version's dot, dash and underscore are one spelling ("5.1", "5-1").
   const flat = (x) => x.toLowerCase().replace(/[._]/g, '-')
   if (flat(id) === flat(main)) return null
-  const cores = [main, main.replace(/^auto\//i, ''), main.slice(main.lastIndexOf('/') + 1)]
+  // The main id may carry a reasoning switch the narrowed id lacks ("alibaba/x" under "x:thinking").
+  const bare = main.replace(/[:_-](thinking|reasoning)$/i, '')
+  const cores = [main, main.replace(/^auto\//i, ''), main.slice(main.lastIndexOf('/') + 1), bare, bare.slice(bare.lastIndexOf('/') + 1)]
   for (const core of cores) {
     const i = flat(id).indexOf(flat(core))
     if (i >= 0 && core.length >= 3 && id.length > core.length) return id.slice(0, i) + '…' + id.slice(i + core.length)
@@ -300,7 +302,7 @@ function shape(items) {
   const narrows = (x) => (x.main && ids.has(x.main) ? x.main : null)
   const sorted = items.slice().sort((a, b) => RANK[kindOf(a)] - RANK[kindOf(b)] || !!narrows(a) - !!narrows(b) || a.native.length - b.native.length || a.native.localeCompare(b.native))
   const primary = sorted[0], kind = kindOf(primary)
-  const s = { primary, peers: [], narrowed: [], spelled: [], mode: [], free: [], moving: [] }
+  const s = { primary, peers: [], narrowed: [], spelled: [], plain: [], mode: [], free: [], moving: [] }
   for (const x of sorted.slice(1)) {
     const k = kindOf(x)
     if (k !== kind) {
@@ -311,7 +313,9 @@ function shape(items) {
       s[k].push({ x, label, what: k === 'free' ? 'free tier' : k === 'mode' ? `fixed to ${x.mode} mode` : `moving alias (${x.via}); serves this checkpoint today` })
     } else if (narrows(x)) {
       const label = elided(x.native, x.main, x.model)
+      const gone = added(x.main, x.native, x.model)
       if (label) s.narrowed.push({ x, label, what: `a narrowed ${x.main}` })
+      else if (gone === 'thinking' || gone === 'reasoning') s.plain.push({ x, label: x.native, what: `${x.main} without its reasoning switch: it may run with reasoning off` })
       else s.spelled.push({ x, label: x.native, what: `another spelling of ${x.main}` })
     }
     else s.peers.push({ x, label: x.native, what: 'another main id: this host has no single id for the model' })
@@ -325,6 +329,7 @@ function alsoCell(s) {
     s.peers.length && [el('span', { class: 'g', title: 'This host has no single id for the model: these are equal routes, usually one per upstream' }, 'or'), chips(s.peers, 'peer')],
     s.narrowed.length && [el('span', { class: 'g', title: 'The same model through one upstream, region, snapshot or reasoning switch' }, 'narrowed'), chips(s.narrowed, '')],
     s.spelled.length && [el('span', { class: 'g', title: 'The same id, spelled another way' }, 'also'), chips(s.spelled, 'peer')],
+    s.plain.length && [el('span', { class: 'g', title: 'The id without its reasoning switch. Models reason by default, so the switched-on id is the main one; this one may run with reasoning off' }, 'no switch'), chips(s.plain, 'peer')],
     s.mode.length && chips(s.mode, 'mode'),
     s.free.length && chips(s.free, 'free'),
     s.moving.length && chips(s.moving, 'moving'),
@@ -433,6 +438,7 @@ function overview() {
     el('dl', { class: 'legend' },
       el('dt', {}, el('span', { class: 'mono' }, 'kimi-k3')), el('dd', {}, 'The id to send: the host\'s main id for the model. Click any id to copy it.'),
       el('dt', {}, el('span', { class: 'faint', style: 'font-size:11px;margin-right:5px' }, 'narrowed'), demo('', 'alibaba/…'), ' ', demo('', '…@eu')), el('dd', {}, 'The same model through one upstream, region, snapshot or reasoning switch. The chip is the id with the main id written as “…”; click to copy the whole id.'),
+      el('dt', {}, el('span', { class: 'faint', style: 'font-size:11px;margin-right:5px' }, 'no switch'), demo('peer', 'kimi-k3')), el('dd', {}, 'Beside an id with reasoning switched on (“kimi-k3:thinking”, the main id), the plain one. It may run with reasoning off.'),
       el('dt', {}, demo('free', 'free')), el('dd', {}, 'The host\'s free tier of the model: no charge, usually tighter limits.'),
       el('dt', {}, demo('mode', 'pro mode')), el('dd', {}, 'The model fixed to a reasoning mode. It spends several times the reasoning tokens of the main id.'),
       el('dt', {}, demo('moving', 'floating')), el('dd', {}, 'A moving alias: the host can repoint it to a newer checkpoint.'),

@@ -3317,11 +3317,12 @@
  },
  "moonshotai/kimi-k3.1-pro": {
   "cheapest": {
-   "cache_read": 0.2,
-   "host": "openrouter.ai",
-   "id": "moonshotai/kimi-k3.1-pro",
-   "input": 0.2403,
-   "output": 8.4023
+   "cache_read": 0.0778,
+   "cache_write": 1.17,
+   "host": "jzstoken.com",
+   "id": "kimi-k3.1-pro",
+   "input": 1.17,
+   "output": 5.84
   },
   "official": {
    "cache_read": 0.2,

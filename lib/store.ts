@@ -155,13 +155,20 @@ export function merge(files: HostFiles): Merged {
  * spellings of the same words ("claude-opus-4.6", "anthropic/claude-opus-4-6")
  * the shorter is the main one.
  *
+ * A reasoning switch is the exception: models reason by default, so beside
+ * "claude-opus-4-5:thinking" the plain "claude-opus-4-5" is the variant, the one
+ * that may run with reasoning off, and the switched-on id is the main one.
+ *
  * Ids left out are main. A model has several when the host has no id of its own
  * for it, only one per upstream ("orcarouter/…", "vercel-ai-gateway/…").
  */
 export function mainIds(rows: Map<string, Row>, reg: Registry): Map<string, string> {
   // The model's own vendor in front is no filter ("deepseek/deepseek-v3.2" is
   // "deepseek-v3.2"), and neither is lowrouter's "auto/…" (any upstream).
-  const words = (id: string, model: string) => {
+  // An id's words, and whether it switches reasoning on ("…:thinking",
+  // "…-reasoning"; not when that word is part of the model's own name).
+  type Id = { id: string; words: string[]; on: boolean }
+  const read = (id: string, model: string): Id => {
     const vendor = model.replace(/^~/, '').split('/')[0]
     let rest = id.toLowerCase()
     for (let i = rest.indexOf('/'); i > 0; i = rest.indexOf('/')) {
@@ -169,23 +176,26 @@ export function mainIds(rows: Map<string, Row>, reg: Registry): Map<string, stri
       if (lead !== 'auto' && reg.vendorSpelling().get(lead.replace(/[^a-z0-9]/g, '')) !== vendor) break
       rest = rest.slice(i + 1)
     }
-    return rest.split(/[^a-z0-9]+/).filter(Boolean)
+    const own = new Set(model.toLowerCase().split(/[^a-z0-9]+/))
+    const all = rest.split(/[^a-z0-9]+/).filter(Boolean)
+    const words = all.filter((w) => !((w === 'thinking' || w === 'reasoning') && !own.has(w)))
+    return { id, words, on: words.length < all.length }
   }
   const inside = (a: string[], b: string[]) => a.length <= b.length && b.some((_, i) => i + a.length <= b.length && a.every((w, j) => w === b[i + j]))
-  // Fewer words, then the shorter spelling, then a slug before a display name ("DeepSeek V4 Flash").
+  // Fewer words, then reasoning on, then the shorter spelling, then a slug before a display name ("DeepSeek V4 Flash").
   const named = (id: string) => Number(/[A-Z ]/.test(id))
-  const plainer = ([a, x]: [string, string[]], [b, y]: [string, string[]]) => x.length - y.length || a.length - b.length || named(a) - named(b) || byKey(a, b)
-  const groups = new Map<string, [string, string[]][]>()
+  const plainer = (a: Id, b: Id) => a.words.length - b.words.length || Number(b.on) - Number(a.on) || a.id.length - b.id.length || named(a.id) - named(b.id) || byKey(a.id, b.id)
+  const groups = new Map<string, Id[]>()
   for (const [id, r] of rows) {
     const k = `${r.model}\0${r.free ? 1 : 0}\0${r.mode ?? ''}`
     if (!groups.has(k)) groups.set(k, [])
-    groups.get(k)!.push([id, words(id, r.model)])
+    groups.get(k)!.push(read(id, r.model))
   }
   const out = new Map<string, string>()
   for (const ids of groups.values())
-    for (const [id, w] of ids) {
-      const main = ids.filter((m) => inside(m[1], w)).sort(plainer)[0]!
-      if (main[0] !== id) out.set(id, main[0])
+    for (const x of ids) {
+      const main = ids.filter((m) => inside(m.words, x.words)).sort(plainer)[0]!
+      if (main.id !== x.id) out.set(x.id, main.id)
     }
   return out
 }

@@ -611,16 +611,21 @@ export async function loadRegistry(): Promise<{ reg: Registry; models: OrModel[]
  * "deepseek-v4-1-flash-economy-261017" beside the plain id), "cost" (flow7's
  * "…:low-cost" routes, a tenth of its "…:official" price) and "contributor" (Meta's Muse Spark
  * builds, which OpenRouter lists separately). "non" ("-non-thinking",
- * "-non-reasoning"): reasoning switched off is not the model, which reasons by default.
+ * "-non-reasoning", and "-no-thinking", "-nothink": see OFF): reasoning switched off is
+ * not the model, which reasons by default.
  * "free" is not one: a free tier is the same model (isFree).
  */
 const TIER_WORDS = new Set(['fast', 'faster', 'highspeed', 'ultrafast', 'ultraspeed', 'speed', 'flex', 'turbo', 'priority', 'batch', 'e2ee', 'lite', 'mini', 'nano', 'pro', 'max', 'distill', 'distilled', 'lightning', 'flashx', 'prime', 'ultra', 'spot', 'economy', 'cost', 'contributor', 'abliterated', 'uncensored', 'heretic', 'web', 'non'])
 const words = (s: string) => new Set(s.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean))
 
+/** Reasoning switched off, however the id spells it: "-non-reasoning", "-no-thinking", "-nothink", "-nonthinking". */
+const OFF = /(^|[^a-z])non?[-_ ]?(think(ing)?|reason(ing)?)(?![a-z])/i
+
 /** An id with reasoning switched off ("grok-4.20-0309-non-reasoning"): never a model id of its own. */
-export const reasoningOff = (id: string): boolean => words(shortName(id)).has('non')
+export const reasoningOff = (id: string): boolean => words(shortName(id)).has('non') || OFF.test(shortName(id))
 
 export function tierMismatch(nativeId: string, canonical: string): string | undefined {
+  if (OFF.test(nativeId.slice(nativeId.lastIndexOf('/') + 1)) && !OFF.test(shortName(canonical))) return 'non'
   const c = words(shortName(canonical))
   for (const w of words(nativeId.slice(nativeId.lastIndexOf('/') + 1))) if (TIER_WORDS.has(w) && !c.has(w)) return w
   return undefined

@@ -223,6 +223,7 @@
       "MiniMax-M1",
       "doubao-seed-1-6-thinking-250715",
       "gemini-2.5-flash-lite-preview-09-2025",
+      "gemini-2.5-flash-nothink",
       "gemini-2.5-flash-preview-09-2025",
       "gpt-5.1-chat-latest",
       "gpt-5.2-chat-latest",
@@ -900,7 +901,9 @@
       "mistral/voxtral-small-latest"
     ],
     "model.inferx.net": [
-      "Agents-A1"
+      "Agents-A1",
+      "Qwen3-Coder-Next-FP8-no-thinking",
+      "Qwen3.6-35B-A3B-fp8-no-thinking"
     ],
     "models.think.evroc.com": [
       "KBLab/kb-whisper-large",

@@ -138,10 +138,6 @@ pin = "pinned"
 model = "google/gemini-2.5-flash-image"
 pin = "pinned"
 
-["gemini-2.5-flash-nothink"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-
 ["gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
 pin = "pinned"

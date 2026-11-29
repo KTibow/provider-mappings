@@ -115,8 +115,14 @@ test('the main id among several a host has for one model', () => {
   const reg = new Registry({ 'deepseek/deepseek-v4-pro': {}, 'z-ai/glm-5.1': {}, 'anthropic/claude-fable-5': {}, 'openai/gpt-5': {}, 'openai/gpt-5-mini': {} })
   const rows = (o: Record<string, string | [string, Partial<Row>]>) => new Map(Object.entries(o).map(([id, v]) => [id, { model: typeof v === 'string' ? v : v[0], pin: 'pinned' as const, ...(typeof v === 'string' ? {} : v[1]) }]))
   const D = 'deepseek/deepseek-v4-pro'
-  // One upstream, a region, a reasoning switch: each adds to an id the host also has.
-  assert.deepEqual([...mainIds(rows({ 'deepseek-v4-pro': D, 'alibaba/deepseek-v4-pro': D, 'alibaba/deepseek-v4-pro@eu': D, 'deepseek-v4-pro:thinking': D }), reg)], [['alibaba/deepseek-v4-pro', 'deepseek-v4-pro'], ['alibaba/deepseek-v4-pro@eu', 'deepseek-v4-pro'], ['deepseek-v4-pro:thinking', 'deepseek-v4-pro']])
+  // One upstream, a region: each adds to an id the host also has.
+  assert.deepEqual([...mainIds(rows({ 'deepseek-v4-pro': D, 'alibaba/deepseek-v4-pro': D, 'alibaba/deepseek-v4-pro@eu': D }), reg)], [['alibaba/deepseek-v4-pro', 'deepseek-v4-pro'], ['alibaba/deepseek-v4-pro@eu', 'deepseek-v4-pro']])
+  // A reasoning switch is the other way round: models reason by default, so the id with reasoning on is the main one.
+  assert.deepEqual([...mainIds(rows({ 'deepseek-v4-pro': D, 'alibaba/deepseek-v4-pro': D, 'deepseek-v4-pro:thinking': D }), reg)], [['deepseek-v4-pro', 'deepseek-v4-pro:thinking'], ['alibaba/deepseek-v4-pro', 'deepseek-v4-pro:thinking']])
+  assert.deepEqual([...mainIds(rows({ 'gpt-5-reasoning': 'openai/gpt-5', 'gpt-5': 'openai/gpt-5' }), reg)], [['gpt-5', 'gpt-5-reasoning']])
+  // Not when the word is the model's own name: these are two spellings of one id.
+  const T = new Registry({ 'moonshotai/kimi-k2-thinking': {} })
+  assert.deepEqual([...mainIds(rows({ 'kimi-k2-thinking': 'moonshotai/kimi-k2-thinking', 'moonshotai/kimi-k2-thinking': 'moonshotai/kimi-k2-thinking' }), T)], [['moonshotai/kimi-k2-thinking', 'kimi-k2-thinking']])
   // The model's own vendor in front is no filter (however the host spells it), and neither is "auto/".
   assert.deepEqual([...mainIds(rows({ 'TEE/deepseek-v4-pro': D, 'deepseek/deepseek-v4-pro': D }), reg)], [['TEE/deepseek-v4-pro', 'deepseek/deepseek-v4-pro']])
   assert.deepEqual([...mainIds(rows({ 'alibaba/glm-5.1': 'z-ai/glm-5.1', 'zhipu/glm-5-1': 'z-ai/glm-5.1', 'zhipu/glm-5.1': 'z-ai/glm-5.1' }), reg)], [['alibaba/glm-5.1', 'zhipu/glm-5-1'], ['zhipu/glm-5.1', 'zhipu/glm-5-1']])
@@ -250,6 +256,11 @@ test('fine-tunes and host variants are not their base model', () => {
   assert.equal(tierMismatch('minimax/minimax-m2.1-lightning', 'minimax/minimax-m2.1'), 'lightning')
   assert.equal(tierMismatch('nvidia/nemotron-3.5-lightning', 'nvidia/nemotron-3.5-lightning'), undefined)
   assert.equal(tierMismatch('kimi-k3.1-pro-prime', 'moonshotai/kimi-k3.1-pro'), 'prime')
+  // Reasoning switched off, however it is spelled; "nano" and a model's own name are not that.
+  for (const id of ['glm-5.1-non-thinking', 'Qwen3-Coder-Next-FP8-no-thinking', 'gemini-2.5-flash-nothink', 'grok-4-nonreasoning', 'x_no_reasoning'])
+    assert.equal(tierMismatch(id, 'a/' + id.replace(/[-_]no.*$/i, '')), 'non', id)
+  assert.equal(tierMismatch('gpt-5-nano-thinking', 'openai/gpt-5-nano-thinking'), undefined)
+  assert.equal(tierMismatch('kimi-k2-thinking', 'moonshotai/kimi-k2-thinking'), undefined)
 })
 
 test('an undated name one host resolves to a checkpoint is not evidence for others', () => {
