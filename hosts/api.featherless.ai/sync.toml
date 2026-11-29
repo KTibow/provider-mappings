@@ -7,10 +7,6 @@
 model = "cloudflare/clairic"
 pin = "pinned"
 
-["MiniMaxAI/MiniMax-M3.1-Flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
 ["Qwen/Qwen3-Coder-Next"]
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
@@ -33,6 +29,10 @@ pin = "pinned"
 
 ["RadixArk/DaisyRose-27B"]
 model = "radixark/daisyrose-27b"
+pin = "pinned"
+
+["deepseek-ai/DeepSeek-V4-Pro"]
+model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["google/gemma-3-4b-it"]

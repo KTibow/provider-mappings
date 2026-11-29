@@ -124,6 +124,10 @@ pin = "pinned"
 model = "bytedance/seedance-2.0-fast"
 pin = "pinned"
 
+["cohere/command-a-plus"]
+model = "cohere/command-a-plus"
+pin = "pinned"
+
 ["deepseek-ai/DeepSeek-R1-0528"]
 model = "deepseek/deepseek-r1-0528"
 pin = "pinned"
@@ -259,6 +263,18 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
+["mistralai/mistral-small-4"]
+model = "mistralai/mistral-small-2603"
+pin = "pinned"
+
+["moondream/moondream3-preview"]
+model = "moondream/moondream3-preview"
+pin = "pinned"
+
+["moondream/moondream3.1-9b-a2b"]
+model = "moondream/moondream3.1-9b-a2b"
+pin = "pinned"
+
 ["moonshotai/Kimi-K2.6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"
@@ -321,6 +337,10 @@ pin = "pinned"
 
 ["openai/whisper-large-v3-turbo"]
 model = "openai/whisper-large-v3-turbo"
+pin = "pinned"
+
+["reflection/beam-1.0-501b-a23b"]
+model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
 ["stabilityai/stable-diffusion-3-5-large"]

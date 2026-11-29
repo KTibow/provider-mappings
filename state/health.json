@@ -2,5 +2,9 @@
  "api.atlascloud.ai": {
   "error": "GET https://api.atlascloud.ai/v1/models -> HTTP 401: {\"code\":401,\"msg\":\"invalid token\"}",
   "failing_since": "2026-11-23"
+ },
+ "apihub.agnes-ai.com": {
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261129132545427265514sTcfeTkd)\",\"type\":\"AgnesAI_error\"}}",
+  "failing_since": "2026-11-29"
  }
 }

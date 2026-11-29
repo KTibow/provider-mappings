@@ -14,6 +14,10 @@ pin = "pinned"
 model = "gryphe/mythomax-l2-13b"
 pin = "pinned"
 
+["LiquidAI/LFM2.5-24B-A2B"]
+model = "liquid/lfm-2.5-24b-a2b"
+pin = "pinned"
+
 ["MiniMaxAI/MiniMax-M2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"
@@ -44,6 +48,10 @@ pin = "pinned"
 
 ["Qwen/Qwen2.5-VL-72B-Instruct"]
 model = "qwen/qwen2.5-vl-72b-instruct"
+pin = "pinned"
+
+["Qwen/Qwen3-14B"]
+model = "qwen/qwen3-14b"
 pin = "pinned"
 
 ["Qwen/Qwen3-235B-A22B-Instruct-2507"]
@@ -380,6 +388,10 @@ pin = "pinned"
 
 ["thinkingmachines/Inkling-Small"]
 model = "thinkingmachines/inkling-small"
+pin = "pinned"
+
+["tngtech/DeepSeek-TNG-R1T2-Chimera"]
+model = "tngtech/deepseek-r1t2-chimera"
 pin = "pinned"
 
 ["zai-org/GLM-4.6"]

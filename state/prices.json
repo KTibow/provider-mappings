@@ -1610,10 +1610,11 @@
  },
  "google/gemini-3.1-flash-image": {
   "cheapest": {
-   "host": "router.requesty.ai",
-   "id": "gemini-3.1-flash-image",
+   "cache_read": 0.05,
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-3.1-flash-image",
    "input": 0.5,
-   "output": 2
+   "output": 3
   },
   "official": {
    "host": "generativelanguage.googleapis.com",

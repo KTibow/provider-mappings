@@ -16,3 +16,8 @@ quant = "fp8"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
+
+["tencent/Hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+quant = "fp8"

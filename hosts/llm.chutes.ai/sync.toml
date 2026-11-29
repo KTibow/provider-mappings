@@ -20,6 +20,11 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+quant = "fp8"
+
 ["deepseek-ai/DeepSeek-V3.2-TEE"]
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"

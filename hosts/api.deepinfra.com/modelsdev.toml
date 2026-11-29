@@ -14,6 +14,14 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["Qwen/Qwen2.5-72B-Instruct"]
+model = "qwen/qwen-2.5-72b-instruct"
+pin = "pinned"
+
+["Qwen/Qwen3-14B"]
+model = "qwen/qwen3-14b"
+pin = "pinned"
+
 ["Qwen/Qwen3-235B-A22B-Instruct-2507"]
 model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
@@ -188,6 +196,10 @@ pin = "pinned"
 
 ["meta-models/Muse-Glimmer-30B"]
 model = "meta/muse-glimmer-30b"
+pin = "pinned"
+
+["microsoft/phi-4"]
+model = "microsoft/phi-4"
 pin = "pinned"
 
 ["mistralai/Mistral-Nemo-Instruct-2407"]

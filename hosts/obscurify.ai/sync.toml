@@ -191,10 +191,6 @@ pin = "pinned"
 model = "cohere/command-a-plus"
 pin = "pinned"
 
-["deepseek/deepseek-chat"]
-model = "deepseek/deepseek-chat"
-pin = "pinned"
-
 ["deepseek/deepseek-chat-v3-0324"]
 model = "deepseek/deepseek-chat-v3-0324"
 pin = "pinned"
@@ -865,6 +861,10 @@ mode = "pro"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
+["openai/gpt-oss-safeguard-20b"]
+model = "openai/gpt-oss-safeguard-20b"
+pin = "pinned"
+
 ["openai/gpt-terra-latest"]
 model = "~openai/gpt-terra-latest"
 pin = "floating"
@@ -1307,10 +1307,6 @@ pin = "pinned"
 
 ["x-ai/grok-4.7"]
 model = "x-ai/grok-4.7"
-pin = "pinned"
-
-["xiaomi/mimo-v2.6-flash"]
-model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash-mopd"]
