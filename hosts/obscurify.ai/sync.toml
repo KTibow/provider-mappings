@@ -865,10 +865,6 @@ mode = "pro"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
-["openai/gpt-oss-safeguard-20b"]
-model = "openai/gpt-oss-safeguard-20b"
-pin = "pinned"
-
 ["openai/gpt-terra-latest"]
 model = "~openai/gpt-terra-latest"
 pin = "floating"

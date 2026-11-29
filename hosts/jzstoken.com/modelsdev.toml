@@ -38,8 +38,8 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
-["deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
+["deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["glm-5.3"]

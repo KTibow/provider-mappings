@@ -4068,9 +4068,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/speech-2.8-hd": {
@@ -4728,6 +4728,7 @@
   }
  },
  "moonshotai/kimi-k2": {
+  "delisted": "2026-11-29",
   "hf": "moonshotai/Kimi-K2-Instruct",
   "input": [
    "text"
@@ -5221,8 +5222,8 @@
   ],
   "permaslug": "nvidia/nemotron-3.5-lightning-20260807",
   "price": {
-   "cache_read": 0.04,
-   "input": 0.07,
+   "cache_read": 0.01,
+   "input": 0.05,
    "output": 0.2
   }
  },

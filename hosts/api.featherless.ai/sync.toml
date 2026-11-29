@@ -35,10 +35,6 @@ pin = "pinned"
 model = "radixark/daisyrose-27b"
 pin = "pinned"
 
-["deepseek-ai/DeepSeek-V4-Pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
 ["google/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
 pin = "pinned"

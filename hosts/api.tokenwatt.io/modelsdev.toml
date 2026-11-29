@@ -2,6 +2,6 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["qwen/qwen3-coder-30b-a3b-instruct"]
-model = "qwen/qwen3-coder-30b-a3b-instruct"
+["qwen/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
 pin = "pinned"

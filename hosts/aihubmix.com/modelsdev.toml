@@ -22,6 +22,10 @@ pin = "pinned"
 model = "anthropic/claude-fable-5.1"
 pin = "pinned"
 
+["claude-fable-5-2"]
+model = "anthropic/claude-fable-5.2"
+pin = "pinned"
+
 ["claude-haiku-4-5"]
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
@@ -251,6 +255,18 @@ pin = "pinned"
 model = "google/gemini-4-argon"
 pin = "pinned"
 
+["gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
+["gemini-4-hydrogen"]
+model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["gemini-4-neon"]
+model = "google/gemini-4-neon"
+pin = "pinned"
+
 ["gemma-4-26b-a4b-it-free"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
@@ -298,8 +314,16 @@ pin = "pinned"
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
 
+["gpt-4.1"]
+model = "openai/gpt-4.1"
+pin = "pinned"
+
 ["gpt-4.1-mini"]
 model = "openai/gpt-4.1-mini"
+pin = "pinned"
+
+["gpt-4.1-nano"]
+model = "openai/gpt-4.1-nano"
 pin = "pinned"
 
 ["gpt-4o"]
@@ -380,6 +404,18 @@ pin = "pinned"
 
 ["gpt-6.1-sol"]
 model = "openai/gpt-6.1-sol"
+pin = "pinned"
+
+["gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
+["gpt-6.2-astra"]
+model = "openai/gpt-6.2-astra"
+pin = "pinned"
+
+["gpt-6.2-sol"]
+model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
 ["gpt-image-1.5"]

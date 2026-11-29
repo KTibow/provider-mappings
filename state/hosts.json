@@ -1272,7 +1272,6 @@
     ],
     "api.unorouter.com": [
       "claude-opus-4-8",
-      "deepseek-v4-flash",
       "deepseek-v4-pro:free",
       "gemma-4-31b-it:free",
       "glm-5.2:free",
@@ -1467,6 +1466,9 @@
       "step-5-preview-free",
       "trinity-large-preview-free"
     ],
+    "openrouter.ai": [
+      "moonshotai/kimi-k2"
+    ],
     "routellm.abacus.ai": [
       "MiniMaxAI/MiniMax-M2.7",
       "Qwen/QwQ-32B",
@@ -1519,10 +1521,9 @@
       "zai-org/GLM-5.2"
     ],
     "router.huggingface.co": [
-      "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "MiniMaxAI/MiniMax-M2.7",
       "Qwen/Qwen3-Embedding-4B",
-      "Qwen/Qwen3-Embedding-8B",
-      "Qwen/Qwen3.8-Flash-Next"
+      "Qwen/Qwen3-Embedding-8B"
     ],
     "router.requesty.ai": [
       "claude-fable-5",
@@ -2589,15 +2590,6 @@
       "firecrawl/scrape",
       "firecrawl/search",
       "ollama-cloud/nemotron-3-super",
-      "opencode-go/beam-free",
-      "opencode-go/deepseek-v4-pro-high",
-      "opencode-go/deepseek-v4-pro-low",
-      "opencode-go/deepseek-v4-pro-max",
-      "opencode-go/hy3-high",
-      "opencode-go/hy3-low",
-      "opencode-go/hy3-none",
-      "opencode-go/iceman-contributor-free",
-      "opencode-go/kimi-k3-max",
       "opencode/beam-free",
       "opencode/flint-40b-free",
       "orcarouter/codex-auto-review",
@@ -6829,7 +6821,6 @@
       "anything-xl",
       "aura-1:free",
       "autismmix-sdxl",
-      "beam-1-0:free",
       "beam:free",
       "big-pickle:free",
       "claude-opus-4-5-thinking",
@@ -6885,7 +6876,6 @@
       "grok-video-3",
       "hassaku-xl-illustrious",
       "icbinp-i-cant-believe-its-not-photography:free",
-      "intern-s2:free",
       "ising-calibration-1.5-31b:free",
       "jina-code-embeddings-0.5b:free",
       "jina-code-embeddings-1.5b:free",
@@ -6900,6 +6890,7 @@
       "k-exaone-2.5:free",
       "k2-horizon:free",
       "l3-70b-euryale-v2.1:free",
+      "l3-8b-stheno-v3.2:free",
       "l3.3-ms-nevoria-70b:free",
       "laguna-xs-2.1:free",
       "llama-3.1-8b:free",
@@ -6930,6 +6921,8 @@
       "or-kimi-k2.7-code",
       "or-kimi-k3",
       "or-kimi-k3.1-pro",
+      "orca-fusion-flash:free",
+      "orca-router:free",
       "plamo-3.0-prime:free",
       "plamo-3.1-prime:free",
       "plamo-embedding-1b:free",
@@ -8823,7 +8816,6 @@
       "kandinsky6-lite",
       "kandinsky6-pro",
       "kimi-k2.7-code-highspeed",
-      "kimi-k3-1-pro-highspeed",
       "kimi-k3.1-pro-highspeed",
       "kling-3-0-turbo",
       "kling-4-0-flash",
@@ -8844,7 +8836,7 @@
       "llama-3.3-70b-instruct-abliterated",
       "longcat-2.5-preview",
       "longcat-image",
-      "ltxv-2-fast",
+      "m2-1-highspeed",
       "magnum-v2-72b",
       "manta-flash-1.0",
       "manta-mini-1.0",

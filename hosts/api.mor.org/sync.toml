@@ -253,10 +253,6 @@ mode = "pro"
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
 
-["Gemini 3.5 Flash"]
-model = "google/gemini-3.5-flash"
-pin = "pinned"
-
 ["Gemini 3.5 Flash-Lite"]
 model = "google/gemini-3.5-flash-lite"
 pin = "pinned"
