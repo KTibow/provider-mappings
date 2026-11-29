@@ -4,7 +4,7 @@ import path from 'node:path'
 import { HOSTS_DIR, ROOT, SOURCES, type Source } from './paths.ts'
 import { byKey, readRowsText, type Row, type RowsFile } from './rows.ts'
 import type { Conflict } from './state.ts'
-import type { Matcher } from './models.ts'
+import type { Matcher, Registry } from './models.ts'
 
 /** Reads repo files either from the working tree or from a git revision. */
 export interface Tree {
@@ -142,6 +142,52 @@ export function merge(files: HostFiles): Merged {
     if (out.size) rows.set(host, out)
   }
   return { rows, conflicts }
+}
+
+/**
+ * For one host: native id -> the host's main id for the same model, for every id
+ * that is a variant of another. "alibaba/deepseek-v4-pro" (one upstream),
+ * "claude-opus-4-5:thinking", "eu.amazon.nova-lite-v1:0" (one region) and
+ * "gpt-5-2025-08-07" (a snapshot) each spell out a plainer id the host also has
+ * ("deepseek-v4-pro", "claude-opus-4-5", "amazon.nova-lite-v1:0", "gpt-5") and add
+ * something. Nothing is guessed from the id alone: an id is a variant only when
+ * the plainer one is there, for the same model, free tier and mode. Of two
+ * spellings of the same words ("claude-opus-4.6", "anthropic/claude-opus-4-6")
+ * the shorter is the main one.
+ *
+ * Ids left out are main. A model has several when the host has no id of its own
+ * for it, only one per upstream ("orcarouter/…", "vercel-ai-gateway/…").
+ */
+export function mainIds(rows: Map<string, Row>, reg: Registry): Map<string, string> {
+  // The model's own vendor in front is no filter ("deepseek/deepseek-v3.2" is
+  // "deepseek-v3.2"), and neither is lowrouter's "auto/…" (any upstream).
+  const words = (id: string, model: string) => {
+    const vendor = model.replace(/^~/, '').split('/')[0]
+    let rest = id.toLowerCase()
+    for (let i = rest.indexOf('/'); i > 0; i = rest.indexOf('/')) {
+      const lead = rest.slice(0, i)
+      if (lead !== 'auto' && reg.vendorSpelling().get(lead.replace(/[^a-z0-9]/g, '')) !== vendor) break
+      rest = rest.slice(i + 1)
+    }
+    return rest.split(/[^a-z0-9]+/).filter(Boolean)
+  }
+  const inside = (a: string[], b: string[]) => a.length <= b.length && b.some((_, i) => i + a.length <= b.length && a.every((w, j) => w === b[i + j]))
+  // Fewer words, then the shorter spelling, then a slug before a display name ("DeepSeek V4 Flash").
+  const named = (id: string) => Number(/[A-Z ]/.test(id))
+  const plainer = ([a, x]: [string, string[]], [b, y]: [string, string[]]) => x.length - y.length || a.length - b.length || named(a) - named(b) || byKey(a, b)
+  const groups = new Map<string, [string, string[]][]>()
+  for (const [id, r] of rows) {
+    const k = `${r.model}\0${r.free ? 1 : 0}\0${r.mode ?? ''}`
+    if (!groups.has(k)) groups.set(k, [])
+    groups.get(k)!.push([id, words(id, r.model)])
+  }
+  const out = new Map<string, string>()
+  for (const ids of groups.values())
+    for (const [id, w] of ids) {
+      const main = ids.filter((m) => inside(m[1], w)).sort(plainer)[0]!
+      if (main[0] !== id) out.set(id, main[0])
+    }
+  return out
 }
 
 /**

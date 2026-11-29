@@ -2,8 +2,8 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { Matcher, Registry, isFree, operationOf, registryMatcher, settlePin, shortName, splitVariant, tierMismatch, toCatalog, toPrice, undecorate, variantRoot, withOperation } from '../lib/models.ts'
 import { parseBaseUrl } from '../lib/host.ts'
-import { formatRows, guessPin, readRowsText, type RowsFile } from '../lib/rows.ts'
-import { formatServed, merge, readServedText, undatedAlias, type HostFiles } from '../lib/store.ts'
+import { formatRows, guessPin, readRowsText, type Row, type RowsFile } from '../lib/rows.ts'
+import { formatServed, mainIds, merge, readServedText, undatedAlias, type HostFiles } from '../lib/store.ts'
 import { mapEntries } from '../sync/hosts.ts'
 
 test('short names and the registry', () => {
@@ -109,6 +109,42 @@ test('prices are USD per 1M tokens, and only token prices', () => {
   assert.equal(toPrice({ input: 0, output: 0 }), undefined) // free, a subscription plan, or priced per image
   assert.equal(toPrice({ input: '-1', output: '-1' }, 1e6), undefined) // OpenRouter's routers
   assert.equal(toPrice(undefined), undefined)
+})
+
+test('the main id among several a host has for one model', () => {
+  const reg = new Registry({ 'deepseek/deepseek-v4-pro': {}, 'z-ai/glm-5.1': {}, 'anthropic/claude-fable-5': {}, 'openai/gpt-5': {}, 'openai/gpt-5-mini': {} })
+  const rows = (o: Record<string, string | [string, Partial<Row>]>) => new Map(Object.entries(o).map(([id, v]) => [id, { model: typeof v === 'string' ? v : v[0], pin: 'pinned' as const, ...(typeof v === 'string' ? {} : v[1]) }]))
+  const D = 'deepseek/deepseek-v4-pro'
+  // One upstream, a region, a reasoning switch: each adds to an id the host also has.
+  assert.deepEqual([...mainIds(rows({ 'deepseek-v4-pro': D, 'alibaba/deepseek-v4-pro': D, 'alibaba/deepseek-v4-pro@eu': D, 'deepseek-v4-pro:thinking': D }), reg)], [['alibaba/deepseek-v4-pro', 'deepseek-v4-pro'], ['alibaba/deepseek-v4-pro@eu', 'deepseek-v4-pro'], ['deepseek-v4-pro:thinking', 'deepseek-v4-pro']])
+  // The model's own vendor in front is no filter (however the host spells it), and neither is "auto/".
+  assert.deepEqual([...mainIds(rows({ 'TEE/deepseek-v4-pro': D, 'deepseek/deepseek-v4-pro': D }), reg)], [['TEE/deepseek-v4-pro', 'deepseek/deepseek-v4-pro']])
+  assert.deepEqual([...mainIds(rows({ 'alibaba/glm-5.1': 'z-ai/glm-5.1', 'zhipu/glm-5-1': 'z-ai/glm-5.1', 'zhipu/glm-5.1': 'z-ai/glm-5.1' }), reg)], [['alibaba/glm-5.1', 'zhipu/glm-5-1'], ['zhipu/glm-5.1', 'zhipu/glm-5-1']])
+  assert.deepEqual([...mainIds(rows({ 'auto/deepseek/deepseek-v4-pro': D, 'deepinfra/deepseek/deepseek-v4-pro': D }), reg)], [['deepinfra/deepseek/deepseek-v4-pro', 'auto/deepseek/deepseek-v4-pro']])
+  assert.deepEqual([...mainIds(rows({ 'anthropic/claude-fable-5': 'anthropic/claude-fable-5', 'claude-fable-5': 'anthropic/claude-fable-5' }), reg)], [['anthropic/claude-fable-5', 'claude-fable-5']]) // two spellings: the shorter
+  // A snapshot beside its alias; another model's id is never a main.
+  assert.deepEqual([...mainIds(rows({ 'gpt-5': 'openai/gpt-5', 'gpt-5-2025-08-07': 'openai/gpt-5', 'gpt-5-mini': 'openai/gpt-5-mini' }), reg)], [['gpt-5-2025-08-07', 'gpt-5']])
+  // No id of the host's own, only one per upstream: none is a variant of another.
+  assert.equal(mainIds(rows({ 'cc/claude-fable-5': 'anthropic/claude-fable-5', 'orcarouter/anthropic/claude-fable-5': 'anthropic/claude-fable-5', 'vercel-ai-gateway/anthropic/claude-fable-5': 'anthropic/claude-fable-5' }), reg).size, 0)
+  // A free tier or a mode is not a variant of the plain id: the row already says what it is.
+  assert.deepEqual([...mainIds(rows({ 'gpt-5': 'openai/gpt-5', 'gpt-5:free': ['openai/gpt-5', { free: true }], 'azure/gpt-5:free': ['openai/gpt-5', { free: true }] }), reg)], [['azure/gpt-5:free', 'gpt-5:free']])
+})
+
+test('an id a host accepts without listing it gets the row of the ids it stands for', () => {
+  const reg = new Registry({ 'anthropic/claude-fable-5.1': {}, 'openai/gpt-5': {}, 'openai/gpt-5-mini': {} })
+  const def = { also: (m: { id?: unknown; type?: unknown }) => (m.type === 'chat' ? `auto/${String(m.id).slice(String(m.id).lastIndexOf('/') + 1)}` : undefined) }
+  const out = mapEntries({ reg, matcher: registryMatcher(reg) }, def, [
+    { id: 'cc/claude-fable-5-1', type: 'chat' }, { id: 'orcarouter/anthropic/claude-fable-5.1', type: 'chat' },
+    { id: 'codex/gpt-5', type: 'chat' }, { id: 'codex/gpt-5-image', type: 'image' }, { id: 'cc/unknown-model', type: 'chat' },
+  ])
+  assert.deepEqual([...out.rows].filter(([id]) => id.startsWith('auto/')).map(([id, r]) => [id, r.model]), [['auto/claude-fable-5-1', 'anthropic/claude-fable-5.1'], ['auto/claude-fable-5.1', 'anthropic/claude-fable-5.1'], ['auto/gpt-5', 'openai/gpt-5']])
+  assert.deepEqual(out.unmapped, ['codex/gpt-5-image', 'cc/unknown-model']) // nothing added to the unmapped list
+  // Both spellings of the auto id are one id; every provider's id is a variant of it.
+  assert.deepEqual([...mainIds(out.rows, reg)].filter(([, main]) => main !== 'auto/claude-fable-5-1' && main !== 'auto/gpt-5'), [])
+  assert.equal(mainIds(out.rows, reg).get('cc/claude-fable-5-1'), 'auto/claude-fable-5-1')
+  // Two providers whose same bare id is two different models: no auto row.
+  const clash = mapEntries({ reg, matcher: registryMatcher(reg) }, { also: () => 'auto/x' }, [{ id: 'gpt-5' }, { id: 'gpt-5-mini' }])
+  assert.equal(clash.rows.has('auto/x'), false)
 })
 
 test('pin guess', () => {

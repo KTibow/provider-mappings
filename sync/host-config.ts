@@ -98,6 +98,14 @@ const config: Record<string, HostConfig> = {
   'api.morphllm.com': { models: 'https://www.morphllm.com/api/models/json', hints: (m) => [(m.openrouter as { slug?: string } | undefined)?.slug] },
   'chat.ionstream.ai': { models: 'https://chat.ionstream.ai/models' },
   'zro.moonmath.ai': { models: 'https://zro.moonmath.ai/models' },
+  // Every listed id is "<provider>/<model>". On the chat endpoints "auto/<bare id>"
+  // lets any provider that lists the id, or an id ending in it, serve it: the id
+  // to use when you don't mean one provider. The list leaves those out
+  // (https://aile.sh/docs/buy/routing#any-provider-for-a-bare-model). Self-hosted
+  // "local/…" models are never candidates.
+  'api.aile.sh': {
+    also: (m) => (m.type === 'chat' && !String(m.id).startsWith('local/') ? `auto/${String(m.id).slice(String(m.id).lastIndexOf('/') + 1)}` : undefined),
+  },
   // A catalog of everything Sandbase runs: `id` is a UUID and `name` the model
   // id to send. Only chat and embedding models: most entries are scraping tools
   // ("tiktok/ads/…"), and media ids put tiers mid-path ("google/veo3.1/fast/text-to-video").

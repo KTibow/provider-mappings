@@ -1,6 +1,6 @@
 /**
  * Merge every hosts/<host>/<source>.toml into dist/:
- *   model-hosts.json  { "<host>": { "<native id>": { model, pin, current?, quant?, free?, mode? } } }
+ *   model-hosts.json  { "<host>": { "<native id>": { model, pin, current?, quant?, free?, mode?, main? } } }
  *   unmapped.json     { "<host>": { "<native id>": ["<source>", ...] } }
  *   conflicts.json    [{ host, id, chosen: { source, model }, others: [...] }]
  *   needs-review.json [{ host, id, model, reason, source }]
@@ -20,10 +20,10 @@ import { DIST_DIR, ROOT, SOURCES, STATE_DIR, isMain } from './lib/paths.ts'
 import { byKey, readRowsFile, stableJson } from './lib/rows.ts'
 import { readLists, readPrices, readReports, readState, type Conflict, type PriceRef } from './lib/state.ts'
 import hostConfig from './sync/host-config.ts'
-import { loadHostFiles, merge, type HostFiles } from './lib/store.ts'
+import { loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
 
 export interface BuildOutput {
-  modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true; mode?: string }>>
+  modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true; mode?: string; main?: string }>>
   unmapped: Record<string, Record<string, string[]>>
   conflicts: Conflict[]
   needsReview: { host: string; id: string; model: string; reason: string; source: string }[]
@@ -110,7 +110,9 @@ export function build(files: HostFiles): BuildOutput {
   const modelHosts: BuildOutput['modelHosts'] = {}
   for (const [host, m] of rows) {
     const out: BuildOutput['modelHosts'][string] = {}
-    for (const [id, r] of m) out[id] = { model: r.model, pin: r.pin, ...(r.current ? { current: r.current } : {}), ...(r.quant ? { quant: r.quant } : {}), ...(r.free ? { free: true as const } : {}), ...(r.mode ? { mode: r.mode } : {}) }
+    // Which ids are variants of another id the host has for the same model.
+    const main = mainIds(m, current)
+    for (const [id, r] of m) out[id] = { model: r.model, pin: r.pin, ...(r.current ? { current: r.current } : {}), ...(r.quant ? { quant: r.quant } : {}), ...(r.free ? { free: true as const } : {}), ...(r.mode ? { mode: r.mode } : {}), ...(main.has(id) ? { main: main.get(id)! } : {}) }
     modelHosts[host] = out
   }
 

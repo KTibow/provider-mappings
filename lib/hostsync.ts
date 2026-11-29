@@ -31,6 +31,12 @@ export interface HostDef {
   reportUnmapped?: boolean
   quant?: (m: Listed) => string | undefined
   /**
+   * Another id the host accepts for this entry that its list leaves out (aile's
+   * "auto/<bare id>": any upstream that lists the id). It gets the entry's row
+   * when every entry it stands for maps to the same model.
+   */
+  also?: (m: Listed) => string | undefined
+  /**
    * This host resells another host's catalog under the same ids: an id the
    * upstream also has maps to the upstream's row (manual, openrouter, sync or
    * modelsdev, by precedence). Other ids are matched as usual.

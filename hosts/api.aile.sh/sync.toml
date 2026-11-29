@@ -7,6 +7,1003 @@
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
+["auto/MiniMax-M3.1-Flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["auto/claude-fable-5"]
+model = "anthropic/claude-fable-5"
+pin = "pinned"
+
+["auto/claude-fable-5-1"]
+model = "anthropic/claude-fable-5.1"
+pin = "pinned"
+
+["auto/claude-fable-5-2"]
+model = "anthropic/claude-fable-5.2"
+pin = "pinned"
+
+["auto/claude-fable-5.1"]
+model = "anthropic/claude-fable-5.1"
+pin = "pinned"
+
+["auto/claude-fable-5.2"]
+model = "anthropic/claude-fable-5.2"
+pin = "pinned"
+
+["auto/claude-haiku-4-5-20251001"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
+["auto/claude-haiku-4.5"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
+["auto/claude-haiku-5-5"]
+model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
+["auto/claude-haiku-5.5"]
+model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
+["auto/claude-opus-4-5-20251101"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
+["auto/claude-opus-4-6"]
+model = "anthropic/claude-opus-4.6"
+pin = "pinned"
+
+["auto/claude-opus-4-7"]
+model = "anthropic/claude-opus-4.7"
+pin = "pinned"
+
+["auto/claude-opus-4-8"]
+model = "anthropic/claude-opus-4.8"
+pin = "pinned"
+
+["auto/claude-opus-4.5"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
+["auto/claude-opus-4.6"]
+model = "anthropic/claude-opus-4.6"
+pin = "pinned"
+
+["auto/claude-opus-4.7"]
+model = "anthropic/claude-opus-4.7"
+pin = "pinned"
+
+["auto/claude-opus-4.8"]
+model = "anthropic/claude-opus-4.8"
+pin = "pinned"
+
+["auto/claude-opus-4.8-fast"]
+model = "anthropic/claude-opus-4.8-fast"
+pin = "pinned"
+
+["auto/claude-opus-5"]
+model = "anthropic/claude-opus-5"
+pin = "pinned"
+
+["auto/claude-opus-5-5"]
+model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["auto/claude-opus-5-fast"]
+model = "anthropic/claude-opus-5-fast"
+pin = "pinned"
+
+["auto/claude-opus-5.5"]
+model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["auto/claude-sonnet-4-5-20250929"]
+model = "anthropic/claude-sonnet-4.5"
+pin = "pinned"
+
+["auto/claude-sonnet-4-6"]
+model = "anthropic/claude-sonnet-4.6"
+pin = "pinned"
+
+["auto/claude-sonnet-4.5"]
+model = "anthropic/claude-sonnet-4.5"
+pin = "pinned"
+
+["auto/claude-sonnet-4.6"]
+model = "anthropic/claude-sonnet-4.6"
+pin = "pinned"
+
+["auto/claude-sonnet-5"]
+model = "anthropic/claude-sonnet-5"
+pin = "pinned"
+
+["auto/claude-sonnet-5-5"]
+model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["auto/claude-sonnet-5.5"]
+model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["auto/command-a"]
+model = "cohere/command-a"
+pin = "pinned"
+
+["auto/command-a-03-2025"]
+model = "cohere/command-a"
+pin = "pinned"
+
+["auto/command-r-08-2024"]
+model = "cohere/command-r-08-2024"
+pin = "pinned"
+
+["auto/command-r-plus-08-2024"]
+model = "cohere/command-r-plus-08-2024"
+pin = "pinned"
+
+["auto/command-r7b-12-2024"]
+model = "cohere/command-r7b-12-2024"
+pin = "pinned"
+
+["auto/deepseek-chat"]
+model = "deepseek/deepseek-chat"
+pin = "pinned"
+
+["auto/deepseek-r1"]
+model = "deepseek/deepseek-r1"
+pin = "pinned"
+
+["auto/deepseek-v3.1"]
+model = "deepseek/deepseek-chat-v3.1"
+pin = "pinned"
+
+["auto/deepseek-v3.2"]
+model = "deepseek/deepseek-v3.2"
+pin = "pinned"
+
+["auto/deepseek-v4-1-flash-1017-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["auto/deepseek-v4-1-flash-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
+["auto/deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
+["auto/deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
+pin = "pinned"
+
+["auto/deepseek-v4-flash-vision-exp"]
+model = "deepseek/deepseek-v4-flash-vision-exp"
+pin = "pinned"
+
+["auto/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
+["auto/deepseek-v4-pro-0813"]
+model = "deepseek/deepseek-v4-pro-0813"
+pin = "pinned"
+
+["auto/deepseek-v4-pro:0813"]
+model = "deepseek/deepseek-v4-pro-0813"
+pin = "pinned"
+
+["auto/deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["auto/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["auto/deepseek-v4.1-flash-free"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+free = true
+
+["auto/deepseek-v4.1-flash:1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["auto/ember-1"]
+model = "fireworks/ember-1"
+pin = "pinned"
+
+["auto/fugu-max"]
+model = "sakana/fugu-max"
+pin = "pinned"
+
+["auto/fugu-ultra"]
+model = "sakana/fugu-ultra"
+pin = "pinned"
+
+["auto/fugu-ultra-v2"]
+model = "sakana/fugu-ultra-v2"
+pin = "pinned"
+
+["auto/gemini-2.5-flash"]
+model = "google/gemini-2.5-flash"
+pin = "pinned"
+
+["auto/gemini-2.5-flash-image"]
+model = "google/gemini-2.5-flash-image"
+pin = "pinned"
+
+["auto/gemini-2.5-flash-lite"]
+model = "google/gemini-2.5-flash-lite"
+pin = "pinned"
+
+["auto/gemini-2.5-pro"]
+model = "google/gemini-2.5-pro"
+pin = "pinned"
+
+["auto/gemini-3-flash"]
+model = "google/gemini-3-flash-preview"
+pin = "pinned"
+
+["auto/gemini-3-flash-preview"]
+model = "google/gemini-3-flash-preview"
+pin = "pinned"
+
+["auto/gemini-3-pro-image"]
+model = "google/gemini-3-pro-image"
+pin = "pinned"
+
+["auto/gemini-3.1-flash-image"]
+model = "google/gemini-3.1-flash-image"
+pin = "pinned"
+
+["auto/gemini-3.1-flash-lite"]
+model = "google/gemini-3.1-flash-lite"
+pin = "pinned"
+
+["auto/gemini-3.1-flash-lite-image"]
+model = "google/gemini-3.1-flash-lite-image"
+pin = "pinned"
+
+["auto/gemini-3.1-flash-lite-preview"]
+model = "google/gemini-3.1-flash-lite-preview"
+pin = "pinned"
+
+["auto/gemini-3.1-pro-preview"]
+model = "google/gemini-3.1-pro-preview"
+pin = "pinned"
+
+["auto/gemini-3.1-pro-preview-customtools"]
+model = "google/gemini-3.1-pro-preview-customtools"
+pin = "pinned"
+
+["auto/gemini-3.5-flash"]
+model = "google/gemini-3.5-flash"
+pin = "pinned"
+
+["auto/gemini-3.5-flash-lite"]
+model = "google/gemini-3.5-flash-lite"
+pin = "pinned"
+
+["auto/gemini-3.6-flash"]
+model = "google/gemini-3.6-flash"
+pin = "pinned"
+
+["auto/gemini-3.7-flash"]
+model = "google/gemini-3.7-flash"
+pin = "pinned"
+
+["auto/gemini-3.8-flash"]
+model = "google/gemini-3.8-flash"
+pin = "pinned"
+
+["auto/gemini-3.8-flash-lite-tts"]
+model = "google/gemini-3.8-flash-lite-tts"
+pin = "pinned"
+
+["auto/gemini-3.8-flash-tts"]
+model = "google/gemini-3.8-flash-tts"
+pin = "pinned"
+
+["auto/gemini-4-argon"]
+model = "google/gemini-4-argon"
+pin = "pinned"
+
+["auto/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
+["auto/gemini-4-hydrogen"]
+model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["auto/gemini-flash-latest"]
+model = "~google/gemini-flash-latest"
+pin = "floating"
+
+["auto/gemini-nano-banana-2.1"]
+model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+
+["auto/gemini-pro-latest"]
+model = "~google/gemini-pro-latest"
+pin = "floating"
+
+["auto/gemma-4-26B-A4B"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
+["auto/gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
+["auto/gemma-4-31b-it"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["auto/gemma4:31b"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["auto/glimpse"]
+model = "elorian/glimpse"
+pin = "pinned"
+
+["auto/glm-4.5"]
+model = "z-ai/glm-4.5"
+pin = "pinned"
+
+["auto/glm-4.5-air"]
+model = "z-ai/glm-4.5-air"
+pin = "pinned"
+
+["auto/glm-4.5v"]
+model = "z-ai/glm-4.5v"
+pin = "pinned"
+
+["auto/glm-4.6"]
+model = "z-ai/glm-4.6"
+pin = "pinned"
+
+["auto/glm-4.7"]
+model = "z-ai/glm-4.7"
+pin = "pinned"
+
+["auto/glm-4.7-flash"]
+model = "z-ai/glm-4.7-flash"
+pin = "pinned"
+
+["auto/glm-5"]
+model = "z-ai/glm-5"
+pin = "pinned"
+
+["auto/glm-5-turbo"]
+model = "z-ai/glm-5-turbo"
+pin = "pinned"
+
+["auto/glm-5.1"]
+model = "z-ai/glm-5.1"
+pin = "pinned"
+
+["auto/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["auto/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["auto/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["auto/glm-5.3-flash-free"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+free = true
+
+["auto/glm-5.3-flashx"]
+model = "z-ai/glm-5.3-flashx"
+pin = "pinned"
+
+["auto/glm-5.3-flashx-legal"]
+model = "z-ai/glm-5.3-flashx-legal"
+pin = "pinned"
+
+["auto/glm-5v-turbo"]
+model = "z-ai/glm-5v-turbo"
+pin = "pinned"
+
+["auto/gpt-4.1"]
+model = "openai/gpt-4.1"
+pin = "pinned"
+
+["auto/gpt-4.1-mini"]
+model = "openai/gpt-4.1-mini"
+pin = "pinned"
+
+["auto/gpt-4.1-nano"]
+model = "openai/gpt-4.1-nano"
+pin = "pinned"
+
+["auto/gpt-4o"]
+model = "openai/gpt-4o"
+pin = "pinned"
+
+["auto/gpt-4o-2024-11-20"]
+model = "openai/gpt-4o-2024-11-20"
+pin = "pinned"
+
+["auto/gpt-4o-mini"]
+model = "openai/gpt-4o-mini"
+pin = "pinned"
+
+["auto/gpt-4o-mini-2024-07-18"]
+model = "openai/gpt-4o-mini-2024-07-18"
+pin = "pinned"
+
+["auto/gpt-5"]
+model = "openai/gpt-5"
+pin = "pinned"
+
+["auto/gpt-5-mini"]
+model = "openai/gpt-5-mini"
+pin = "pinned"
+
+["auto/gpt-5-nano"]
+model = "openai/gpt-5-nano"
+pin = "pinned"
+
+["auto/gpt-5-nano-2025-08-07"]
+model = "openai/gpt-5-nano"
+pin = "pinned"
+
+["auto/gpt-5-pro"]
+model = "openai/gpt-5-pro"
+pin = "pinned"
+
+["auto/gpt-5.1-codex"]
+model = "openai/gpt-5.1-codex"
+pin = "pinned"
+
+["auto/gpt-5.1-codex-max"]
+model = "openai/gpt-5.1-codex-max"
+pin = "pinned"
+
+["auto/gpt-5.1-codex-mini"]
+model = "openai/gpt-5.1-codex-mini"
+pin = "pinned"
+
+["auto/gpt-5.2"]
+model = "openai/gpt-5.2"
+pin = "pinned"
+
+["auto/gpt-5.2-codex"]
+model = "openai/gpt-5.2-codex"
+pin = "pinned"
+
+["auto/gpt-5.2-pro"]
+model = "openai/gpt-5.2-pro"
+pin = "pinned"
+
+["auto/gpt-5.3-codex"]
+model = "openai/gpt-5.3-codex"
+pin = "pinned"
+
+["auto/gpt-5.4"]
+model = "openai/gpt-5.4"
+pin = "pinned"
+
+["auto/gpt-5.4-mini"]
+model = "openai/gpt-5.4-mini"
+pin = "pinned"
+
+["auto/gpt-5.4-nano"]
+model = "openai/gpt-5.4-nano"
+pin = "pinned"
+
+["auto/gpt-5.4-pro"]
+model = "openai/gpt-5.4-pro"
+pin = "pinned"
+
+["auto/gpt-5.5"]
+model = "openai/gpt-5.5"
+pin = "pinned"
+
+["auto/gpt-5.5-pro"]
+model = "openai/gpt-5.5-pro"
+pin = "pinned"
+
+["auto/gpt-5.6-luna"]
+model = "openai/gpt-5.6-luna"
+pin = "pinned"
+
+["auto/gpt-5.6-sol"]
+model = "openai/gpt-5.6-sol"
+pin = "pinned"
+
+["auto/gpt-5.6-terra"]
+model = "openai/gpt-5.6-terra"
+pin = "pinned"
+
+["auto/gpt-6-astra"]
+model = "openai/gpt-6-astra"
+pin = "pinned"
+
+["auto/gpt-6-luna"]
+model = "openai/gpt-6-luna"
+pin = "pinned"
+
+["auto/gpt-6-sol"]
+model = "openai/gpt-6-sol"
+pin = "pinned"
+
+["auto/gpt-6.1-sol"]
+model = "openai/gpt-6.1-sol"
+pin = "pinned"
+
+["auto/gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
+["auto/gpt-6.2-astra"]
+model = "openai/gpt-6.2-astra"
+pin = "pinned"
+
+["auto/gpt-6.2-sol"]
+model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["auto/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["auto/gpt-oss-20b"]
+model = "openai/gpt-oss-20b"
+pin = "pinned"
+
+["auto/gpt-oss-safeguard-120b"]
+model = "openai/gpt-oss-safeguard-120b"
+pin = "pinned"
+
+["auto/gpt-oss-safeguard-20b"]
+model = "openai/gpt-oss-safeguard-20b"
+pin = "pinned"
+
+["auto/gpt-oss:120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["auto/gpt-oss:20b"]
+model = "openai/gpt-oss-20b"
+pin = "pinned"
+
+["auto/grok-4.20-beta"]
+model = "x-ai/grok-4.20"
+pin = "pinned"
+
+["auto/grok-4.20-multi-agent"]
+model = "x-ai/grok-4.20-multi-agent"
+pin = "pinned"
+
+["auto/grok-4.20-multi-agent-beta"]
+model = "x-ai/grok-4.20-multi-agent"
+pin = "pinned"
+
+["auto/grok-4.3"]
+model = "x-ai/grok-4.3"
+pin = "pinned"
+
+["auto/grok-4.5"]
+model = "x-ai/grok-4.5"
+pin = "pinned"
+
+["auto/grok-4.6"]
+model = "x-ai/grok-4.6"
+pin = "pinned"
+
+["auto/grok-4.7"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+
+["auto/hy-mt2-plus"]
+model = "tencent/hy-mt2-7b"
+pin = "pinned"
+
+["auto/hy3"]
+model = "tencent/hy3"
+pin = "pinned"
+
+["auto/hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+
+["auto/hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+
+["auto/hy4-preview"]
+model = "tencent/hy4-preview"
+pin = "pinned"
+
+["auto/inkling"]
+model = "thinkingmachines/inkling"
+pin = "pinned"
+
+["auto/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
+["auto/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
+["auto/inkling-small"]
+model = "thinkingmachines/inkling-small"
+pin = "pinned"
+
+["auto/kimi-k2"]
+model = "moonshotai/kimi-k2"
+pin = "pinned"
+
+["auto/kimi-k2.5"]
+model = "moonshotai/kimi-k2.5"
+pin = "pinned"
+
+["auto/kimi-k2.6"]
+model = "moonshotai/kimi-k2.6"
+pin = "pinned"
+
+["auto/kimi-k2.7-code"]
+model = "moonshotai/kimi-k2.7-code"
+pin = "pinned"
+
+["auto/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["auto/kimi-k3-fast"]
+model = "moonshotai/kimi-k3-fast"
+pin = "pinned"
+
+["auto/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["auto/lfm2.5-24b-a2b"]
+model = "liquid/lfm-2.5-24b-a2b"
+pin = "pinned"
+
+["auto/ling-3.0-flash"]
+model = "inclusionai/ling-3.0-flash"
+pin = "pinned"
+
+["auto/ling-3.0-flash-fin"]
+model = "inclusionai/ling-3.0-flash-fin"
+pin = "pinned"
+
+["auto/ling-3.0-flash-sante"]
+model = "inclusionai/ling-3.0-flash-sante"
+pin = "pinned"
+
+["auto/ling-3.0-flash-vl"]
+model = "inclusionai/ling-3.0-flash-vl"
+pin = "pinned"
+
+["auto/ling-3.1-flash"]
+model = "inclusionai/ling-3.1-flash"
+pin = "pinned"
+
+["auto/llama-4-maverick"]
+model = "meta-llama/llama-4-maverick"
+pin = "pinned"
+
+["auto/llama-4-scout"]
+model = "meta-llama/llama-4-scout"
+pin = "pinned"
+
+["auto/mercury-3"]
+model = "inception/mercury-3"
+pin = "pinned"
+
+["auto/mimo-v2.6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
+["auto/mimo-v2.6-flash-free"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+free = true
+
+["auto/mimo-v2.6-pro"]
+model = "xiaomi/mimo-v2.6-pro"
+pin = "pinned"
+
+["auto/mimo-v2.6-pro-ultraspeed"]
+model = "xiaomi/mimo-v2.6-pro-ultraspeed"
+pin = "pinned"
+
+["auto/minimax-m2.1"]
+model = "minimax/minimax-m2.1"
+pin = "pinned"
+
+["auto/minimax-m2.5"]
+model = "minimax/minimax-m2.5"
+pin = "pinned"
+
+["auto/minimax-m2.7"]
+model = "minimax/minimax-m2.7"
+pin = "pinned"
+
+["auto/minimax-m3"]
+model = "minimax/minimax-m3"
+pin = "pinned"
+
+["auto/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["auto/mistral-large-3"]
+model = "mistralai/mistral-large-2512"
+pin = "pinned"
+
+["auto/mistral-large-4"]
+model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
+["auto/mistral-medium-3.5"]
+model = "mistralai/mistral-medium-3-5"
+pin = "pinned"
+
+["auto/mistral-nemo"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
+["auto/morph-v3-fast"]
+model = "morph/morph-v3-fast"
+pin = "pinned"
+
+["auto/morph-v3-large"]
+model = "morph/morph-v3-large"
+pin = "pinned"
+
+["auto/muse-ember"]
+model = "meta/muse-ember"
+pin = "pinned"
+
+["auto/muse-glimmer-30b"]
+model = "meta/muse-glimmer-30b"
+pin = "pinned"
+
+["auto/muse-spark-1.1"]
+model = "meta/muse-spark-1.1"
+pin = "pinned"
+
+["auto/muse-spark-1.2"]
+model = "meta/muse-spark-1.2"
+pin = "pinned"
+
+["auto/muse-spark-1.2-contributor"]
+model = "meta/muse-spark-1.2-contributor"
+pin = "pinned"
+
+["auto/muse-spark-1.3"]
+model = "meta/muse-spark-1.3"
+pin = "pinned"
+
+["auto/muse-spark-1.3-contributor"]
+model = "meta/muse-spark-1.3-contributor"
+pin = "pinned"
+
+["auto/muse-spark-open"]
+model = "meta/muse-spark-open"
+pin = "pinned"
+
+["auto/nemotron-3-super-120b-a12b"]
+model = "nvidia/nemotron-3-super-120b-a12b"
+pin = "pinned"
+
+["auto/nemotron-3-ultra-550b-a55b"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+
+["auto/nemotron-3.5-lightning"]
+model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+
+["auto/nemotron-3.5-lightning-free"]
+model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+free = true
+
+["auto/nemotron-3.5-super-vl"]
+model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
+["auto/nemotron-3.5-super-vl-free"]
+model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+free = true
+
+["auto/nemotron-nano-12b-v2-vl"]
+model = "nvidia/nemotron-nano-12b-v2-vl"
+pin = "pinned"
+
+["auto/nemotron-nano-9b-v2"]
+model = "nvidia/nemotron-nano-9b-v2"
+pin = "pinned"
+
+["auto/nova-2-lite"]
+model = "amazon/nova-2-lite-v1"
+pin = "pinned"
+
+["auto/nova-lite"]
+model = "amazon/nova-lite-v1"
+pin = "pinned"
+
+["auto/nova-micro"]
+model = "amazon/nova-micro-v1"
+pin = "pinned"
+
+["auto/nova-pro"]
+model = "amazon/nova-pro-v1"
+pin = "pinned"
+
+["auto/o3"]
+model = "openai/o3"
+pin = "pinned"
+
+["auto/o3-mini"]
+model = "openai/o3-mini"
+pin = "pinned"
+
+["auto/o3-pro"]
+model = "openai/o3-pro"
+pin = "pinned"
+
+["auto/o4-mini"]
+model = "openai/o4-mini"
+pin = "pinned"
+
+["auto/particle-1"]
+model = "particle-ai/particle-1"
+pin = "pinned"
+
+["auto/pixtral-large-2502"]
+model = "mistralai/pixtral-large-2502"
+pin = "pinned"
+
+["auto/qwen-3-14b"]
+model = "qwen/qwen3-14b"
+pin = "pinned"
+
+["auto/qwen-3-32b"]
+model = "qwen/qwen3-32b"
+pin = "pinned"
+
+["auto/qwen3-coder-next"]
+model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
+["auto/qwen3-next-80b-a3b-instruct"]
+model = "qwen/qwen3-next-80b-a3b-instruct"
+pin = "pinned"
+
+["auto/qwen3.5-122b-a10b"]
+model = "qwen/qwen3.5-122b-a10b"
+pin = "pinned"
+
+["auto/qwen3.5-27b"]
+model = "qwen/qwen3.5-27b"
+pin = "pinned"
+
+["auto/qwen3.5-35b-a3b"]
+model = "qwen/qwen3.5-35b-a3b"
+pin = "pinned"
+
+["auto/qwen3.5-397b-a17b"]
+model = "qwen/qwen3.5-397b-a17b"
+pin = "pinned"
+
+["auto/qwen3.5-flash"]
+model = "alibaba/qwen3.5-flash"
+pin = "pinned"
+
+["auto/qwen3.5-plus"]
+model = "alibaba/qwen3.5-plus"
+pin = "pinned"
+
+["auto/qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
+["auto/qwen3.6-35b-a3b"]
+model = "qwen/qwen3.6-35b-a3b"
+pin = "pinned"
+
+["auto/qwen3.6-plus"]
+model = "qwen/qwen3.6-plus"
+pin = "pinned"
+
+["auto/qwen3.7-flash"]
+model = "qwen/qwen3.7-flash"
+pin = "pinned"
+
+["auto/qwen3.7-max"]
+model = "qwen/qwen3.7-max"
+pin = "pinned"
+
+["auto/qwen3.7-plus"]
+model = "qwen/qwen3.7-plus"
+pin = "pinned"
+
+["auto/qwen3.8-2.4t-a95b"]
+model = "qwen/qwen3.8-2.4t-a95b"
+pin = "pinned"
+
+["auto/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["auto/qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["auto/qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+
+["auto/qwen3.8-max-0902"]
+model = "qwen/qwen3.8-max-0902"
+pin = "pinned"
+
+["auto/qwen3.8-max-prime"]
+model = "qwen/qwen3.8-max-prime"
+pin = "pinned"
+
+["auto/qwen3.8-omni-flash"]
+model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
+["auto/qwen4-max"]
+model = "qwen/qwen4-max"
+pin = "pinned"
+
+["auto/schematron-v2-small"]
+model = "inference-net/schematron-v2-small"
+pin = "pinned"
+
+["auto/schematron-v2-turbo"]
+model = "inference-net/schematron-v2-turbo"
+pin = "pinned"
+
+["auto/seed-2.1-turbo"]
+model = "bytedance-seed/seed-2-1-turbo"
+pin = "pinned"
+
+["auto/sonar"]
+model = "perplexity/sonar"
+pin = "pinned"
+
+["auto/step-3.7-flash"]
+model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["auto/step-5-preview"]
+model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["auto/venice-uncensored-1.2"]
+model = "venice/venice-uncensored-1.2"
+pin = "pinned"
+
+["auto/venice-uncensored-role-play"]
+model = "venice/venice-uncensored-role-play"
+pin = "pinned"
+
 ["cc/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"

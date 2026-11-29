@@ -37,7 +37,7 @@ import { BIG_LIST, defaults, type HostDef, type Listed } from '../lib/hostsync.t
 import { getJson } from '../lib/http.ts'
 import { isFree, loadRegistry, registryMatcher, operationOf, settlePin, splitFree, splitVariant, withOperation, type MatchVia, type Matcher, type Registry } from '../lib/models.ts'
 import { HOSTS_DIR, STATE_DIR, hostFile, isMain, servedFile, type Source } from '../lib/paths.ts'
-import { byKey, formatRows, readRowsFile, stableJson, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
+import { byKey, formatRows, readRowsFile, sameRow, stableJson, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
 import { LISTS_FILE, readLists, readState, writeReport, writeState, type Drop } from '../lib/state.ts'
 import { addRowEvidence, formatServed, loadHostFiles } from '../lib/store.ts'
 import config from './host-config.ts'
@@ -115,7 +115,7 @@ export interface Mapped {
  * of (see upstreamRows). The importer calls this too, so it can tell which
  * of a marketplace's pairs the sync derives by itself.
  */
-export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' | 'operation' | 'pin' | 'quant'> | undefined, entries: Listed[], prev: Map<string, Row> = new Map(), others?: Map<Source, RowsFile>, upstream?: Map<string, Row>): Mapped {
+export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' | 'operation' | 'pin' | 'quant' | 'also'> | undefined, entries: Listed[], prev: Map<string, Row> = new Map(), others?: Map<Source, RowsFile>, upstream?: Map<string, Row>): Mapped {
   const { reg, matcher } = ctx
   const rows = new Map<string, Row>()
   const unmapped: string[] = []
@@ -187,6 +187,18 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     const op = operationOf(id) ?? (how === 'explicit' ? undefined : def?.operation?.(m))
     rows.set(id, { ...settled, model: withOperation(id, settled.model, op), ...(quant ? { quant } : {}), ...free, ...moded(settled.model) })
   }
+  // Ids the host accepts without listing them (`also`): the row of the listed ids
+  // they stand for, unless those disagree about the model.
+  const also = new Map<string, Row | null>()
+  for (const m of def?.also ? entries : []) {
+    const id = def!.also!(m)
+    const row = rows.get(String(m.id).trim())
+    if (!id || !row || rows.has(id)) continue
+    const { quant: _, ...r } = row
+    const prev = also.get(id)
+    also.set(id, prev === undefined || (prev && sameRow(prev, r)) ? r : null)
+  }
+  for (const [id, r] of also) if (r) rows.set(id, r)
   return { rows, unmapped, via }
 }
 
