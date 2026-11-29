@@ -13,9 +13,11 @@ The published site is the website link in this repository's sidebar. The data is
 at `model-hosts.json` and `models.json` under it (the other files below sit next to
 them).
 
-The site has two searchable views:
-- **Models**: who serves each model, and the exact id to send.
-- **Hosts**: what each host serves.
+The site has two searchable views, a list on the left and the open page beside it:
+- **Models**: the model's reference price, then a line per host with the id to
+  send. A host's other ids for the model sit on the same line as chips: narrowed
+  ids (`alibaba/…`, `…@eu`), its free tier, a reasoning mode. Click any id to copy it.
+- **Hosts**: a line per model the host serves, in the same form.
 
 To view it locally, run `pnpm preview`.
 
