@@ -1104,10 +1104,6 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["codex/gpt-image-2"]
-model = "openai/gpt-image-2"
-pin = "pinned"
-
 ["cohere/command-a-03-2025"]
 model = "cohere/command-a"
 pin = "pinned"
@@ -1460,22 +1456,6 @@ free = true
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 free = true
-
-["openrouter/anthropic/claude-opus-5.5"]
-model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["openrouter/anthropic/claude-sonnet-5.5"]
-model = "anthropic/claude-sonnet-5.5"
-pin = "pinned"
-
-["openrouter/openai/gpt-6.2-astra"]
-model = "openai/gpt-6.2-astra"
-pin = "pinned"
-
-["openrouter/openai/gpt-6.2-sol"]
-model = "openai/gpt-6.2-sol"
-pin = "pinned"
 
 ["orcarouter/anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"

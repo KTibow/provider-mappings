@@ -27,6 +27,10 @@ pin = "pinned"
 model = "minimax/minimax-m2.5"
 pin = "pinned"
 
+["MiniMaxAI/MiniMax-M2.7"]
+model = "minimax/minimax-m2.7"
+pin = "pinned"
+
 ["MiniMaxAI/MiniMax-M3"]
 model = "minimax/minimax-m3"
 pin = "pinned"

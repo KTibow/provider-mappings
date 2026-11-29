@@ -1221,11 +1221,7 @@
       "grok-4-20-reasoning",
       "ministral-3b",
       "mistral-small-2503",
-      "model-router",
-      "phi-4-mini",
-      "phi-4-mini-reasoning",
-      "phi-4-multimodal",
-      "phi-4-reasoning"
+      "model-router"
     ],
     "{resource}.openai.azure.com": [
       "codestral-2501",
@@ -1241,11 +1237,7 @@
       "grok-4-20-reasoning",
       "ministral-3b",
       "mistral-small-2503",
-      "model-router",
-      "phi-4-mini",
-      "phi-4-mini-reasoning",
-      "phi-4-multimodal",
-      "phi-4-reasoning"
+      "model-router"
     ],
     "{resource}.services.ai.azure.com": [
       "cohere-embed-v-4-0",

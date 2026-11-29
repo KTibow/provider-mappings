@@ -4068,9 +4068,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/speech-2.8-hd": {
@@ -5222,8 +5222,8 @@
   ],
   "permaslug": "nvidia/nemotron-3.5-lightning-20260807",
   "price": {
-   "cache_read": 0.01,
-   "input": 0.05,
+   "cache_read": 0.04,
+   "input": 0.07,
    "output": 0.2
   }
  },
@@ -7496,9 +7496,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.0765,
-   "input": 0.085,
-   "output": 0.125
+   "cache_read": 0.07,
+   "input": 0.078,
+   "output": 0.114
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -8613,9 +8613,9 @@
   ],
   "permaslug": "tencent/hy3-20260706",
   "price": {
-   "cache_read": 0.033,
-   "input": 0.132,
-   "output": 0.528
+   "cache_read": 0.020625,
+   "input": 0.0825,
+   "output": 0.33
   }
  },
  "tencent/hy3-preview": {
@@ -8675,9 +8675,9 @@
   ],
   "permaslug": "tencent/hy4-preview-20260827",
   "price": {
-   "cache_read": 0.042,
-   "input": 0.834,
-   "output": 2.501
+   "cache_read": 0.0378,
+   "input": 0.7506,
+   "output": 2.2509
   }
  },
  "thedrummer/cydonia-24b-v4.1": {

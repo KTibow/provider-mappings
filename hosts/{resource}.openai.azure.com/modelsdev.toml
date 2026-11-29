@@ -222,6 +222,22 @@ pin = "pinned"
 model = "microsoft/phi-4"
 pin = "pinned"
 
+["phi-4-mini"]
+model = "microsoft/phi-4-mini"
+pin = "pinned"
+
+["phi-4-mini-reasoning"]
+model = "microsoft/phi-4-mini-reasoning"
+pin = "pinned"
+
+["phi-4-multimodal"]
+model = "microsoft/phi-4-multimodal-instruct"
+pin = "pinned"
+
+["phi-4-reasoning"]
+model = "microsoft/phi-4-reasoning"
+pin = "pinned"
+
 ["text-embedding-3-large"]
 model = "openai/text-embedding-3-large"
 pin = "pinned"
