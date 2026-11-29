@@ -76,6 +76,7 @@
  "api.novita.ai": "https://api.novita.ai/v3/openai/models",
  "api.ofox.ai": "https://api.ofox.ai/v1/models",
  "api.openinference.ai": "https://api.openinference.ai/v1/models",
+ "api.opper.ai": "https://api.opper.ai/v3/models?limit=2000",
  "api.orbio.so": "https://api.orbio.so/api/v1/models",
  "api.orcarouter.ai": "https://api.orcarouter.ai/v1/models",
  "api.paretoinference.com": "https://api.paretoinference.com/v1/models",

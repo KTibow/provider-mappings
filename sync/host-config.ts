@@ -106,6 +106,23 @@ const config: Record<string, HostConfig> = {
   'api.aile.sh': {
     also: (m) => (m.type === 'chat' && !String(m.id).startsWith('local/') ? `auto/${String(m.id).slice(String(m.id).lastIndexOf('/') + 1)}` : undefined),
   },
+  // The compat /models needs a key; the native list doesn't, and one page of
+  // 2000 holds it all. Every id is "<route>/<upstream id>" (`model_id`); `model`
+  // is Opper's own name ("kimi-k3"), which picks a route for you (models.dev's
+  // ids). The route names service tiers ("deepinfra-batch/", "munito:flex/",
+  // "fireworks:priority/"), which are not the model; regions ("alibaba:eu/") are.
+  // "empiriolabs/qwen3-6-35b-a3b" is EschaLabs' fine-tune ("Qwen3.6 35B A3B
+  // Escha"), though its tail is Venice's name for the base model.
+  'api.opper.ai': {
+    models: 'https://api.opper.ai/v3/models?limit=2000',
+    list: (r) => (r as { models: Listed[] }).models,
+    include: (m) =>
+      !String(m.id).replace(/\/.*/, '').split(/[-:]/).some((w) => ['batch', 'flex', 'priority', 'ultrafast', 'economy'].includes(w)) &&
+      m.id !== 'empiriolabs/qwen3-6-35b-a3b',
+    hints: (m) => [m.model as string, m.model_id as string],
+    name: (m) => m.name as string,
+    also: (m) => m.model as string,
+  },
   // A catalog of everything Sandbase runs: `id` is a UUID and `name` the model
   // id to send. Only chat and embedding models: most entries are scraping tools
   // ("tiktok/ads/…"), and media ids put tiers mid-path ("google/veo3.1/fast/text-to-video").
