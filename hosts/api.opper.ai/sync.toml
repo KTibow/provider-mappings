@@ -1907,14 +1907,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.7"
 pin = "pinned"
 
-["gcp/claude-sonnet-4-5"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
-["gcp/claude-sonnet-4-5-eu"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"

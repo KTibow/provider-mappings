@@ -79,6 +79,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.7"
 pin = "pinned"
 
+["anthropic/claude-opus-4.7-fast"]
+model = "anthropic/claude-opus-4.7-fast"
+pin = "pinned"
+
 ["anthropic/claude-opus-4.8"]
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
@@ -241,10 +245,6 @@ pin = "pinned"
 
 ["google/gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
-pin = "pinned"
-
-["google/gemini-3.1-flash-image-preview"]
-model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-flash-lite"]

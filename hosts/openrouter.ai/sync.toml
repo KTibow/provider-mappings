@@ -1305,10 +1305,6 @@ free = true
 model = "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
 pin = "pinned"
 
-["nvidia/nemotron-3.5-content-safety"]
-model = "nvidia/nemotron-3.5-content-safety"
-pin = "pinned"
-
 ["nvidia/nemotron-3.5-embed-1b:free"]
 model = "nvidia/nemotron-3.5-embed-1b"
 pin = "pinned"

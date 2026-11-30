@@ -99,10 +99,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
-["auto/claude-sonnet-4-5-20250929"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
 ["auto/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -1046,10 +1042,6 @@ pin = "pinned"
 
 ["cc/claude-opus-5-5"]
 model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["cc/claude-sonnet-4-5-20250929"]
-model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
 ["cc/claude-sonnet-4-6"]

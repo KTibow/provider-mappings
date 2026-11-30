@@ -67,10 +67,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
-["anthropic/anthropic/claude-sonnet-4.5"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
 ["anthropic/anthropic/claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -141,10 +137,6 @@ pin = "pinned"
 
 ["auto/anthropic/claude-opus-5.5"]
 model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["auto/anthropic/claude-sonnet-4.5"]
-model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
 ["auto/anthropic/claude-sonnet-4.6"]
@@ -517,10 +509,6 @@ pin = "pinned"
 
 ["auto/nvidia/nemotron-3-ultra-550b-a55b"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
-pin = "pinned"
-
-["auto/nvidia/nemotron-3.5-content-safety"]
-model = "nvidia/nemotron-3.5-content-safety"
 pin = "pinned"
 
 ["auto/nvidia/nemotron-3.5-super-vl"]
@@ -1325,10 +1313,6 @@ pin = "pinned"
 
 ["deepinfra/nvidia/nemotron-3-ultra-550b-a55b"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
-pin = "pinned"
-
-["deepinfra/nvidia/nemotron-3.5-content-safety"]
-model = "nvidia/nemotron-3.5-content-safety"
 pin = "pinned"
 
 ["deepinfra/nvidia/nemotron-3.5-super-vl"]

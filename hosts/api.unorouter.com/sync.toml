@@ -261,11 +261,6 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
-["gemini-3.1-flash-lite:free"]
-model = "google/gemini-3.1-flash-lite"
-pin = "pinned"
-free = true
-
 ["gemini-3.1-pro"]
 model = "google/gemini-3.1-pro"
 pin = "pinned"
@@ -445,6 +440,11 @@ pin = "pinned"
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
+["gpt-6.1-sol:free"]
+model = "openai/gpt-6.1-sol"
+pin = "pinned"
+free = true
+
 ["gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
@@ -542,6 +542,11 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["kimi-k3.1-pro:free"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+free = true
+
 ["mercury-3:free"]
 model = "inception/mercury-3"
 pin = "pinned"
@@ -550,6 +555,11 @@ free = true
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
+
+["mimo-v2.6-flash:free"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+free = true
 
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
@@ -648,6 +658,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 free = true
+
+["qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
 
 ["qwen3.8-flash-next:free"]
 model = "qwen/qwen3.8-flash"

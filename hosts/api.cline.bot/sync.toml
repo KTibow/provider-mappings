@@ -681,10 +681,6 @@ model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 free = true
 
-["nvidia/nemotron-3.5-content-safety"]
-model = "nvidia/nemotron-3.5-content-safety"
-pin = "pinned"
-
 ["nvidia/nemotron-3.5-lightning"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"

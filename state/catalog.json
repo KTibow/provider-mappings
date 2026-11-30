@@ -1600,7 +1600,7 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.89,
+   "input": 0.888188,
    "output": 1.5069
   }
  },
@@ -1649,9 +1649,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.006,
+   "input": 0.3,
+   "output": 1.2
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -4068,9 +4068,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/speech-2.8-hd": {
@@ -5168,6 +5168,7 @@
   }
  },
  "nvidia/nemotron-3.5-content-safety": {
+  "delisted": "2026-11-30",
   "hf": "nvidia/Nemotron-3.5-Content-Safety",
   "input": [
    "image",
@@ -7496,9 +7497,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.07,
-   "input": 0.078,
-   "output": 0.114
+   "cache_read": 0.069,
+   "input": 0.077,
+   "output": 0.113
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -8613,9 +8614,9 @@
   ],
   "permaslug": "tencent/hy3-20260706",
   "price": {
-   "cache_read": 0.020625,
-   "input": 0.0825,
-   "output": 0.33
+   "cache_read": 0.033,
+   "input": 0.132,
+   "output": 0.528
   }
  },
  "tencent/hy3-preview": {
@@ -8675,9 +8676,9 @@
   ],
   "permaslug": "tencent/hy4-preview-20260827",
   "price": {
-   "cache_read": 0.0378,
-   "input": 0.7506,
-   "output": 2.2509
+   "cache_read": 0.042,
+   "input": 0.834,
+   "output": 2.501
   }
  },
  "thedrummer/cydonia-24b-v4.1": {
@@ -9441,9 +9442,9 @@
   ],
   "permaslug": "z-ai/glm-4.7-20251222",
   "price": {
-   "cache_read": 0.11,
-   "input": 0.6,
-   "output": 2.2
+   "cache_read": 0.08,
+   "input": 0.4,
+   "output": 1.75
   }
  },
  "z-ai/glm-4.7-flash": {
@@ -9553,9 +9554,9 @@
   ],
   "permaslug": "z-ai/glm-5.3-flash-20260826",
   "price": {
-   "cache_read": 0.03,
-   "input": 0.15,
-   "output": 0.5
+   "cache_read": 0.02,
+   "input": 0.105,
+   "output": 0.34
   }
  },
  "z-ai/glm-5.3-flashx": {

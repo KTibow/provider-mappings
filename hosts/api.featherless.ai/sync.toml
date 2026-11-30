@@ -7,6 +7,10 @@
 model = "cloudflare/clairic"
 pin = "pinned"
 
+["MiniMaxAI/MiniMax-M3.1-Flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
 ["Qwen/Qwen3-Coder-Next"]
 model = "qwen/qwen3-coder-next"
 pin = "pinned"

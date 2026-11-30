@@ -298,6 +298,11 @@ model = "alibaba/wan-2.7"
 pin = "pinned"
 quant = "fp16"
 
+["claude-fable-5"]
+model = "anthropic/claude-fable-5"
+pin = "pinned"
+quant = "fp16"
+
 ["claude-fable-5-1"]
 model = "anthropic/claude-fable-5.1"
 pin = "pinned"
@@ -1171,6 +1176,11 @@ quant = "fp16"
 
 ["qwen3-235b-a22b-2507"]
 model = "qwen/qwen3-235b-a22b-2507"
+pin = "pinned"
+quant = "fp16"
+
+["qwen3-235b-a22b-thinking-2507"]
+model = "qwen/qwen3-235b-a22b-thinking-2507"
 pin = "pinned"
 quant = "fp16"
 

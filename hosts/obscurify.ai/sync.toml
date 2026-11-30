@@ -231,6 +231,10 @@ pin = "floating"
 model = "deepseek/deepseek-v4-flash-vision-exp"
 pin = "pinned"
 
+["deepseek/deepseek-v4-pro-0813"]
+model = "deepseek/deepseek-v4-pro-0813"
+pin = "pinned"
+
 ["deepseek/deepseek-v4-pro-0813:thinking"]
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
@@ -245,6 +249,10 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1017-uncensored"]
@@ -595,6 +603,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
+["moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["morph/morph-v3-fast"]
 model = "morph/morph-v3-fast"
 pin = "pinned"
@@ -861,10 +873,6 @@ mode = "pro"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
-["openai/gpt-oss-safeguard-20b"]
-model = "openai/gpt-oss-safeguard-20b"
-pin = "pinned"
-
 ["openai/gpt-terra-latest"]
 model = "~openai/gpt-terra-latest"
 pin = "floating"
@@ -1117,6 +1125,10 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
+["stepfun/step-5-preview"]
+model = "stepfun/step-5-preview"
+pin = "pinned"
+
 ["tee/deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
@@ -1187,6 +1199,10 @@ pin = "pinned"
 
 ["tencent/hy3"]
 model = "tencent/hy3"
+pin = "pinned"
+
+["tencent/hy4"]
+model = "tencent/hy4"
 pin = "pinned"
 
 ["tencent/hy4-flash"]
@@ -1309,6 +1325,10 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
+["xiaomi/mimo-v2.6-pro"]
+model = "xiaomi/mimo-v2.6-pro"
+pin = "pinned"
+
 ["xiaomi/mimo-v2.6-pro-ultraspeed"]
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
 pin = "pinned"
@@ -1327,6 +1347,14 @@ pin = "pinned"
 
 ["z-ai/glm-5"]
 model = "z-ai/glm-5"
+pin = "pinned"
+
+["z-ai/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["z-ai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["z-ai/glm-5.3-flashx"]
