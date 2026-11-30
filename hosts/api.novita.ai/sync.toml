@@ -23,10 +23,6 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
-["moonshotai/kimi-k2.5"]
-model = "moonshotai/kimi-k2.5"
-pin = "pinned"
-
 ["moonshotai/kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"

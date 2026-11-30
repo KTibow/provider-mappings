@@ -79,10 +79,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.7"
 pin = "pinned"
 
-["anthropic/claude-opus-4.7-fast"]
-model = "anthropic/claude-opus-4.7-fast"
-pin = "pinned"
-
 ["anthropic/claude-opus-4.8"]
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
@@ -251,10 +247,6 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
-["google/gemini-3.1-flash-lite-image"]
-model = "google/gemini-3.1-flash-lite-image"
-pin = "pinned"
-
 ["google/gemini-3.1-flash-lite-preview"]
 model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
@@ -349,10 +341,6 @@ pin = "pinned"
 
 ["inclusionai/ling-3.0-flash-vl"]
 model = "inclusionai/ling-3.0-flash-vl"
-pin = "pinned"
-
-["inclusionai/ling-3.0-tiny"]
-model = "inclusionai/ling-3.0-tiny"
 pin = "pinned"
 
 ["inclusionai/ling-3.1-flash"]

@@ -386,10 +386,6 @@ pin = "pinned"
 model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
-["inclusionai/ling-3.0-tiny"]
-model = "inclusionai/ling-3.0-tiny"
-pin = "pinned"
-
 ["inclusionai/ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
@@ -1441,6 +1437,10 @@ pin = "floating"
 
 ["~moonshotai/kimi-latest"]
 model = "~moonshotai/kimi-latest"
+pin = "floating"
+
+["~moonshotai/kimi-pro-latest"]
+model = "~moonshotai/kimi-pro-latest"
 pin = "floating"
 
 ["~openai/gpt-astra-latest"]

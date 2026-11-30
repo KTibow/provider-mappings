@@ -1800,11 +1800,6 @@ model = "openai/gpt-oss-120b"
 pin = "pinned"
 quant = "fp4"
 
-["nebius/qwen/qwen3-235b-a22b-instruct-2507"]
-model = "qwen/qwen3-235b-a22b-2507"
-pin = "pinned"
-quant = "fp8"
-
 ["nebius/qwen/qwen3-30b-a3b-instruct-2507"]
 model = "qwen/qwen3-30b-a3b-instruct-2507"
 pin = "pinned"
@@ -2040,10 +2035,6 @@ pin = "pinned"
 
 ["runware/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["runware/gpt-oss-120b"]
-model = "openai/gpt-oss-120b"
 pin = "pinned"
 
 ["runware/kimi-k3.1-pro"]

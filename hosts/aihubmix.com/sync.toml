@@ -731,6 +731,10 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
+["mistral-nemo"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
 ["muse-spark-1.1"]
 model = "meta/muse-spark-1.1"
 pin = "pinned"

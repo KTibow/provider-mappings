@@ -11,6 +11,10 @@ pin = "floating"
 model = "~mistralai/mistral-small-latest"
 pin = "floating"
 
+["zai-glm-5-2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
 ["zai-glm-5-3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"

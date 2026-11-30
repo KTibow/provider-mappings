@@ -306,6 +306,10 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
+["moondream/moondream3.1-9B-A2B"]
+model = "moondream/moondream3.1-9b-a2b"
+pin = "pinned"
+
 ["moonshotai/Kimi-K2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"

@@ -6,10 +6,6 @@
 model = "minimax/minimax-m2.5"
 pin = "pinned"
 
-["glm-4.7"]
-model = "z-ai/glm-4.7"
-pin = "pinned"
-
 ["glm-5"]
 model = "z-ai/glm-5"
 pin = "pinned"

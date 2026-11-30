@@ -208,6 +208,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
+["arcee/moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["arcee/zai-org/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -1368,6 +1372,11 @@ quant = "fp8"
 model = "sesame/csm-1b"
 pin = "pinned"
 
+["deepinfra/tencent/Hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+quant = "fp4"
+
 ["deepinfra/tencent/Hy4-preview"]
 model = "tencent/hy4-preview"
 pin = "pinned"
@@ -1756,6 +1765,10 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 quant = "fp4"
+
+["fireworks/hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
 
 ["fireworks/inkling"]
 model = "thinkingmachines/inkling"
@@ -2712,6 +2725,10 @@ pin = "pinned"
 
 ["hy4"]
 model = "tencent/hy4"
+pin = "pinned"
+
+["hy4-flash"]
+model = "tencent/hy4-flash"
 pin = "pinned"
 
 ["hy4-preview"]
@@ -3855,6 +3872,10 @@ model = "tencent/hy4"
 pin = "pinned"
 quant = "fp8"
 
+["novita/tencent/hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+
 ["novita/tencent/hy4-preview"]
 model = "tencent/hy4-preview"
 pin = "pinned"
@@ -4238,8 +4259,16 @@ pin = "pinned"
 model = "perplexity/pplx-decider-flash-v1.2"
 pin = "pinned"
 
+["perplexity/pplx-decider-flash-v1.3"]
+model = "perplexity/pplx-decider-flash-v1.3"
+pin = "pinned"
+
 ["perplexity/pplx-decider-v1.2"]
 model = "perplexity/pplx-decider-v1.2"
+pin = "pinned"
+
+["perplexity/pplx-decider-v1.3"]
+model = "perplexity/pplx-decider-v1.3"
 pin = "pinned"
 
 ["perplexity/sonar"]
@@ -4270,8 +4299,16 @@ pin = "pinned"
 model = "perplexity/pplx-decider-flash-v1.2"
 pin = "pinned"
 
+["pplx-decider-flash-v1.3"]
+model = "perplexity/pplx-decider-flash-v1.3"
+pin = "pinned"
+
 ["pplx-decider-v1.2"]
 model = "perplexity/pplx-decider-v1.2"
+pin = "pinned"
+
+["pplx-decider-v1.3"]
+model = "perplexity/pplx-decider-v1.3"
 pin = "pinned"
 
 ["prod-text-embedding-ada-002"]
@@ -4721,6 +4758,10 @@ pin = "pinned"
 
 ["tencent:sg/hy3"]
 model = "tencent/hy3"
+pin = "pinned"
+
+["tencent:sg/hy4-flash"]
+model = "tencent/hy4-flash"
 pin = "pinned"
 
 ["tencent:sg/hy4-preview"]

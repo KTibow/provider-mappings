@@ -79,6 +79,22 @@ pin = "pinned"
 model = "google/gemini-3.8-flash-lite-tts"
 pin = "pinned"
 
+["gemini-4-argon"]
+model = "google/gemini-4-argon"
+pin = "pinned"
+
+["gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
+["gemini-4-hydrogen"]
+model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["gemini-4-neon"]
+model = "google/gemini-4-neon"
+pin = "pinned"
+
 ["glm-4-6v-flash:free"]
 model = "z-ai/glm-4.6v-flash"
 pin = "pinned"

@@ -2233,7 +2233,7 @@
  "inclusionai/ling-3.0-tiny": {
   "cheapest": {
    "cache_read": 0.003,
-   "host": "ai-gateway.kilo.ai",
+   "host": "nano-gpt.com",
    "id": "inclusionai/ling-3.0-tiny",
    "input": 0.015,
    "output": 0.045
@@ -5069,11 +5069,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.033,
+   "cache_read": 0.03825,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.036,
-   "output": 0.053
+   "input": 0.0425,
+   "output": 0.0625
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5663,7 +5663,7 @@
  "tencent/hy4-flash": {
   "cheapest": {
    "cache_read": 0.0015,
-   "host": "api.novita.ai",
+   "host": "openrouter.ai",
    "id": "tencent/hy4-flash",
    "input": 0.035,
    "output": 0.1405

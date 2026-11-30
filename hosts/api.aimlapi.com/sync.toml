@@ -71,10 +71,6 @@ pin = "pinned"
 model = "qwen/qwen-plus"
 pin = "pinned"
 
-["alibaba/qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
-pin = "pinned"
-
 ["alibaba/qwen3-32b"]
 model = "qwen/qwen3-32b"
 pin = "pinned"
@@ -787,10 +783,6 @@ pin = "pinned"
 model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
-["inclusionai/ling-3.0-tiny"]
-model = "inclusionai/ling-3.0-tiny"
-pin = "pinned"
-
 ["inclusionai/ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
@@ -1093,10 +1085,6 @@ pin = "pinned"
 
 ["nvidia/nemotron-3-ultra-550b-a55b"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
-pin = "pinned"
-
-["nvidia/nemotron-3.5-content-safety"]
-model = "nvidia/nemotron-3.5-content-safety"
 pin = "pinned"
 
 ["nvidia/nemotron-3.5-lightning"]

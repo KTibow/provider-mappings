@@ -1600,8 +1600,8 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.888188,
-   "output": 1.5069
+   "input": 0.821372,
+   "output": 1.5546
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1649,9 +1649,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.006,
-   "input": 0.3,
-   "output": 1.2
+   "cache_read": 0.003,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -2708,9 +2708,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.0375,
-   "input": 0.0675,
-   "output": 0.225
+   "cache_read": 0.05,
+   "input": 0.09,
+   "output": 0.3
   }
  },
  "google/gemma-4-31b-it": {
@@ -3003,6 +3003,7 @@
   }
  },
  "inclusionai/ling-3.0-tiny": {
+  "delisted": "2026-11-30",
   "hf": "inclusionAI/Ling-3.0-tiny",
   "input": [
    "text"
@@ -4068,9 +4069,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/speech-2.8-hd": {
@@ -4815,9 +4816,9 @@
   ],
   "permaslug": "moonshotai/kimi-k2.7-code-20260612",
   "price": {
-   "cache_read": 0.12,
-   "input": 0.6,
-   "output": 3
+   "cache_read": 0.15,
+   "input": 0.63,
+   "output": 3.5
   }
  },
  "moonshotai/kimi-k3": {
@@ -4978,6 +4979,7 @@
   }
  },
  "nex-agi/nex-n2.5-mini": {
+  "delisted": "2026-11-30",
   "hf": "nex-agi/Nex-N2.5-mini",
   "input": [
    "image",
@@ -4995,6 +4997,7 @@
   }
  },
  "nex-agi/nex-n2.5-pro": {
+  "delisted": "2026-11-30",
   "hf": "nex-agi/Nex-N2.5-Pro",
   "input": [
    "image",
@@ -5012,6 +5015,7 @@
   }
  },
  "nex-agi/nex-n2.6": {
+  "delisted": "2026-11-30",
   "hf": "nex-agi/Nex-N2.6",
   "input": [
    "image",
@@ -5163,7 +5167,7 @@
   ],
   "permaslug": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b-20260813",
   "price": {
-   "input": 3.33,
+   "input": 3.325,
    "output": 0
   }
  },
@@ -5271,7 +5275,7 @@
   ],
   "permaslug": "nvidia/nemotron-3.5-transcribe-20261028",
   "price": {
-   "input": 16.6667,
+   "input": 16.6625,
    "output": 0
   }
  },
@@ -7497,9 +7501,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.069,
-   "input": 0.077,
-   "output": 0.113
+   "cache_read": 0.0765,
+   "input": 0.085,
+   "output": 0.125
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -9554,9 +9558,9 @@
   ],
   "permaslug": "z-ai/glm-5.3-flash-20260826",
   "price": {
-   "cache_read": 0.02,
-   "input": 0.105,
-   "output": 0.34
+   "cache_read": 0.03,
+   "input": 0.0356,
+   "output": 0.0815
   }
  },
  "z-ai/glm-5.3-flashx": {
@@ -9672,6 +9676,10 @@
  "~moonshotai/kimi-latest": {
   "floating": true,
   "name": "MoonshotAI: Kimi Latest"
+ },
+ "~moonshotai/kimi-pro-latest": {
+  "floating": true,
+  "name": "MoonshotAI: Kimi Pro Latest"
  },
  "~openai/gpt-astra-latest": {
   "floating": true,

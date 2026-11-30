@@ -94,10 +94,6 @@ pin = "pinned"
 model = "mistralai/voxtral-small-transcribe-3-0"
 pin = "pinned"
 
-["zai-glm-5-2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
 ["zai-glm-5-3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"

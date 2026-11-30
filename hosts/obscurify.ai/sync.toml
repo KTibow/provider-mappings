@@ -191,6 +191,10 @@ pin = "pinned"
 model = "cohere/command-a-plus"
 pin = "pinned"
 
+["deepseek/deepseek-chat"]
+model = "deepseek/deepseek-chat"
+pin = "pinned"
+
 ["deepseek/deepseek-chat-v3-0324"]
 model = "deepseek/deepseek-chat-v3-0324"
 pin = "pinned"
@@ -651,10 +655,6 @@ pin = "pinned"
 model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
-["nvidia/nemotron-3-super-120b-a12b"]
-model = "nvidia/nemotron-3-super-120b-a12b"
-pin = "pinned"
-
 ["nvidia/nemotron-3-ultra-550b-a55b"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
@@ -871,6 +871,10 @@ mode = "pro"
 
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["openai/gpt-oss-safeguard-20b"]
+model = "openai/gpt-oss-safeguard-20b"
 pin = "pinned"
 
 ["openai/gpt-terra-latest"]
@@ -1321,8 +1325,8 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["xiaomi/mimo-v2.6-flash-mopd"]
-model = "xiaomi/mimo-v2.6-flash-mopd"
+["xiaomi/mimo-v2.6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]

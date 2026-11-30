@@ -23,11 +23,6 @@ model = "z-ai/glm-5.3"
 pin = "pinned"
 quant = "fp8"
 
-["morph-glm53flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-quant = "fp8"
-
 ["morph-kimik3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

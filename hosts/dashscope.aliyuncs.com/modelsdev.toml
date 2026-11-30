@@ -6,8 +6,24 @@
 model = "minimax/minimax-m2.5"
 pin = "pinned"
 
+["MiniMax/MiniMax-M2.1"]
+model = "minimax/minimax-m2.1"
+pin = "pinned"
+
 ["MiniMax/MiniMax-M2.7"]
 model = "minimax/minimax-m2.7"
+pin = "pinned"
+
+["MiniMax/MiniMax-M3"]
+model = "minimax/minimax-m3"
+pin = "pinned"
+
+["MiniMax/MiniMax-M3.1-Flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["ZHIPU/GLM-5.3-Flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["antdigital/Ling-3.1-flash"]
@@ -96,6 +112,10 @@ pin = "pinned"
 
 ["kimi/kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
+pin = "pinned"
+
+["kimi/kimi-k3.1-pro-highspeed"]
+model = "moonshotai/kimi-k3.1-pro-highspeed"
 pin = "pinned"
 
 ["qwen-plus"]
@@ -188,4 +208,12 @@ pin = "pinned"
 
 ["siliconflow/deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
+pin = "pinned"
+
+["stepfun/step-3.7-flash"]
+model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["xiaomi/mimo-v2.6-pro-ultraspeed"]
+model = "xiaomi/mimo-v2.6-pro-ultraspeed"
 pin = "pinned"

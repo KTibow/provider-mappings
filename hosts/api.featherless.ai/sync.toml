@@ -7,12 +7,12 @@
 model = "cloudflare/clairic"
 pin = "pinned"
 
-["MiniMaxAI/MiniMax-M3.1-Flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
 ["Qwen/Qwen3-Coder-Next"]
 model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
+["Qwen/Qwen3-VL-8B-Instruct"]
+model = "qwen/qwen3-vl-8b-instruct"
 pin = "pinned"
 
 ["Qwen/Qwen3.5-9B"]
@@ -37,6 +37,10 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4-Pro"]
 model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
+["dphn/Dolphin-Mistral-24B-Venice-Edition"]
+model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"
 
 ["google/gemma-3-4b-it"]

@@ -379,10 +379,6 @@ pin = "pinned"
 model = "openai/o3"
 pin = "pinned"
 
-["o3-mini"]
-model = "openai/o3-mini"
-pin = "pinned"
-
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
