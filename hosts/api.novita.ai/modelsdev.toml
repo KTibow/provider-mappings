@@ -2,16 +2,8 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["apodex/apodex-1.1-mini"]
-model = "apodex/apodex-1.1-mini"
-pin = "pinned"
-
 ["baai/bge-m3"]
 model = "baai/bge-m3"
-pin = "pinned"
-
-["baai/bge-reranker-v2-m3"]
-model = "baai/bge-reranker-v2-m3"
 pin = "pinned"
 
 ["baichuan/baichuan-m2-32b"]
@@ -20,14 +12,6 @@ pin = "pinned"
 
 ["baidu/cobuddy"]
 model = "baidu/cobuddy"
-pin = "pinned"
-
-["baidu/ernie-4.5-21B-a3b"]
-model = "baidu/ernie-4.5-21b-a3b"
-pin = "pinned"
-
-["deepseek/deepseek-ocr-2"]
-model = "deepseek/deepseek-ocr-2"
 pin = "pinned"
 
 ["deepseek/deepseek-r1-0528"]
@@ -58,24 +42,8 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["deepseek/deepseek_v3"]
-model = "deepseek/deepseek-chat"
-pin = "pinned"
-
 ["google/gemma-3-12b-it"]
 model = "google/gemma-3-12b-it"
-pin = "pinned"
-
-["google/gemma-3-27b-it"]
-model = "google/gemma-3-27b-it"
-pin = "pinned"
-
-["google/gemma-4-26b-a4b-it"]
-model = "google/gemma-4-26b-a4b-it"
-pin = "pinned"
-
-["google/gemma-4-31b-it"]
-model = "google/gemma-4-31b-it"
 pin = "pinned"
 
 ["gryphe/mythomax-l2-13b"]
@@ -104,18 +72,6 @@ pin = "pinned"
 
 ["meta-llama/llama-3.1-8b-instruct"]
 model = "meta-llama/llama-3.1-8b-instruct"
-pin = "pinned"
-
-["meta-llama/llama-3.2-1b-instruct"]
-model = "meta-llama/llama-3.2-1b-instruct"
-pin = "pinned"
-
-["meta-llama/llama-3.3-70b-instruct"]
-model = "meta-llama/llama-3.3-70b-instruct"
-pin = "pinned"
-
-["meta-llama/llama-4-maverick-17b-128e-instruct-fp8"]
-model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
 ["meta-llama/llama-4-scout-17b-16e-instruct"]
@@ -154,10 +110,6 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["minimaxai/minimax-m1-80k"]
-model = "minimax/minimax-m1-80k"
-pin = "pinned"
-
 ["moonshotai/kimi-k2-0905"]
 model = "moonshotai/kimi-k2-0905"
 pin = "pinned"
@@ -168,10 +120,6 @@ pin = "pinned"
 
 ["moonshotai/kimi-k2-thinking"]
 model = "moonshotai/kimi-k2-thinking"
-pin = "pinned"
-
-["moonshotai/kimi-k2.5"]
-model = "moonshotai/kimi-k2.5"
 pin = "pinned"
 
 ["moonshotai/kimi-k2.6"]
@@ -194,10 +142,6 @@ pin = "pinned"
 model = "nousresearch/hermes-2-pro-llama-3-8b"
 pin = "pinned"
 
-["nvidia/nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
-pin = "pinned"
-
 ["openai/gpt-6.1-terra"]
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
@@ -210,10 +154,6 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["openai/gpt-oss-120b"]
-model = "openai/gpt-oss-120b"
-pin = "pinned"
-
 ["paddlepaddle/paddleocr-vl"]
 model = "paddlepaddle/paddleocr-vl"
 pin = "pinned"
@@ -224,14 +164,6 @@ pin = "pinned"
 
 ["qwen/qwen3-embedding-8b"]
 model = "qwen/qwen3-embedding-8b"
-pin = "pinned"
-
-["qwen/qwen3-omni-30b-a3b-thinking"]
-model = "alibaba/qwen3-omni-30b-a3b-thinking"
-pin = "pinned"
-
-["qwen/qwen3-reranker-8b"]
-model = "qwen/qwen3-reranker-8b"
 pin = "pinned"
 
 ["qwen/qwen3-vl-30b-a3b-instruct"]
@@ -256,10 +188,6 @@ pin = "pinned"
 
 ["qwen/qwen3.5-397b-a17b"]
 model = "qwen/qwen3.5-397b-a17b"
-pin = "pinned"
-
-["qwen/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
 ["qwen/qwen3.6-35b-a3b"]
@@ -314,14 +242,6 @@ pin = "pinned"
 model = "tencent/hy4-preview"
 pin = "pinned"
 
-["xiaomimimo/mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-
-["xiaomimimo/mimo-v2.5-pro"]
-model = "xiaomi/mimo-v2.5-pro"
-pin = "pinned"
-
 ["xiaomimimo/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -330,32 +250,16 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
 
-["zai-org/autoglm-phone-9b-multilingual"]
-model = "z-ai/autoglm-phone-9b-multilingual"
-pin = "pinned"
-
 ["zai-org/glm-4.5-air"]
 model = "z-ai/glm-4.5-air"
-pin = "pinned"
-
-["zai-org/glm-4.5v"]
-model = "z-ai/glm-4.5v"
 pin = "pinned"
 
 ["zai-org/glm-4.6"]
 model = "z-ai/glm-4.6"
 pin = "pinned"
 
-["zai-org/glm-4.6v"]
-model = "z-ai/glm-4.6v"
-pin = "pinned"
-
 ["zai-org/glm-4.7"]
 model = "z-ai/glm-4.7"
-pin = "pinned"
-
-["zai-org/glm-4.7-flash"]
-model = "z-ai/glm-4.7-flash"
 pin = "pinned"
 
 ["zai-org/glm-5"]

@@ -14,10 +14,6 @@ pin = "pinned"
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
-["anthropic/claude-opus-4.1"]
-model = "anthropic/claude-opus-4.1"
-pin = "pinned"
-
 ["anthropic/claude-opus-4.5"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
@@ -74,10 +70,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
-["deepseek/deepseek-v3.2-exp"]
-model = "deepseek/deepseek-v3.2-exp"
-pin = "pinned"
-
 ["deepseek/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -96,10 +88,6 @@ pin = "pinned"
 
 ["google/gemini-2.5-flash-lite"]
 model = "google/gemini-2.5-flash-lite"
-pin = "pinned"
-
-["google/gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
 pin = "pinned"
 
 ["google/gemini-3-flash-preview"]
@@ -242,14 +230,6 @@ pin = "pinned"
 model = "openai/gpt-6-sol"
 pin = "pinned"
 
-["qwen/qwen3-coder-plus"]
-model = "alibaba/qwen3-coder-plus"
-pin = "pinned"
-
-["qwen/qwen3-max"]
-model = "alibaba/qwen3-max"
-pin = "pinned"
-
 ["qwen/qwen3.5-flash"]
 model = "alibaba/qwen3.5-flash"
 pin = "pinned"
@@ -310,10 +290,6 @@ pin = "pinned"
 model = "x-ai/grok-4.6"
 pin = "pinned"
 
-["x-ai/grok-build-0.1"]
-model = "x-ai/grok-build-0.1"
-pin = "pinned"
-
 ["x-ai/grok-imagine-image-2.0"]
 model = "x-ai/grok-imagine-image-2.0"
 pin = "pinned"
@@ -324,14 +300,6 @@ pin = "pinned"
 
 ["x-ai/grok-voice-tts-1.0"]
 model = "x-ai/grok-tts"
-pin = "pinned"
-
-["xiaomi/mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-
-["xiaomi/mimo-v2.5-pro"]
-model = "xiaomi/mimo-v2.5-pro"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]
@@ -406,8 +374,4 @@ pin = "pinned"
 
 ["z-ai/glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
-pin = "pinned"
-
-["z-ai/glm-image"]
-model = "z-ai/glm-image"
 pin = "pinned"

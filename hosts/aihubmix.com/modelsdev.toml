@@ -2,18 +2,6 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["alicloud-deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
-["alicloud-deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
-["alicloud-glm-5.1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -135,22 +123,6 @@ free = true
 model = "minimax/minimax-m2.7-highspeed"
 pin = "pinned"
 
-["coding-xiaomi-mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-
-["coding-xiaomi-mimo-v2.5-pro"]
-model = "xiaomi/mimo-v2.5-pro"
-pin = "pinned"
-
-["deep-deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
-["deep-deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -187,16 +159,8 @@ pin = "pinned"
 model = "bytedance-seed/seed-2.0-pro"
 pin = "pinned"
 
-["gemini-2.5-flash"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-
 ["gemini-2.5-flash-image"]
 model = "google/gemini-2.5-flash-image"
-pin = "pinned"
-
-["gemini-2.5-flash-lite"]
-model = "google/gemini-2.5-flash-lite"
 pin = "pinned"
 
 ["gemini-2.5-pro"]
@@ -458,10 +422,6 @@ pin = "pinned"
 model = "tencent/hy3"
 pin = "pinned"
 
-["hy3-preview"]
-model = "tencent/hy3-preview"
-pin = "pinned"
-
 ["hy4-preview"]
 model = "tencent/hy4-preview"
 pin = "pinned"
@@ -493,14 +453,6 @@ free = true
 
 ["longcat-2.0"]
 model = "meituan/longcat-2.0"
-pin = "pinned"
-
-["mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-
-["mimo-v2.5-pro"]
-model = "xiaomi/mimo-v2.5-pro"
 pin = "pinned"
 
 ["mimo-v2.6-flash"]
@@ -550,11 +502,6 @@ model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 free = true
 
-["nemotron-3.5-content-safety-free"]
-model = "nvidia/nemotron-3.5-content-safety"
-pin = "pinned"
-free = true
-
 ["nemotron-3.5-lightning-free"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
@@ -570,10 +517,6 @@ pin = "pinned"
 
 ["qwen3-coder-next"]
 model = "qwen/qwen3-coder-next"
-pin = "pinned"
-
-["qwen3-max"]
-model = "alibaba/qwen3-max"
 pin = "pinned"
 
 ["qwen3-vl-plus"]
@@ -610,10 +553,6 @@ pin = "pinned"
 
 ["qwen3.6-flash"]
 model = "qwen/qwen3.6-flash"
-pin = "pinned"
-
-["qwen3.6-max-preview"]
-model = "alibaba/qwen3.6-max-preview"
 pin = "pinned"
 
 ["qwen3.6-plus"]
@@ -654,10 +593,6 @@ model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 free = true
 
-["qwen3.8-max-preview"]
-model = "alibaba/qwen3.8-max-preview"
-pin = "pinned"
-
 ["qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
@@ -668,26 +603,4 @@ pin = "pinned"
 
 ["step-5-preview"]
 model = "stepfun/step-5-preview"
-pin = "pinned"
-
-["xiaomi-mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-
-["xiaomi-mimo-v2.5-free"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-free = true
-
-["xiaomi-mimo-v2.5-pro"]
-model = "xiaomi/mimo-v2.5-pro"
-pin = "pinned"
-
-["xiaomi-mimo-v2.5-pro-free"]
-model = "xiaomi/mimo-v2.5-pro"
-pin = "pinned"
-free = true
-
-["zai-glm-5.1"]
-model = "z-ai/glm-5.1"
 pin = "pinned"

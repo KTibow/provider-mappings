@@ -247,10 +247,6 @@ pin = "pinned"
 model = "google/gemini-omni-flash"
 pin = "pinned"
 
-["gemma-4-uncensored"]
-model = "google/gemma-4-uncensored"
-pin = "pinned"
-
 ["google-gemma-3-27b-it"]
 model = "google/gemma-3-27b-it"
 pin = "pinned"
@@ -391,6 +387,10 @@ pin = "pinned"
 model = "tencent/hy4"
 pin = "pinned"
 
+["hy4-preview"]
+model = "tencent/hy4-preview"
+pin = "pinned"
+
 ["ideogram-v4"]
 model = "ideogram/ideogram-v4"
 pin = "pinned"
@@ -410,10 +410,6 @@ pin = "pinned"
 ["jev-latest"]
 model = "~typesafe/jev-latest"
 pin = "floating"
-
-["kimi-k2-7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
 
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
@@ -1267,10 +1263,6 @@ pin = "pinned"
 
 ["z-image-turbo"]
 model = "alibaba/z-image-turbo"
-pin = "pinned"
-
-["zai-org-glm-5"]
-model = "z-ai/glm-5"
 pin = "pinned"
 
 ["zai-org-glm-5-1"]

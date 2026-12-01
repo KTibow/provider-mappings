@@ -6,14 +6,6 @@
 model = "upstage/solar-mini4"
 pin = "pinned"
 
-["solar-pro2"]
-model = "upstage/solar-pro2"
-pin = "pinned"
-
-["solar-pro3"]
-model = "upstage/solar-pro3"
-pin = "pinned"
-
 ["solar-pro4"]
 model = "upstage/solar-pro4"
 pin = "pinned"

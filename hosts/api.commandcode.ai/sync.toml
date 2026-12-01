@@ -308,8 +308,8 @@ pin = "pinned"
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
-["stepfun/Step-5-Preview"]
-model = "stepfun/step-5-preview"
+["stepfun/Step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["tencent/hy4"]

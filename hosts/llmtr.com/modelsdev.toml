@@ -6,20 +6,8 @@
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["google/gemini-2.5-flash-lite"]
-model = "google/gemini-2.5-flash-lite"
-pin = "pinned"
-
 ["meta/muse-spark-1.2-contributor"]
 model = "meta/muse-spark-1.2-contributor"
-pin = "pinned"
-
-["mimo/mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-
-["mimo/mimo-v2.5-pro"]
-model = "xiaomi/mimo-v2.5-pro"
 pin = "pinned"
 
 ["muse-glimmer-30b-tr"]
@@ -28,10 +16,6 @@ pin = "pinned"
 
 ["perplexity/sonar-deep-research"]
 model = "perplexity/sonar-deep-research"
-pin = "pinned"
-
-["poolside/laguna-xs-2.1"]
-model = "poolside/laguna-xs-2.1"
 pin = "pinned"
 
 ["publicai/apertus-70b-instruct"]
@@ -52,14 +36,6 @@ pin = "pinned"
 
 ["qwen/qwen3-coder-flash"]
 model = "qwen/qwen3-coder-flash"
-pin = "pinned"
-
-["qwen/qwen3-coder-plus"]
-model = "alibaba/qwen3-coder-plus"
-pin = "pinned"
-
-["qwen/qwen3-max"]
-model = "alibaba/qwen3-max"
 pin = "pinned"
 
 ["qwen/qwen3-vl-plus"]
@@ -104,14 +80,6 @@ pin = "pinned"
 
 ["trendyol-asure-12b"]
 model = "trendyol/asure-12b"
-pin = "pinned"
-
-["upstage/solar-pro2"]
-model = "upstage/solar-pro2"
-pin = "pinned"
-
-["upstage/solar-pro3"]
-model = "upstage/solar-pro3"
 pin = "pinned"
 
 ["upstage/solar-pro4"]

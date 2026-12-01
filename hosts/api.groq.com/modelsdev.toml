@@ -42,10 +42,6 @@ pin = "pinned"
 model = "openai/gpt-oss-safeguard-20b"
 pin = "pinned"
 
-["qwen/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
-pin = "pinned"
-
 ["qwen/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"

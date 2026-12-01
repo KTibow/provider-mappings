@@ -183,10 +183,6 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
-["gemma-4-uncensored"]
-model = "google/gemma-4-uncensored"
-pin = "pinned"
-
 ["google-gemma-3-27b-it"]
 model = "google/gemma-3-27b-it"
 pin = "pinned"
@@ -237,10 +233,6 @@ pin = "pinned"
 
 ["kimi-k2-6"]
 model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["kimi-k2-7-code"]
-model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
 ["kimi-k3"]
@@ -531,10 +523,6 @@ pin = "pinned"
 
 ["zai-org-glm-4.7"]
 model = "z-ai/glm-4.7"
-pin = "pinned"
-
-["zai-org-glm-5"]
-model = "z-ai/glm-5"
 pin = "pinned"
 
 ["zai-org-glm-5-1"]

@@ -471,10 +471,6 @@ pin = "pinned"
 model = "~anthropic/claude-opus-latest"
 pin = "floating"
 
-["anthropic/claude-sonnet-4-5-20250929"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
 ["anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"

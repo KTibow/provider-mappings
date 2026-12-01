@@ -18,6 +18,10 @@ pin = "pinned"
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
+["step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["step-5-preview"]
 model = "stepfun/step-5-preview"
 pin = "pinned"

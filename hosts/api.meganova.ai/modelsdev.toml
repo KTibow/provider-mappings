@@ -18,10 +18,6 @@ pin = "pinned"
 model = "alibaba/qwen3.5-plus"
 pin = "pinned"
 
-["XiaomiMiMo/MiMo-V2-Flash"]
-model = "xiaomi/mimo-v2-flash"
-pin = "pinned"
-
 ["deepseek-ai/DeepSeek-R1-0528"]
 model = "deepseek/deepseek-r1-0528"
 pin = "pinned"

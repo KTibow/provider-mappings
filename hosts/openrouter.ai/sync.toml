@@ -789,6 +789,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
+["inclusionai/ling-3.2-air"]
+model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
 ["inclusionai/ling-3.2-flash"]
 model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
@@ -851,6 +855,10 @@ pin = "pinned"
 
 ["liquid/d1.2-ultra"]
 model = "liquid/d1.2-ultra"
+pin = "pinned"
+
+["liquid/d1.3-ultra"]
+model = "liquid/d1.3-ultra"
 pin = "pinned"
 
 ["liquid/lfm-2.5-24b-a2b"]
@@ -1184,14 +1192,6 @@ pin = "pinned"
 
 ["mongodb/voyage-multimodal-3.5"]
 model = "mongodb/voyage-multimodal-3.5"
-pin = "pinned"
-
-["moondream/moondream3-preview"]
-model = "moondream/moondream3-preview"
-pin = "pinned"
-
-["moondream/moondream3.1-9b-a2b"]
-model = "moondream/moondream3.1-9b-a2b"
 pin = "pinned"
 
 ["moondream/parakeet-ultra"]
@@ -2161,6 +2161,10 @@ pin = "pinned"
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
+["stepfun/step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
 pin = "pinned"
@@ -2449,8 +2453,20 @@ pin = "floating"
 model = "~deepseek/deepseek-v4-flash-latest"
 pin = "floating"
 
+["~google/gemini-carbon-latest"]
+model = "~google/gemini-carbon-latest"
+pin = "floating"
+
 ["~google/gemini-flash-latest"]
 model = "~google/gemini-flash-latest"
+pin = "floating"
+
+["~google/gemini-hydrogen-latest"]
+model = "~google/gemini-hydrogen-latest"
+pin = "floating"
+
+["~google/gemini-neon-latest"]
+model = "~google/gemini-neon-latest"
 pin = "floating"
 
 ["~google/gemini-pro-latest"]

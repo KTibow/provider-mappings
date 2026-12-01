@@ -6,10 +6,6 @@
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
-["openai/gpt-oss-20b"]
-model = "openai/gpt-oss-20b"
-pin = "pinned"
-
 ["qwen/qwen3.5-397b-a17b"]
 model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"

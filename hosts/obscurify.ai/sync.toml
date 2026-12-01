@@ -339,10 +339,6 @@ pin = "pinned"
 model = "google/gemini-omni-1.1-flash"
 pin = "pinned"
 
-["google/gemini-omni-1.2-flash"]
-model = "google/gemini-omni-1.2-flash"
-pin = "pinned"
-
 ["google/gemma-2-27b-it"]
 model = "google/gemma-2-27b-it"
 pin = "pinned"
@@ -399,6 +395,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
+["inclusionai/ling-3.2-air"]
+model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
 ["inclusionai/ling-3.2-flash"]
 model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
@@ -433,6 +433,10 @@ pin = "pinned"
 
 ["liquid/d1.2-ultra"]
 model = "liquid/d1.2-ultra"
+pin = "pinned"
+
+["liquid/d1.3-ultra"]
+model = "liquid/d1.3-ultra"
 pin = "pinned"
 
 ["liquid/lfm-2.5-24b-a2b"]
@@ -591,14 +595,6 @@ pin = "pinned"
 model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"
 
-["moondream/moondream3-preview"]
-model = "moondream/moondream3-preview"
-pin = "pinned"
-
-["moondream/moondream3.1-9b-a2b"]
-model = "moondream/moondream3.1-9b-a2b"
-pin = "pinned"
-
 ["moonshotai/kimi-k2.7-code"]
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
@@ -641,10 +637,6 @@ pin = "pinned"
 
 ["nace-ai/drex-v2.0"]
 model = "nace-ai/drex-v2.0"
-pin = "pinned"
-
-["nex-agi/nex-n2.6"]
-model = "nex-agi/nex-n2.6"
 pin = "pinned"
 
 ["nousresearch/hermes-4-405b"]
@@ -871,10 +863,6 @@ mode = "pro"
 
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["openai/gpt-oss-safeguard-20b"]
-model = "openai/gpt-oss-safeguard-20b"
 pin = "pinned"
 
 ["openai/gpt-terra-latest"]
@@ -1127,6 +1115,10 @@ pin = "pinned"
 
 ["scaledown/summarize"]
 model = "scaledown/summarize"
+pin = "pinned"
+
+["stepfun/step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["stepfun/step-5-preview"]

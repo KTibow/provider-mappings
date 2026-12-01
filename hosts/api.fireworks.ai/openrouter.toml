@@ -106,8 +106,3 @@ pin = "pinned"
 # ["accounts/fireworks/routers/kimi-k3-fast"]
 # model = "moonshotai/kimi-k3"
 # pin = "pinned"
-
-# needs review: native id has "spot", which deepseek/deepseek-v4-flash lacks: a tier or variant, not the model itself
-# ["accounts/fireworks/routers/spot-deepseek-v4-flash"]
-# model = "deepseek/deepseek-v4-flash"
-# pin = "pinned"

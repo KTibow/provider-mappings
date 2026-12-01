@@ -10,10 +10,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["glm-5-2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
 ["ministral-14b-2512"]
 model = "mistralai/ministral-14b-2512"
 pin = "pinned"
@@ -48,10 +44,6 @@ pin = "floating"
 
 ["voxtral-small-2507"]
 model = "mistralai/voxtral-small-24b-2507"
-pin = "pinned"
-
-["zai-glm-5-2"]
-model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["zai-glm-5-3"]

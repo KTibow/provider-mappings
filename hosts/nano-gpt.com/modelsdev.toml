@@ -430,10 +430,6 @@ pin = "pinned"
 model = "fireworks/ember-1"
 pin = "pinned"
 
-["gemini-2.5-flash"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-
 ["gemini-2.5-flash-lite"]
 model = "google/gemini-2.5-flash-lite"
 pin = "pinned"

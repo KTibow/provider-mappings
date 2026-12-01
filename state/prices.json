@@ -17,22 +17,6 @@
    "output": 5
   }
  },
- "ai21/jamba-large": {
-  "cheapest": {
-   "host": "api.ai21.com",
-   "id": "jamba-large",
-   "input": 2,
-   "output": 8
-  }
- },
- "ai21/jamba-mini": {
-  "cheapest": {
-   "host": "api.ai21.com",
-   "id": "jamba-mini",
-   "input": 0.2,
-   "output": 0.4
-  }
- },
  "aion-labs/aion-2.0": {
   "cheapest": {
    "cache_read": 0.2,
@@ -112,21 +96,40 @@
    "id": "qwen/qwen-flash",
    "input": 0.022,
    "output": 0.216
+  },
+  "official": {
+   "cache_read": 0.0044,
+   "cache_write": 0.0275,
+   "host": "dashscope.aliyuncs.com",
+   "id": "qwen-flash",
+   "input": 0.022,
+   "output": 0.216
   }
  },
  "alibaba/qwen-max": {
   "cheapest": {
-   "cache_read": 0.069,
-   "host": "api.ofox.ai",
-   "id": "bailian/qwen-max",
-   "input": 0.35,
-   "output": 1.38
+   "host": "dashscope.aliyuncs.com",
+   "id": "qwen-max",
+   "input": 0.345,
+   "output": 1.377
+  },
+  "official": {
+   "host": "dashscope.aliyuncs.com",
+   "id": "qwen-max",
+   "input": 0.345,
+   "output": 1.377
   }
  },
  "alibaba/qwen-mt-plus": {
   "cheapest": {
    "host": "api.novita.ai",
    "id": "qwen/qwen-mt-plus",
+   "input": 0.259,
+   "output": 0.775
+  },
+  "official": {
+   "host": "dashscope.aliyuncs.com",
+   "id": "qwen-mt-plus",
    "input": 0.259,
    "output": 0.775
   }
@@ -137,15 +140,6 @@
    "id": "qwen-turbo",
    "input": 0.04347826,
    "output": 0.08695652
-  }
- },
- "alibaba/qwen-vl-max": {
-  "cheapest": {
-   "cache_read": 0.046,
-   "host": "api.ofox.ai",
-   "id": "bailian/qwen-vl-max",
-   "input": 0.23,
-   "output": 0.58
   }
  },
  "alibaba/qwen2.5-7b-instruct": {
@@ -192,11 +186,12 @@
  },
  "alibaba/qwen3-max": {
   "cheapest": {
-   "cache_read": 0.072,
-   "host": "api.ofox.ai",
-   "id": "bailian/qwen3-max",
-   "input": 0.36,
-   "output": 1.43
+   "cache_read": 0.0718,
+   "cache_write": 0.44875,
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen3-max",
+   "input": 0.359,
+   "output": 1.434
   }
  },
  "alibaba/qwen3-max-preview": {
@@ -213,14 +208,6 @@
    "id": "qwen/qwen3-next-80b-a3b-thinking",
    "input": 0.15,
    "output": 1.2
-  }
- },
- "alibaba/qwen3-omni-30b-a3b-thinking": {
-  "cheapest": {
-   "host": "api.novita.ai",
-   "id": "qwen/qwen3-omni-30b-a3b-thinking",
-   "input": 0.25,
-   "output": 0.97
   }
  },
  "alibaba/qwen3-vl-235b-a22b-thinking": {
@@ -248,6 +235,14 @@
    "id": "qwen3-vl-plus",
    "input": 0.137,
    "output": 1.37
+  },
+  "official": {
+   "cache_read": 0.028671,
+   "cache_write": 0.179191,
+   "host": "dashscope.aliyuncs.com",
+   "id": "qwen3-vl-plus",
+   "input": 0.143353,
+   "output": 1.433525
   }
  },
  "alibaba/qwen3.5-2b": {
@@ -330,20 +325,12 @@
  },
  "alibaba/qwen3.8-max-preview": {
   "cheapest": {
-   "cache_read": 0.0676,
-   "cache_write": 0.4225,
-   "host": "aihubmix.com",
-   "id": "qwen3.8-max-preview",
-   "input": 0.338,
-   "output": 1.014
-  }
- },
- "alibaba/qwq-32b": {
-  "cheapest": {
-   "host": "routellm.abacus.ai",
-   "id": "Qwen/QwQ-32B",
-   "input": 0.4,
-   "output": 0.4
+   "cache_read": 0.198,
+   "cache_write": 2.5,
+   "host": "api.llmgateway.io",
+   "id": "qwen3.8-max",
+   "input": 1.54,
+   "output": 4.631
   }
  },
  "allenai/olmocr-2-7b": {
@@ -549,10 +536,12 @@
  },
  "anthropic/claude-opus-4-20250514": {
   "cheapest": {
-   "host": "api.jiekou.ai",
-   "id": "claude-opus-4-20250514",
-   "input": 13.5,
-   "output": 67.5
+   "cache_read": 1.5,
+   "cache_write": 18.75,
+   "host": "aiplatform.googleapis.com",
+   "id": "claude-opus-4@20250514",
+   "input": 15,
+   "output": 75
   }
  },
  "anthropic/claude-opus-4.1": {
@@ -567,10 +556,12 @@
  },
  "anthropic/claude-opus-4.5": {
   "cheapest": {
-   "host": "api.qhaigc.net",
-   "id": "claude-opus-4-5-20251101",
-   "input": 0.71,
-   "output": 3.57
+   "cache_read": 0.4293,
+   "cache_write": 5.3662,
+   "host": "api.poe.com",
+   "id": "anthropic/claude-opus-4.5",
+   "input": 4.2929,
+   "output": 21.4646
   },
   "official": {
    "cache_read": 0.5,
@@ -619,10 +610,12 @@
  },
  "anthropic/claude-opus-4.8": {
   "cheapest": {
-   "host": "api.unorouter.com",
+   "cache_read": 0.1168,
+   "cache_write": 1.46,
+   "host": "jzstoken.com",
    "id": "claude-opus-4-8",
-   "input": 0.425,
-   "output": 2.125
+   "input": 1.17,
+   "output": 5.84
   },
   "official": {
    "cache_read": 0.5,
@@ -700,26 +693,22 @@
  },
  "anthropic/claude-sonnet-4-20250514": {
   "cheapest": {
-   "host": "api.jiekou.ai",
-   "id": "claude-sonnet-4-20250514",
-   "input": 2.7,
-   "output": 13.5
+   "cache_read": 0.3,
+   "cache_write": 3.75,
+   "host": "aiplatform.googleapis.com",
+   "id": "claude-sonnet-4@20250514",
+   "input": 3,
+   "output": 15
   }
  },
  "anthropic/claude-sonnet-4.5": {
   "cheapest": {
-   "host": "api.qhaigc.net",
-   "id": "claude-sonnet-4-5-20250929",
-   "input": 0.43,
-   "output": 2.14
-  },
-  "official": {
-   "cache_read": 0.3,
-   "cache_write": 3.75,
-   "host": "api.anthropic.com",
-   "id": "claude-sonnet-4-5",
-   "input": 3,
-   "output": 15
+   "cache_read": 0.2576,
+   "cache_write": 3.2197,
+   "host": "api.poe.com",
+   "id": "anthropic/claude-sonnet-4.5",
+   "input": 2.5758,
+   "output": 12.8788
   }
  },
  "anthropic/claude-sonnet-4.6": {
@@ -780,14 +769,6 @@
    "output": 0.8
   }
  },
- "arcee-ai/trinity-mini": {
-  "cheapest": {
-   "host": "api.clarifai.com",
-   "id": "arcee_ai/AFM/models/trinity-mini",
-   "input": 0.045,
-   "output": 0.15
-  }
- },
  "baai/bge-m3": {
   "cheapest": {
    "host": "api.novita.ai",
@@ -806,8 +787,8 @@
  },
  "baai/bge-reranker-v2-m3": {
   "cheapest": {
-   "host": "api.novita.ai",
-   "id": "baai/bge-reranker-v2-m3",
+   "host": "inference.do-ai.run",
+   "id": "bge-reranker-v2-m3",
    "input": 0.01,
    "output": 0
   }
@@ -827,30 +808,6 @@
    "id": "baidu/cobuddy",
    "input": 0.28,
    "output": 1.13
-  }
- },
- "baidu/ernie-4.5-21b-a3b": {
-  "cheapest": {
-   "host": "api.novita.ai",
-   "id": "baidu/ernie-4.5-21B-a3b",
-   "input": 0.07,
-   "output": 0.28
-  }
- },
- "baidu/ernie-4.5-300b-a47b": {
-  "cheapest": {
-   "host": "api.jiekou.ai",
-   "id": "baidu/ernie-4.5-300b-a47b-paddle",
-   "input": 0.28,
-   "output": 1.1
-  }
- },
- "baidu/ernie-4.5-vl-424b-a47b": {
-  "cheapest": {
-   "host": "api.jiekou.ai",
-   "id": "baidu/ernie-4.5-vl-424b-a47b",
-   "input": 0.42,
-   "output": 1.25
   }
  },
  "baidu/ernie-light-dt-1.0-intl": {
@@ -1183,14 +1140,6 @@
    "output": 0.71
   }
  },
- "deepseek/deepseek-ocr-2": {
-  "cheapest": {
-   "host": "api.novita.ai",
-   "id": "deepseek/deepseek-ocr-2",
-   "input": 0.03,
-   "output": 0.03
-  }
- },
  "deepseek/deepseek-r1": {
   "cheapest": {
    "host": "chat.d.run",
@@ -1244,10 +1193,11 @@
  },
  "deepseek/deepseek-v3.2-exp": {
   "cheapest": {
-   "host": "zenmux.ai",
-   "id": "deepseek/deepseek-v3.2-exp",
-   "input": 0.22,
-   "output": 0.33
+   "cache_read": 0.13,
+   "host": "api.meganova.ai",
+   "id": "deepseek-ai/DeepSeek-V3.2-Exp",
+   "input": 0.26,
+   "output": 0.38
   }
  },
  "deepseek/deepseek-v4-flash": {
@@ -1311,11 +1261,11 @@
  },
  "deepseek/deepseek-v4-pro-0813": {
   "cheapest": {
-   "cache_read": 0.0429,
-   "host": "api.edenai.run",
-   "id": "deepseek-v4-pro-0813",
-   "input": 0.429,
-   "output": 1.287
+   "cache_read": 0.044,
+   "host": "api.iteracompute.com",
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "input": 0.6,
+   "output": 1.79
   },
   "official": {
    "cache_read": 0.022,
@@ -1336,10 +1286,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1017": {
   "cheapest": {
-   "host": "router.huggingface.co",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "input": 0.04,
-   "output": 0.1
+   "cache_read": 0.001,
+   "host": "openrouter.ai",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "input": 0.02,
+   "output": 0.2
   },
   "official": {
    "cache_read": 0.003,
@@ -1351,10 +1302,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
   "cheapest": {
-   "host": "api.moneo.one",
-   "id": "deepseek-v4-1-flash-1017-uncensored",
-   "input": 0.33,
-   "output": 1.32
+   "cache_read": 0.025,
+   "host": "llm.chutes.ai",
+   "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
+   "input": 0.25,
+   "output": 1.07
   }
  },
  "deepseek/deepseek-v4.1-flash-uncensored": {
@@ -1479,10 +1431,10 @@
  },
  "google/gemini-2.5-flash-lite": {
   "cheapest": {
-   "host": "llmtr.com",
+   "host": "api.poe.com",
    "id": "google/gemini-2.5-flash-lite",
-   "input": 0.1,
-   "output": 0.1
+   "input": 0.07,
+   "output": 0.28
   },
   "official": {
    "cache_read": 0.01,
@@ -1490,31 +1442,6 @@
    "id": "gemini-2.5-flash-lite",
    "input": 0.1,
    "output": 0.4
-  }
- },
- "google/gemini-2.5-flash-lite-preview-06-17": {
-  "cheapest": {
-   "host": "api.jiekou.ai",
-   "id": "gemini-2.5-flash-lite-preview-06-17",
-   "input": 0.09,
-   "output": 0.36
-  }
- },
- "google/gemini-2.5-flash-lite-preview-09-2025": {
-  "cheapest": {
-   "host": "api.jiekou.ai",
-   "id": "gemini-2.5-flash-lite-preview-09-2025",
-   "input": 0.09,
-   "output": 0.36
-  }
- },
- "google/gemini-2.5-flash-preview-05-20": {
-  "cheapest": {
-   "cache_read": 0.0285,
-   "host": "api.jiekou.ai",
-   "id": "gemini-2.5-flash-preview-05-20",
-   "input": 0.1425,
-   "output": 3.325
   }
  },
  "google/gemini-2.5-flash-tts": {
@@ -1527,11 +1454,12 @@
  },
  "google/gemini-2.5-pro": {
   "cheapest": {
-   "cache_read": 0.087,
-   "host": "api.poe.com",
+   "cache_read": 0.0625,
+   "cache_write": 0.1875,
+   "host": "ai-gateway.kilo.ai",
    "id": "google/gemini-2.5-pro",
-   "input": 0.87,
-   "output": 7
+   "input": 0.625,
+   "output": 5
   },
   "official": {
    "cache_read": 0.125,
@@ -2076,14 +2004,6 @@
    "output": 0.6
   }
  },
- "google/gemma-4-uncensored": {
-  "cheapest": {
-   "host": "api.venice.ai",
-   "id": "gemma-4-uncensored",
-   "input": 0.1625,
-   "output": 0.5
-  }
- },
  "gryphe/mythomax-l2-13b": {
   "cheapest": {
    "host": "ai-gateway.kilo.ai",
@@ -2255,6 +2175,15 @@
    "output": 0.9
   }
  },
+ "inclusionai/ling-3.2-air": {
+  "cheapest": {
+   "cache_read": 0.05,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inclusionai/ling-3.2-air",
+   "input": 0.5,
+   "output": 1
+  }
+ },
  "inclusionai/ling-3.2-flash": {
   "cheapest": {
    "cache_read": 0.06,
@@ -2373,8 +2302,8 @@
  "meituan/longcat-2.5": {
   "cheapest": {
    "cache_read": 0.006,
-   "host": "api.longcat.chat",
-   "id": "LongCat-2.5",
+   "host": "ai-gateway.kilo.ai",
+   "id": "meituan/longcat-2.5",
    "input": 0.3,
    "output": 1.2
   }
@@ -2440,10 +2369,10 @@
  },
  "meta-llama/llama-4-maverick": {
   "cheapest": {
-   "host": "routellm.abacus.ai",
-   "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
-   "input": 0.14,
-   "output": 0.59
+   "host": "ai-gateway.helicone.ai",
+   "id": "llama-4-maverick",
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "meta-llama/llama-4-scout": {
@@ -2464,10 +2393,10 @@
  },
  "meta/llama-3.2-11b-vision-instruct": {
   "cheapest": {
-   "host": "api.inference.net",
-   "id": "meta/llama-3.2-11b-vision-instruct",
-   "input": 0.055,
-   "output": 0.055
+   "host": "api.cloudflare.com",
+   "id": "@cf/meta/llama-3.2-11b-vision-instruct",
+   "input": 0.0485,
+   "output": 0.676
   }
  },
  "meta/llama-guard-3-8b": {
@@ -2729,14 +2658,6 @@
    "output": 3.74
   }
  },
- "minimax/MiniMax-M2-Her": {
-  "cheapest": {
-   "host": "api.ofox.ai",
-   "id": "minimax/m2-her",
-   "input": 0.3,
-   "output": 1.2
-  }
- },
  "minimax/minimax-m1-80k": {
   "cheapest": {
    "host": "api.jiekou.ai",
@@ -2778,10 +2699,11 @@
  },
  "minimax/minimax-m2.5": {
   "cheapest": {
-   "host": "api.dinference.com",
+   "cache_read": 0.03,
+   "host": "api.edenai.run",
    "id": "minimax-m2.5",
-   "input": 0.22,
-   "output": 0.88
+   "input": 0.15,
+   "output": 1.15
   },
   "official": {
    "cache_read": 0.03,
@@ -2796,9 +2718,9 @@
   "cheapest": {
    "cache_read": 0.03,
    "cache_write": 0.375,
-   "host": "api.ofox.ai",
-   "id": "minimax/minimax-m2.5-lightning",
-   "input": 0.3,
+   "host": "api-gateway.merge.dev",
+   "id": "minimax/minimax-m2.5-highspeed",
+   "input": 0.6,
    "output": 2.4
   },
   "official": {
@@ -2844,10 +2766,11 @@
  },
  "minimax/minimax-m3": {
   "cheapest": {
-   "host": "api.vultrinference.com",
-   "id": "minimax-m3",
-   "input": 0.2,
-   "output": 0.9
+   "cache_read": 0.0448,
+   "host": "ai-gateway.kilo.ai",
+   "id": "minimax/minimax-m3",
+   "input": 0.224,
+   "output": 0.88
   },
   "official": {
    "cache_read": 0.06,
@@ -2896,16 +2819,6 @@
    "id": "mistralai/devstral-2-123b-instruct-2512",
    "input": 0.4,
    "output": 1.4
-  }
- },
- "mistralai/magistral-small-2506": {
-  "cheapest": {
-   "cache_read": 0.25,
-   "cache_write": 1,
-   "host": "api.intelligence.io.solutions",
-   "id": "mistralai/Magistral-Small-2506",
-   "input": 0.5,
-   "output": 1.5
   }
  },
  "mistralai/magistral-small-2509": {
@@ -3191,7 +3104,8 @@
  },
  "moondream/moondream3-preview": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
+   "cache_read": 0.15,
+   "host": "nano-gpt.com",
    "id": "moondream/moondream3-preview",
    "input": 0.3,
    "output": 2.5
@@ -3199,7 +3113,8 @@
  },
  "moondream/moondream3.1-9b-a2b": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
+   "cache_read": 0.15,
+   "host": "nano-gpt.com",
    "id": "moondream/moondream3.1-9b-a2b",
    "input": 0.3,
    "output": 2.5
@@ -3391,7 +3306,7 @@
  "nex-agi/nex-n2.5-mini": {
   "cheapest": {
    "cache_read": 0.0025,
-   "host": "ai-gateway.kilo.ai",
+   "host": "nano-gpt.com",
    "id": "nex-agi/nex-n2.5-mini",
    "input": 0.025,
    "output": 0.1
@@ -3400,7 +3315,7 @@
  "nex-agi/nex-n2.5-pro": {
   "cheapest": {
    "cache_read": 0.015,
-   "host": "ai-gateway.kilo.ai",
+   "host": "nano-gpt.com",
    "id": "nex-agi/nex-n2.5-pro",
    "input": 0.075,
    "output": 0.25
@@ -3408,11 +3323,11 @@
  },
  "nex-agi/nex-n2.6": {
   "cheapest": {
-   "cache_read": 0.024,
-   "host": "openrouter.ai",
+   "cache_read": 0.03,
+   "host": "nano-gpt.com",
    "id": "nex-agi/nex-n2.6",
-   "input": 0.12,
-   "output": 0.4
+   "input": 0.15,
+   "output": 0.5
   }
  },
  "nousresearch/hermes-2-pro-llama-3-8b": {
@@ -3859,10 +3774,11 @@
  },
  "openai/gpt-5.2": {
   "cheapest": {
-   "host": "api.qhaigc.net",
-   "id": "gpt-5.2",
-   "input": 0.25,
-   "output": 2
+   "cache_read": 0.1591,
+   "host": "api.poe.com",
+   "id": "openai/gpt-5.2",
+   "input": 1.5909,
+   "output": 12.7273
   },
   "official": {
    "cache_read": 0.175,
@@ -3874,10 +3790,11 @@
  },
  "openai/gpt-5.2-codex": {
   "cheapest": {
-   "host": "api.qhaigc.net",
-   "id": "gpt-5.2-codex",
-   "input": 0.14,
-   "output": 1.14
+   "cache_read": 0.16,
+   "host": "api.poe.com",
+   "id": "openai/gpt-5.2-codex",
+   "input": 1.6,
+   "output": 13
   }
  },
  "openai/gpt-5.2-pro": {
@@ -4740,14 +4657,6 @@
    "output": 0.24
   }
  },
- "poolside/laguna-s-2.1": {
-  "cheapest": {
-   "host": "api.vultrinference.com",
-   "id": "laguna-s-2.1",
-   "input": 0.09,
-   "output": 0.18
-  }
- },
  "poolside/laguna-xs-2.1": {
   "cheapest": {
    "host": "oai.endpoints.kepler.ai.cloud.ovh.net",
@@ -4796,10 +4705,10 @@
  },
  "qwen/qwen-2.5-72b-instruct": {
   "cheapest": {
-   "host": "routellm.abacus.ai",
-   "id": "Qwen/Qwen2.5-72B-Instruct",
-   "input": 0.11,
-   "output": 0.38
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen-2.5-72b-instruct",
+   "input": 0.288,
+   "output": 0.32
   }
  },
  "qwen/qwen-2.5-coder-32b-instruct": {
@@ -4864,11 +4773,9 @@
  },
  "qwen/qwen3-235b-a22b-thinking-2507": {
   "cheapest": {
-   "cache_read": 0.055,
-   "cache_write": 0.22,
-   "host": "api.intelligence.io.solutions",
+   "host": "llm.submodel.ai",
    "id": "Qwen/Qwen3-235B-A22B-Thinking-2507",
-   "input": 0.11,
+   "input": 0.2,
    "output": 0.6
   }
  },
@@ -4940,8 +4847,8 @@
  },
  "qwen/qwen3-embedding-4b": {
   "cheapest": {
-   "host": "api.inference.net",
-   "id": "qwen/qwen3-embedding-4b",
+   "host": "router.huggingface.co",
+   "id": "Qwen/Qwen3-Embedding-4B",
    "input": 0.01,
    "output": 0
   }
@@ -4970,14 +4877,6 @@
    "output": 0.01
   }
  },
- "qwen/qwen3-reranker-8b": {
-  "cheapest": {
-   "host": "api.novita.ai",
-   "id": "qwen/qwen3-reranker-8b",
-   "input": 0.05,
-   "output": 0
-  }
- },
  "qwen/qwen3-vl-235b-a22b-instruct": {
   "cheapest": {
    "cache_read": 0.11,
@@ -4997,10 +4896,10 @@
  },
  "qwen/qwen3-vl-30b-a3b-thinking": {
   "cheapest": {
-   "host": "api.siliconflow.cn",
-   "id": "Qwen/Qwen3-VL-30B-A3B-Thinking",
-   "input": 0.10461323,
-   "output": 0.41845294
+   "host": "api.qnaigc.com",
+   "id": "qwen3-vl-30b-a3b-thinking",
+   "input": 0.10869565,
+   "output": 1.08695652
   }
  },
  "qwen/qwen3-vl-8b-instruct": {
@@ -5069,11 +4968,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.03825,
+   "cache_read": 0.027,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.0425,
-   "output": 0.0625
+   "input": 0.03,
+   "output": 0.044
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5201,12 +5100,12 @@
  },
  "qwen/qwen3.7-plus": {
   "cheapest": {
-   "cache_read": 0.023,
-   "cache_write": 0.286,
-   "host": "api.302.ai",
+   "cache_read": 0.04416,
+   "cache_write": 0.276,
+   "host": "dashscope.aliyuncs.com",
    "id": "qwen3.7-plus",
-   "input": 0.228,
-   "output": 0.92
+   "input": 0.2208,
+   "output": 0.8808
   },
   "official": {
    "cache_read": 0.08,
@@ -5219,12 +5118,11 @@
  },
  "qwen/qwen3.8-2.4t-a95b": {
   "cheapest": {
-   "cache_read": 0.1625,
-   "cache_write": 1.625,
-   "host": "api.edenai.run",
+   "cache_read": 0.225,
+   "host": "api.abliteratedllm.dev",
    "id": "qwen3.8-2.4t-a95b",
-   "input": 1.3,
-   "output": 3.9
+   "input": 1.8,
+   "output": 5.4
   }
  },
  "qwen/qwen3.8-27b": {
@@ -5254,12 +5152,12 @@
  },
  "qwen/qwen3.8-max-0902": {
   "cheapest": {
-   "cache_read": 0.1625,
-   "cache_write": 1.625,
-   "host": "api.edenai.run",
-   "id": "qwen3.8-max-0902",
-   "input": 1.3,
-   "output": 3.9
+   "cache_read": 0.17,
+   "cache_write": 2.14,
+   "host": "api.ofox.ai",
+   "id": "qwen/qwen3.8-max-0902",
+   "input": 1.71,
+   "output": 5.14
   }
  },
  "qwen/qwen3.8-max-prime": {
@@ -5274,10 +5172,12 @@
  },
  "qwen/qwen3.8-omni-flash": {
   "cheapest": {
-   "host": "api.edenai.run",
+   "cache_read": 0.014075,
+   "cache_write": 0.1759375,
+   "host": "aihubmix.com",
    "id": "qwen3.8-omni-flash",
-   "input": 0.0975,
-   "output": 0.3055
+   "input": 0.1126,
+   "output": 0.380025
   },
   "official": {
    "cache_read": 0.016,
@@ -5289,12 +5189,11 @@
  },
  "qwen/qwen4-max": {
   "cheapest": {
-   "cache_read": 0.04875,
-   "cache_write": 1.21875,
-   "host": "api.edenai.run",
+   "cache_read": 0.071,
+   "host": "api.concentrate.ai",
    "id": "qwen4-max",
-   "input": 0.975,
-   "output": 2.925
+   "input": 1.413,
+   "output": 4.24
   },
   "official": {
    "cache_read": 0.075,
@@ -5308,8 +5207,8 @@
  "radixark/daisyrose-27b": {
   "cheapest": {
    "cache_read": 0.0375,
-   "host": "nano-gpt.com",
-   "id": "radixark/daisyrose-27b",
+   "host": "api.deepinfra.com",
+   "id": "RadixArk/DaisyRose-27B",
    "input": 0.15,
    "output": 1.875
   }
@@ -5401,7 +5300,7 @@
  "sakana/sakana-namazu": {
   "cheapest": {
    "cache_read": 0.15,
-   "host": "ai-gateway.kilo.ai",
+   "host": "api-gateway.merge.dev",
    "id": "sakana/sakana-namazu",
    "input": 0.95,
    "output": 4
@@ -5536,6 +5435,22 @@
    "output": 1.15
   }
  },
+ "stepfun/step-5": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "host": "ai-gateway.kilo.ai",
+   "id": "stepfun/step-5",
+   "input": 1,
+   "output": 2.7
+  },
+  "official": {
+   "cache_read": 0.1,
+   "host": "api.stepfun.ai",
+   "id": "step-5",
+   "input": 1,
+   "output": 2.7
+  }
+ },
  "stepfun/step-5-preview": {
   "cheapest": {
    "cache_read": 0.04579,
@@ -5642,15 +5557,6 @@
    "output": 0.26
   }
  },
- "tencent/hy3-preview": {
-  "cheapest": {
-   "cache_read": 0.051,
-   "host": "aihubmix.com",
-   "id": "hy3-preview",
-   "input": 0.17,
-   "output": 0.566661
-  }
- },
  "tencent/hy4": {
   "cheapest": {
    "cache_read": 0.0343,
@@ -5662,11 +5568,11 @@
  },
  "tencent/hy4-flash": {
   "cheapest": {
-   "cache_read": 0.0015,
-   "host": "openrouter.ai",
+   "cache_read": 0.003,
+   "host": "ai-gateway.kilo.ai",
    "id": "tencent/hy4-flash",
-   "input": 0.035,
-   "output": 0.1405
+   "input": 0.05,
+   "output": 0.2
   }
  },
  "tencent/hy4-preview": {
@@ -5853,34 +5759,6 @@
    "output": 0.36
   }
  },
- "upstage/solar-pro2": {
-  "cheapest": {
-   "host": "api.upstage.ai",
-   "id": "solar-pro2",
-   "input": 0.25,
-   "output": 0.25
-  },
-  "official": {
-   "host": "api.upstage.ai",
-   "id": "solar-pro2",
-   "input": 0.25,
-   "output": 0.25
-  }
- },
- "upstage/solar-pro3": {
-  "cheapest": {
-   "host": "api.upstage.ai",
-   "id": "solar-pro3",
-   "input": 0.25,
-   "output": 0.25
-  },
-  "official": {
-   "host": "api.upstage.ai",
-   "id": "solar-pro3",
-   "input": 0.25,
-   "output": 0.25
-  }
- },
  "upstage/solar-pro4": {
   "cheapest": {
    "cache_read": 0.03,
@@ -5991,10 +5869,11 @@
  },
  "x-ai/grok-4-fast": {
   "cheapest": {
-   "host": "api.jiekou.ai",
+   "cache_read": 0.05,
+   "host": "ai-gateway.helicone.ai",
    "id": "grok-4-fast-reasoning",
-   "input": 0.18,
-   "output": 0.45
+   "input": 0.2,
+   "output": 0.5
   }
  },
  "x-ai/grok-4.1-fast": {
@@ -6128,31 +6007,22 @@
    "output": 0.3
   }
  },
- "xiaomi/mimo-v2-pro": {
-  "cheapest": {
-   "cache_read": 0.2,
-   "host": "routellm.abacus.ai",
-   "id": "mimo-v2-pro",
-   "input": 1,
-   "output": 3
-  }
- },
  "xiaomi/mimo-v2.5": {
   "cheapest": {
-   "cache_read": 0.0016,
-   "host": "aihubmix.com",
-   "id": "coding-xiaomi-mimo-v2.5",
-   "input": 0.08,
-   "output": 0.16
+   "cache_read": 0.0028,
+   "host": "opencode.ai",
+   "id": "mimo-v2.5",
+   "input": 0.14,
+   "output": 0.28
   }
  },
  "xiaomi/mimo-v2.5-pro": {
   "cheapest": {
-   "cache_read": 0.0016,
-   "host": "aihubmix.com",
-   "id": "coding-xiaomi-mimo-v2.5-pro",
-   "input": 0.2,
-   "output": 0.4
+   "cache_read": 0.003625,
+   "host": "opencode.ai",
+   "id": "mimo-v2.5-pro",
+   "input": 0.435,
+   "output": 0.87
   }
  },
  "xiaomi/mimo-v2.6-flash": {
@@ -6181,8 +6051,9 @@
  },
  "xiaomi/mimo-v2.6-pro": {
   "cheapest": {
-   "host": "router.huggingface.co",
-   "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+   "cache_read": 0.00324,
+   "host": "api.deepinfra.com",
+   "id": "XiaomiMiMo/MiMo-V2.6-Pro",
    "input": 0.387,
    "output": 0.783
   },
@@ -6208,14 +6079,6 @@
    "id": "mimo-v2.6-pro-ultraspeed",
    "input": 4.35,
    "output": 8.7
-  }
- },
- "z-ai/autoglm-phone-9b-multilingual": {
-  "cheapest": {
-   "host": "api.novita.ai",
-   "id": "zai-org/autoglm-phone-9b-multilingual",
-   "input": 0.035,
-   "output": 0.138
   }
  },
  "z-ai/glm-4-32b-0414-128k": {
@@ -6265,10 +6128,10 @@
  },
  "z-ai/glm-4.5v": {
   "cheapest": {
-   "host": "api.siliconflow.cn",
-   "id": "zai-org/GLM-4.5V",
-   "input": 0.14993479,
-   "output": 0.89960876
+   "host": "api.302.ai",
+   "id": "glm-4.5v",
+   "input": 0.29,
+   "output": 0.86
   },
   "official": {
    "cache_read": 0.11,
@@ -6362,10 +6225,11 @@
  },
  "z-ai/glm-5": {
   "cheapest": {
-   "host": "api.vultrinference.com",
-   "id": "glm-5.x-menthol",
-   "input": 0.4,
-   "output": 1.75
+   "cache_read": 0.12,
+   "host": "api.gmi-serving.com",
+   "id": "zai-org/GLM-5-FP8",
+   "input": 0.6,
+   "output": 1.92
   },
   "official": {
    "cache_read": 0.2,

@@ -74,18 +74,6 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["google/veo3.1"]
-model = "google/veo-3.1-generate-preview"
-pin = "pinned"
-
-["google/veo3.1-fast"]
-model = "google/veo-3.1-fast-generate-preview"
-pin = "pinned"
-
-["google/veo3.1-lite"]
-model = "google/veo-3.1-lite-generate-preview"
-pin = "pinned"
-
 ["minimax/minimax-m2.7"]
 model = "minimax/minimax-m2.7"
 pin = "pinned"
@@ -180,10 +168,6 @@ pin = "pinned"
 
 ["wanx/wan-v2-6"]
 model = "alibaba/wan-2.6"
-pin = "pinned"
-
-["x-ai/grok-4"]
-model = "x-ai/grok-4"
 pin = "pinned"
 
 ["x-ai/grok-4.3"]

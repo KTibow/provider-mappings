@@ -2,40 +2,12 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["deepseek-ai/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["google/diffusiongemma-26b-a4b-it"]
-model = "google/diffusiongemma-26b-a4b-it"
-pin = "pinned"
-
 ["google/gemma-3-12b-it"]
 model = "google/gemma-3-12b-it"
 pin = "pinned"
 
 ["google/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
-pin = "pinned"
-
-["google/gemma-4-31b-it"]
-model = "google/gemma-4-31b-it"
-pin = "pinned"
-
-["meta/llama-3.2-11b-vision-instruct"]
-model = "meta/llama-3.2-11b-vision-instruct"
-pin = "pinned"
-
-["meta/llama-3.2-90b-vision-instruct"]
-model = "meta/llama-3.2-90b-vision-instruct"
-pin = "pinned"
-
-["meta/llama-guard-4-12b"]
-model = "meta-llama/llama-guard-4-12b"
-pin = "pinned"
-
-["meta/muse-glimmer-30b"]
-model = "meta/muse-glimmer-30b"
 pin = "pinned"
 
 ["minimaxai/minimax-m3.1-flash"]
@@ -46,20 +18,12 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
-["moonshotai/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
 ["moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["nvidia/llama-3.1-nemotron-safety-guard-8b-v3"]
 model = "nvidia/llama-3.1-nemotron-safety-guard-8b-v3"
-pin = "pinned"
-
-["nvidia/llama-nemotron-embed-vl-1b-v2"]
-model = "nvidia/llama-nemotron-embed-vl-1b-v2"
 pin = "pinned"
 
 ["nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"]
@@ -80,14 +44,6 @@ pin = "pinned"
 
 ["nvidia/nemotron-3.5-super-vl-120b-a12b"]
 model = "nvidia/nemotron-3.5-super-vl"
-pin = "pinned"
-
-["nvidia/nemotron-voicechat"]
-model = "nvidia/nemotron-voicechat"
-pin = "pinned"
-
-["openai/gpt-oss-20b"]
-model = "openai/gpt-oss-20b"
 pin = "pinned"
 
 ["openai/whisper-large-v3"]

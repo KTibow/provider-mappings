@@ -14,10 +14,6 @@ pin = "pinned"
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
-["google/gemma-3-27b-it"]
-model = "google/gemma-3-27b-it"
-pin = "pinned"
-
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"

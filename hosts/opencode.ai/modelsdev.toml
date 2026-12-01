@@ -343,6 +343,10 @@ free = true
 model = "tencent/hy4"
 pin = "pinned"
 
+["hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+
 ["hy4-flash-free"]
 model = "tencent/hy4-flash"
 pin = "pinned"
@@ -376,10 +380,6 @@ free = true
 
 ["kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
 ["kimi-k3"]
@@ -619,6 +619,10 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 free = true
+
+["step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
 
 ["step-5-preview"]
 model = "stepfun/step-5-preview"

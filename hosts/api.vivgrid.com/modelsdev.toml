@@ -34,10 +34,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["deepseek-v3.2"]
-model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-
 ["deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -52,14 +48,6 @@ pin = "pinned"
 
 ["deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["gemini-3.1-flash-lite-preview"]
-model = "google/gemini-3.1-flash-lite-preview"
-pin = "pinned"
-
-["gemini-3.1-pro-preview"]
-model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
 
 ["gemini-3.7-flash"]
@@ -82,10 +70,6 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
-["glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
 ["glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -96,42 +80,6 @@ pin = "pinned"
 
 ["glm-5.4"]
 model = "z-ai/glm-5.4"
-pin = "pinned"
-
-["gpt-5-mini"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
-["gpt-5.1-codex"]
-model = "openai/gpt-5.1-codex"
-pin = "pinned"
-
-["gpt-5.1-codex-max"]
-model = "openai/gpt-5.1-codex-max"
-pin = "pinned"
-
-["gpt-5.2-codex"]
-model = "openai/gpt-5.2-codex"
-pin = "pinned"
-
-["gpt-5.3-codex"]
-model = "openai/gpt-5.3-codex"
-pin = "pinned"
-
-["gpt-5.4"]
-model = "openai/gpt-5.4"
-pin = "pinned"
-
-["gpt-5.4-mini"]
-model = "openai/gpt-5.4-mini"
-pin = "pinned"
-
-["gpt-5.4-nano"]
-model = "openai/gpt-5.4-nano"
-pin = "pinned"
-
-["gpt-5.5"]
-model = "openai/gpt-5.5"
 pin = "pinned"
 
 ["gpt-5.6-luna"]

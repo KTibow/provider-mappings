@@ -106,24 +106,12 @@ pin = "pinned"
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
-["openai/gpt-3.5-turbo"]
-model = "openai/gpt-3.5-turbo"
-pin = "pinned"
-
-["openai/gpt-4-turbo"]
-model = "openai/gpt-4-turbo"
-pin = "pinned"
-
 ["openai/gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"
 
 ["openai/gpt-4.1-mini"]
 model = "openai/gpt-4.1-mini"
-pin = "pinned"
-
-["openai/gpt-4.1-nano"]
-model = "openai/gpt-4.1-nano"
 pin = "pinned"
 
 ["openai/gpt-4o"]
@@ -214,20 +202,8 @@ pin = "pinned"
 model = "openai/gpt-5.6-terra"
 pin = "pinned"
 
-["openai/o1"]
-model = "openai/o1"
-pin = "pinned"
-
 ["openai/o3"]
 model = "openai/o3"
-pin = "pinned"
-
-["openai/o3-mini"]
-model = "openai/o3-mini"
-pin = "pinned"
-
-["openai/o4-mini"]
-model = "openai/o4-mini"
 pin = "pinned"
 
 ["qwen/qwen3.6-flash"]
@@ -240,10 +216,6 @@ pin = "pinned"
 
 ["qwen/qwen3.7-plus"]
 model = "qwen/qwen3.7-plus"
-pin = "pinned"
-
-["qwen/qwen3.8-max-preview"]
-model = "alibaba/qwen3.8-max-preview"
 pin = "pinned"
 
 ["thinkingmachines/inkling"]
@@ -260,14 +232,6 @@ pin = "pinned"
 
 ["xai/grok-4.5"]
 model = "x-ai/grok-4.5"
-pin = "pinned"
-
-["xai/grok-build-0.1"]
-model = "x-ai/grok-build-0.1"
-pin = "pinned"
-
-["xiaomi/mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
 pin = "pinned"
 
 ["zai/glm-4.5"]

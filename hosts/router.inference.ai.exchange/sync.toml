@@ -99,6 +99,10 @@ pin = "floating"
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
+["claude-opus-4-5-20251101"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
 ["claude-opus-4-5:thinking"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
@@ -140,10 +144,6 @@ model = "~anthropic/claude-opus-latest"
 pin = "floating"
 
 ["claude-sonnet-4-5"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
-["claude-sonnet-4-5-20250929"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
@@ -347,6 +347,10 @@ pin = "pinned"
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
 
+["fugu-max"]
+model = "sakana/fugu-max"
+pin = "pinned"
+
 ["fugu-ultra"]
 model = "sakana/fugu-ultra"
 pin = "pinned"
@@ -405,6 +409,10 @@ pin = "pinned"
 
 ["gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["gemini-4-neon"]
+model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["gemini-embedding-001"]
@@ -575,15 +583,7 @@ pin = "floating"
 model = "openai/gpt-4.1"
 pin = "pinned"
 
-["gpt-4.1-2025-04-14"]
-model = "openai/gpt-4.1"
-pin = "pinned"
-
 ["gpt-4.1-mini"]
-model = "openai/gpt-4.1-mini"
-pin = "pinned"
-
-["gpt-4.1-mini-2025-04-14"]
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
@@ -593,10 +593,6 @@ pin = "pinned"
 
 ["gpt-4o-2024-11-20"]
 model = "openai/gpt-4o-2024-11-20"
-pin = "pinned"
-
-["gpt-4o-mini"]
-model = "openai/gpt-4o-mini"
 pin = "pinned"
 
 ["gpt-5"]
@@ -631,11 +627,19 @@ pin = "pinned"
 model = "openai/gpt-5.1-codex-mini"
 pin = "pinned"
 
+["gpt-5.2-2025-12-11"]
+model = "openai/gpt-5.2"
+pin = "pinned"
+
 ["gpt-5.2-codex"]
 model = "openai/gpt-5.2-codex"
 pin = "pinned"
 
 ["gpt-5.4"]
+model = "openai/gpt-5.4"
+pin = "pinned"
+
+["gpt-5.4-2026-03-05"]
 model = "openai/gpt-5.4"
 pin = "pinned"
 
@@ -718,8 +722,8 @@ mode = "pro"
 model = "~openai/gpt-astra-latest"
 pin = "floating"
 
-["gpt-audio-mini"]
-model = "openai/gpt-audio-mini"
+["gpt-audio-2025-08-28"]
+model = "openai/gpt-audio"
 pin = "pinned"
 
 ["gpt-image-2"]
@@ -752,10 +756,6 @@ pin = "floating"
 
 ["granite-4.2-8b"]
 model = "ibm-granite/granite-4.2-8b"
-pin = "pinned"
-
-["grok-4-fast-reasoning"]
-model = "x-ai/grok-4-fast"
 pin = "pinned"
 
 ["grok-4.20"]
@@ -998,6 +998,10 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["mimo-v2.6-flash-mopd"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
+pin = "pinned"
+
 ["mimo-v2.6-flash-rl"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -1226,10 +1230,6 @@ pin = "pinned"
 model = "openai/o3"
 pin = "pinned"
 
-["o3-2025-04-16"]
-model = "openai/o3"
-pin = "pinned"
-
 ["orcacyber-flash-1.0"]
 model = "orcacyber/orcacyber-flash-1.0"
 pin = "pinned"
@@ -1336,10 +1336,6 @@ pin = "pinned"
 
 ["qwen3-30b-a3b-instruct-2507"]
 model = "qwen/qwen3-30b-a3b-instruct-2507"
-pin = "pinned"
-
-["qwen3-32b"]
-model = "qwen/qwen3-32b"
 pin = "pinned"
 
 ["qwen3-coder-30b-a3b-instruct"]
@@ -1562,6 +1558,10 @@ pin = "pinned"
 model = "undi95/remm-slerp-l2-13b"
 pin = "pinned"
 
+["ripple-65b-preview"]
+model = "ricursiveai/ripple-65b-preview"
+pin = "pinned"
+
 ["schematron-v2-small"]
 model = "inference-net/schematron-v2-small"
 pin = "pinned"
@@ -1656,14 +1656,6 @@ pin = "pinned"
 
 ["solar-pro4:thinking"]
 model = "upstage/solar-pro4"
-pin = "pinned"
-
-["sonar"]
-model = "perplexity/sonar"
-pin = "pinned"
-
-["sonar-pro"]
-model = "perplexity/sonar-pro"
 pin = "pinned"
 
 ["stable-diffusion-3.5-large"]

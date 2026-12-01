@@ -33,7 +33,6 @@
       "kilo-auto/free",
       "kilo-auto/frontier",
       "kilo-auto/small",
-      "meituan/longcat-2.5",
       "mistralai/codestral",
       "mistralai/ministral-8b",
       "mistralai/mistral-small",
@@ -100,11 +99,7 @@
       "bfl/flux-pro-1.0-fill",
       "bfl/flux-pro-1.1",
       "bfl/flux-pro-1.1-ultra",
-      "bytedance/seedance-v1.0-pro",
-      "bytedance/seedance-v1.0-pro-fast",
       "callstack/apex",
-      "cohere/rerank-v5-fast",
-      "cohere/rerank-v5-pro",
       "deepseek/deepseek-v4.1-flash-1017-fast",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
       "deepseek/deepseek-v4.1-flash-fast",
@@ -120,14 +115,10 @@
       "klingai/kling-v3.0-i2v",
       "klingai/kling-v3.0-motion-control",
       "klingai/kling-v3.0-t2v",
-      "meituan/longcat-2.5",
       "microsoft/mai-transcribe-2-streaming",
       "mistral/codestral",
       "mistral/ministral-3b",
       "mistral/ministral-8b",
-      "mistral/voxtral-mini-transcribe-3",
-      "mistral/voxtral-mini-tts-3",
-      "mistral/voxtral-small-transcribe-3",
       "openai/gpt-4.1-fast",
       "openai/gpt-4.1-mini-fast",
       "openai/gpt-4o-fast",
@@ -175,11 +166,7 @@
       "zai/glm-5.2-fast",
       "zai/glm-5.3-fast"
     ],
-    "aihubmix.com": [
-      "grok-4-fast-non-reasoning"
-    ],
     "aiplatform.googleapis.com": [
-      "xai/grok-4.1-fast-non-reasoning",
       "xai/grok-4.20-non-reasoning"
     ],
     "aistupidlevel.info": [
@@ -249,10 +236,6 @@
       "x-ai/grok-4-20-0309-non-reasoning",
       "x-ai/grok-4-fast-non-reasoning"
     ],
-    "api.ambient.xyz": [
-      "ambient/small",
-      "unsloth/qwen3.8-27b-gguf"
-    ],
     "api.augureai.ca": [
       "ossington-4-1",
       "ossington-5",
@@ -269,13 +252,6 @@
       "bee-comb",
       "bee-hive",
       "bee-swarm"
-    ],
-    "api.clarifai.com": [
-      "clarifai/main/models/mm-poly-8b",
-      "deepseek-ai/deepseek-ocr/models/DeepSeek-OCR",
-      "mistralai/completion/models/Ministral-3-14B-Reasoning-2512",
-      "mistralai/completion/models/Ministral-3-3B-Reasoning-2512",
-      "qwen/qwenLM/models/Qwen3-30B-A3B-Thinking-2507"
     ],
     "api.claudin.io": [
       "claudinio",
@@ -366,14 +342,10 @@
     ],
     "api.inco.ai": [
       "deepseek-v4.1-flash:fast",
-      "glm-5.3-flash:fast",
-      "glm-5.3:fast",
-      "minimax-m3:fast"
+      "glm-5.3-flash:fast"
     ],
     "api.inference.net": [
-      "google/gemma-3",
-      "osmosis/osmosis-structure-0.6b",
-      "qwen/qwen-2.5-7b-vision-instruct"
+      "google/gemma-3"
     ],
     "api.inferenceapis.com": [
       "meta-llama/Llama-3.3-70B-Instruct-Turbo"
@@ -383,19 +355,12 @@
       "mini_lm_l12_v2",
       "swiss-ai/Apertus-v1.5-70B"
     ],
-    "api.intelligence.io.solutions": [
-      "Qwen/Qwen2.5-VL-32B-Instruct",
-      "meta-llama/Llama-3.2-90B-Vision-Instruct",
-      "mistralai/Devstral-Small-2505"
-    ],
     "api.isoquant.ai": [
       "deepseek-v4.1-flash-1017-fast"
     ],
     "api.jiekou.ai": [
-      "gpt-5-chat-latest",
       "grok-4-0709",
-      "grok-4-1-fast-non-reasoning",
-      "grok-4-fast-non-reasoning"
+      "grok-4-1-fast-non-reasoning"
     ],
     "api.kimi.ai": [
       "k3.1-pro-highspeed"
@@ -541,9 +506,6 @@
       "deepseek/deepseek-r1-turbo",
       "moonshotai/kimi-k3.1-pro-highspeed"
     ],
-    "api.ofox.ai": [
-      "minimax/minimax-m2.1-lightning"
-    ],
     "api.openai-compat.model-serving.eu01.onstackit.cloud": [
       "Qwen/Qwen3-VL-Embedding-8B",
       "intfloat/e5-mistral-7b-instruct"
@@ -555,17 +517,11 @@
     ],
     "api.orcarouter.ai": [
       "google/gemini-flash-lite-latest",
-      "openai/gpt-5-chat-latest",
-      "openai/gpt-5.1-chat-latest",
-      "openai/gpt-5.2-chat-latest",
       "orcarouter/auto",
       "orcarouter/free",
       "orcarouter/fusion",
       "orcarouter/fusion-flash",
       "orcarouter/fusion-mini"
-    ],
-    "api.perplexity.ai": [
-      "xai/grok-4-1-fast-non-reasoning"
     ],
     "api.pinference.ai": [
       "qwen/qwen3.8-27b-fast",
@@ -608,22 +564,14 @@
       "xai/grok-4.1-fast-non-reasoning"
     ],
     "api.qnaigc.com": [
-      "deepseek/deepseek-math-v2",
-      "deepseek/deepseek-v3.1-terminus-thinking",
       "deepseek/deepseek-v3.2-exp-thinking",
       "doubao-1.5-pro-32k",
-      "doubao-1.5-thinking-pro",
       "doubao-1.5-vision-pro",
       "doubao-seed-1.6-thinking",
       "kling-v2-6",
-      "meituan/longcat-flash-chat",
       "meituan/longcat-flash-lite",
       "qwen-vl-max-2025-01-25",
-      "qwen3-30b-a3b-thinking-2507",
-      "stepfun-ai/gelab-zero-4b-preview",
-      "x-ai/grok-4-fast-non-reasoning",
-      "x-ai/grok-4.1-fast-non-reasoning",
-      "z-ai/autoglm-phone-9b"
+      "qwen3-30b-a3b-thinking-2507"
     ],
     "api.rayline.ai": [
       "arc-sage-1.0",
@@ -631,13 +579,11 @@
     ],
     "api.refuseless.com": [
       "deepseek-v4.1-flash-abliterated",
-      "deepseek-v4.1-flash-abliterated-free",
       "deepseek-v4.1-flash-fast",
       "glm-5.3-abliterated",
       "glm-5.3-flash-abliterated"
     ],
     "api.regolo.ai": [
-      "brick-complexity-pro",
       "brick-v1-beta",
       "faster-whisper-large-v3",
       "qwen3-reranker-4b"
@@ -645,9 +591,6 @@
     "api.runcrate.ai": [
       "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
       "meta-llama/Llama-3.3-70B-Instruct-Turbo"
-    ],
-    "api.scx.ai": [
-      "GLM-5.2-Fast"
     ],
     "api.siliconflow.cn": [
       "ByteDance-Seed/Seed-OSS-36B-Instruct",
@@ -721,11 +664,7 @@
     ],
     "api.unrestricted.sh": [
       "glm-5.3-flash-uncensored",
-      "mimo-v2.6-flash-uncensored",
       "qwen3.8-27b-uncensored"
-    ],
-    "api.upstage.ai": [
-      "solar-mini"
     ],
     "api.venice.ai": [
       "claude-opus-5-5-fast",
@@ -777,8 +716,12 @@
       "kimi-k3.1-pro-prime",
       "mindlab/macaron-v1.1-venti-pro",
       "qwen-flash",
+      "qwen-flash-character",
       "qwen-max",
+      "qwen-mt-flash",
+      "qwen-mt-lite",
       "qwen-mt-plus",
+      "qwen-plus-character",
       "qwen-plus-character-ja",
       "qwen-vl-ocr",
       "qwen3-asr-flash",
@@ -787,27 +730,14 @@
       "qwen3-vl-plus"
     ],
     "dashscope.aliyuncs.com": [
-      "deepseek-r1-distill-llama-70b",
-      "deepseek-r1-distill-llama-8b",
-      "deepseek-r1-distill-qwen-1-5b",
-      "deepseek-r1-distill-qwen-14b",
-      "deepseek-r1-distill-qwen-32b",
-      "deepseek-r1-distill-qwen-7b",
       "kimi-k3.1-pro-prime",
-      "moonshot-kimi-k2-instruct",
       "qwen-deep-research",
       "qwen-doc-turbo",
-      "qwen-flash",
       "qwen-long",
-      "qwen-math-turbo",
-      "qwen-max",
-      "qwen-mt-plus",
       "qwen-plus-character",
       "qwen-vl-ocr",
       "qwen3-asr-flash",
       "qwen3-omni-flash",
-      "qwen3-vl-30b-a3b",
-      "qwen3-vl-plus",
       "tongyi-intent-detect-v3"
     ],
     "echo.tracerml.ai": [
@@ -875,7 +805,6 @@
       "nvidia/active-speaker-detection",
       "nvidia/bevformer",
       "nvidia/cosmos-reason2-8b",
-      "nvidia/cosmos-transfer2_5-2b",
       "nvidia/magpie-tts-zeroshot",
       "nvidia/sparsedrive",
       "nvidia/streampetr",
@@ -883,21 +812,19 @@
       "nvidia/synthetic-video-detector",
       "qwen/qwen-image-edit"
     ],
-    "jadai.freesrv.com": [
-      "jad-ai",
-      "jad-code",
-      "jad-go"
-    ],
     "kenari.id": [
       "inkling-2-mini-uncensored"
     ],
     "llm.chutes.ai": [
+      "OpenUncensored/Inkling-2-Mini-Uncensored-TEE",
+      "coder3101/gemma-4-31B-it-heretic-TEE",
+      "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
       "google/gemma-4-31B-turbo-TEE",
+      "orcarouter/Qwen3.8-27B-Uncensored-TEE",
       "zai-org/GLM-5.2-Fast"
     ],
     "llmtr.com": [
       "magibu-11b-v8",
-      "medgemma-4b",
       "mistral/voxtral-small-latest"
     ],
     "model.inferx.net": [
@@ -1004,6 +931,8 @@
       "google/gemma4-31b-splituntied",
       "heabsy/cyberheabsy",
       "heabsy/qwen3.8-27b-uncensored-fast",
+      "hemmingway/hemmingway-1",
+      "hemmingway/hemmingway-1.5",
       "hermes-high",
       "hermes-low",
       "hermes-medium",
@@ -1016,7 +945,6 @@
       "hyperresearch/ousia-1",
       "inflatebot/MN-12B-Mag-Mell-R1",
       "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
-      "jiunsong/supergemma4-26b-uncensored",
       "kitani/clover-2",
       "kitani/clover-2:thinking",
       "kitani/evolve-beta",
@@ -1113,9 +1041,6 @@
     "oathbreaker.ai": [
       "oathbreaker-deepseek-v4.1-flash-fast"
     ],
-    "open.bigmodel.cn": [
-      "glm-5.3-highspeed"
-    ],
     "opencode.ai": [
       "big-pickle",
       "cat-jam-free",
@@ -1145,14 +1070,6 @@
       "openrouter/pareto-code"
     ],
     "routellm.abacus.ai": [
-      "gpt-5.1-chat-latest",
-      "gpt-5.2-chat-latest",
-      "gpt-5.3-chat-latest",
-      "grok-4-0709",
-      "grok-4-1-fast-non-reasoning",
-      "grok-4-fast-non-reasoning",
-      "kimi-k2-turbo-preview",
-      "meta-llama/Meta-Llama-3.1-405B-Instruct-Turbo",
       "route-llm"
     ],
     "router.inference.ai.exchange": [
@@ -1193,9 +1110,7 @@
       "xpersona-frieren-coder"
     ],
     "zenmux.ai": [
-      "baidu/ernie-5.0-thinking-preview",
       "bytedance/doubao-seed-code",
-      "inclusionai/ring-2.6-1t",
       "moonshotai/kimi-k2.7-code-highspeed",
       "openai/chat-latest",
       "volcengine/doubao-seed-code",

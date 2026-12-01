@@ -26,20 +26,12 @@ pin = "pinned"
 model = "openai/gpt-oss-20b"
 pin = "pinned"
 
-["llama-3.3-70b-instruct"]
-model = "meta-llama/llama-3.3-70b-instruct"
-pin = "pinned"
-
 ["mistral-small-4-119b"]
 model = "mistralai/mistral-small-2603"
 pin = "pinned"
 
 ["qwen-image"]
 model = "qwen/qwen-image"
-pin = "pinned"
-
-["qwen3-coder-next"]
-model = "qwen/qwen3-coder-next"
 pin = "pinned"
 
 ["qwen3-embedding-8b"]

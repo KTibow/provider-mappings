@@ -186,14 +186,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
-["anthropic/claude-sonnet-4-5"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
-["anthropic/claude-sonnet-4-5-20250929"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
 ["anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -620,10 +612,6 @@ pin = "pinned"
 
 ["canopywave/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["canopywave/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
 pin = "pinned"
 
 ["canopywave/kimi-k2.7-code"]
@@ -1796,10 +1784,6 @@ pin = "pinned"
 
 ["muse-wonder-1.0"]
 model = "meta/muse-wonder"
-pin = "pinned"
-
-["nebius/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["nemotron-3-ultra-550b"]

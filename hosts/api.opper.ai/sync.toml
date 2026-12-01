@@ -2426,14 +2426,6 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["gpt-image-1-mini"]
-model = "openai/gpt-image-1-mini"
-pin = "pinned"
-
-["gpt-image-1.5"]
-model = "openai/gpt-image-1.5"
-pin = "pinned"
-
 ["gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -4080,14 +4072,6 @@ pin = "pinned"
 
 ["openai/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
-pin = "pinned"
-
-["openai/gpt-image-1-mini"]
-model = "openai/gpt-image-1-mini"
-pin = "pinned"
-
-["openai/gpt-image-1.5"]
-model = "openai/gpt-image-1.5"
 pin = "pinned"
 
 ["openai/gpt-image-2"]

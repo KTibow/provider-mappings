@@ -82,24 +82,12 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["gemini-2.5-flash"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-
 ["gemini-2.5-flash-image"]
 model = "google/gemini-2.5-flash-image"
 pin = "pinned"
 
-["gemini-2.5-flash-lite"]
-model = "google/gemini-2.5-flash-lite"
-pin = "pinned"
-
 ["gemini-2.5-flash-tts"]
 model = "google/gemini-2.5-flash-tts"
-pin = "pinned"
-
-["gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
 pin = "pinned"
 
 ["gemini-2.5-pro-tts"]
@@ -200,10 +188,6 @@ pin = "pinned"
 
 ["openai/gpt-oss-120b-maas"]
 model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["xai/grok-4.1-fast-reasoning"]
-model = "x-ai/grok-4.1-fast"
 pin = "pinned"
 
 ["xai/grok-4.20-reasoning"]

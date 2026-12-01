@@ -138,8 +138,8 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
-["Qwen/Qwen3.8-Flash-Next"]
-model = "qwen/qwen3.8-flash"
+["RadixArk/DaisyRose-27B"]
+model = "radixark/daisyrose-27b"
 pin = "pinned"
 
 ["RekaAI/reka-edge-2603"]
@@ -152,10 +152,6 @@ pin = "pinned"
 
 ["Undi95/ReMM-SLERP-L2-13B"]
 model = "undi95/remm-slerp-l2-13b"
-pin = "pinned"
-
-["XiaomiMiMo/MiMo-V2.6-Flash-MOPD"]
-model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["XiaomiMiMo/MiMo-V2.6-Flash-RL"]
@@ -372,10 +368,6 @@ pin = "pinned"
 
 ["tencent/Hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["tencent/Hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["thinkingmachines/Inkling"]

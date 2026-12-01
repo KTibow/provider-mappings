@@ -10,18 +10,6 @@ pin = "pinned"
 model = "z-ai/glm-5"
 pin = "pinned"
 
-["glm-5.1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-
-["glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
 ["gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["minimax-m2.5"]
-model = "minimax/minimax-m2.5"
 pin = "pinned"

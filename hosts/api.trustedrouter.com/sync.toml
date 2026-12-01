@@ -87,10 +87,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
-["anthropic/claude-sonnet-4.5"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
 ["anthropic/claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -1169,10 +1165,6 @@ pin = "pinned"
 
 ["runway/gen-4.5"]
 model = "runway/gen-4.5"
-pin = "pinned"
-
-["sao10k/l3.1-70b-euryale-v2.2"]
-model = "sao10k/l3.1-euryale-70b"
 pin = "pinned"
 
 ["scaledown/extract"]

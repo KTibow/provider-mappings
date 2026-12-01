@@ -2,6 +2,14 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
+["Cohere-rerank-v4.0-fast"]
+model = "cohere/rerank-4-fast"
+pin = "pinned"
+
+["Cohere-rerank-v4.0-pro"]
+model = "cohere/rerank-4-pro"
+pin = "pinned"
+
 ["DeepSeek-V4-Flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"

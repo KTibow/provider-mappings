@@ -293,10 +293,6 @@ pin = "pinned"
 model = "google/gemini-embedding-2-preview"
 pin = "pinned"
 
-["Gemma 4 Uncensored"]
-model = "google/gemma-4-uncensored"
-pin = "pinned"
-
 ["Gemma-4-26b-a4b"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"

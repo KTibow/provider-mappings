@@ -33,11 +33,3 @@ pin = "pinned"
 ["qwen/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
-
-["z-ai/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["zai-org/GLM-5.2-FP8"]
-model = "z-ai/glm-5.2"
-pin = "pinned"

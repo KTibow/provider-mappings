@@ -225,11 +225,6 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
-["hy4-flash:free"]
-model = "tencent/hy4-flash"
-pin = "pinned"
-free = true
-
 ["kimi-k2-6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"

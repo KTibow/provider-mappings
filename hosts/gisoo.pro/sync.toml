@@ -1079,8 +1079,8 @@ pin = "pinned"
 model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
-["openrouter/inclusionai/ling-3.0-tiny"]
-model = "inclusionai/ling-3.0-tiny"
+["openrouter/inclusionai/ling-3.2-air"]
+model = "inclusionai/ling-3.2-air"
 pin = "pinned"
 
 ["openrouter/inclusionai/ling-3.2-flash"]
@@ -1371,14 +1371,6 @@ pin = "pinned"
 model = "mongodb/voyage-multimodal-3.5"
 pin = "pinned"
 
-["openrouter/moondream/moondream3-preview"]
-model = "moondream/moondream3-preview"
-pin = "pinned"
-
-["openrouter/moondream/moondream3.1-9b-a2b"]
-model = "moondream/moondream3.1-9b-a2b"
-pin = "pinned"
-
 ["openrouter/moondream/parakeet-ultra"]
 model = "moondream/parakeet-ultra"
 pin = "pinned"
@@ -1417,18 +1409,6 @@ pin = "pinned"
 
 ["openrouter/motif-technologies/motif-3"]
 model = "motif-technologies/motif-3"
-pin = "pinned"
-
-["openrouter/nex-agi/nex-n2.5-mini"]
-model = "nex-agi/nex-n2.5-mini"
-pin = "pinned"
-
-["openrouter/nex-agi/nex-n2.5-pro"]
-model = "nex-agi/nex-n2.5-pro"
-pin = "pinned"
-
-["openrouter/nex-agi/nex-n2.6"]
-model = "nex-agi/nex-n2.6"
 pin = "pinned"
 
 ["openrouter/nousresearch/hermes-4-405b"]
@@ -2217,6 +2197,10 @@ pin = "pinned"
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
+["openrouter/stepfun/step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["openrouter/stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
 pin = "pinned"
@@ -2485,8 +2469,20 @@ pin = "floating"
 model = "~deepseek/deepseek-v4-flash-latest"
 pin = "floating"
 
+["openrouter/~google/gemini-carbon-latest"]
+model = "~google/gemini-carbon-latest"
+pin = "floating"
+
 ["openrouter/~google/gemini-flash-latest"]
 model = "~google/gemini-flash-latest"
+pin = "floating"
+
+["openrouter/~google/gemini-hydrogen-latest"]
+model = "~google/gemini-hydrogen-latest"
+pin = "floating"
+
+["openrouter/~google/gemini-neon-latest"]
+model = "~google/gemini-neon-latest"
 pin = "floating"
 
 ["openrouter/~google/gemini-pro-latest"]
@@ -2495,6 +2491,10 @@ pin = "floating"
 
 ["openrouter/~moonshotai/kimi-latest"]
 model = "~moonshotai/kimi-latest"
+pin = "floating"
+
+["openrouter/~moonshotai/kimi-pro-latest"]
+model = "~moonshotai/kimi-pro-latest"
 pin = "floating"
 
 ["openrouter/~openai/gpt-astra-latest"]

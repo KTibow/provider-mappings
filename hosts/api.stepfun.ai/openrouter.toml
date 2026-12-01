@@ -7,7 +7,7 @@ model = "stepfun/step-3.7-flash"
 pin = "pinned"
 quant = "fp8"
 
-["step-5-preview"]
-model = "stepfun/step-5-preview"
+["step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 quant = "fp8"

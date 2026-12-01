@@ -1196,10 +1196,6 @@ pin = "pinned"
 model = "google/gemini-2.5-flash"
 pin = "pinned"
 
-["coding/gemini-2.5-flash@us-east1"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-
 ["coding/gemini-2.5-flash@us-east5"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
@@ -1692,10 +1688,6 @@ pin = "pinned"
 ["mistral/mistral-large-latest"]
 model = "~mistralai/mistral-large-latest"
 pin = "floating"
-
-["mistral/mistral-medium-3-5"]
-model = "mistralai/mistral-medium-3-5"
-pin = "pinned"
 
 ["mistral/mistral-small-latest"]
 model = "~mistralai/mistral-small-latest"

@@ -2,6 +2,11 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
+["kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+quant = "mxfp4"
+
 ["nex-agi/Nex-N2.5-Mini-paid"]
 model = "nex-agi/nex-n2.5-mini"
 pin = "pinned"
@@ -16,3 +21,13 @@ quant = "fp8"
 model = "nex-agi/nex-n2.6"
 pin = "pinned"
 quant = "fp8"
+
+# ---------------------------------------------------------------------------
+# Rows below need a person to check them, so they are commented out.
+# Once verified, copy the row (uncommented) into manual.toml.
+
+# needs review: native id has "fast", which moonshotai/kimi-k3.1-pro lacks: a tier or variant, not the model itself
+# ["kimi-k3.1-pro-fast"]
+# model = "moonshotai/kimi-k3.1-pro"
+# pin = "pinned"
+# quant = "mxfp4"

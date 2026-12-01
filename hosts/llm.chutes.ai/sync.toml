@@ -38,6 +38,11 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+quant = "fp8"
+
 ["moonshotai/Kimi-K2.7-Code"]
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"

@@ -263,10 +263,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3-uncensored"
 pin = "pinned"
 
-["gpt-4.1-nano"]
-model = "openai/gpt-4.1-nano"
-pin = "pinned"
-
 ["gpt-4o"]
 model = "openai/gpt-4o"
 pin = "pinned"

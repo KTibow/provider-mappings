@@ -6,10 +6,6 @@
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["xiaomi/mimo-v2.6-flash"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"

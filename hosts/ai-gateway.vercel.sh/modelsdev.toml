@@ -238,6 +238,14 @@ pin = "pinned"
 model = "bytedance/seedance-2.5"
 pin = "pinned"
 
+["bytedance/seedance-v1.0-pro"]
+model = "bytedance-seed/seedance-1.0-pro"
+pin = "pinned"
+
+["bytedance/seedance-v1.0-pro-fast"]
+model = "bytedance-seed/seedance-1.0-pro-fast"
+pin = "pinned"
+
 ["bytedance/seedream-4.0"]
 model = "bytedance-seed/seedream-4.0"
 pin = "pinned"
@@ -280,6 +288,14 @@ pin = "pinned"
 
 ["cohere/rerank-v4-pro"]
 model = "cohere/rerank-v4.0-pro"
+pin = "pinned"
+
+["cohere/rerank-v5-fast"]
+model = "cohere/rerank-v5.0-fast"
+pin = "pinned"
+
+["cohere/rerank-v5-pro"]
+model = "cohere/rerank-v5.0-pro"
 pin = "pinned"
 
 ["deepseek/deepseek-r1"]
@@ -542,6 +558,10 @@ pin = "pinned"
 model = "liquid/lfm-2.5-24b-a2b"
 pin = "pinned"
 
+["meituan/longcat-2.5"]
+model = "meituan/longcat-2.5"
+pin = "pinned"
+
 ["meta/llama-3.1-70b"]
 model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"
@@ -689,6 +709,18 @@ pin = "pinned"
 ["mistral/mistral-small"]
 model = "~mistralai/mistral-small-latest"
 pin = "floating"
+
+["mistral/voxtral-mini-transcribe-3"]
+model = "mistralai/voxtral-mini-transcribe-3-0"
+pin = "pinned"
+
+["mistral/voxtral-mini-tts-3"]
+model = "mistralai/voxtral-mini-tts-3-0"
+pin = "pinned"
+
+["mistral/voxtral-small-transcribe-3"]
+model = "mistralai/voxtral-small-transcribe-3-0"
+pin = "pinned"
 
 ["mixedbread/toast-1"]
 model = "mixedbread/toast-1"
@@ -1158,6 +1190,10 @@ pin = "pinned"
 
 ["stepfun/step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["stepfun/step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["stepfun/step-5-preview"]

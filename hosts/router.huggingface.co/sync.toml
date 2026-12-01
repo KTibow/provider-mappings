@@ -151,6 +151,10 @@ pin = "pinned"
 model = "undi95/remm-slerp-l2-13b"
 pin = "pinned"
 
+["XiaomiMiMo/MiMo-V2.6-Flash-MOPD"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
+pin = "pinned"
+
 ["XiaomiMiMo/MiMo-V2.6-Flash-RL"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -173,10 +177,6 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V3.1"]
 model = "deepseek/deepseek-chat-v3.1"
-pin = "pinned"
-
-["deepseek-ai/DeepSeek-V3.2"]
-model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4-Flash"]
@@ -295,14 +295,6 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
-["moondream/moondream3-preview"]
-model = "moondream/moondream3-preview"
-pin = "pinned"
-
-["moondream/moondream3.1-9B-A2B"]
-model = "moondream/moondream3.1-9b-a2b"
-pin = "pinned"
-
 ["moonshotai/Kimi-K2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -365,10 +357,6 @@ pin = "pinned"
 
 ["tencent/Hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["tencent/Hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["thinkingmachines/Inkling"]

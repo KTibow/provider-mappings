@@ -47,6 +47,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
 
+["inclusionAI/Ling-3.2-air"]
+model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+quant = "fp8"
+
 ["stepfun-ai/Step-5-Preview"]
 model = "stepfun/step-5-preview"
 pin = "pinned"

@@ -416,6 +416,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
+["inclusionai/ling-3.2-air"]
+model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
 ["inclusionai/ling-3.2-flash"]
 model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
@@ -615,14 +619,6 @@ pin = "pinned"
 
 ["mistralai/voxtral-small-24b-2507"]
 model = "mistralai/voxtral-small-24b-2507"
-pin = "pinned"
-
-["moondream/moondream3-preview"]
-model = "moondream/moondream3-preview"
-pin = "pinned"
-
-["moondream/moondream3.1-9b-a2b"]
-model = "moondream/moondream3.1-9b-a2b"
 pin = "pinned"
 
 ["moonshotai/kimi-k2"]
@@ -1044,10 +1040,6 @@ pin = "pinned"
 model = "qwen/qwen-2.5-coder-32b-instruct"
 pin = "pinned"
 
-["qwen/qwen-3-14b"]
-model = "qwen/qwen3-14b"
-pin = "pinned"
-
 ["qwen/qwen-plus"]
 model = "qwen/qwen-plus"
 pin = "pinned"
@@ -1286,6 +1278,10 @@ pin = "pinned"
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
+["stepfun/step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
 pin = "pinned"
@@ -1518,8 +1514,20 @@ pin = "floating"
 model = "~deepseek/deepseek-v4-flash-latest"
 pin = "floating"
 
+["~google/gemini-carbon-latest"]
+model = "~google/gemini-carbon-latest"
+pin = "floating"
+
 ["~google/gemini-flash-latest"]
 model = "~google/gemini-flash-latest"
+pin = "floating"
+
+["~google/gemini-hydrogen-latest"]
+model = "~google/gemini-hydrogen-latest"
+pin = "floating"
+
+["~google/gemini-neon-latest"]
+model = "~google/gemini-neon-latest"
 pin = "floating"
 
 ["~google/gemini-pro-latest"]
