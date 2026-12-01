@@ -96,6 +96,12 @@ const config: Record<string, HostConfig> = {
   // Morph publishes its list on its website, not under the API's /v1, with each
   // id's OpenRouter slug ("morph-kimik3" is "moonshotai/kimi-k3").
   'api.morphllm.com': { models: 'https://www.morphllm.com/api/models/json', hints: (m) => [(m.openrouter as { slug?: string } | undefined)?.slug] },
+  // Neither models.dev nor OpenRouter knows Morse. A few supplier-namespaced
+  // alias ids are left out.
+  'inference.trymorse.ai': {
+    models: 'https://inference.trymorse.ai/v1/models',
+    include: (m) => !/^(abliteration|sao10k)\//.test(String(m.id)),
+  },
   'chat.ionstream.ai': { models: 'https://chat.ionstream.ai/models' },
   'zro.moonmath.ai': { models: 'https://zro.moonmath.ai/models' },
   // Every listed id is "<provider>/<model>". On the chat endpoints "auto/<bare id>"

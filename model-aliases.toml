@@ -1280,6 +1280,26 @@ name = "Firered Image (image-to-image)"
 
 ["z-ai/glm-5.3-uncensored"]
 
+# Uncensored variants Morse (inference.trymorse.ai) serves under these ids.
+
+["google/gemma-4-26b-a4b-uncensored"]
+name = "Gemma 4 26B A4B Uncensored"
+
+["moonshotai/kimi-k3.1-pro-uncensored"]
+name = "Kimi K3.1 Pro Uncensored"
+
+["qwen/qwen3.8-27b-uncensored"]
+name = "Qwen3.8 27B Uncensored"
+
+["tencent/hy4-uncensored"]
+name = "Hy4 Uncensored"
+
+["xiaomi/mimo-v2.6-flash-uncensored"]
+name = "MiMo V2.6 Flash Uncensored"
+
+["z-ai/glm-5.3-flash-uncensored"]
+name = "GLM 5.3 Flash Uncensored"
+
 # models.dev's canonical id for Mistral Large 4 ("mistral-large-4", "mistral-large-4-0-8")
 # is OpenRouter's mistral-large-4-0 ("Mistral: Mistral Large 4").
 ["mistralai/mistral-large-4-0"]
