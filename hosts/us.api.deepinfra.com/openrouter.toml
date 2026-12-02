@@ -456,12 +456,6 @@ quant = "fp4"
 # pin = "pinned"
 # quant = "fp4"
 
-# needs review: native id has "turbo", which sao10k/l3-lunaris-8b lacks: a tier or variant, not the model itself
-# ["Sao10K/L3-8B-Lunaris-v1-Turbo"]
-# model = "sao10k/l3-lunaris-8b"
-# pin = "pinned"
-# quant = "fp8"
-
 # needs review: native id has "turbo", which google/gemma-4-31b-it lacks: a tier or variant, not the model itself
 # ["google/gemma-4-31B-it-turbo"]
 # model = "google/gemma-4-31b-it"

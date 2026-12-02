@@ -14,6 +14,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["k3.1-pro-highspeed"]
+model = "moonshotai/kimi-k3.1-pro-highspeed"
+pin = "pinned"
+
 ["kimi-for-coding"]
 model = "moonshotai/kimi-k2.8-preview"
 pin = "pinned"

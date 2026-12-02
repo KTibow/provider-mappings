@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["Amazon-FMR/Ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["ByteDance-Seed/UI-TARS-1.5-7B"]
 model = "bytedance/ui-tars-1.5-7b"
 pin = "pinned"
@@ -135,6 +139,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["Qwen/Qwen3.8-Flash-Next"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
 ["RadixArk/DaisyRose-27B"]
 model = "radixark/daisyrose-27b"
 pin = "pinned"
@@ -177,6 +185,10 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V3.1"]
 model = "deepseek/deepseek-chat-v3.1"
+pin = "pinned"
+
+["deepseek-ai/DeepSeek-V3.2"]
+model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4-Flash"]

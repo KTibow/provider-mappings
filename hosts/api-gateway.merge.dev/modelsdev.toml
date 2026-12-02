@@ -646,6 +646,14 @@ pin = "pinned"
 model = "alibaba/qwen3.5-flash"
 pin = "pinned"
 
+["qwen/qwen3.5-omni-flash"]
+model = "alibaba/qwen3.5-omni-flash"
+pin = "pinned"
+
+["qwen/qwen3.5-omni-plus"]
+model = "alibaba/qwen3.5-omni-plus"
+pin = "pinned"
+
 ["qwen/qwen3.5-plus"]
 model = "alibaba/qwen3.5-plus"
 pin = "pinned"
@@ -796,4 +804,8 @@ pin = "pinned"
 
 ["zai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["zai/glm-5.3-flashx"]
+model = "z-ai/glm-5.3-flashx"
 pin = "pinned"

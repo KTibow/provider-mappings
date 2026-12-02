@@ -3,16 +3,20 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["Amazon-FMR/Ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["Cloudflare/clairic"]
 model = "cloudflare/clairic"
 pin = "pinned"
 
-["Qwen/Qwen3-14B"]
-model = "qwen/qwen3-14b"
+["MiniMaxAI/MiniMax-M3.1-Flash"]
+model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["Qwen/Qwen3-Coder-Next"]
-model = "qwen/qwen3-coder-next"
+["Qwen/Qwen3-14B"]
+model = "qwen/qwen3-14b"
 pin = "pinned"
 
 ["Qwen/Qwen3-VL-8B-Instruct"]
@@ -67,10 +71,6 @@ pin = "pinned"
 model = "meta-llama/llama-3.1-8b-instruct"
 pin = "pinned"
 
-["meta-llama/Llama-3.2-1B-Instruct"]
-model = "meta-llama/llama-3.2-1b-instruct"
-pin = "pinned"
-
 ["meta-llama/Llama-3.2-3B-Instruct"]
 model = "meta-llama/llama-3.2-3b-instruct"
 pin = "pinned"
@@ -97,10 +97,6 @@ pin = "pinned"
 
 ["openai/gpt-oss-20b"]
 model = "openai/gpt-oss-20b"
-pin = "pinned"
-
-["tencent/Hy4"]
-model = "tencent/hy4"
 pin = "pinned"
 
 ["tencent/Hy4-flash"]

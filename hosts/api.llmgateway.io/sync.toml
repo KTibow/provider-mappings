@@ -139,6 +139,10 @@ pin = "pinned"
 model = "elevenlabs/eleven-v3"
 pin = "pinned"
 
+["ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["flux-2-klein-4b"]
 model = "black-forest-labs/flux.2-klein-4b"
 pin = "pinned"

@@ -31,6 +31,10 @@ pin = "pinned"
 model = "aion-labs/aion-3.5-mini"
 pin = "pinned"
 
+["amazon-ergo-1-0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["chroma"]
 model = "lodestones/chroma"
 pin = "pinned"
@@ -385,10 +389,6 @@ pin = "pinned"
 
 ["hy4"]
 model = "tencent/hy4"
-pin = "pinned"
-
-["hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["ideogram-v4"]
@@ -1263,8 +1263,4 @@ pin = "pinned"
 
 ["z-image-turbo"]
 model = "alibaba/z-image-turbo"
-pin = "pinned"
-
-["zai-org-glm-5-1"]
-model = "z-ai/glm-5.1"
 pin = "pinned"

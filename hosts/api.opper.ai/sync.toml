@@ -400,6 +400,14 @@ pin = "pinned"
 model = "amazon/nova-pro-v1"
 pin = "pinned"
 
+["aws:global/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["aws:us/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["azure-zdr/gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
@@ -482,6 +490,14 @@ pin = "pinned"
 
 ["azure/claude-fable-5-1"]
 model = "anthropic/claude-fable-5.1"
+pin = "pinned"
+
+["azure/claude-haiku-4-5"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
+["azure/claude-opus-4-5"]
+model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
 ["azure/claude-opus-4-7"]
@@ -1648,6 +1664,10 @@ quant = "nvfp4"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "nvfp4"
+
+["ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
 
 ["evroc/Qwen/Qwen3.6-35B-A3B-FP8"]
 model = "qwen/qwen3.6-35b-a3b"
@@ -4120,6 +4140,22 @@ pin = "pinned"
 
 ["openai/whisper-1"]
 model = "openai/whisper-1"
+pin = "pinned"
+
+["openai:background-2h/gpt-6-luna"]
+model = "openai/gpt-6-luna"
+pin = "pinned"
+
+["openai:background-2h/gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
+["openai:background-8h/gpt-6-luna"]
+model = "openai/gpt-6-luna"
+pin = "pinned"
+
+["openai:background-8h/gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
 ["ovhcloud/DeepSeek-V4.1-Flash-1017"]

@@ -175,6 +175,10 @@ pin = "pinned"
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
 
+["mistralai/mistral-large-4-0"]
+model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
 ["mistralai/mistral-nemo"]
 model = "mistralai/mistral-nemo"
 pin = "pinned"
@@ -347,15 +351,9 @@ pin = "pinned"
 model = "qwen/qwen3-coder"
 pin = "pinned"
 
-["qwen/qwen3-embedding-4b"]
-model = "qwen/qwen3-embedding-4b"
+["reflection/beam-1.0-501b-a23b"]
+model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
-quant = "bf16"
-
-["qwen/qwen3-embedding-8b"]
-model = "qwen/qwen3-embedding-8b"
-pin = "pinned"
-quant = "bf16"
 
 ["x-ai/grok-4.20"]
 model = "x-ai/grok-4.20"

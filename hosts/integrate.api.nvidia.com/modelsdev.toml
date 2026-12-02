@@ -2,14 +2,6 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["google/gemma-3-12b-it"]
-model = "google/gemma-3-12b-it"
-pin = "pinned"
-
-["google/gemma-3-4b-it"]
-model = "google/gemma-3-4b-it"
-pin = "pinned"
-
 ["minimaxai/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -20,6 +12,10 @@ pin = "pinned"
 
 ["moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["nvidia/ising-calibration-1.5-31b"]
+model = "nvidia/ising-calibration-1.5-31b"
 pin = "pinned"
 
 ["nvidia/llama-3.1-nemotron-safety-guard-8b-v3"]
@@ -34,6 +30,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
+["nvidia/nemotron-3.5-bolt-e4b"]
+model = "nvidia/nemotron-3.5-bolt-e4b"
+pin = "pinned"
+
 ["nvidia/nemotron-3.5-content-safety"]
 model = "nvidia/nemotron-3.5-content-safety"
 pin = "pinned"
@@ -44,6 +44,10 @@ pin = "pinned"
 
 ["nvidia/nemotron-3.5-super-vl-120b-a12b"]
 model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
+["nvidia/riva-translate-4b-instruct-v2"]
+model = "nvidia/riva-translate-4b-instruct-v2"
 pin = "pinned"
 
 ["openai/whisper-large-v3"]

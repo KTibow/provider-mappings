@@ -2,6 +2,10 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["Amazon-FMR/Ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["ByteDance-Seed/UI-TARS-1.5-7B"]
 model = "bytedance/ui-tars-1.5-7b"
 pin = "pinned"

@@ -54,6 +54,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
+["deepseek-r1-distill-llama-70b"]
+model = "deepseek/deepseek-r1-distill-llama-70b"
+pin = "pinned"
+
 ["deepseek-reasoner"]
 model = "deepseek/deepseek-reasoner"
 pin = "pinned"

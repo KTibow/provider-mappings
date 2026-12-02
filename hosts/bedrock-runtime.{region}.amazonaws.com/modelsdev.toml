@@ -230,6 +230,10 @@ pin = "pinned"
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"
 
+["global.amazon.ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["global.amazon.nova-2-lite-v1:0"]
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
@@ -568,6 +572,10 @@ pin = "pinned"
 
 ["us-gov.openai.gpt-oss-20b-1:0"]
 model = "openai/gpt-oss-20b"
+pin = "pinned"
+
+["us.amazon.ergo-1.0"]
+model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["us.amazon.nova-2-lite-v1:0"]

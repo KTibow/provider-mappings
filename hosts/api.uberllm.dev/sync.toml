@@ -984,10 +984,6 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
 pin = "pinned"
 
-["z-ai/e2ee-glm-5-2-p"]
-model = "venice/e2ee-glm-5.2"
-pin = "pinned"
-
 ["z-ai/e2ee-glm-5.1"]
 model = "venice/e2ee-glm-5.1"
 pin = "pinned"

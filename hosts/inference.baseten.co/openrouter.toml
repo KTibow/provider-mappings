@@ -29,6 +29,11 @@ model = "moonshotai/kimi-k3"
 pin = "pinned"
 quant = "fp8"
 
+["moonshotai/Kimi-K3.1-Pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+quant = "fp8"
+
 ["nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"

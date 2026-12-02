@@ -18,6 +18,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
+["deepseek/deepseek-v3.2-exp-thinking"]
+model = "deepseek/deepseek-v3.2-exp"
+pin = "pinned"
+
 ["doubao-seed-1.6"]
 model = "bytedance-seed/seed-1-6"
 pin = "pinned"

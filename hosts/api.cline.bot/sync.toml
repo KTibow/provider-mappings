@@ -27,6 +27,10 @@ pin = "pinned"
 model = "aion-labs/aion-rp-llama-3.1-8b"
 pin = "pinned"
 
+["amazon/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["amazon/nova-2-lite-v1"]
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
@@ -228,20 +232,12 @@ pin = "pinned"
 model = "fireworks/ember-1"
 pin = "pinned"
 
-["google/gemini-2.5-flash"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-
 ["google/gemini-2.5-flash-image"]
 model = "google/gemini-2.5-flash-image"
 pin = "pinned"
 
 ["google/gemini-2.5-flash-lite"]
 model = "google/gemini-2.5-flash-lite"
-pin = "pinned"
-
-["google/gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
 pin = "pinned"
 
 ["google/gemini-2.5-pro-preview"]
@@ -400,10 +396,6 @@ pin = "pinned"
 
 ["inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
-pin = "pinned"
-
-["inclusionai/ling-3.2-flash"]
-model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["inclusionai/lingsante-3.1-air-vl"]
@@ -739,10 +731,6 @@ pin = "pinned"
 model = "openai/gpt-5-image"
 pin = "pinned"
 
-["openai/gpt-5-image-mini"]
-model = "openai/gpt-5-image-mini"
-pin = "pinned"
-
 ["openai/gpt-5-mini"]
 model = "openai/gpt-5-mini"
 pin = "pinned"
@@ -936,11 +924,6 @@ pin = "pinned"
 ["particle-ai/particle-1"]
 model = "particle-ai/particle-1"
 pin = "pinned"
-
-["particle-ai/particle-1:free"]
-model = "particle-ai/particle-1"
-pin = "pinned"
-free = true
 
 ["perceptron/perceptron-mk1"]
 model = "perceptron/perceptron-mk1"
@@ -1187,10 +1170,6 @@ pin = "pinned"
 model = "sao10k/l3-lunaris-8b"
 pin = "pinned"
 
-["sao10k/l3.1-euryale-70b"]
-model = "sao10k/l3.1-euryale-70b"
-pin = "pinned"
-
 ["scaledown/extract"]
 model = "scaledown/extract"
 pin = "pinned"
@@ -1198,6 +1177,11 @@ pin = "pinned"
 ["scaledown/summarize"]
 model = "scaledown/summarize"
 pin = "pinned"
+
+["scaledown/toolcall:free"]
+model = "scaledown/toolcall"
+pin = "pinned"
+free = true
 
 ["stepfun/step-3.7-flash"]
 model = "stepfun/step-3.7-flash"

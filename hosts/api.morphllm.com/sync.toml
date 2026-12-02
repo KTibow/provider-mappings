@@ -13,6 +13,11 @@ model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 quant = "bf16"
 
+["morph-ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+quant = "fp4"
+
 ["morph-glm52-744b"]
 model = "z-ai/glm-5.2"
 pin = "pinned"

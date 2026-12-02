@@ -297,6 +297,34 @@
    "output": 0.4
   }
  },
+ "alibaba/qwen3.5-omni-flash": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen3.5-omni-flash",
+   "input": 0.4,
+   "output": 2.2
+  },
+  "official": {
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.5-omni-flash",
+   "input": 0.4,
+   "output": 2.2
+  }
+ },
+ "alibaba/qwen3.5-omni-plus": {
+  "cheapest": {
+   "host": "api-gateway.merge.dev",
+   "id": "qwen/qwen3.5-omni-plus",
+   "input": 1.4,
+   "output": 8.3
+  },
+  "official": {
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.5-omni-plus",
+   "input": 1.4,
+   "output": 8.3
+  }
+ },
  "alibaba/qwen3.5-plus": {
   "cheapest": {
    "cache_read": 0.01096,
@@ -340,6 +368,15 @@
    "id": "allenai/olmOCR-2-7B",
    "input": 0.0714,
    "output": 0.3451
+  }
+ },
+ "amazon/ergo-1.0": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "ai-gateway.kilo.ai",
+   "id": "amazon/ergo-1.0",
+   "input": 1,
+   "output": 3
   }
  },
  "amazon/nova-2-lite-v1": {
@@ -1164,6 +1201,14 @@
    "output": 0.09
   }
  },
+ "deepseek/deepseek-r1-distill-llama-70b": {
+  "cheapest": {
+   "host": "ai-gateway.helicone.ai",
+   "id": "deepseek-r1-distill-llama-70b",
+   "input": 0.03,
+   "output": 0.13
+  }
+ },
  "deepseek/deepseek-reasoner": {
   "cheapest": {
    "cache_read": 0.0077,
@@ -1277,11 +1322,11 @@
  },
  "deepseek/deepseek-v4.1-flash": {
   "cheapest": {
-   "cache_read": 0.0054,
-   "host": "api.ezkielyna.store",
-   "id": "deepseek-v4.1-flash",
-   "input": 0.04,
-   "output": 0.16
+   "cache_read": 0.0014,
+   "host": "kenari.id",
+   "id": "deepseek-v4-1-flash",
+   "input": 0.0464,
+   "output": 0.0857
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -1454,29 +1499,28 @@
  },
  "google/gemini-2.5-pro": {
   "cheapest": {
-   "cache_read": 0.0625,
-   "cache_write": 0.1875,
-   "host": "ai-gateway.kilo.ai",
-   "id": "google/gemini-2.5-pro",
-   "input": 0.625,
-   "output": 5
-  },
-  "official": {
-   "cache_read": 0.125,
+   "cache_read": 0.075,
    "host": "generativelanguage.googleapis.com",
    "id": "gemini-2.5-pro",
-   "input": 1.25,
-   "output": 10
+   "input": 0.75,
+   "output": 3.75
+  },
+  "official": {
+   "cache_read": 0.075,
+   "host": "generativelanguage.googleapis.com",
+   "id": "gemini-2.5-pro",
+   "input": 0.75,
+   "output": 3.75
   }
  },
  "google/gemini-2.5-pro-preview": {
   "cheapest": {
-   "cache_read": 0.0625,
-   "cache_write": 0.1875,
+   "cache_read": 0.125,
+   "cache_write": 0.375,
    "host": "ai-gateway.kilo.ai",
    "id": "google/gemini-2.5-pro-preview",
-   "input": 0.625,
-   "output": 5
+   "input": 1.25,
+   "output": 10
   }
  },
  "google/gemini-2.5-pro-tts": {
@@ -1792,28 +1836,27 @@
    "output": 3
   },
   "official": {
-   "cache_read": 0.1,
+   "cache_read": 0.2,
    "host": "generativelanguage.googleapis.com",
    "id": "gemini-4-argon",
-   "input": 2,
-   "output": 10
+   "input": 4,
+   "output": 20
   }
  },
  "google/gemini-4-carbon": {
   "cheapest": {
    "cache_read": 0.1,
-   "cache_write": 0.1875,
-   "host": "ai-gateway.kilo.ai",
+   "host": "api-gateway.merge.dev",
    "id": "google/gemini-4-carbon",
    "input": 2,
    "output": 10
   },
   "official": {
-   "cache_read": 0.1,
+   "cache_read": 0.2,
    "host": "generativelanguage.googleapis.com",
    "id": "gemini-4-carbon",
-   "input": 2,
-   "output": 10
+   "input": 4,
+   "output": 20
   }
  },
  "google/gemini-4-hydrogen": {
@@ -2171,6 +2214,15 @@
    "cache_read": 0.06,
    "host": "api.ant-ling.com",
    "id": "Ling-3.1-flash",
+   "input": 0.3,
+   "output": 0.9
+  }
+ },
+ "inclusionai/ling-3.1-flash-1019": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inclusionai/ling-3.1-flash-1019",
    "input": 0.3,
    "output": 0.9
   }
@@ -3193,6 +3245,13 @@
    "id": "kimi-k2.7-code-highspeed",
    "input": 1.9,
    "output": 7.999
+  },
+  "official": {
+   "cache_read": 0.38,
+   "host": "api.moonshot.ai",
+   "id": "kimi-k2.7-code-highspeed",
+   "input": 1.9,
+   "output": 8
   }
  },
  "moonshotai/kimi-k2.8-preview": {
@@ -3249,10 +3308,17 @@
  },
  "moonshotai/kimi-k3.1-pro-highspeed": {
   "cheapest": {
-   "cache_read": 0.2,
-   "cache_write": 5,
-   "host": "ai-gateway.kilo.ai",
+   "cache_read": 0.18,
+   "host": "api.wallabytoken.com",
    "id": "moonshotai/kimi-k3.1-pro-highspeed",
+   "input": 3.6,
+   "output": 18
+  },
+  "official": {
+   "cache_read": 0.2,
+   "cache_write": 4,
+   "host": "api.moonshot.ai",
+   "id": "kimi-k3.1-pro-highspeed",
    "input": 4,
    "output": 20
   }
@@ -3667,15 +3733,6 @@
    "output": 10
   }
  },
- "openai/gpt-5-image-mini": {
-  "cheapest": {
-   "cache_read": 0.25,
-   "host": "ai-gateway.kilo.ai",
-   "id": "openai/gpt-5-image-mini",
-   "input": 2.5,
-   "output": 2
-  }
- },
  "openai/gpt-5-mini": {
   "cheapest": {
    "host": "api.qhaigc.net",
@@ -3964,12 +4021,12 @@
    "output": 1.231
   },
   "official": {
-   "cache_read": 0.4,
-   "cache_write": 5,
+   "cache_read": 0.5,
+   "cache_write": 6.25,
    "host": "api.openai.com",
    "id": "gpt-5.6-sol",
-   "input": 4,
-   "output": 20
+   "input": 5,
+   "output": 30
   }
  },
  "openai/gpt-5.6-terra": {
@@ -4968,11 +5025,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.027,
+   "cache_read": 0.034,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.03,
-   "output": 0.044
+   "input": 0.038,
+   "output": 0.056
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5215,11 +5272,11 @@
  },
  "reflection/beam-1.0-501b-a23b": {
   "cheapest": {
-   "cache_read": 0.05,
-   "host": "ai-gateway.kilo.ai",
-   "id": "reflection/beam-1.0-501b-a23b",
-   "input": 0.25,
-   "output": 1
+   "cache_read": 0.015,
+   "host": "ai-gateway.vercel.sh",
+   "id": "reflection/beam",
+   "input": 0.125,
+   "output": 0.4
   }
  },
  "rekaai/reka-edge": {
@@ -5323,10 +5380,10 @@
  },
  "sao10k/l3.1-euryale-70b": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
-   "id": "sao10k/l3.1-euryale-70b",
-   "input": 0.68,
-   "output": 0.68
+   "host": "api.deepinfra.com",
+   "id": "Sao10K/L3.1-70B-Euryale-v2.2",
+   "input": 0.85,
+   "output": 0.85
   }
  },
  "sao10k/l3.3-euryale-70b": {
@@ -5693,11 +5750,11 @@
  },
  "unbiased/pareto": {
   "cheapest": {
-   "cache_read": 0.25,
-   "host": "gateway.ai.cloudflare.com",
+   "cache_read": 0.2645,
+   "host": "api.aimlapi.com",
    "id": "unbiased/pareto",
-   "input": 2.5,
-   "output": 7.5
+   "input": 2.645,
+   "output": 7.935
   }
  },
  "unbiased/pareto-26.10": {

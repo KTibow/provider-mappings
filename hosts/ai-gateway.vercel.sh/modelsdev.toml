@@ -102,6 +102,10 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["amazon/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["amazon/nova-2-lite"]
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
@@ -546,6 +550,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
+["inclusionai/ling-3.1-flash-1019"]
+model = "inclusionai/ling-3.1-flash-1019"
+pin = "pinned"
+
 ["inference-net/schematron-v2-small"]
 model = "inference-net/schematron-v2-small"
 pin = "pinned"
@@ -943,14 +951,6 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["openai/gpt-image-1-mini"]
-model = "openai/gpt-image-1-mini"
-pin = "pinned"
-
-["openai/gpt-image-1.5"]
-model = "openai/gpt-image-1.5"
-pin = "pinned"
-
 ["openai/gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -1115,11 +1115,6 @@ pin = "pinned"
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
-["reflection/beam-free"]
-model = "reflection/beam-1.0-501b-a23b"
-pin = "pinned"
-free = true
-
 ["sakana/fugu-max"]
 model = "sakana/fugu-max"
 pin = "pinned"
@@ -1134,6 +1129,10 @@ pin = "pinned"
 
 ["sakana/namazu"]
 model = "sakana/sakana-namazu"
+pin = "pinned"
+
+["scaledown/toolcall"]
+model = "scaledown/toolcall"
 pin = "pinned"
 
 ["spacexai/grok-4.20-multi-agent"]

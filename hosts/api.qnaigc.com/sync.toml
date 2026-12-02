@@ -188,6 +188,10 @@ pin = "pinned"
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
+["stepfun/step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["tencent/hy3-preview"]
 model = "tencent/hy3-preview"
 pin = "pinned"
@@ -243,4 +247,8 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["z-ai/glm-5.3-flashx"]
+model = "z-ai/glm-5.3-flashx"
 pin = "pinned"

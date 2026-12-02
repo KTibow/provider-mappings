@@ -27,6 +27,10 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["TEE/glm-5.1"]
+model = "z-ai/glm-5.1"
+pin = "pinned"
+
 ["TEE/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -154,6 +158,10 @@ pin = "pinned"
 ["anthropic/claude-haiku-latest"]
 model = "~anthropic/claude-haiku-latest"
 pin = "floating"
+
+["anthropic/claude-opus-4.1"]
+model = "anthropic/claude-opus-4.1"
+pin = "pinned"
 
 ["anthropic/claude-opus-4.5"]
 model = "anthropic/claude-opus-4.5"
@@ -379,14 +387,6 @@ pin = "pinned"
 model = "google/gemini-2.5-flash-lite"
 pin = "pinned"
 
-["gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
-pin = "pinned"
-
-["gemini-2.5-pro-preview-06-05"]
-model = "google/gemini-2.5-pro-preview"
-pin = "pinned"
-
 ["gemini-3-pro-image-preview"]
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
@@ -505,10 +505,6 @@ pin = "pinned"
 
 ["inclusionai/ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
-pin = "pinned"
-
-["inclusionai/ling-3.2-flash"]
-model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["inclusionai/lingsante-3.1-air-vl"]

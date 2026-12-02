@@ -161,6 +161,22 @@
   ],
   "permaslug": "alibaba/wan-3.0-prime-20260827"
  },
+ "amazon/ergo-1.0": {
+  "hf": "Amazon-FMR/Ergo",
+  "input": [
+   "text"
+  ],
+  "name": "Amazon Ergo",
+  "output": [
+   "text"
+  ],
+  "permaslug": "amazon/ergo-1.0-20261201",
+  "price": {
+   "cache_read": 0.03,
+   "input": 1,
+   "output": 3
+  }
+ },
  "amazon/nova-2-lite-v1": {
   "input": [
    "file",
@@ -1558,9 +1574,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-flash-20260423",
   "price": {
-   "cache_read": 0.018,
-   "input": 0.09,
-   "output": 0.18
+   "cache_read": 0.024,
+   "input": 0.12,
+   "output": 0.17
   }
  },
  "deepseek/deepseek-v4-flash-0731": {
@@ -1977,6 +1993,7 @@
   }
  },
  "google/gemini-2.5-flash": {
+  "delisted": "2026-12-02",
   "input": [
    "audio",
    "file",
@@ -2049,6 +2066,7 @@
   }
  },
  "google/gemini-2.5-pro": {
+  "delisted": "2026-12-02",
   "input": [
    "audio",
    "file",
@@ -2455,10 +2473,10 @@
   ],
   "permaslug": "google/gemini-4-argon-20261013",
   "price": {
-   "cache_read": 0.1,
-   "cache_write": 0.1875,
-   "input": 2,
-   "output": 10
+   "cache_read": 0.2,
+   "cache_write": 0.375,
+   "input": 4,
+   "output": 20
   }
  },
  "google/gemini-4-carbon": {
@@ -2475,10 +2493,10 @@
   ],
   "permaslug": "google/gemini-4-carbon-20261110",
   "price": {
-   "cache_read": 0.1,
-   "cache_write": 0.1875,
-   "input": 2,
-   "output": 10
+   "cache_read": 0.2,
+   "cache_write": 0.375,
+   "input": 4,
+   "output": 20
   }
  },
  "google/gemini-4-hydrogen": {
@@ -2716,9 +2734,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.05,
-   "input": 0.09,
-   "output": 0.3
+   "cache_read": 0.0425,
+   "input": 0.0765,
+   "output": 0.255
   }
  },
  "google/gemma-4-31b-it": {
@@ -2876,7 +2894,7 @@
   ],
   "permaslug": "heygen/heygen-decision-1-20261112",
   "price": {
-   "input": 0.07,
+   "input": 0.14,
    "output": 0
   }
  },
@@ -2893,7 +2911,7 @@
   ],
   "permaslug": "heygen/heygen-decision-1-turbo-20261112",
   "price": {
-   "input": 0.042,
+   "input": 0.09,
    "output": 0
   }
  },
@@ -3061,6 +3079,7 @@
   }
  },
  "inclusionai/ling-3.2-flash": {
+  "delisted": "2026-12-02",
   "formerly": [
    "inclusionai/ling-3.2-flash:free"
   ],
@@ -3767,6 +3786,20 @@
    "cache_read": 0.2,
    "input": 4,
    "output": 20
+  }
+ },
+ "microsoft/azure-llm-speech": {
+  "input": [
+   "audio"
+  ],
+  "name": "Microsoft: Azure LLM Speech",
+  "output": [
+   "transcription"
+  ],
+  "permaslug": "microsoft/azure-llm-speech-20261202",
+  "price": {
+   "input": 360000,
+   "output": 0
   }
  },
  "microsoft/mai-image-2.5": {
@@ -5285,9 +5318,9 @@
   ],
   "permaslug": "nvidia/nemotron-3.5-lightning-20260807",
   "price": {
-   "cache_read": 0.04,
-   "input": 0.07,
-   "output": 0.2
+   "cache_read": 0.01,
+   "input": 0.05,
+   "output": 0.16
   }
  },
  "nvidia/nemotron-3.5-rerank-8b": {
@@ -5633,6 +5666,7 @@
   }
  },
  "openai/gpt-5-image-mini": {
+  "delisted": "2026-12-02",
   "input": [
    "file",
    "image",
@@ -6015,10 +6049,10 @@
   ],
   "permaslug": "openai/gpt-5.6-sol-20260709",
   "price": {
-   "cache_read": 0.4,
-   "cache_write": 5,
-   "input": 4,
-   "output": 20
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "input": 5,
+   "output": 30
   }
  },
  "openai/gpt-5.6-sol-pro": {
@@ -6033,10 +6067,10 @@
   ],
   "permaslug": "openai/gpt-5.6-sol-pro-20260709",
   "price": {
-   "cache_read": 0.4,
-   "cache_write": 5,
-   "input": 4,
-   "output": 20
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "input": 5,
+   "output": 30
   },
   "same_as": "openai/gpt-5.6-sol"
  },
@@ -6417,6 +6451,7 @@
   }
  },
  "openai/gpt-image-1-mini": {
+  "delisted": "2026-12-02",
   "input": [
    "image",
    "text"
@@ -6525,9 +6560,9 @@
   ],
   "permaslug": "openai/gpt-oss-120b",
   "price": {
-   "cache_read": 0.05,
-   "input": 0.05,
-   "output": 0.25
+   "cache_read": 0.03,
+   "input": 0.03,
+   "output": 0.187
   }
  },
  "openai/gpt-oss-20b": {
@@ -7634,8 +7669,9 @@
   ],
   "permaslug": "qwen/qwen3.6-27b-20260422",
   "price": {
-   "input": 0.32,
-   "output": 3.2
+   "cache_read": 0.025,
+   "input": 0.25,
+   "output": 2
   }
  },
  "qwen/qwen3.6-35b-a3b": {
@@ -8316,6 +8352,7 @@
   }
  },
  "sao10k/l3.1-euryale-70b": {
+  "delisted": "2026-12-02",
   "hf": "Sao10K/L3.1-70B-Euryale-v2.2",
   "input": [
    "text"
@@ -8377,6 +8414,19 @@
    "input": 0.04,
    "output": 0
   }
+ },
+ "scaledown/toolcall": {
+  "formerly": [
+   "scaledown/toolcall:free"
+  ],
+  "input": [
+   "text"
+  ],
+  "name": "ScaleDown: Toolcall",
+  "output": [
+   "text"
+  ],
+  "permaslug": "scaledown/toolcall-20261201"
  },
  "sentence-transformers/all-minilm-l12-v2": {
   "hf": "sentence-transformers/all-MiniLM-L12-v2",
@@ -9065,7 +9115,7 @@
   "input": [
    "text"
   ],
-  "name": "Upstage: Solar Mini 4.5 (Preview)",
+  "name": "Upstage: Solar Mini 4.5",
   "output": [
    "text"
   ],
@@ -9642,8 +9692,8 @@
   "permaslug": "z-ai/glm-5.3-flash-20260826",
   "price": {
    "cache_read": 0.03,
-   "input": 0.0356,
-   "output": 0.0815
+   "input": 0.15,
+   "output": 0.5
   }
  },
  "z-ai/glm-5.3-flashx": {

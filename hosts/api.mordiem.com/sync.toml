@@ -1405,10 +1405,6 @@ pin = "pinned"
 model = "z-ai/glm-4.7"
 pin = "pinned"
 
-["zai-org-glm-5-1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-
 ["zai-org-glm-5-2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"

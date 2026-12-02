@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["amazon/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -413,10 +417,6 @@ pin = "pinned"
 
 ["openai/gpt-transcribe"]
 model = "openai/gpt-transcribe"
-pin = "pinned"
-
-["openai/o3"]
-model = "openai/o3"
 pin = "pinned"
 
 ["openai/text-embedding-3-large"]

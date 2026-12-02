@@ -314,10 +314,6 @@ pin = "pinned"
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
-["unbiased/pareto"]
-model = "unbiased/pareto"
-pin = "pinned"
-
 ["xai/grok-4.20-0309-reasoning"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
@@ -340,4 +336,8 @@ pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
+pin = "pinned"
+
+["z-ai/glm-5.3"]
+model = "z-ai/glm-5.3"
 pin = "pinned"

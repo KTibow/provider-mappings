@@ -78,6 +78,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["global.amazon.ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["global.anthropic.claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -252,6 +256,10 @@ pin = "pinned"
 
 ["qwen.qwen3-coder-30b-a3b-v1:0"]
 model = "qwen/qwen3-coder-30b-a3b-instruct"
+pin = "pinned"
+
+["us.amazon.ergo-1.0"]
+model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["us.amazon.nova-2-lite-v1:0"]

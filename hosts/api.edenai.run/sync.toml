@@ -3,6 +3,14 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["amazon/amazon.ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["amazon/amazon.ergo-1.0@us"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["amazon/amazon.nova-2-lite-v1:0"]
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
@@ -2153,16 +2161,6 @@ pin = "pinned"
 model = "mistralai/devstral-2512"
 pin = "pinned"
 
-["mistral/glm-5-2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-quant = "fp4"
-
-["mistral/glm-5-2@eu"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-quant = "fp4"
-
 ["mistral/ministral-14b-2512"]
 model = "mistralai/ministral-14b-2512"
 pin = "pinned"
@@ -2269,14 +2267,6 @@ pin = "floating"
 
 ["mistral/zai-glm-5"]
 model = "z-ai/glm-5"
-pin = "pinned"
-
-["mistral/zai-glm-5-2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["mistral/zai-glm-5-2@eu"]
-model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["mistral/zai-glm-5-3"]

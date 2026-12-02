@@ -2,10 +2,6 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["deepseek-ai/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
 ["deepseek-ai/deepseek-v4-pro-0813"]
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
@@ -36,10 +32,6 @@ pin = "pinned"
 
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["qwen/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
 ["qwen/qwen3.8-27b"]

@@ -158,6 +158,14 @@ pin = "pinned"
 model = "alibaba/qwen3.5-flash"
 pin = "pinned"
 
+["qwen3-5-omni-flash"]
+model = "alibaba/qwen3.5-omni-flash"
+pin = "pinned"
+
+["qwen3-5-omni-plus"]
+model = "alibaba/qwen3.5-omni-plus"
+pin = "pinned"
+
 ["qwen3-5-plus"]
 model = "alibaba/qwen3.5-plus"
 pin = "pinned"

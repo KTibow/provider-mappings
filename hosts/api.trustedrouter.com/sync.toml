@@ -371,10 +371,6 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["google/gemma-4-uncensored"]
-model = "google/gemma-4-uncensored"
-pin = "pinned"
-
 ["google/veo-3.1"]
 model = "google/veo-3.1"
 pin = "pinned"
@@ -485,10 +481,6 @@ pin = "pinned"
 
 ["microsoft/microsoft-decision-1"]
 model = "microsoft/microsoft-decision-1"
-pin = "pinned"
-
-["microsoft/phi-4"]
-model = "microsoft/phi-4"
 pin = "pinned"
 
 ["minimax/minimax-m2"]
@@ -617,10 +609,6 @@ pin = "pinned"
 
 ["moonshotai/kimi-k2-6"]
 model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["moonshotai/kimi-k2-7-code"]
-model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
 ["moonshotai/kimi-k2-instruct"]
@@ -1015,10 +1003,6 @@ pin = "pinned"
 model = "qwen/qwen3-vl-30b-a3b-instruct"
 pin = "pinned"
 
-["qwen/qwen3-vl-30b-a3b-thinking"]
-model = "qwen/qwen3-vl-30b-a3b-thinking"
-pin = "pinned"
-
 ["qwen/qwen3-vl-8b-instruct"]
 model = "qwen/qwen3-vl-8b-instruct"
 pin = "pinned"
@@ -1197,10 +1181,6 @@ pin = "pinned"
 
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
-pin = "pinned"
-
-["tencent/hunyuan-a13b-instruct"]
-model = "tencent/hunyuan-a13b-instruct"
 pin = "pinned"
 
 ["tencent/hy3"]

@@ -521,10 +521,6 @@ pin = "pinned"
 model = "sao10k/l3-lunaris-8b"
 pin = "pinned"
 
-["sao10k/l3.1-euryale-70b"]
-model = "sao10k/l3.1-euryale-70b"
-pin = "pinned"
-
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
 pin = "pinned"

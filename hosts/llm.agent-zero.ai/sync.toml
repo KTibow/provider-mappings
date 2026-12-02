@@ -27,6 +27,10 @@ pin = "pinned"
 model = "aion-labs/aion-3.5-mini"
 pin = "pinned"
 
+["amazon-ergo-1-0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -221,10 +225,6 @@ pin = "pinned"
 
 ["hy4"]
 model = "tencent/hy4"
-pin = "pinned"
-
-["hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["inkling-2-mini"]
@@ -523,10 +523,6 @@ pin = "pinned"
 
 ["zai-org-glm-4.7"]
 model = "z-ai/glm-4.7"
-pin = "pinned"
-
-["zai-org-glm-5-1"]
-model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["zai-org-glm-5-2"]

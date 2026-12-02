@@ -91,6 +91,10 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["amazon/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["amazon/nova-2-lite"]
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
@@ -563,6 +567,10 @@ pin = "pinned"
 model = "liquid/d1.2-ultra"
 pin = "pinned"
 
+["liquid/d1.3-ultra"]
+model = "liquid/d1.3-ultra"
+pin = "pinned"
+
 ["liquid/lfm2.5-24b-a2b"]
 model = "liquid/lfm-2.5-24b-a2b"
 pin = "pinned"
@@ -735,10 +743,6 @@ pin = "pinned"
 model = "morph/morph-v3-large"
 pin = "pinned"
 
-["nace-ai/drex-max-finance"]
-model = "nace-ai/drex-max-finance"
-pin = "pinned"
-
 ["nvidia/nemotron-3-super-120b-a12b"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
@@ -908,14 +912,6 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["openai/gpt-image-1-mini"]
-model = "openai/gpt-image-1-mini"
-pin = "pinned"
-
-["openai/gpt-image-1.5"]
-model = "openai/gpt-image-1.5"
-pin = "pinned"
-
 ["openai/gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -1068,11 +1064,6 @@ pin = "pinned"
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
-["reflection/beam-free"]
-model = "reflection/beam-1.0-501b-a23b"
-pin = "pinned"
-free = true
-
 ["sakana/fugu-max"]
 model = "sakana/fugu-max"
 pin = "pinned"
@@ -1091,6 +1082,10 @@ pin = "pinned"
 
 ["scaledown/scaledown-classify-1"]
 model = "scaledown/classify-1"
+pin = "pinned"
+
+["scaledown/toolcall"]
+model = "scaledown/toolcall"
 pin = "pinned"
 
 ["spacexai/grok-4.20-multi-agent"]

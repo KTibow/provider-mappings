@@ -8,10 +8,10 @@ model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 quant = "fp4"
 
-["google/gemma-4-31B-it"]
-model = "google/gemma-4-31b-it"
+["deepseek-ai/DeepSeek-V4.1-Flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
-quant = "bf16"
+quant = "fp4"
 
 ["zai-org/GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"

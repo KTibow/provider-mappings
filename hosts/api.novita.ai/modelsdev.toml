@@ -138,6 +138,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["moonshotai/kimi-k3.1-pro-highspeed"]
+model = "moonshotai/kimi-k3.1-pro-highspeed"
+pin = "pinned"
+
 ["nousresearch/hermes-2-pro-llama-3-8b"]
 model = "nousresearch/hermes-2-pro-llama-3-8b"
 pin = "pinned"

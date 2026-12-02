@@ -7,6 +7,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
 
+["morph-ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+quant = "fp4"
+
 ["morph-kimik31"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"

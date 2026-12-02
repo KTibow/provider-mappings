@@ -110,6 +110,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["meituan-longcat/LongCat-2.0"]
+model = "meituan/longcat-2.0"
+pin = "pinned"
+
+["moonshotai/Kimi-K2.7-Code"]
+model = "moonshotai/kimi-k2.7-code"
+pin = "pinned"
+
 ["zai-org/GLM-4.5-Air"]
 model = "z-ai/glm-4.5-air"
 pin = "pinned"

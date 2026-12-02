@@ -298,6 +298,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["glm-5.3-flashx"]
+model = "z-ai/glm-5.3-flashx"
+pin = "pinned"
+
 ["glm-5.3-flashx-legal"]
 model = "z-ai/glm-5.3-flashx-legal"
 pin = "pinned"

@@ -241,11 +241,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["longcat-2-5:free"]
-model = "meituan/longcat-2.5"
-pin = "pinned"
-free = true
-
 ["lyria-3-5"]
 model = "google/lyria-3.5"
 pin = "pinned"

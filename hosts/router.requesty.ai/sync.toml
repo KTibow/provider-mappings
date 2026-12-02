@@ -924,6 +924,22 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5"
 pin = "pinned"
 
+["bedrock/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["bedrock/ergo-1.0@us-east-1"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["bedrock/ergo-1.0@us-east-2"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["bedrock/ergo-1.0@us-west-2"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["bedrock/glm-5.3@us-east-1"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -2004,38 +2020,6 @@ quant = "fp4"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 quant = "fp4"
-
-["runware/deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
-pin = "pinned"
-
-["runware/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["runware/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-
-["runware/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["runware/glm-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
-["runware/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["runware/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["runware/qwen3.5-9b"]
-model = "qwen/qwen3.5-9b"
-pin = "pinned"
 
 ["sail/deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"

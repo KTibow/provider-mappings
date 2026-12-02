@@ -243,6 +243,10 @@ pin = "pinned"
 model = "stabilityai/stable-diffusion-3.5-large"
 pin = "pinned"
 
+["step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["wan2.7-image"]
 model = "alibaba/wan-2.7-image"
 pin = "pinned"
