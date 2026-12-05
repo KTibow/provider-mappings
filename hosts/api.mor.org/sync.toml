@@ -95,6 +95,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["DeepSeek V4.1 Flash 1017 Abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
 ["DeepSeek V4.1 Flash 1017 Uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
@@ -133,6 +137,10 @@ pin = "pinned"
 
 ["GLM 5.3 Flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["GLM 5.3 Flash Uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
 ["GLM 5V Turbo"]
@@ -295,6 +303,10 @@ pin = "pinned"
 
 ["Gemini Embedding 2 Preview"]
 model = "google/gemini-embedding-2-preview"
+pin = "pinned"
+
+["Gemma 4 26B A4B Uncensored"]
+model = "google/gemma-4-26b-a4b-it-uncensored"
 pin = "pinned"
 
 ["Gemma-4-26b-a4b"]

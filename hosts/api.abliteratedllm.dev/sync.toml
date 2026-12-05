@@ -19,6 +19,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["glm-5.3-flash-abliterated"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
@@ -29,6 +33,10 @@ pin = "pinned"
 
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["minimax-m3"]

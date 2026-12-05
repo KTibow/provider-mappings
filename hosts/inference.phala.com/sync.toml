@@ -59,8 +59,16 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
+["phala/gemma-4-26b-a4b-uncensored"]
+model = "google/gemma-4-26b-a4b-it-uncensored"
+pin = "pinned"
+
 ["phala/glm-5.3-uncensored"]
 model = "z-ai/glm-5.3-uncensored"
+pin = "pinned"
+
+["phala/qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["qwen/qwen3-asr-0.6b"]

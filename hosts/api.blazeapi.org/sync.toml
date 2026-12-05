@@ -413,6 +413,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp16"
 
+["deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+quant = "fp8"
+
 ["devstral-2-123b"]
 model = "mistralai/devstral-2512"
 pin = "pinned"
@@ -709,10 +714,20 @@ model = "z-ai/glm-5.3"
 pin = "pinned"
 quant = "fp16"
 
+["glm-5.3-abliterated"]
+model = "z-ai/glm-5.3-uncensored"
+pin = "pinned"
+quant = "fp8"
+
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "fp16"
+
+["glm-5.3-flash-abliterated"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+quant = "fp8"
 
 ["gpt-4o"]
 model = "openai/gpt-4o"

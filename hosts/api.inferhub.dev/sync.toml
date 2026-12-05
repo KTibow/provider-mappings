@@ -27,6 +27,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["ali/qwen3.8-max-0902"]
+model = "qwen/qwen3.8-max-0902"
+pin = "pinned"
+
 ["ali/qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"

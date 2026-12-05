@@ -23,6 +23,14 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["abliterated-model"]
+model = "abliteration-ai/abliterated-model"
+pin = "pinned"
+
+["abliterated-model-large"]
+model = "abliteration-ai/abliterated-model-large"
+pin = "pinned"
+
 ["abliterated-model-large-flash"]
 model = "abliteration-ai/abliterated-model-large-flash"
 pin = "pinned"
@@ -309,6 +317,22 @@ pin = "pinned"
 
 ["deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek-v4.1-flash-1017-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["deepseek-v4.1-flash-1017-abliterated:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["deepseek-v4.1-flash-1017-heretic"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["deepseek-v4.1-flash-1017-heretic:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
 ["deepseek-v4.1-flash-1017-uncensored"]
@@ -605,6 +629,10 @@ pin = "pinned"
 
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
 ["glm-5.3-flashx"]
@@ -1090,6 +1118,10 @@ pin = "pinned"
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
+["llama-3.3-70b-instruct-abliterated"]
+model = "meta-llama/llama-3.3-70b-instruct-uncensored"
+pin = "pinned"
+
 ["llama-4-maverick"]
 model = "meta-llama/llama-4-maverick"
 pin = "pinned"
@@ -1150,12 +1182,24 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["mimo-v2.6-flash-abliterated"]
+model = "xiaomi/mimo-v2.6-flash-uncensored"
+pin = "pinned"
+
 ["mimo-v2.6-flash-mopd"]
 model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["mimo-v2.6-flash-rl"]
 model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
+["mimo-v2.6-flash-uncensored"]
+model = "xiaomi/mimo-v2.6-flash-uncensored"
+pin = "pinned"
+
+["mimo-v2.6-flash-uncensored:thinking"]
+model = "xiaomi/mimo-v2.6-flash-uncensored"
 pin = "pinned"
 
 ["mimo-v2.6-pro"]
@@ -1195,10 +1239,6 @@ model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
 ["mistral-large-4-1t-a52b"]
-model = "mistralai/mistral-large-4-0"
-pin = "pinned"
-
-["mistral-large-4.0"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
@@ -1387,10 +1427,6 @@ model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
 ["o3"]
-model = "openai/o3"
-pin = "pinned"
-
-["o3-2025-04-16"]
 model = "openai/o3"
 pin = "pinned"
 
@@ -1654,6 +1690,14 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
+["qwen3.8-27b-uncensored:thinking"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
 ["qwen3.8-27b:thinking"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
@@ -1868,14 +1912,6 @@ pin = "pinned"
 
 ["venice-uncensored"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
-pin = "pinned"
-
-["veo3.1"]
-model = "google/veo-3.1"
-pin = "pinned"
-
-["veo3.1-fast"]
-model = "google/veo-3.1-fast"
 pin = "pinned"
 
 ["voxtral-mini-2602"]

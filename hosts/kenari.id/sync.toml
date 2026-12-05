@@ -43,6 +43,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["deepseek-v4-1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -230,6 +234,10 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["inkling-2-mini-uncensored"]
+model = "thinkingmachines/inkling-2-mini-uncensored"
+pin = "pinned"
+
 ["kimi-k2-6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"
@@ -349,6 +357,10 @@ free = true
 
 ["qwen3-7-plus"]
 model = "qwen/qwen3.7-plus"
+pin = "pinned"
+
+["qwen3-8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["qwen3-8-flash"]

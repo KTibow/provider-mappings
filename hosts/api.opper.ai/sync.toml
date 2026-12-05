@@ -3,9 +3,18 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["abliterated-model"]
+model = "abliteration-ai/abliterated-model"
+pin = "pinned"
+
 ["abliterated-model-large-v2"]
 model = "abliteration-ai/abliterated-model-large-v2"
 pin = "pinned"
+
+["abliteration/abliterated-model"]
+model = "abliteration-ai/abliterated-model"
+pin = "pinned"
+quant = "bf16"
 
 ["abliteration/abliterated-model-large-v2"]
 model = "abliteration-ai/abliterated-model-large-v2"
@@ -1506,6 +1515,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["deepseek/deepseek-v4-pro-0813"]
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
@@ -2338,6 +2351,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["glm-5.3-flash-uncensored-fp8"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
 ["glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"
 pin = "pinned"
@@ -2725,6 +2742,11 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["heabsy/glm53-flash-unc"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+quant = "nvfp4"
+
 ["heabsy/mimo-v26-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -2732,6 +2754,11 @@ quant = "nvfp4"
 
 ["heabsy/qwen38"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+quant = "nvfp4"
+
+["heabsy/qwen38-obl"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 quant = "nvfp4"
 
@@ -3477,6 +3504,10 @@ quant = "fp8"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
+
+["morph/morph-dsv41flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
 
 ["morph/morph-dsv4flash"]
 model = "deepseek/deepseek-v4-flash"
@@ -4559,6 +4590,10 @@ pin = "pinned"
 
 ["qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["qwen3.8-27b-obliterated"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["qwen3.8-flash"]

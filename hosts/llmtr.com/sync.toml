@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["abliteration/abliterated-model-large"]
+model = "abliteration-ai/abliterated-model-large"
+pin = "pinned"
+
 ["abliteration/abliterated-model-large-v2"]
 model = "abliteration-ai/abliterated-model-large-v2"
 pin = "pinned"

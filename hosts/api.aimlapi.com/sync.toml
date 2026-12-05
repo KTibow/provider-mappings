@@ -7,6 +7,10 @@
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["aimlapi/inkling-2-mini-uncensored"]
+model = "thinkingmachines/inkling-2-mini-uncensored"
+pin = "pinned"
+
 ["aion-labs/aion-2.0"]
 model = "aion-labs/aion-2.0"
 pin = "pinned"

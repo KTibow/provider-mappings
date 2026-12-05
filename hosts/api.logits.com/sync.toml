@@ -7,6 +7,14 @@
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["logits/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
+["logits/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"

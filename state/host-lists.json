@@ -131,6 +131,7 @@
  "inference.phala.com": "https://inference.phala.com/v1/models",
  "inference.runanywhere.ai": "https://inference.runanywhere.ai/v1/models",
  "inference.tinfoil.sh": "https://inference.tinfoil.sh/v1/models",
+ "inference.trymorse.ai": "https://inference.trymorse.ai/v1/models",
  "integrate.api.nvidia.com": "https://integrate.api.nvidia.com/v1/models",
  "kenari.id": "https://kenari.id/v1/models",
  "llm.agent-zero.ai": "https://llm.agent-zero.ai/v1/models",

@@ -2,6 +2,14 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["abliterated-model"]
+model = "abliteration-ai/abliterated-model"
+pin = "pinned"
+
+["abliterated-model-large"]
+model = "abliteration-ai/abliterated-model-large"
+pin = "pinned"
+
 ["abliterated-model-large-flash"]
 model = "abliteration-ai/abliterated-model-large-flash"
 pin = "pinned"

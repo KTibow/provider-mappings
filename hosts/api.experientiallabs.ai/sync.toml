@@ -7,6 +7,10 @@
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
 ["glm-5.3-uncensored"]
 model = "z-ai/glm-5.3-uncensored"
 pin = "pinned"

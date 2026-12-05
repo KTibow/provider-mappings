@@ -220,6 +220,10 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["inkling-2-mini-uncensored"]
+model = "thinkingmachines/inkling-2-mini-uncensored"
+pin = "pinned"
+
 ["kimi-k2-6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"

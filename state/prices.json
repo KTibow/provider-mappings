@@ -1,4 +1,22 @@
 {
+ "abliteration-ai/abliterated-model": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "host": "nano-gpt.com",
+   "id": "abliteration-ai/abliterated-model",
+   "input": 1,
+   "output": 3
+  }
+ },
+ "abliteration-ai/abliterated-model-large": {
+  "cheapest": {
+   "cache_read": 0.3,
+   "host": "nano-gpt.com",
+   "id": "abliteration-ai/abliterated-model-large",
+   "input": 3,
+   "output": 5
+  }
+ },
  "abliteration-ai/abliterated-model-large-flash": {
   "cheapest": {
    "cache_read": 0.1,
@@ -1385,20 +1403,21 @@
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
   "cheapest": {
-   "cache_read": 0.025,
-   "host": "llm.chutes.ai",
-   "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
-   "input": 0.25,
-   "output": 1.07
+   "cache_read": 0.0132,
+   "cache_write": 0.198,
+   "host": "nano-gpt.com",
+   "id": "pqhaz/DeepSeek-V4.1-Flash-1017-heretic",
+   "input": 0.198,
+   "output": 0.792
   }
  },
  "deepseek/deepseek-v4.1-flash-uncensored": {
   "cheapest": {
-   "cache_read": 0.05,
-   "host": "api.unrestricted.sh",
-   "id": "deepseek-v4.1-flash-uncensored",
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.025,
+   "host": "api.refuseless.com",
+   "id": "deepseek-v4.1-flash-abliterated",
+   "input": 0.12,
+   "output": 0.45
   }
  },
  "elorian/glimpse": {
@@ -2059,6 +2078,15 @@
    "output": 0.0943
   }
  },
+ "google/gemma-4-26b-a4b-it-uncensored": {
+  "cheapest": {
+   "cache_read": 0.05,
+   "host": "nano-gpt.com",
+   "id": "TEE/gemma-4-26b-a4b-uncensored",
+   "input": 0.15,
+   "output": 0.7
+  }
+ },
  "google/gemma-4-31b-it": {
   "cheapest": {
    "cache_read": 0.01,
@@ -2066,6 +2094,15 @@
    "id": "consensusprotocol/gemma-4-31b-it",
    "input": 0.1,
    "output": 0.25
+  }
+ },
+ "google/gemma-4-31b-it-uncensored": {
+  "cheapest": {
+   "cache_read": 0.012,
+   "host": "llm.chutes.ai",
+   "id": "coder3101/gemma-4-31B-it-heretic-TEE",
+   "input": 0.12,
+   "output": 0.37
   }
  },
  "google/gemma-4-E2B-it": {
@@ -2264,6 +2301,15 @@
    "output": 0.9
   }
  },
+ "inclusionai/ling-3.1-flash-uncensored": {
+  "cheapest": {
+   "cache_read": 0.029,
+   "host": "nano-gpt.com",
+   "id": "lyber/ling-3.1-flash-abliterated",
+   "input": 0.29,
+   "output": 0.99
+  }
+ },
  "inclusionai/ling-3.2-air": {
   "cheapest": {
    "cache_read": 0.05,
@@ -2445,6 +2491,15 @@
    "id": "meta-llama/llama-3.3-70b-instruct",
    "input": 0.05,
    "output": 0.23
+  }
+ },
+ "meta-llama/llama-3.3-70b-instruct-uncensored": {
+  "cheapest": {
+   "cache_read": 0.35,
+   "host": "nano-gpt.com",
+   "id": "huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+   "input": 0.7,
+   "output": 0.7
   }
  },
  "meta-llama/llama-4-maverick": {
@@ -3365,6 +3420,15 @@
    "id": "kimi-k3.1-pro-highspeed",
    "input": 4,
    "output": 20
+  }
+ },
+ "moonshotai/kimi-k3.1-pro-uncensored": {
+  "cheapest": {
+   "cache_read": 0.14,
+   "host": "nano-gpt.com",
+   "id": "yetalabs/kimi-k3.1-pro-abliterated",
+   "input": 1.4,
+   "output": 2.8
   }
  },
  "morph/morph-v3-fast": {
@@ -5228,6 +5292,15 @@
    "output": 0.32
   }
  },
+ "qwen/qwen3.8-27b-uncensored": {
+  "cheapest": {
+   "cache_read": 0.0039,
+   "host": "llm.chutes.ai",
+   "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
+   "input": 0.039,
+   "output": 1.25
+  }
+ },
  "qwen/qwen3.8-flash": {
   "cheapest": {
    "host": "api.vultrinference.com",
@@ -5789,6 +5862,15 @@
    "output": 0.5
   }
  },
+ "thinkingmachines/inkling-2-mini-uncensored": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "llm.chutes.ai",
+   "id": "OpenUncensored/Inkling-2-Mini-Uncensored-TEE",
+   "input": 0.1,
+   "output": 0.4
+  }
+ },
  "thinkingmachines/inkling-2-small": {
   "cheapest": {
    "cache_read": 0.015,
@@ -6196,6 +6278,15 @@
    "output": 0.5
   }
  },
+ "xiaomi/mimo-v2.6-flash-uncensored": {
+  "cheapest": {
+   "cache_read": 0.275,
+   "host": "nano-gpt.com",
+   "id": "xiaomi/mimo-v2.6-flash-abliterated",
+   "input": 0.5,
+   "output": 1.5
+  }
+ },
  "xiaomi/mimo-v2.6-pro": {
   "cheapest": {
    "cache_read": 0.00324,
@@ -6464,6 +6555,15 @@
    "output": 0.5
   }
  },
+ "z-ai/glm-5.3-flash-uncensored": {
+  "cheapest": {
+   "cache_read": 0.0098,
+   "host": "api.abliteratedllm.dev",
+   "id": "glm-5.3-flash-abliterated",
+   "input": 0.0977,
+   "output": 0.3421
+  }
+ },
  "z-ai/glm-5.3-flashx": {
   "cheapest": {
    "cache_read": 0.08516,
@@ -6507,11 +6607,12 @@
  },
  "z-ai/glm-5.3-uncensored": {
   "cheapest": {
-   "cache_read": 0.3,
-   "host": "nano-gpt.com",
-   "id": "z-ai/glm-5.3-uncensored",
-   "input": 0.55,
-   "output": 1.4
+   "cache_read": 0.15,
+   "cache_write": 0.39,
+   "host": "uncensuredai.com",
+   "id": "glm-5.3-abliterated",
+   "input": 0.39,
+   "output": 1.32
   }
  },
  "z-ai/glm-5.4": {

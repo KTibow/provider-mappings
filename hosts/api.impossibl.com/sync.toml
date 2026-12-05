@@ -199,6 +199,14 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["impossibl/glm-5.3-flash-abliterated"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
+["impossibl/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["meituan/longcat-2.0"]
 model = "meituan/longcat-2.0"
 pin = "pinned"

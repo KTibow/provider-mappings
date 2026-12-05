@@ -87,6 +87,14 @@ pin = "pinned"
 model = "openai/gpt-oss-safeguard-20b"
 pin = "pinned"
 
+["qwen/qwen3.8-27b-obliterated"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
+["qwen/qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
 ["qwen/qwen4-35b-a3b"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
@@ -113,4 +121,8 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["z-ai/glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"

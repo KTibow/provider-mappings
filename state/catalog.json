@@ -7845,9 +7845,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.071,
-   "input": 0.079,
-   "output": 0.116
+   "cache_read": 0.072,
+   "input": 0.08,
+   "output": 0.118
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -7930,9 +7930,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.098,
-   "input": 0.109,
-   "output": 0.815
+   "cache_read": 0.103,
+   "input": 0.114,
+   "output": 0.856
   }
  },
  "qwen/qwen3.6-flash": {

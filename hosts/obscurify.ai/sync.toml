@@ -3,6 +3,14 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["abliteration-ai/abliterated-model"]
+model = "abliteration-ai/abliterated-model"
+pin = "pinned"
+
+["abliteration-ai/abliterated-model-large"]
+model = "abliteration-ai/abliterated-model-large"
+pin = "pinned"
+
 ["abliteration-ai/abliterated-model-large-flash"]
 model = "abliteration-ai/abliterated-model-large-flash"
 pin = "pinned"
@@ -137,6 +145,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5.5:thinking"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["astorias/kimi-k3.1-pro-uncensored"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["baidu/ernie-light-dt-1.0-intl"]
@@ -279,6 +291,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek/deepseek-v4.1-flash-1017-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1017-abliterated:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
 ["deepseek/deepseek-v4.1-flash-1017-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
@@ -289,6 +309,10 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1017:thinking"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-uncensored"]
@@ -461,6 +485,14 @@ pin = "pinned"
 
 ["liquid/lfm-3-1.7b"]
 model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+
+["lyber/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
+["lyber/ling-3.1-flash-abliterated"]
+model = "inclusionai/ling-3.1-flash-uncensored"
 pin = "pinned"
 
 ["meta-llama/llama-3.1-70b-instruct"]
@@ -945,6 +977,14 @@ pin = "pinned"
 model = "perplexity/sonar-reasoning-pro"
 pin = "pinned"
 
+["pqhaz/deepseek-v4.1-flash-1017-heretic"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["pqhaz/deepseek-v4.1-flash-1017-heretic:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
 ["prism-ml/ternary-bonsai-2-27b"]
 model = "prism-ml/ternary-bonsai-2-27b"
 pin = "pinned"
@@ -1039,6 +1079,14 @@ pin = "pinned"
 
 ["qwen/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["qwen/qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
+["qwen/qwen3.8-27b-uncensored:thinking"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["qwen/qwen3.8-27b:thinking"]
@@ -1165,6 +1213,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
+["tee/gemma-4-26b-a4b-uncensored"]
+model = "google/gemma-4-26b-a4b-it-uncensored"
+pin = "pinned"
+
 ["tee/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -1211,6 +1263,14 @@ pin = "pinned"
 
 ["tee/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["tee/qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
+["tee/qwen3.8-27b-uncensored:thinking"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["tencent/hy-mt2-1.8b"]
@@ -1333,8 +1393,20 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["xiaomi/mimo-v2.6-flash-abliterated"]
+model = "xiaomi/mimo-v2.6-flash-uncensored"
+pin = "pinned"
+
 ["xiaomi/mimo-v2.6-flash-mopd"]
 model = "xiaomi/mimo-v2.6-flash-mopd"
+pin = "pinned"
+
+["xiaomi/mimo-v2.6-flash-uncensored"]
+model = "xiaomi/mimo-v2.6-flash-uncensored"
+pin = "pinned"
+
+["xiaomi/mimo-v2.6-flash-uncensored:thinking"]
+model = "xiaomi/mimo-v2.6-flash-uncensored"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]
@@ -1343,6 +1415,10 @@ pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro-ultraspeed"]
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
+pin = "pinned"
+
+["yetalabs/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["z-ai/glm-4.6"]
@@ -1365,8 +1441,20 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
+["z-ai/glm-5.3-abliterated"]
+model = "z-ai/glm-5.3-uncensored"
+pin = "pinned"
+
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["z-ai/glm-5.3-flash-abliterated"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
+["z-ai/glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
 ["z-ai/glm-5.3-flashx"]

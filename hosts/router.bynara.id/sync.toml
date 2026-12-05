@@ -47,12 +47,24 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
+["glm-5.3-abliterated"]
+model = "z-ai/glm-5.3-uncensored"
+pin = "pinned"
+
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["glm-5.3-flash-abliterated"]
+model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
 ["glm-5.4"]

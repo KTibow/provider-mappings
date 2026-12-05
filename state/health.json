@@ -1,6 +1,6 @@
 {
  "api.aile.sh": {
-  "error": "list shrank to 299 entries (had 708 mapped rows)",
+  "error": "list shrank to 291 entries (had 708 mapped rows)",
   "failing_since": "2026-11-30"
  },
  "api.atlascloud.ai": {
@@ -10,9 +10,5 @@
  "api.cedarllm.com": {
   "error": "GET https://api.cedarllm.com/v1/models -> HTTP 410: {\"error\":{\"message\":\"CedarLLM has shut down (2026-12-01). This API is no longer available.\",\"type\":\"service_discontinued\",\"code\":\"service_discontinu",
   "failing_since": "2026-12-02"
- },
- "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261205061656273654380Jh2GsyId)\",\"type\":\"AgnesAI_error\"}}",
-  "failing_since": "2026-12-01"
  }
 }

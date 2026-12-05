@@ -11,6 +11,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["OBLITERATUS/Qwen3.8-27B-OBLITERATED"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
 ["Qwen/Qwen3-Coder-Next"]
 model = "qwen/qwen3-coder-next"
 pin = "pinned"

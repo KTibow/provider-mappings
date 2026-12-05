@@ -22,6 +22,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["Qwen/Qwen3.8-27B-abliterated"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -84,6 +88,10 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
 ["deepseek/deepseek-v3.2"]

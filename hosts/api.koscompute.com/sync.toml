@@ -7,6 +7,15 @@
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["kosmik/glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+quant = "nvfp4"
+
+["kosmik/mimo-v2.6-flash-uncensored"]
+model = "xiaomi/mimo-v2.6-flash-uncensored"
+pin = "pinned"
+
 ["nvidia/parakeet-tdt-0.6b-v3"]
 model = "nvidia/parakeet-tdt-0.6b-v3"
 pin = "pinned"

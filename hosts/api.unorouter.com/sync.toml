@@ -666,6 +666,11 @@ model = "stepfun/step-3.7-flash"
 pin = "pinned"
 free = true
 
+["step-5-preview:free"]
+model = "stepfun/step-5-preview"
+pin = "pinned"
+free = true
+
 ["text-embedding-3-large"]
 model = "openai/text-embedding-3-large"
 pin = "pinned"

@@ -220,12 +220,7 @@
     "api.abliteratedllm.dev": [
       "deepseek-v4.1-flash-1017-ultrafast",
       "glm-5.3-cyber-abliterated",
-      "glm-5.3-fast",
-      "glm-5.3-flash-abliterated"
-    ],
-    "api.abliteration.ai": [
-      "abliterated-model",
-      "abliterated-model-large"
+      "glm-5.3-fast"
     ],
     "api.above.dev": [
       "glm-5.2-fast"
@@ -563,10 +558,7 @@
       "arc-swift-1.0"
     ],
     "api.refuseless.com": [
-      "deepseek-v4.1-flash-abliterated",
-      "deepseek-v4.1-flash-fast",
-      "glm-5.3-abliterated",
-      "glm-5.3-flash-abliterated"
+      "deepseek-v4.1-flash-fast"
     ],
     "api.regolo.ai": [
       "brick-v1-beta",
@@ -647,19 +639,11 @@
       "trustedrouter/synth-code",
       "trustedrouter/zdr"
     ],
-    "api.unrestricted.sh": [
-      "glm-5.3-flash-uncensored",
-      "qwen3.8-27b-uncensored"
-    ],
     "api.venice.ai": [
       "claude-opus-5-5-fast",
       "deepseek-v4-1-flash-1017-ultrafast",
-      "glm-5-3-flash-uncensored",
       "openai-gpt-61-sol-ultrafast",
       "qwen3-coder-480b-a35b-instruct-turbo"
-    ],
-    "api.withhopper.com": [
-      "deepseek-v4.1-flash-1017-abliterated"
     ],
     "api.x.ai": [
       "grok-4.20-0309-non-reasoning"
@@ -689,10 +673,6 @@
     "ark.cn-beijing.volces.com": [
       "deepseek-v4-1-flash-economy-261017",
       "deepseek-v4.1-flash-economy"
-    ],
-    "cloud-api.near.ai": [
-      "Qwen/Qwen3.8-27B-abliterated",
-      "deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated"
     ],
     "dashscope-intl.aliyuncs.com": [
       "kimi-k3.1-pro-prime",
@@ -793,15 +773,8 @@
       "nvidia/synthetic-video-detector",
       "qwen/qwen-image-edit"
     ],
-    "kenari.id": [
-      "inkling-2-mini-uncensored"
-    ],
     "llm.chutes.ai": [
-      "OpenUncensored/Inkling-2-Mini-Uncensored-TEE",
-      "coder3101/gemma-4-31B-it-heretic-TEE",
-      "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
       "google/gemma-4-31B-turbo-TEE",
-      "orcarouter/Qwen3.8-27B-Uncensored-TEE",
       "zai-org/GLM-5.2-Fast"
     ],
     "llmtr.com": [
@@ -856,14 +829,9 @@
       "Steelskull/L3.3-Electra-R1-70b",
       "Steelskull/L3.3-MS-Nevoria-70b",
       "Steelskull/L3.3-Nevoria-R1-70b",
-      "TEE/gemma-4-26b-a4b-uncensored",
       "TEE/gemma4-31b-heretic",
-      "TEE/inkling-2-mini-uncensored",
-      "TEE/qwen3.8-27b-uncensored-fp8",
       "TheDrummer/artemis-31b-v1.2",
       "abacusai/Dracarys-72B-Instruct",
-      "abliteration-ai/abliterated-model",
-      "abliteration-ai/abliterated-model-large",
       "aisingapore/qwen-sea-lion-v4-32b-it",
       "anthracite-org/magnum-v2-72b",
       "anthropic/claude-fable-latest",
@@ -884,9 +852,6 @@
       "deepseek/deepseek-latest",
       "deepseek/deepseek-v4.1-flash-0910-uncensored",
       "deepseek/deepseek-v4.1-flash-0910-uncensored:thinking",
-      "deepseek/deepseek-v4.1-flash-1017-abliterated",
-      "deepseek/deepseek-v4.1-flash-1017-abliterated:thinking",
-      "deepseek/deepseek-v4.1-flash-abliterated",
       "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
       "fastgpt",
       "featherless-ai/Qwerky-72B",
@@ -924,16 +889,12 @@
       "holo3-35b-a3b:thinking",
       "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
       "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
-      "huihui-ai/Llama-3.3-70B-Instruct-abliterated",
       "huihui-ai/Qwen2.5-32B-Instruct-abliterated",
       "hyperresearch/ousia-1",
       "inflatebot/MN-12B-Mag-Mell-R1",
       "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
       "kitani/clover-2",
       "kitani/clover-2:thinking",
-      "lyber/deepseek-v4.1-flash-1017-abliterated",
-      "lyber/kimi-k3.1-pro-abliterated",
-      "lyber/ling-3.1-flash-abliterated",
       "meganova-ai/manta-flash-1.0",
       "meganova-ai/manta-mini-1.0",
       "meganova-ai/manta-pro-1.0",
@@ -969,8 +930,6 @@
       "ornith-ai/ornith-1.5-35b-a3b",
       "ornith-ai/ornith-1.5-35b-a3b:thinking",
       "pokee-isaac",
-      "pqhaz/DeepSeek-V4.1-Flash-1017-heretic",
-      "pqhaz/DeepSeek-V4.1-Flash-1017-heretic:thinking",
       "qwen/qwen3.8-27b-antislop",
       "qwen/qwen3.8-27b-cybersecurity",
       "qwen/qwen3.8-27b-darkidol",
@@ -982,8 +941,6 @@
       "qwen/qwen3.8-27b-queen",
       "qwen/qwen3.8-27b-swift",
       "qwen/qwen3.8-27b-synthia",
-      "qwen/qwen3.8-27b-uncensored",
-      "qwen/qwen3.8-27b-uncensored:thinking",
       "qwen/qwen4-35b-a3b-uncensored",
       "sakana/fugu-ultra-v1.1",
       "shisa-ai/shisa-v2-llama3.3-70b",
@@ -996,23 +953,13 @@
       "synth-2.5-pro",
       "universal-summarizer",
       "x-ai/grok-latest",
-      "xiaomi/mimo-v2.6-flash-abliterated",
-      "xiaomi/mimo-v2.6-flash-uncensored",
-      "xiaomi/mimo-v2.6-flash-uncensored:thinking",
       "xtools-at/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic",
-      "yetalabs/kimi-k3.1-pro-abliterated",
       "z-ai/GLM-4.6-turbo",
       "z-ai/GLM-4.6-turbo:thinking",
-      "z-ai/glm-5.3-abliterated",
-      "z-ai/glm-5.3-flash-abliterated",
       "z-ai/glm-5.3-flash-apex",
       "z-ai/glm-5.3-flash-apex-abliterated",
       "z-ai/glm-5.3-flash-cybersecurity",
-      "z-ai/glm-5.3-flash-uncensored",
       "z-ai/glm-latest"
-    ],
-    "nokeep.ai": [
-      "glm-5.3-flash-uncensored"
     ],
     "oai.endpoints.kepler.ai.cloud.ovh.net": [
       "olala-v1.0-translate",
@@ -1105,11 +1052,6 @@
     "tokenhub.tencentmaas.com": [
       "hy-mt3-lite",
       "hy-mt3-pro"
-    ],
-    "uncensuredai.com": [
-      "deepseek-v4.1-flash-abliterated",
-      "glm-5.3-abliterated",
-      "glm-5.3-flash-abliterated"
     ],
     "www.xpersona.co": [
       "xpersona-frieren-coder"

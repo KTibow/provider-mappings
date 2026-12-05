@@ -7,6 +7,14 @@
 model = "nousresearch/hermes-4-405b"
 pin = "pinned"
 
+["abliteration/abliterated-model"]
+model = "abliteration-ai/abliterated-model"
+pin = "pinned"
+
+["abliteration/abliterated-model-large"]
+model = "abliteration-ai/abliterated-model-large"
+pin = "pinned"
+
 ["abliteration/abliterated-model-large-flash"]
 model = "abliteration-ai/abliterated-model-large-flash"
 pin = "pinned"
@@ -139,6 +147,10 @@ pin = "pinned"
 model = "cloudflare/clef-flash"
 pin = "pinned"
 
+["coder3101/gemma-4-31b-it-heretic"]
+model = "google/gemma-4-31b-it-uncensored"
+pin = "pinned"
+
 ["cohere/command-a"]
 model = "cohere/command-a"
 pin = "pinned"
@@ -161,6 +173,10 @@ pin = "pinned"
 
 ["dealignai/deepseek-v4.1-flash-1017-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["dealignai/glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
 ["deepseek/deepseek-r1"]
@@ -429,6 +445,18 @@ pin = "pinned"
 
 ["lightricks/ltx-2.3-fast"]
 model = "lightricks/ltx-2.3-fast"
+pin = "pinned"
+
+["lyber/deepseek-v4.1-flash-1017-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["lyber/hy4-abliterated"]
+model = "tencent/hy4-uncensored"
+pin = "pinned"
+
+["lyber/ling-3.1-flash-abliterated"]
+model = "inclusionai/ling-3.1-flash-uncensored"
 pin = "pinned"
 
 ["meituan-longcat/longcat-2.0"]
@@ -889,6 +917,14 @@ pin = "pinned"
 
 ["openai/whisper-large-v3-turbo"]
 model = "openai/whisper-large-v3-turbo"
+pin = "pinned"
+
+["openuncensored/inkling-2-mini-uncensored"]
+model = "thinkingmachines/inkling-2-mini-uncensored"
+pin = "pinned"
+
+["orcarouter/qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["pixverse/c1"]
@@ -1361,6 +1397,10 @@ pin = "pinned"
 
 ["z-ai/glm-5"]
 model = "z-ai/glm-5"
+pin = "pinned"
+
+["z-ai/glm-5-3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
 ["z-ai/glm-5-turbo"]

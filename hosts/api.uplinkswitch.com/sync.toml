@@ -3,6 +3,14 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["abliterated-model"]
+model = "abliteration-ai/abliterated-model"
+pin = "pinned"
+
+["abliterated-model-large"]
+model = "abliteration-ai/abliterated-model-large"
+pin = "pinned"
+
 ["abliterated-model-large-flash"]
 model = "abliteration-ai/abliterated-model-large-flash"
 pin = "pinned"
@@ -131,8 +139,16 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1017-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
 ["deepseek-v4.1-flash-1017-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
 ["deepseek-v4.1-flash-uncensored"]
@@ -231,8 +247,20 @@ pin = "pinned"
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
+["gemma-4-26b-a4b-it-uncensored"]
+model = "google/gemma-4-26b-a4b-it-uncensored"
+pin = "pinned"
+
+["gemma-4-26b-a4b-uncensored"]
+model = "google/gemma-4-26b-a4b-it-uncensored"
+pin = "pinned"
+
 ["gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["gemma-4-31b-it-uncensored"]
+model = "google/gemma-4-31b-it-uncensored"
 pin = "pinned"
 
 ["glm-4.5"]
@@ -255,8 +283,20 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
+["glm-5.3-abliterated"]
+model = "z-ai/glm-5.3-uncensored"
+pin = "pinned"
+
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["glm-5.3-flash-abliterated"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
+["glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
 ["glm-5.3-flashx"]
@@ -388,6 +428,14 @@ pin = "pinned"
 model = "tencent/hy4-preview"
 pin = "pinned"
 
+["hy4-uncensored"]
+model = "tencent/hy4-uncensored"
+pin = "pinned"
+
+["inkling-2-mini-uncensored"]
+model = "thinkingmachines/inkling-2-mini-uncensored"
+pin = "pinned"
+
 ["kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -408,6 +456,14 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
+["kimi-k3.1-pro-uncensored"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["kimi-latest"]
 model = "~moonshotai/kimi-latest"
 pin = "floating"
@@ -416,12 +472,20 @@ pin = "floating"
 model = "sao10k/l3-lunaris-8b"
 pin = "pinned"
 
+["ling-3.1-flash-uncensored"]
+model = "inclusionai/ling-3.1-flash-uncensored"
+pin = "pinned"
+
 ["llama-3.2-3b-instruct"]
 model = "meta-llama/llama-3.2-3b-instruct"
 pin = "pinned"
 
 ["llama-3.3-70b-instruct"]
 model = "meta-llama/llama-3.3-70b-instruct"
+pin = "pinned"
+
+["llama-3.3-70b-instruct-uncensored"]
+model = "meta-llama/llama-3.3-70b-instruct-uncensored"
 pin = "pinned"
 
 ["longcat-2.0"]
@@ -442,6 +506,14 @@ pin = "pinned"
 
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
+["mimo-v2.6-flash-abliterated"]
+model = "xiaomi/mimo-v2.6-flash-uncensored"
+pin = "pinned"
+
+["mimo-v2.6-flash-uncensored"]
+model = "xiaomi/mimo-v2.6-flash-uncensored"
 pin = "pinned"
 
 ["mimo-v2.6-pro"]
@@ -578,6 +650,18 @@ pin = "pinned"
 
 ["qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["qwen3.8-27b-abliterated"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
+["qwen3.8-27b-obliterated"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
+["qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["qwen3.8-max-0902"]
