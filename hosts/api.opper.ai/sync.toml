@@ -44,6 +44,18 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
+["alibaba:global/happyhorse-1.1-i2v"]
+model = "alibaba/happyhorse-1.1:image-to-video"
+pin = "pinned"
+
+["alibaba:global/happyhorse-1.1-r2v"]
+model = "alibaba/happyhorse-1.1:reference-to-video"
+pin = "pinned"
+
+["alibaba:global/happyhorse-1.1-t2v"]
+model = "alibaba/happyhorse-1.1"
+pin = "pinned"
+
 ["alibaba:global/kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -83,6 +95,10 @@ pin = "pinned"
 ["alibaba:global/qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
+
+["alibaba:global/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
 
 ["alibaba:global/qwen4-max"]
 model = "qwen/qwen4-max"
@@ -724,6 +740,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
+["baidu:cn/ernie-5.5-flash-preview"]
+model = "baidu/ernie-5.5-flash-preview"
+pin = "pinned"
+
 ["baidu:cn/glm-5.1"]
 model = "z-ai/glm-5.1"
 pin = "pinned"
@@ -835,6 +855,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["bytedance:ap/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["bytedance:ap/seed-2.0-code"]
 model = "bytedance-seed/seed-2.0-code"
 pin = "pinned"
@@ -881,6 +905,10 @@ pin = "pinned"
 
 ["bytedance:ap/seedream-4.5"]
 model = "bytedance-seed/seedream-4.5"
+pin = "pinned"
+
+["bytedance:ap/seedream-5.5"]
+model = "bytedance-seed/seedream-5-5"
 pin = "pinned"
 
 ["cerebras/gpt-oss-120b"]
@@ -1403,6 +1431,11 @@ model = "thinkingmachines/inkling"
 pin = "pinned"
 quant = "fp8"
 
+["deepinfra/thinkingmachines/Inkling-2-Mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+quant = "nvfp4"
+
 ["deepinfra/thinkingmachines/Inkling-Small"]
 model = "thinkingmachines/inkling-small"
 pin = "pinned"
@@ -1641,6 +1674,14 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 quant = "nvfp4"
 
+["empiriolabs/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["empiriolabs/qwen4-max"]
+model = "qwen/qwen4-max"
+pin = "pinned"
+
 ["entrim/Qwen/Qwen3-Embedding-8B"]
 model = "qwen/qwen3-embedding-8b"
 pin = "pinned"
@@ -1669,10 +1710,9 @@ quant = "nvfp4"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["evroc/Qwen/Qwen3.6-35B-A3B-FP8"]
-model = "qwen/qwen3.6-35b-a3b"
+["ernie-5.5-flash-preview"]
+model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
-quant = "fp8"
 
 ["evroc/google/gemma-4-26B-A4B-it"]
 model = "google/gemma-4-26b-a4b-it"
@@ -1691,10 +1731,6 @@ quant = "fp8"
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
 
-["evroc/moonshotai/Kimi-K2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
 ["evroc/openai/whisper-large-v3"]
 model = "openai/whisper-large-v3"
 pin = "pinned"
@@ -1705,10 +1741,6 @@ pin = "pinned"
 
 ["evroc/qwen3-embedding-8b"]
 model = "qwen/qwen3-embedding-8b"
-pin = "pinned"
-
-["evroc/qwen3-vl-30b-instruct"]
-model = "qwen/qwen3-vl-30b-a3b-instruct"
 pin = "pinned"
 
 ["evroc/qwen3.8-27b"]
@@ -1741,6 +1773,10 @@ pin = "pinned"
 
 ["fal/recraft-v3"]
 model = "recraft/recraft-v3"
+pin = "pinned"
+
+["fal/seed-audio-1.5"]
+model = "bytedance-seed/seed-audio-1-5"
 pin = "pinned"
 
 ["fal/seedance-2.0"]
@@ -1792,6 +1828,10 @@ pin = "pinned"
 
 ["fireworks/inkling"]
 model = "thinkingmachines/inkling"
+pin = "pinned"
+
+["fireworks/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
 ["fireworks/kimi-k3"]
@@ -2064,10 +2104,6 @@ pin = "floating"
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
-["gemini-omni-1.1-flash"]
-model = "google/gemini-omni-1.1-flash"
-pin = "pinned"
-
 ["gemini-omni-1.2-flash"]
 model = "google/gemini-omni-1.2-flash"
 pin = "pinned"
@@ -2158,10 +2194,6 @@ pin = "floating"
 
 ["gemini/gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
-pin = "pinned"
-
-["gemini/gemini-omni-1.1-flash"]
-model = "google/gemini-omni-1.1-flash"
 pin = "pinned"
 
 ["gemini/gemini-omni-1.2-flash"]
@@ -2308,6 +2340,10 @@ pin = "pinned"
 
 ["glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"
+pin = "pinned"
+
+["glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["gpt-4.1"]
@@ -2677,6 +2713,18 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
+["happyhorse-1.1-i2v"]
+model = "alibaba/happyhorse-1.1:image-to-video"
+pin = "pinned"
+
+["happyhorse-1.1-r2v"]
+model = "alibaba/happyhorse-1.1:reference-to-video"
+pin = "pinned"
+
+["happyhorse-1.1-t2v"]
+model = "alibaba/happyhorse-1.1"
+pin = "pinned"
+
 ["heabsy/mimo-v26-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -2817,6 +2865,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling"
 pin = "pinned"
 
+["inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
 ["inkling-small"]
 model = "thinkingmachines/inkling-small"
 pin = "pinned"
@@ -2838,6 +2890,11 @@ quant = "fp8"
 
 ["jarvislabs/qwen-3.8-27b-fp8"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+quant = "fp8"
+
+["jarvislabs/qwen-4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 quant = "fp8"
 
@@ -3099,6 +3156,14 @@ pin = "pinned"
 model = "minimax/hailuo-3"
 pin = "pinned"
 
+["minimax-h3-image"]
+model = "minimax/minimax-h3-image"
+pin = "pinned"
+
+["minimax-h3-image-highspeed"]
+model = "minimax/minimax-h3-image-highspeed"
+pin = "pinned"
+
 ["minimax-h3-max"]
 model = "minimax/hailuo-3-max"
 pin = "pinned"
@@ -3119,8 +3184,20 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["minimax-video/minimax-h3"]
 model = "minimax/hailuo-3"
+pin = "pinned"
+
+["minimax/h3-image"]
+model = "minimax/minimax-h3-image"
+pin = "pinned"
+
+["minimax/h3-image-highspeed"]
+model = "minimax/minimax-h3-image-highspeed"
 pin = "pinned"
 
 ["minimax/m3"]
@@ -3129,6 +3206,10 @@ pin = "pinned"
 
 ["minimax/m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax/m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["ministral-14b-2512"]
@@ -3255,6 +3336,11 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["mistral/zai-glm-5-4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "fp8"
+
 ["mistral:eu/mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
@@ -3339,12 +3425,21 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["mistral:global/zai-glm-5-4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "fp8"
+
 ["modal/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["modal/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["modal/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["modal/kimi-k3"]
@@ -3388,6 +3483,11 @@ model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 quant = "bf16"
 
+["morph/morph-ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+quant = "mxfp4"
+
 ["morph/morph-glm52-744b"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -3429,6 +3529,14 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["multiverse:us-west/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["multiverse:us-west/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["multiverse:us/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -3452,6 +3560,11 @@ model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "nvfp4"
 
+["munito/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+quant = "nvfp4"
+
 ["munito/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
@@ -3469,6 +3582,11 @@ quant = "fp8"
 
 ["munito:global/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+quant = "nvfp4"
+
+["munito:global/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 quant = "nvfp4"
 
@@ -3612,6 +3730,11 @@ quant = "fp4"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "fp4"
+
+["nebius/zai-org/GLM-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "fp8"
 
 ["nemotron-3-nano-30b-a3b"]
 model = "nvidia/nemotron-3-nano-30b-a3b"
@@ -3887,11 +4010,6 @@ quant = "fp8"
 ["novita/tencent/hy4-flash"]
 model = "tencent/hy4-flash"
 pin = "pinned"
-
-["novita/tencent/hy4-preview"]
-model = "tencent/hy4-preview"
-pin = "pinned"
-quant = "fp8"
 
 ["novita/xiaomimimo/mimo-v2.5"]
 model = "xiaomi/mimo-v2.5"
@@ -4423,10 +4541,6 @@ pin = "pinned"
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
-["qwen3.6-35b-a3b-fp8"]
-model = "qwen/qwen3.6-35b-a3b"
-pin = "pinned"
-
 ["qwen3.6-flash"]
 model = "qwen/qwen3.6-flash"
 pin = "pinned"
@@ -4458,6 +4572,10 @@ pin = "pinned"
 ["qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
+
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
 
 ["qwen4-max"]
 model = "qwen/qwen4-max"
@@ -4645,6 +4763,10 @@ pin = "pinned"
 model = "bytedance-seed/seed-2-1-turbo"
 pin = "pinned"
 
+["seed-audio-1.5"]
+model = "bytedance-seed/seed-audio-1-5"
+pin = "pinned"
+
 ["seed-tts-3.0"]
 model = "bytedance-seed/seed-tts-3-0"
 pin = "pinned"
@@ -4675,6 +4797,10 @@ pin = "pinned"
 
 ["seedream-4.5"]
 model = "bytedance-seed/seedream-4.5"
+pin = "pinned"
+
+["seedream-5.5"]
+model = "bytedance-seed/seedream-5-5"
 pin = "pinned"
 
 ["sference/clef"]
@@ -4726,6 +4852,10 @@ pin = "pinned"
 
 ["step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["step-5-preview"]
@@ -4820,6 +4950,10 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["tencent:sg/step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["tencent:sg/step-5-preview"]
 model = "stepfun/step-5-preview"
 pin = "pinned"
@@ -4852,20 +4986,10 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
 
-["tensorx/minimax/minimax-m3"]
-model = "minimax/minimax-m3"
-pin = "pinned"
-quant = "fp8"
-
 ["tensorx/minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 quant = "fp8"
-
-["tensorx/moonshotai/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-quant = "int4"
 
 ["tensorx/moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
@@ -4882,10 +5006,10 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 quant = "fp8"
 
-["tensorx/qwen/qwen3.8-flash-next"]
-model = "qwen/qwen3.8-flash"
+["tensorx/qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
-quant = "fp8"
+quant = "bf16"
 
 ["tensorx/z-ai/glm-5.2"]
 model = "z-ai/glm-5.2"
@@ -5472,4 +5596,8 @@ pin = "pinned"
 
 ["zai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["zai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"

@@ -761,6 +761,14 @@ pin = "pinned"
 model = "sao10k/l3.1-euryale-70b"
 pin = "pinned"
 
+["tencent/hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+
+["tencent/hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+
 ["tencent/hy4-preview"]
 model = "tencent/hy4-preview"
 pin = "pinned"
@@ -859,6 +867,10 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"
+pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["z-image/turbo"]

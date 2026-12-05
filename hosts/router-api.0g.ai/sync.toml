@@ -191,20 +191,12 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flashx"
 pin = "pinned"
 
-["gpt-4.1"]
-model = "openai/gpt-4.1"
-pin = "pinned"
-
-["gpt-4.1-nano"]
-model = "openai/gpt-4.1-nano"
+["glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["gpt-5-mini"]
 model = "openai/gpt-5-mini"
-pin = "pinned"
-
-["gpt-5-nano"]
-model = "openai/gpt-5-nano"
 pin = "pinned"
 
 ["gpt-5.1"]
@@ -327,6 +319,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["minimax-speech-02-hd"]
 model = "minimax/speech-02-hd"
 pin = "pinned"
@@ -337,6 +333,10 @@ pin = "pinned"
 
 ["minimax-speech-2.8-turbo"]
 model = "minimax/speech-2.8-turbo"
+pin = "pinned"
+
+["qwen-audio-3.1-tts-plus"]
+model = "qwen/qwen-audio-3.1-tts-plus"
 pin = "pinned"
 
 ["qwen-image-3.0-pro"]

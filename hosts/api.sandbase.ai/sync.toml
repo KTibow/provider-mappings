@@ -256,6 +256,10 @@ pin = "pinned"
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
+["meta/llama-guard-4-12b"]
+model = "meta-llama/llama-guard-4-12b"
+pin = "pinned"
+
 ["minimax/minimax-m2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"
@@ -270,6 +274,10 @@ pin = "pinned"
 
 ["minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["moonshotai/kimi-k2.5"]
@@ -462,6 +470,10 @@ pin = "pinned"
 model = "openai/text-embedding-3-large"
 pin = "pinned"
 
+["stepfun/step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
 pin = "pinned"
@@ -532,4 +544,8 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"
+pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"

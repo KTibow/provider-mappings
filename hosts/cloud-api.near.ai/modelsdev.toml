@@ -118,6 +118,10 @@ pin = "pinned"
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
+["google/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["moonshotai/kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"

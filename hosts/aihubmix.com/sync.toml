@@ -176,6 +176,10 @@ model = "dots-studio/dots-3-note-preview"
 pin = "pinned"
 free = true
 
+["ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["ernie-5.5-flash-preview"]
 model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
@@ -187,6 +191,11 @@ free = true
 
 ["flint-v1.0-free"]
 model = "recursive/flint-v1.0"
+pin = "pinned"
+free = true
+
+["flint-v1.1-free"]
+model = "recursive/flint-v1.1"
 pin = "pinned"
 free = true
 
@@ -359,6 +368,10 @@ pin = "pinned"
 
 ["glm-5.3-prime"]
 model = "z-ai/glm-5.3-prime"
+pin = "pinned"
+
+["glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["glm-5v-turbo"]
@@ -664,10 +677,6 @@ pin = "pinned"
 model = "meituan/longcat-2.0"
 pin = "pinned"
 
-["mercury-2.5-preview"]
-model = "inception/mercury-2.5-preview"
-pin = "pinned"
-
 ["meta-llama/llama-3.1-70b-instruct:free"]
 model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"
@@ -717,6 +726,10 @@ pin = "pinned"
 
 ["minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["mistral-large-3"]
@@ -953,6 +966,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -988,6 +1005,11 @@ pin = "pinned"
 ["tencent/Hunyuan-A13B-Instruct"]
 model = "tencent/hunyuan-a13b-instruct"
 pin = "pinned"
+
+["tinsel-alpha-free"]
+model = "stealth/tinsel-alpha"
+pin = "pinned"
+free = true
 
 ["unsloth/gemma-3-12b-it"]
 model = "google/gemma-3-12b-it"

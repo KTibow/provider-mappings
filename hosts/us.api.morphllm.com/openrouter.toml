@@ -17,6 +17,11 @@ model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 quant = "fp8"
 
+["morph-qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+quant = "fp8"
+
 ["morph-v3-fast"]
 model = "morph/morph-v3-fast"
 pin = "pinned"

@@ -31,6 +31,10 @@ pin = "pinned"
 model = "aion-labs/aion-3.5-mini"
 pin = "pinned"
 
+["amazon/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["amazon/nova-lite-v1"]
 model = "amazon/nova-lite-v1"
 pin = "pinned"
@@ -219,12 +223,12 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
-["google/gemini-3.1-flash-lite-preview"]
-model = "google/gemini-3.1-flash-lite-preview"
+["google/gemini-3.1-flash-lite-image"]
+model = "google/gemini-3.1-flash-lite-image"
 pin = "pinned"
 
-["google/gemini-3.1-pro"]
-model = "google/gemini-3.1-pro"
+["google/gemini-3.1-flash-lite-preview"]
+model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-pro-preview"]
@@ -451,14 +455,6 @@ pin = "pinned"
 model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"
 
-["moondream/moondream3-preview"]
-model = "moondream/moondream3-preview"
-pin = "pinned"
-
-["moondream/moondream3.1-9b-a2b"]
-model = "moondream/moondream3.1-9b-a2b"
-pin = "pinned"
-
 ["moonshotai/kimi-k2"]
 model = "moonshotai/kimi-k2"
 pin = "pinned"
@@ -495,10 +491,6 @@ pin = "pinned"
 model = "morph/morph-v3-fast"
 pin = "pinned"
 
-["nousresearch/hermes-3-llama-3.1-405b"]
-model = "nousresearch/hermes-3-llama-3.1-405b"
-pin = "pinned"
-
 ["nvidia/nemotron-3-5-lightning-30b-a3b"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
@@ -525,14 +517,6 @@ pin = "pinned"
 
 ["nvidia/nemotron-nano-9b-v2"]
 model = "nvidia/nemotron-nano-9b-v2"
-pin = "pinned"
-
-["openai/e2ee-gpt-oss-120b-p"]
-model = "venice/e2ee-gpt-oss-120b"
-pin = "pinned"
-
-["openai/e2ee-gpt-oss-20b-p"]
-model = "venice/e2ee-gpt-oss-20b"
 pin = "pinned"
 
 ["openai/gpt-4.1"]
@@ -726,10 +710,6 @@ pin = "pinned"
 
 ["qwen/e2ee-qwen3-6-35b-a3b"]
 model = "venice/e2ee-qwen3.6-35b-a3b"
-pin = "pinned"
-
-["qwen/e2ee-qwen3-6-35b-a3b-uncensored-p"]
-model = "venice/e2ee-qwen3.6-35b-a3b-uncensored"
 pin = "pinned"
 
 ["qwen/qwen-3-8-27b"]
@@ -984,10 +964,6 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
 pin = "pinned"
 
-["z-ai/e2ee-glm-5.1"]
-model = "venice/e2ee-glm-5.1"
-pin = "pinned"
-
 ["z-ai/glm-4.5"]
 model = "z-ai/glm-4.5"
 pin = "pinned"
@@ -1046,6 +1022,10 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-prime"]
 model = "z-ai/glm-5.3-prime"
+pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["z-ai/glm-5v-turbo"]

@@ -75,24 +75,36 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["minimax/MiniMax-H3-Image"]
+model = "minimax/minimax-h3-image"
+pin = "pinned"
+
+["minimax/MiniMax-H3-Image-Highspeed"]
+model = "minimax/minimax-h3-image-highspeed"
+pin = "pinned"
+
 ["minimax/MiniMax-Hailuo-2.3"]
 model = "minimax/hailuo-2.3"
 pin = "pinned"
 
-["minimax/minimax-m3"]
-model = "minimax/minimax-m3"
+["minimax/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["moonshotai/kimi-k2.5"]
-model = "moonshotai/kimi-k2.5"
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
-["moonshotai/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
+["minimax/speech-02-hd"]
+model = "minimax/speech-02-hd"
 pin = "pinned"
 
-["moonshotai/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
+["minimax/speech-2.8-hd"]
+model = "minimax/speech-2.8-hd"
+pin = "pinned"
+
+["minimax/speech-2.8-turbo"]
+model = "minimax/speech-2.8-turbo"
 pin = "pinned"
 
 ["moonshotai/kimi-k3"]
@@ -142,14 +154,6 @@ pin = "pinned"
 ["qwen/qwen3.7-plus"]
 model = "qwen/qwen3.7-plus"
 pin = "pinned"
-
-["qwen/qwen3.8-flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
-["qwen/qwen3.8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
 
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"

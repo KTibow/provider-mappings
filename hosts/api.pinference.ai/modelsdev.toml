@@ -274,6 +274,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["ricursiveai/ripple-65b-preview"]
 model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"
@@ -296,4 +300,8 @@ pin = "pinned"
 
 ["z-ai/glm-5.3"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"

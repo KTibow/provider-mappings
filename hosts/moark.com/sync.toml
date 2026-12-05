@@ -43,6 +43,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["GLM-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["HY-MT2-7B"]
 model = "tencent/hy-mt2-7b"
 pin = "pinned"
@@ -237,6 +241,10 @@ pin = "floating"
 
 ["qwen3.8-max-0902"]
 model = "qwen/qwen3.8-max-0902"
+pin = "pinned"
+
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["stable-diffusion-3.5-large"]

@@ -22,6 +22,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["gemma4:31b"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -36,6 +40,10 @@ pin = "pinned"
 
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["gpt-oss:120b"]

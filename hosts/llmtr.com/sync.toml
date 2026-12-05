@@ -448,6 +448,11 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["moonshot/kimi-k3.1-pro-free"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+free = true
+
 ["morph/reflex"]
 model = "morph/reflex"
 pin = "pinned"
@@ -1044,6 +1049,10 @@ pin = "pinned"
 
 ["zai/glm-5.3-flashx-legal"]
 model = "z-ai/glm-5.3-flashx-legal"
+pin = "pinned"
+
+["zai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["zai/glm-5v-turbo"]

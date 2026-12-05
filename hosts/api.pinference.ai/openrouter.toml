@@ -114,10 +114,10 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 quant = "fp8"
 
-["ricursiveai/ripple-65b-preview"]
-model = "ricursiveai/ripple-65b-preview"
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
-quant = "bf16"
+quant = "fp8"
 
 ["thinkingmachines/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
@@ -128,6 +128,10 @@ quant = "fp4"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 quant = "fp4"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
 
 # ---------------------------------------------------------------------------
 # Rows below need a person to check them, so they are commented out.
@@ -178,6 +182,18 @@ quant = "fp4"
 # needs review: native id has "flex", which qwen/qwen3.8-27b lacks: a tier or variant, not the model itself
 # ["qwen/qwen3.8-27b-flex"]
 # model = "qwen/qwen3.8-27b"
+# pin = "pinned"
+# quant = "fp8"
+
+# needs review: native id has "fast", which qwen/qwen4-35b-a3b lacks: a tier or variant, not the model itself
+# ["qwen/qwen4-35b-a3b-fast"]
+# model = "qwen/qwen4-35b-a3b"
+# pin = "pinned"
+# quant = "fp8"
+
+# needs review: native id has "flex", which qwen/qwen4-35b-a3b lacks: a tier or variant, not the model itself
+# ["qwen/qwen4-35b-a3b-flex"]
+# model = "qwen/qwen4-35b-a3b"
 # pin = "pinned"
 # quant = "fp8"
 

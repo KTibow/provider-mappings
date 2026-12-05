@@ -210,6 +210,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flashx-legal"
 pin = "pinned"
 
+["glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"
@@ -392,6 +396,10 @@ pin = "pinned"
 
 ["minimax-m3-1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["ministral-3-3b"]

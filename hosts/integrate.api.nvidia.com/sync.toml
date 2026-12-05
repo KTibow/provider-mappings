@@ -55,6 +55,10 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
+["thinkingmachines/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"

@@ -37,3 +37,7 @@ pin = "pinned"
 ["MiniMax-M3.1-Flash-Preview"]
 model = "minimax/MiniMax-M3.1-Flash-Preview"
 pin = "pinned"
+
+["MiniMax-M4"]
+model = "minimax/minimax-m4"
+pin = "pinned"

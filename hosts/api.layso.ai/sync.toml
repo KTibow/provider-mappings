@@ -127,8 +127,24 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
+["gemini-3.1-flash-lite-preview"]
+model = "google/gemini-3.1-flash-lite-preview"
+pin = "pinned"
+
 ["gemini-3.1-pro-preview"]
 model = "google/gemini-3.1-pro-preview"
+pin = "pinned"
+
+["gemini-3.5-flash"]
+model = "google/gemini-3.5-flash"
+pin = "pinned"
+
+["gemini-3.5-flash-lite"]
+model = "google/gemini-3.5-flash-lite"
+pin = "pinned"
+
+["gemini-3.6-flash"]
+model = "google/gemini-3.6-flash"
 pin = "pinned"
 
 ["gemini-3.7-flash"]
@@ -303,10 +319,6 @@ pin = "pinned"
 model = "openai/gpt-5.5"
 pin = "pinned"
 
-["gpt-5.6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
 ["gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
@@ -315,20 +327,12 @@ pin = "pinned"
 model = "openai/gpt-6-astra"
 pin = "pinned"
 
-["gpt-6-luna"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-
 ["gpt-6-sol"]
 model = "openai/gpt-6-sol"
 pin = "pinned"
 
 ["gpt-6.1-sol"]
 model = "openai/gpt-6.1-sol"
-pin = "pinned"
-
-["gpt-6.1-terra"]
-model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
 ["gpt-6.2-astra"]
@@ -397,10 +401,6 @@ pin = "pinned"
 
 ["minimax-m2.7"]
 model = "minimax/minimax-m2.7"
-pin = "pinned"
-
-["minimax-m3"]
-model = "minimax/minimax-m3"
 pin = "pinned"
 
 ["minimax-m3-1-flash"]

@@ -2,6 +2,10 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
+["MAI-Transcribe-2.5"]
+model = "microsoft/mai-transcribe-2.5"
+pin = "pinned"
+
 ["azure-llm-speech"]
 model = "microsoft/azure-llm-speech"
 pin = "pinned"
@@ -152,4 +156,8 @@ pin = "pinned"
 
 ["text-embedding-3-small"]
 model = "openai/text-embedding-3-small"
+pin = "pinned"
+
+["text-embedding-ada-002"]
+model = "openai/text-embedding-ada-002"
 pin = "pinned"

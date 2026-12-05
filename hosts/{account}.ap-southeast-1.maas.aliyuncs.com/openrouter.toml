@@ -62,6 +62,14 @@ pin = "pinned"
 model = "qwen/qwen-audio-3.0-tts-plus"
 pin = "pinned"
 
+["qwen-audio-3.1-tts-flash"]
+model = "qwen/qwen-audio-3.1-tts-flash"
+pin = "pinned"
+
+["qwen-audio-3.1-tts-plus"]
+model = "qwen/qwen-audio-3.1-tts-plus"
+pin = "pinned"
+
 ["qwen-plus"]
 model = "qwen/qwen-plus"
 pin = "pinned"
@@ -144,6 +152,10 @@ pin = "pinned"
 
 ["qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["qwen4-max"]

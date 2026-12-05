@@ -6,6 +6,11 @@
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+quant = "mxfp4"
+
 ["particle-ai/particle-1"]
 model = "particle-ai/particle-1"
 pin = "pinned"

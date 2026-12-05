@@ -98,6 +98,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
+["alibaba/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["alibaba/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -271,7 +275,7 @@ model = "cohere/command-a"
 pin = "pinned"
 
 ["cohere/embed-v4.0"]
-model = "cohere/embed-v4.0"
+model = "cohere/embed-v4"
 pin = "pinned"
 
 ["cohere/embed-v5.0-fast"]
@@ -686,6 +690,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistral/codestral-embed"]
 model = "mistralai/codestral-embed-2505"
 pin = "pinned"
@@ -1075,6 +1083,10 @@ pin = "pinned"
 model = "quiverai/arrow-2-telos"
 pin = "pinned"
 
+["recraft/recraft-v2"]
+model = "recraft/recraft-v2"
+pin = "pinned"
+
 ["recraft/recraft-v3"]
 model = "recraft/recraft-v3"
 pin = "pinned"
@@ -1107,8 +1119,8 @@ pin = "pinned"
 model = "recraft/recraft-v4.1-utility-pro"
 pin = "pinned"
 
-["recursive/flint-v1.0"]
-model = "recursive/flint-v1.0"
+["recursive/flint-v1.1"]
+model = "recursive/flint-v1.1"
 pin = "pinned"
 
 ["reflection/beam"]
@@ -1197,6 +1209,10 @@ pin = "pinned"
 
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["subquadratic/subq-savant-1.4"]
+model = "subquadratic/subq-savant-1.4"
 pin = "pinned"
 
 ["tencent/hy-mt2-plus"]
@@ -1333,6 +1349,10 @@ pin = "pinned"
 
 ["zai/glm-5.3-flashx-legal"]
 model = "z-ai/glm-5.3-flashx-legal"
+pin = "pinned"
+
+["zai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["zai/glm-5v-turbo"]

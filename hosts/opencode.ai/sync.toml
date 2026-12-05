@@ -381,6 +381,11 @@ pin = "pinned"
 model = "openai/text-embedding-3-small"
 pin = "pinned"
 
+["tinsel-alpha-free"]
+model = "stealth/tinsel-alpha"
+pin = "pinned"
+free = true
+
 ["voyage-4"]
 model = "mongodb/voyage-4"
 pin = "pinned"

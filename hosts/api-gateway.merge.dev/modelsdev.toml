@@ -314,6 +314,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistral/devstral-2512"]
 model = "mistralai/devstral-2512"
 pin = "pinned"
@@ -808,4 +812,8 @@ pin = "pinned"
 
 ["zai/glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"
+pin = "pinned"
+
+["zai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"

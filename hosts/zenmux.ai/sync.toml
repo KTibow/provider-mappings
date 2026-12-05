@@ -279,6 +279,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistralai/mistral-large-2512"]
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
@@ -527,6 +531,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -658,6 +666,10 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-prime"]
 model = "z-ai/glm-5.3-prime"
+pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["z-ai/glm-5v-turbo"]

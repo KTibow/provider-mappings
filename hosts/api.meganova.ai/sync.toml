@@ -55,6 +55,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["MiniMaxAI/MiniMax-M4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["Qwen/Qwen3-235B-A22B-Instruct-2507"]
 model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
@@ -81,6 +85,10 @@ pin = "pinned"
 
 ["Qwen/Qwen3.8-27B"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["Qwen/Qwen4-35B-A3B"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["Qwen/Qwen4-Max"]
@@ -496,4 +504,8 @@ pin = "pinned"
 
 ["zai-org/GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["zai-org/GLM-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"

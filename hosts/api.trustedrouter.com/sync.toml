@@ -143,6 +143,18 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
+["cohere/embed-english-v3.0"]
+model = "cohere/embed-english-v3.0"
+pin = "pinned"
+
+["cohere/embed-multilingual-v3.0"]
+model = "cohere/embed-multilingual-v3.0"
+pin = "pinned"
+
+["cohere/embed-v4.0"]
+model = "cohere/embed-v4"
+pin = "pinned"
+
 ["coralbricks/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -499,14 +511,6 @@ pin = "pinned"
 model = "minimax/minimax-m2.7"
 pin = "pinned"
 
-["minimax/minimax-m25"]
-model = "minimax/minimax-m2.5"
-pin = "pinned"
-
-["minimax/minimax-m27"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-
 ["minimax/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
@@ -517,6 +521,10 @@ pin = "pinned"
 
 ["minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["mistralai/codestral-2508"]
@@ -911,6 +919,10 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["qwen/qwen-4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen/qwen-4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -1103,6 +1115,10 @@ pin = "pinned"
 model = "radixark/daisyrose-27b"
 pin = "pinned"
 
+["recraft/recraftv2"]
+model = "recraft/recraft-v2"
+pin = "pinned"
+
 ["recraft/recraftv3"]
 model = "recraft/recraft-v3"
 pin = "pinned"
@@ -1143,6 +1159,10 @@ pin = "pinned"
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
+["regolo/glm5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
 ["reka/reka-edge-2603"]
 model = "rekaai/reka-edge"
 pin = "pinned"
@@ -1157,6 +1177,10 @@ pin = "pinned"
 
 ["scaledown/summarize"]
 model = "scaledown/summarize"
+pin = "pinned"
+
+["scaledown/toolcall"]
+model = "scaledown/toolcall"
 pin = "pinned"
 
 ["stepfun-ai/step-3.5-flash"]
@@ -1177,6 +1201,10 @@ pin = "pinned"
 
 ["stepfun/step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["stepfun/step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["stepfun/step-5-preview"]
@@ -1361,6 +1389,10 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-flashx-legal"]
 model = "z-ai/glm-5.3-flashx-legal"
+pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["z-ai/glm-5v-turbo"]

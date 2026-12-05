@@ -282,10 +282,6 @@ pin = "pinned"
 model = "openai/gpt-image-1"
 pin = "pinned"
 
-["openai-gpt-image-1.5"]
-model = "openai/gpt-image-1.5"
-pin = "pinned"
-
 ["openai-gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"

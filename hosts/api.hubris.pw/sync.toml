@@ -51,10 +51,6 @@ pin = "pinned"
 model = "amazon/nova-pro-v1"
 pin = "pinned"
 
-["anthracite-org/magnum-v4-72b"]
-model = "anthracite-org/magnum-v4-72b"
-pin = "pinned"
-
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -419,10 +415,6 @@ model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 free = true
 
-["mancer/weaver"]
-model = "mancer/weaver"
-pin = "pinned"
-
 ["meta-llama/llama-3.1-70b-instruct"]
 model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"
@@ -507,6 +499,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistralai/codestral-2508"]
 model = "mistralai/codestral-2508"
 pin = "pinned"
@@ -581,10 +577,6 @@ pin = "pinned"
 
 ["mistralai/voxtral-small-24b-2507"]
 model = "mistralai/voxtral-small-24b-2507"
-pin = "pinned"
-
-["moonshotai/kimi-k2-0905"]
-model = "moonshotai/kimi-k2-0905"
 pin = "pinned"
 
 ["moonshotai/kimi-k2.5"]
@@ -913,6 +905,11 @@ pin = "pinned"
 model = "particle-ai/particle-1"
 pin = "pinned"
 
+["particle-ai/particle-1:free"]
+model = "particle-ai/particle-1"
+pin = "pinned"
+free = true
+
 ["perceptron/perceptron-mk1"]
 model = "perceptron/perceptron-mk1"
 pin = "pinned"
@@ -1101,6 +1098,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -1109,8 +1110,8 @@ pin = "pinned"
 model = "radixark/daisyrose-27b"
 pin = "pinned"
 
-["recursive/flint-v1.0:free"]
-model = "recursive/flint-v1.0"
+["recursive/flint-v1.1:free"]
+model = "recursive/flint-v1.1"
 pin = "pinned"
 free = true
 
@@ -1146,10 +1147,6 @@ pin = "pinned"
 model = "sakana/fugu-ultra"
 pin = "pinned"
 
-["sakana/fugu-ultra-v2"]
-model = "sakana/fugu-ultra-v2"
-pin = "pinned"
-
 ["sao10k/l3-lunaris-8b"]
 model = "sao10k/l3-lunaris-8b"
 pin = "pinned"
@@ -1167,16 +1164,16 @@ model = "scaledown/toolcall"
 pin = "pinned"
 free = true
 
+["stealth/tinsel-alpha"]
+model = "stealth/tinsel-alpha"
+pin = "pinned"
+
 ["stepfun/step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
 ["stepfun/step-5"]
 model = "stepfun/step-5"
-pin = "pinned"
-
-["stepfun/step-5-preview"]
-model = "stepfun/step-5-preview"
 pin = "pinned"
 
 ["tencent/hy-mt2-1.8b"]
@@ -1237,10 +1234,6 @@ pin = "pinned"
 
 ["tngtech/deepseek-r1t2-chimera"]
 model = "tngtech/deepseek-r1t2-chimera"
-pin = "pinned"
-
-["undi95/remm-slerp-l2-13b"]
-model = "undi95/remm-slerp-l2-13b"
 pin = "pinned"
 
 ["upstage/solar-mini-4-5"]
@@ -1367,6 +1360,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-prime"
 pin = "pinned"
 
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["z-ai/glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
@@ -1446,6 +1443,11 @@ pin = "floating"
 ["~openai/gpt-terra-latest"]
 model = "~openai/gpt-terra-latest"
 pin = "floating"
+
+["~recursive/flint-latest:free"]
+model = "~recursive/flint-latest"
+pin = "floating"
+free = true
 
 ["~x-ai/grok-latest"]
 model = "~x-ai/grok-latest"

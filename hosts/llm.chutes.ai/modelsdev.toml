@@ -2,6 +2,10 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["Amazon-FMR/Ergo-TEE"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["Qwen/Qwen3.5-27B-TEE"]
 model = "qwen/qwen3.5-27b"
 pin = "pinned"
@@ -71,6 +75,10 @@ model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["zai-org/GLM-5.2-TEE"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["zai-org/GLM-5.2-W4AFP8-TEE"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
 

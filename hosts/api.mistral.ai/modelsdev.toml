@@ -53,3 +53,7 @@ pin = "pinned"
 ["zai-glm-5-3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
+
+["zai-glm-5-4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"

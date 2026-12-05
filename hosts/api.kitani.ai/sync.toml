@@ -87,6 +87,10 @@ pin = "pinned"
 model = "openai/gpt-oss-safeguard-20b"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["unsloth/gemma-3-12b-it"]
 model = "google/gemma-3-12b-it"
 pin = "pinned"

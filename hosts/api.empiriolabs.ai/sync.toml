@@ -71,6 +71,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["glm-5-4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -131,6 +135,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistral-small-4"]
 model = "mistralai/mistral-small-2603"
 pin = "pinned"
@@ -173,6 +181,10 @@ pin = "pinned"
 
 ["pixverse-v5-6"]
 model = "pixverse/pixverse-v5.6"
+pin = "pinned"
+
+["qwen-audio-3-1-tts-plus"]
+model = "qwen/qwen-audio-3.1-tts-plus"
 pin = "pinned"
 
 ["qwen3-5-122b-a10b"]
@@ -249,6 +261,10 @@ pin = "pinned"
 
 ["qwen3-8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["qwen4-max"]

@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["Amazon-FMR/Ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["MiniMaxAI/MiniMax-M2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"

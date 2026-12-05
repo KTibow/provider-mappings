@@ -6,3 +6,7 @@
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 quant = "nvfp4"
+
+["zai-org/GLM-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"

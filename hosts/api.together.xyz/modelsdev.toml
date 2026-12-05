@@ -78,6 +78,10 @@ pin = "pinned"
 model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"
 
+["stepfun-ai/Step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["tencent/Hy4"]
 model = "tencent/hy4"
 pin = "pinned"

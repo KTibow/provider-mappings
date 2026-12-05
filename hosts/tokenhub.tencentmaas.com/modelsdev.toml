@@ -46,8 +46,16 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["glm-5.3-flashx"]
+model = "z-ai/glm-5.3-flashx"
+pin = "pinned"
+
 ["glm-5.4"]
 model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["hy-mt3-plus"]
+model = "tencent/hy-mt3-7b"
 pin = "pinned"
 
 ["hy3"]
@@ -120,6 +128,14 @@ pin = "pinned"
 
 ["minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
+["step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["step-5-preview"]

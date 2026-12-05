@@ -306,6 +306,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flashx-legal"
 pin = "pinned"
 
+["glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
@@ -658,6 +662,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["ministral-14b"]
 model = "mistralai/ministral-14b"
 pin = "pinned"
@@ -886,6 +894,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -916,6 +928,10 @@ pin = "pinned"
 
 ["step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["step-5-preview"]

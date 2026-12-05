@@ -3,6 +3,26 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["deepseek/deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
+pin = "pinned"
+
+["deepseek/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
+["deepseek/deepseek-v4-pro-0813"]
+model = "deepseek/deepseek-v4-pro-0813"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
 ["inclusionai/ling-3.0-flash"]
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
@@ -99,12 +119,28 @@ pin = "pinned"
 model = "z-ai/glm-4.6"
 pin = "pinned"
 
+["zai-org/glm-4.7"]
+model = "z-ai/glm-4.7"
+pin = "pinned"
+
 ["zai-org/glm-5"]
 model = "z-ai/glm-5"
 pin = "pinned"
 
 ["zai-org/glm-5.1"]
 model = "z-ai/glm-5.1"
+pin = "pinned"
+
+["zai-org/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["zai-org/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["zai-org/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["zai-org/glm-5.3-flashX"]

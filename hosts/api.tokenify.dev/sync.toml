@@ -35,6 +35,10 @@ pin = "pinned"
 model = "bytedance-seed/seedream-5-0-pro"
 pin = "pinned"
 
+["bytedance/seedream-5.5"]
+model = "bytedance-seed/seedream-5-5"
+pin = "pinned"
+
 ["deepseek/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"

@@ -67,6 +67,10 @@ pin = "pinned"
 model = "amazon/nova-pro-v1"
 pin = "pinned"
 
+["amazon/rerank-v1"]
+model = "amazon/rerank-v1"
+pin = "pinned"
+
 ["amazon/titan-embed-image-v1"]
 model = "amazon/titan-embed-image-v1"
 pin = "pinned"
@@ -83,10 +87,6 @@ pin = "pinned"
 model = "antdigital/lingdt-decision-fast-1.0"
 pin = "pinned"
 free = true
-
-["anthracite-org/magnum-v4-72b"]
-model = "anthracite-org/magnum-v4-72b"
-pin = "pinned"
 
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
@@ -106,6 +106,18 @@ pin = "pinned"
 
 ["anthropic/claude-haiku-5.5"]
 model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
+["anthropic/claude-mythos-5"]
+model = "anthropic/claude-mythos-5"
+pin = "pinned"
+
+["anthropic/claude-mythos-5.1"]
+model = "anthropic/claude-mythos-5.1"
+pin = "pinned"
+
+["anthropic/claude-mythos-5.2"]
+model = "anthropic/claude-mythos-5.2"
 pin = "pinned"
 
 ["anthropic/claude-opus-4.1"]
@@ -205,6 +217,10 @@ pin = "pinned"
 model = "baseten/mammoth-1"
 pin = "pinned"
 
+["black-forest-labs/flux-3-1-image"]
+model = "black-forest-labs/flux-3-1-image"
+pin = "pinned"
+
 ["black-forest-labs/flux-3-image"]
 model = "black-forest-labs/flux-3-image"
 pin = "pinned"
@@ -255,6 +271,10 @@ pin = "pinned"
 
 ["bytedance-seed/seed-audio-1-0"]
 model = "bytedance-seed/seed-audio-1-0"
+pin = "pinned"
+
+["bytedance-seed/seed-audio-1-5"]
+model = "bytedance-seed/seed-audio-1-5"
 pin = "pinned"
 
 ["bytedance-seed/seed-tts-3-0"]
@@ -355,6 +375,18 @@ pin = "pinned"
 
 ["cohere/embed-5-pro"]
 model = "cohere/embed-5-pro"
+pin = "pinned"
+
+["cohere/embed-english-v3.0"]
+model = "cohere/embed-english-v3.0"
+pin = "pinned"
+
+["cohere/embed-multilingual-v3.0"]
+model = "cohere/embed-multilingual-v3.0"
+pin = "pinned"
+
+["cohere/embed-v4"]
+model = "cohere/embed-v4"
 pin = "pinned"
 
 ["cohere/rerank-4-fast"]
@@ -518,6 +550,11 @@ model = "fish-audio/s2.1-pro-free"
 pin = "pinned"
 free = true
 
+["fish-audio/s3-pro:free"]
+model = "fish-audio/s3-pro"
+pin = "pinned"
+free = true
+
 ["fish-audio/transcribe-1"]
 model = "fish-audio/transcribe-1"
 pin = "pinned"
@@ -525,6 +562,11 @@ pin = "pinned"
 ["fish-audio/transcribe-1-pro"]
 model = "fish-audio/transcribe-1-pro"
 pin = "pinned"
+
+["fish-audio/transcribe-2-pro:free"]
+model = "fish-audio/transcribe-2-pro"
+pin = "pinned"
+free = true
 
 ["google/chirp-3"]
 model = "google/chirp-3"
@@ -866,10 +908,6 @@ model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 free = true
 
-["mancer/weaver"]
-model = "mancer/weaver"
-pin = "pinned"
-
 ["meta-llama/llama-3.1-70b-instruct"]
 model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"
@@ -970,6 +1008,10 @@ pin = "pinned"
 model = "microsoft/mai-transcribe-2"
 pin = "pinned"
 
+["microsoft/mai-transcribe-2.5"]
+model = "microsoft/mai-transcribe-2.5"
+pin = "pinned"
+
 ["microsoft/mai-voice-2"]
 model = "microsoft/mai-voice-2"
 pin = "pinned"
@@ -1032,6 +1074,10 @@ pin = "pinned"
 
 ["minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["minimax/speech-2.8-hd"]
@@ -1192,10 +1238,6 @@ pin = "pinned"
 
 ["moondream/parakeet-ultra"]
 model = "moondream/parakeet-ultra"
-pin = "pinned"
-
-["moonshotai/kimi-k2-0905"]
-model = "moonshotai/kimi-k2-0905"
 pin = "pinned"
 
 ["moonshotai/kimi-k2.5"]
@@ -1470,6 +1512,10 @@ pin = "pinned"
 model = "openai/gpt-5.5-pro"
 pin = "pinned"
 
+["openai/gpt-5.6-cyber"]
+model = "openai/gpt-5.6-cyber"
+pin = "pinned"
+
 ["openai/gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
@@ -1572,10 +1618,6 @@ pin = "pinned"
 model = "openai/gpt-audio-mini"
 pin = "pinned"
 
-["openai/gpt-image-1"]
-model = "openai/gpt-image-1"
-pin = "pinned"
-
 ["openai/gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -1651,6 +1693,11 @@ pin = "pinned"
 ["particle-ai/particle-1"]
 model = "particle-ai/particle-1"
 pin = "pinned"
+
+["particle-ai/particle-1:free"]
+model = "particle-ai/particle-1"
+pin = "pinned"
+free = true
 
 ["perceptron/perceptron-mk1"]
 model = "perceptron/perceptron-mk1"
@@ -1736,6 +1783,14 @@ pin = "pinned"
 
 ["qwen/qwen-audio-3.0-tts-plus"]
 model = "qwen/qwen-audio-3.0-tts-plus"
+pin = "pinned"
+
+["qwen/qwen-audio-3.1-tts-flash"]
+model = "qwen/qwen-audio-3.1-tts-flash"
+pin = "pinned"
+
+["qwen/qwen-audio-3.1-tts-plus"]
+model = "qwen/qwen-audio-3.1-tts-plus"
 pin = "pinned"
 
 ["qwen/qwen-image-2.1-pro"]
@@ -1926,12 +1981,20 @@ pin = "pinned"
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["radixark/daisyrose-27b"]
 model = "radixark/daisyrose-27b"
+pin = "pinned"
+
+["recraft/recraft-v2"]
+model = "recraft/recraft-v2"
 pin = "pinned"
 
 ["recraft/recraft-v3"]
@@ -2002,8 +2065,8 @@ pin = "pinned"
 model = "recraft/recraft-v4.1-vector"
 pin = "pinned"
 
-["recursive/flint-v1.0:free"]
-model = "recursive/flint-v1.0"
+["recursive/flint-v1.1:free"]
+model = "recursive/flint-v1.1"
 pin = "pinned"
 free = true
 
@@ -2141,16 +2204,16 @@ pin = "pinned"
 model = "speechify/simba-3.5"
 pin = "pinned"
 
+["stealth/tinsel-alpha"]
+model = "stealth/tinsel-alpha"
+pin = "pinned"
+
 ["stepfun/step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
 ["stepfun/step-5"]
 model = "stepfun/step-5"
-pin = "pinned"
-
-["stepfun/step-5-preview"]
-model = "stepfun/step-5-preview"
 pin = "pinned"
 
 ["tbc/mischief-1"]
@@ -2245,10 +2308,6 @@ pin = "pinned"
 model = "typesafe/jev-1.14"
 pin = "pinned"
 
-["undi95/remm-slerp-l2-13b"]
-model = "undi95/remm-slerp-l2-13b"
-pin = "pinned"
-
 ["upstage/solar-decide"]
 model = "upstage/solar-decide"
 pin = "pinned"
@@ -2259,10 +2318,6 @@ pin = "pinned"
 
 ["upstage/solar-mini-4-5"]
 model = "upstage/solar-mini-4-5"
-pin = "pinned"
-
-["upstage/solar-mini4"]
-model = "upstage/solar-mini4"
 pin = "pinned"
 
 ["upstage/solar-pro-4-contributor"]
@@ -2405,6 +2460,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-prime"
 pin = "pinned"
 
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["z-ai/glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
@@ -2497,9 +2556,24 @@ pin = "floating"
 model = "~perplexity/pplx-decider-flash-latest"
 pin = "floating"
 
+["~perplexity/pplx-decider-flash-latest:free"]
+model = "~perplexity/pplx-decider-flash-latest"
+pin = "floating"
+free = true
+
 ["~perplexity/pplx-decider-latest"]
 model = "~perplexity/pplx-decider-latest"
 pin = "floating"
+
+["~perplexity/pplx-decider-latest:free"]
+model = "~perplexity/pplx-decider-latest"
+pin = "floating"
+free = true
+
+["~recursive/flint-latest:free"]
+model = "~recursive/flint-latest"
+pin = "floating"
+free = true
 
 ["~typesafe/jev-latest"]
 model = "~typesafe/jev-latest"

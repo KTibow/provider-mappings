@@ -242,20 +242,16 @@ pin = "pinned"
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
-["minimax-m25"]
-model = "minimax/minimax-m2.5"
-pin = "pinned"
-
-["minimax-m27"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-
 ["minimax-m3-1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["minimax-m3-preview"]
 model = "minimax/minimax-m3"
+pin = "pinned"
+
+["minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["mistral-small-3-2-24b-instruct"]
@@ -276,10 +272,6 @@ pin = "pinned"
 
 ["nvidia-nemotron-3-5-super-vl-120b-a12b"]
 model = "nvidia/nemotron-3.5-super-vl"
-pin = "pinned"
-
-["nvidia-nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["nvidia-nemotron-3-ultra-550b-a55b"]
@@ -428,16 +420,16 @@ pin = "pinned"
 model = "alibaba/qwen3.8-max-preview"
 pin = "pinned"
 
+["qwen-4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen-4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["qwen3-235b-a22b-instruct-2507"]
 model = "qwen/qwen3-235b-a22b-2507"
-pin = "pinned"
-
-["qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
 pin = "pinned"
 
 ["qwen3-5-35b-a3b"]
@@ -474,10 +466,6 @@ pin = "pinned"
 
 ["venice-uncensored-role-play"]
 model = "venice/venice-uncensored-role-play"
-pin = "pinned"
-
-["xiaomi-mimo-v2-5"]
-model = "xiaomi/mimo-v2.5"
 pin = "pinned"
 
 ["xiaomi-mimo-v2-6-flash"]

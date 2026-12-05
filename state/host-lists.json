@@ -95,6 +95,7 @@
  "api.scx.ai": "https://api.scx.ai/v1/models",
  "api.sparrowcodes.com": "https://api.sparrowcodes.com/v1/models",
  "api.stdcmpt.com": "https://api.stdcmpt.com/v1/models",
+ "api.subq.ai": "https://api.subq.ai/v1/models",
  "api.synthetic.new": "https://api.synthetic.new/openai/v1/models",
  "api.thegrid.ai": "https://api.thegrid.ai/v1/models",
  "api.tokenify.dev": "https://api.tokenify.dev/v1/models",

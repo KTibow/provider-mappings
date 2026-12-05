@@ -78,6 +78,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-ai/deepseek-v4.1-flash-maas"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
 ["gemini-2.5-flash-image"]
 model = "google/gemini-2.5-flash-image"
 pin = "pinned"

@@ -158,6 +158,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"
@@ -364,6 +368,14 @@ pin = "pinned"
 
 ["nvidia-nemotron-3-nano-30b-a3b"]
 model = "nvidia/nemotron-3-nano-30b-a3b"
+pin = "pinned"
+
+["orion-plus"]
+model = "substrate-ai/orion-plus"
+pin = "pinned"
+
+["orion-pro"]
+model = "substrate-ai/orion-pro"
 pin = "pinned"
 
 ["pixtral-large-2502"]

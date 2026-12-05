@@ -62,6 +62,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["cohere-embed-v-4-0"]
+model = "cohere/embed-v4"
+pin = "pinned"
+
 ["deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"

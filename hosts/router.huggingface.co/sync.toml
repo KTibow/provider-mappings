@@ -43,10 +43,6 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["NousResearch/Hermes-4-405B"]
-model = "nousresearch/hermes-4-405b"
-pin = "pinned"
-
 ["Qwen/Qwen2.5-72B-Instruct"]
 model = "qwen/qwen-2.5-72b-instruct"
 pin = "pinned"
@@ -71,20 +67,12 @@ pin = "pinned"
 model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
 
-["Qwen/Qwen3-30B-A3B-Instruct-2507"]
-model = "qwen/qwen3-30b-a3b-instruct-2507"
-pin = "pinned"
-
 ["Qwen/Qwen3-32B"]
 model = "qwen/qwen3-32b"
 pin = "pinned"
 
 ["Qwen/Qwen3-Coder-30B-A3B-Instruct"]
 model = "qwen/qwen3-coder-30b-a3b-instruct"
-pin = "pinned"
-
-["Qwen/Qwen3-Coder-480B-A35B-Instruct"]
-model = "qwen/qwen3-coder"
 pin = "pinned"
 
 ["Qwen/Qwen3-Coder-Next"]
@@ -143,6 +131,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
+["Qwen/Qwen4-35B-A3B"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["RadixArk/DaisyRose-27B"]
 model = "radixark/daisyrose-27b"
 pin = "pinned"
@@ -155,10 +147,6 @@ pin = "pinned"
 model = "sao10k/l3-lunaris-8b"
 pin = "pinned"
 
-["Undi95/ReMM-SLERP-L2-13B"]
-model = "undi95/remm-slerp-l2-13b"
-pin = "pinned"
-
 ["XiaomiMiMo/MiMo-V2.6-Flash-MOPD"]
 model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
@@ -169,10 +157,6 @@ pin = "pinned"
 
 ["XiaomiMiMo/MiMo-V2.6-Pro-RL"]
 model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
-["anthracite-org/magnum-v4-72b"]
-model = "anthracite-org/magnum-v4-72b"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-R1-0528"]
@@ -325,10 +309,6 @@ pin = "pinned"
 
 ["moonshotai/Kimi-K3.1-Pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8"]

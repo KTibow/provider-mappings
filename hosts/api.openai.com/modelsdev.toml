@@ -142,14 +142,6 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol-healthcare"
 pin = "pinned"
 
-["gpt-image-1-mini"]
-model = "openai/gpt-image-1-mini"
-pin = "pinned"
-
-["gpt-image-1.5"]
-model = "openai/gpt-image-1.5"
-pin = "pinned"
-
 ["gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"

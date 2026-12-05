@@ -319,10 +319,6 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["auto/ibm-granite/granite-4.2-8b"]
-model = "ibm-granite/granite-4.2-8b"
-pin = "pinned"
-
 ["auto/inclusionai/ling-3.0-flash"]
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
@@ -433,6 +429,10 @@ pin = "pinned"
 
 ["auto/mistralai/mistral-large-3-675b-instruct-2512"]
 model = "mistralai/mistral-large-2512"
+pin = "pinned"
+
+["auto/mistralai/mistral-large-4"]
+model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
 ["auto/mistralai/mistral-large-instruct-2407"]
@@ -859,6 +859,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["auto/z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["aws-bedrock/amazon/nova-2-lite"]
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
@@ -1231,10 +1235,6 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["deepinfra/ibm-granite/granite-4.2-8b"]
-model = "ibm-granite/granite-4.2-8b"
-pin = "pinned"
-
 ["deepinfra/inclusionai/ling-3.0-flash"]
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
@@ -1495,16 +1495,8 @@ pin = "pinned"
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
-["evroc/meta-llama/llama-3.3-70b-instruct"]
-model = "meta-llama/llama-3.3-70b-instruct"
-pin = "pinned"
-
 ["evroc/mistralai/mistral-medium-3.5-128b"]
 model = "mistralai/mistral-medium-3-5"
-pin = "pinned"
-
-["evroc/moonshotai/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
 pin = "pinned"
 
 ["evroc/openai/gpt-oss-120b"]
@@ -1513,10 +1505,6 @@ pin = "pinned"
 
 ["evroc/qwen/qwen3-embedding-8b"]
 model = "qwen/qwen3-embedding-8b"
-pin = "pinned"
-
-["evroc/qwen/qwen3.6-35b-a3b"]
-model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
 ["evroc/qwen/qwen3.8-27b"]
@@ -1707,6 +1695,10 @@ pin = "pinned"
 model = "meta/muse-spark-1.3"
 pin = "pinned"
 
+["mistral/deepseek/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
 ["mistral/mistralai/codestral-2508"]
 model = "mistralai/codestral-2508"
 pin = "pinned"
@@ -1735,12 +1727,24 @@ pin = "pinned"
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
 
+["mistral/mistralai/mistral-large-4"]
+model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
 ["mistral/mistralai/mistral-medium-3.5-128b"]
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
 
 ["mistral/mistralai/mistral-small-4-119b-2603"]
 model = "mistralai/mistral-small-2603"
+pin = "pinned"
+
+["mistral/z-ai/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["mistral/z-ai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["nebius/deepseek/deepseek-v4.1-flash-1017"]
@@ -1809,6 +1813,10 @@ pin = "pinned"
 
 ["nebius/z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["nebius/z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["nscale/mistralai/mistral-large-3-675b-instruct-2512"]
@@ -2033,6 +2041,10 @@ pin = "pinned"
 
 ["regolo/z-ai/glm-5.2"]
 model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["regolo/z-ai/glm-5.3"]
+model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["scaleway/deepseek/deepseek-v4-flash-0731"]

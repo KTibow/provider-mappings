@@ -67,6 +67,7 @@
       "scaledown/scaledown-extract-1",
       "scaledown/scaledown-summarize-1",
       "stealth/glyph-cluster",
+      "subquadratic/subq-savant-1.4",
       "tencent/hy-mt2-lite",
       "tencent/hy-mt2-pro",
       "x-ai/grok-4.20-non-reasoning",
@@ -74,7 +75,9 @@
       "x-ai/grok-4.20-reasoning",
       "x-ai/grok-4.20-reasoning-beta",
       "z-ai/glm-5.2-fast",
-      "z-ai/glm-5.3-fast"
+      "z-ai/glm-5.3-fast",
+      "~deepseek/deepseek-flash-latest:tee",
+      "~z-ai/glm-flash-latest:tee"
     ],
     "ai-gateway.vercel.sh": [
       "alibaba/qwen3-vl-instruct",
@@ -138,7 +141,6 @@
       "openai/gpt-6.2-astra-fast",
       "openai/gpt-6.2-sol-fast",
       "openai/o3-fast",
-      "recraft/recraft-v2",
       "reflection/beam-contributor",
       "scaledown/extract-1",
       "scaledown/scaledown-extract-1",
@@ -318,6 +320,7 @@
       "accounts/fireworks/routers/glm-5p3-spot",
       "accounts/fireworks/routers/glm-fast-latest",
       "accounts/fireworks/routers/kimi-fast-latest",
+      "accounts/fireworks/routers/kimi-k3-spot",
       "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
       "accounts/fireworks/routers/minimax-latest"
     ],
@@ -380,10 +383,12 @@
       "custom",
       "deepinfra/deepseek-v4.1-flash-latest",
       "deepinfra/nemotron-3-ultra-550b",
+      "deepseek-v4.1-flash-1017-ultrafast",
       "deepseek-v4.1-flash-cyber",
       "deepseek-v4.1-flash-latest",
       "deepseek/deepseek-v4.1-flash-latest",
       "entrim/deepseek-v4.1-flash-latest",
+      "fireworks/deepseek-v4.1-flash-1017-ultrafast",
       "fireworks/deepseek-v4.1-flash-latest",
       "flexai/deepseek-v4.1-flash-latest",
       "gemini-pro-latest",
@@ -397,16 +402,13 @@
       "grok-4-20-non-reasoning",
       "inference.net/deepseek-v4.1-flash-cyber",
       "inference.net/deepseek-v4.1-flash-latest",
-      "inference.net/llama-3.2-11b-instruct",
       "kimi-k3.1-pro-highspeed",
       "kimi-k3.1-pro-prime",
-      "llama-3.2-11b-instruct",
       "minimax-m2.1-lightning",
-      "minimax-text-01",
       "minimax/minimax-m2.1-lightning",
-      "minimax/minimax-text-01",
       "mistral/deepseek-v4.1-flash-latest",
       "moonshot/kimi-k3.1-pro-highspeed",
+      "morph/deepseek-v4.1-flash-latest",
       "novita/deepseek-v4.1-flash-latest",
       "qwen-plus-latest",
       "reka-ai/deepseek-v4.1-flash-latest",
@@ -492,7 +494,6 @@
       "intfloat/e5-mistral-7b-instruct"
     ],
     "api.openai.com": [
-      "chatgpt-image-latest",
       "gpt-daybreak-blue-latest",
       "gpt-daybreak-red-latest"
     ],
@@ -509,6 +510,7 @@
     ],
     "api.pinference.ai": [
       "qwen/qwen3.8-27b-fast",
+      "qwen/qwen4-35b-a3b-fast",
       "thinkingmachines/inkling-2-small-fast"
     ],
     "api.poe.com": [
@@ -847,7 +849,6 @@
       "Gemma-4-31B-SDFT-Heretic-RP",
       "Gemma-4-31B-StyleTune",
       "LatitudeGames/Wayfarer-Large-70B-Llama-3.3",
-      "Qwen3.5-27B-BlueStar-v3-Derestricted",
       "Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted",
       "Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite",
       "ReadyArt/MS3.2-The-Omega-Directive-24B-Unslop-v2.0",
@@ -856,7 +857,9 @@
       "Steelskull/L3.3-MS-Nevoria-70b",
       "Steelskull/L3.3-Nevoria-R1-70b",
       "TEE/gemma-4-26b-a4b-uncensored",
-      "TheDrummer/Artemis-v1.1",
+      "TEE/gemma4-31b-heretic",
+      "TEE/inkling-2-mini-uncensored",
+      "TEE/qwen3.8-27b-uncensored-fp8",
       "TheDrummer/artemis-31b-v1.2",
       "abacusai/Dracarys-72B-Instruct",
       "abliteration-ai/abliterated-model",
@@ -868,6 +871,8 @@
       "anthropic/claude-opus-4.6:thinking:max",
       "anthropic/claude-opus-latest",
       "anthropic/claude-sonnet-latest",
+      "arnict/sillying-beta",
+      "arnict/sillying-beta:thinking",
       "auto-model",
       "auto-model-basic",
       "auto-model-premium",
@@ -926,16 +931,15 @@
       "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
       "kitani/clover-2",
       "kitani/clover-2:thinking",
-      "kitani/evolve-beta",
       "lyber/deepseek-v4.1-flash-1017-abliterated",
       "lyber/kimi-k3.1-pro-abliterated",
+      "lyber/ling-3.1-flash-abliterated",
       "meganova-ai/manta-flash-1.0",
       "meganova-ai/manta-mini-1.0",
       "meganova-ai/manta-pro-1.0",
       "mercury-coder-small",
       "minimax/minimax-01",
       "minimax/minimax-latest",
-      "minimax/minimax-m2.7-turbo",
       "mistral-code-agent-latest",
       "mistral-code-latest",
       "mistralai/devstral-small-2505",
@@ -980,6 +984,7 @@
       "qwen/qwen3.8-27b-synthia",
       "qwen/qwen3.8-27b-uncensored",
       "qwen/qwen3.8-27b-uncensored:thinking",
+      "qwen/qwen4-35b-a3b-uncensored",
       "sakana/fugu-ultra-v1.1",
       "shisa-ai/shisa-v2-llama3.3-70b",
       "shisa-ai/shisa-v2.1-llama3.3-70b",
@@ -1044,7 +1049,9 @@
       "openrouter/auto",
       "openrouter/free",
       "openrouter/fusion",
-      "openrouter/pareto-code"
+      "openrouter/pareto-code",
+      "~deepseek/deepseek-flash-latest:tee",
+      "~z-ai/glm-flash-latest:tee"
     ],
     "routellm.abacus.ai": [
       "route-llm"
@@ -1094,6 +1101,10 @@
       "gpt-6.1-terra-fast",
       "gpt-6.2-astra-fast",
       "gpt-6.2-sol-fast"
+    ],
+    "tokenhub.tencentmaas.com": [
+      "hy-mt3-lite",
+      "hy-mt3-pro"
     ],
     "uncensuredai.com": [
       "deepseek-v4.1-flash-abliterated",
@@ -1147,7 +1158,6 @@
       "model-router"
     ],
     "{resource}.services.ai.azure.com": [
-      "cohere-embed-v-4-0",
       "cohere-embed-v3-english",
       "cohere-embed-v3-multilingual"
     ]

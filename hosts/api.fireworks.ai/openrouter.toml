@@ -106,3 +106,8 @@ pin = "pinned"
 # ["accounts/fireworks/routers/kimi-k3-fast"]
 # model = "moonshotai/kimi-k3"
 # pin = "pinned"
+
+# needs review: native id has "spot", which moonshotai/kimi-k3 lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/kimi-k3-spot"]
+# model = "moonshotai/kimi-k3"
+# pin = "pinned"

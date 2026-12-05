@@ -38,6 +38,11 @@ model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 quant = "fp8"
 
+["morph-qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+quant = "fp8"
+
 ["morph-transcribe"]
 model = "nvidia/nemotron-3.5-transcribe"
 pin = "pinned"

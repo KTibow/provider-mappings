@@ -2,6 +2,11 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
+["Qwen/Qwen4-35B-A3B"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+quant = "fp4"
+
 ["XiaomiMiMo/MiMo-V2.6-Flash-RL"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"

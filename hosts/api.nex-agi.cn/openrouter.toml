@@ -21,13 +21,3 @@ quant = "fp8"
 model = "nex-agi/nex-n2.6"
 pin = "pinned"
 quant = "fp8"
-
-# ---------------------------------------------------------------------------
-# Rows below need a person to check them, so they are commented out.
-# Once verified, copy the row (uncommented) into manual.toml.
-
-# needs review: native id has "fast", which moonshotai/kimi-k3.1-pro lacks: a tier or variant, not the model itself
-# ["kimi-k3.1-pro-fast"]
-# model = "moonshotai/kimi-k3.1-pro"
-# pin = "pinned"
-# quant = "mxfp4"

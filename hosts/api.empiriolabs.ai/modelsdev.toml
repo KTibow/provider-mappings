@@ -70,6 +70,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["glm-5-4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["kimi-k2-6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"
@@ -108,6 +112,10 @@ pin = "pinned"
 
 ["minimax-m3-1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["mistral-small-4"]
@@ -216,6 +224,10 @@ pin = "pinned"
 
 ["qwen3-8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["qwen4-max"]

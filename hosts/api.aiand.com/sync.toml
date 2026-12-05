@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["amazon-fmr/ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["deepseek-ai/deepseek-v4-pro-0813"]
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"

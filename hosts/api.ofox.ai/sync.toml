@@ -127,8 +127,16 @@ pin = "pinned"
 model = "google/gemini-2.5-flash-lite"
 pin = "pinned"
 
+["google/gemini-2.5-flash-tts"]
+model = "google/gemini-2.5-flash-tts"
+pin = "pinned"
+
 ["google/gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
+pin = "pinned"
+
+["google/gemini-2.5-pro-tts"]
+model = "google/gemini-2.5-pro-tts"
 pin = "pinned"
 
 ["google/gemini-3-flash-preview"]
@@ -171,6 +179,14 @@ pin = "pinned"
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
+["google/gemini-3.8-flash-lite-tts"]
+model = "google/gemini-3.8-flash-lite-tts"
+pin = "pinned"
+
+["google/gemini-3.8-flash-tts"]
+model = "google/gemini-3.8-flash-tts"
+pin = "pinned"
+
 ["google/gemini-4-argon"]
 model = "google/gemini-4-argon"
 pin = "pinned"
@@ -181,14 +197,6 @@ pin = "pinned"
 
 ["google/gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
-pin = "pinned"
-
-["microsoft/mai-image-2.5"]
-model = "microsoft/mai-image-2.5"
-pin = "pinned"
-
-["microsoft/mai-image-2.5-pro"]
-model = "microsoft/mai-image-2.5-pro"
 pin = "pinned"
 
 ["microsoft/mai-image-2.6"]
@@ -457,6 +465,10 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"
+pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["z-ai/glm-5v-turbo"]

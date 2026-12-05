@@ -631,16 +631,12 @@ pin = "pinned"
 model = "minimax/hailuo-3"
 pin = "pinned"
 
-["minimax-m25"]
-model = "minimax/minimax-m2.5"
-pin = "pinned"
-
-["minimax-m27"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-
 ["minimax-m3-1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["minimax-music-v2"]
@@ -705,10 +701,6 @@ pin = "pinned"
 
 ["nano-banana-pro-edit"]
 model = "google/gemini-3-pro-image-preview:edit"
-pin = "pinned"
-
-["nvidia-nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["nvidia/parakeet-tdt-0.6b-v3"]

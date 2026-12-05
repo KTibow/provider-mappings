@@ -222,6 +222,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["ergo-1.0@us"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["fugu-ultra"]
 model = "sakana/fugu-ultra"
 pin = "pinned"
@@ -380,6 +388,14 @@ pin = "pinned"
 
 ["glm-5.3@us"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["glm-5.4@eu"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["gpt-4.1-mini@eu"]

@@ -75,6 +75,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["cydonia-24b-v4.1"]
+model = "thedrummer/cydonia-24b-v4.1"
+pin = "pinned"
+
 ["deepseek-r1"]
 model = "deepseek/deepseek-r1"
 pin = "pinned"
@@ -263,6 +267,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-uncensored"
 pin = "pinned"
 
+["glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["gpt-4o"]
 model = "openai/gpt-4o"
 pin = "pinned"
@@ -360,6 +368,10 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
+["hermes-4-405b"]
+model = "nousresearch/hermes-4-405b"
+pin = "pinned"
+
 ["hy3"]
 model = "tencent/hy3"
 pin = "pinned"
@@ -400,6 +412,10 @@ pin = "pinned"
 model = "~moonshotai/kimi-latest"
 pin = "floating"
 
+["l3-lunaris-8b"]
+model = "sao10k/l3-lunaris-8b"
+pin = "pinned"
+
 ["llama-3.2-3b-instruct"]
 model = "meta-llama/llama-3.2-3b-instruct"
 pin = "pinned"
@@ -410,6 +426,10 @@ pin = "pinned"
 
 ["longcat-2.0"]
 model = "meituan/longcat-2.0"
+pin = "pinned"
+
+["magnum-v4-72b"]
+model = "anthracite-org/magnum-v4-72b"
 pin = "pinned"
 
 ["mimo-v2.5"]
@@ -446,6 +466,10 @@ pin = "pinned"
 
 ["minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["ministral-14b-2512"]
@@ -568,6 +592,18 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["remm-slerp-l2-13b"]
+model = "undi95/remm-slerp-l2-13b"
+pin = "pinned"
+
+["skyfall-36b-v2"]
+model = "thedrummer/skyfall-36b-v2"
+pin = "pinned"
+
 ["step-5-preview"]
 model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["unslopnemo-12b"]
+model = "thedrummer/unslopnemo-12b"
 pin = "pinned"

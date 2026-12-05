@@ -190,8 +190,8 @@
   ],
   "permaslug": "amazon/nova-2-lite-v1",
   "price": {
-   "input": 0.3,
-   "output": 2.5
+   "input": 0.33,
+   "output": 2.75
   }
  },
  "amazon/nova-lite-v1": {
@@ -254,6 +254,16 @@
    "output": 3.2
   }
  },
+ "amazon/rerank-v1": {
+  "input": [
+   "text"
+  ],
+  "name": "Amazon: Rerank 1.0",
+  "output": [
+   "rerank"
+  ],
+  "permaslug": "amazon/rerank-v1-20261203"
+ },
  "amazon/titan-embed-image-v1": {
   "input": [
    "image",
@@ -312,6 +322,7 @@
   "permaslug": "antdigital/lingdt-decision-fast-1.0-20261126"
  },
  "anthracite-org/magnum-v4-72b": {
+  "delisted": "2026-12-05",
   "hf": "anthracite-org/magnum-v4-72b",
   "input": [
    "text"
@@ -415,6 +426,60 @@
    "cache_write": 0.125,
    "input": 0.1,
    "output": 0.5
+  }
+ },
+ "anthropic/claude-mythos-5": {
+  "input": [
+   "file",
+   "image",
+   "text"
+  ],
+  "name": "Anthropic: Claude Mythos 5",
+  "output": [
+   "text"
+  ],
+  "permaslug": "anthropic/claude-mythos-5-20260609",
+  "price": {
+   "cache_read": 1,
+   "cache_write": 12.5,
+   "input": 10,
+   "output": 50
+  }
+ },
+ "anthropic/claude-mythos-5.1": {
+  "input": [
+   "file",
+   "image",
+   "text"
+  ],
+  "name": "Anthropic: Claude Mythos 5.1",
+  "output": [
+   "text"
+  ],
+  "permaslug": "anthropic/claude-mythos-5.1-20260901",
+  "price": {
+   "cache_read": 0.25,
+   "cache_write": 12.5,
+   "input": 10,
+   "output": 50
+  }
+ },
+ "anthropic/claude-mythos-5.2": {
+  "input": [
+   "file",
+   "image",
+   "text"
+  ],
+  "name": "Anthropic: Claude Mythos 5.2",
+  "output": [
+   "text"
+  ],
+  "permaslug": "anthropic/claude-mythos-5.2-20261109",
+  "price": {
+   "cache_read": 0.2,
+   "cache_write": 10,
+   "input": 8,
+   "output": 40
   }
  },
  "anthropic/claude-opus-4.1": {
@@ -825,6 +890,17 @@
    "output": 0
   }
  },
+ "black-forest-labs/flux-3-1-image": {
+  "input": [
+   "image",
+   "text"
+  ],
+  "name": "Black Forest Labs: FLUX 3.1 Image",
+  "output": [
+   "image"
+  ],
+  "permaslug": "black-forest-labs/flux-3-1-image-20261203"
+ },
  "black-forest-labs/flux-3-image": {
   "input": [
    "image",
@@ -983,6 +1059,23 @@
    "speech"
   ],
   "permaslug": "bytedance-seed/seed-audio-1-0-20260630",
+  "price": {
+   "input": 0,
+   "output": 2500
+  }
+ },
+ "bytedance-seed/seed-audio-1-5": {
+  "input": [
+   "audio",
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "ByteDance Seed: Seed Audio 1.5",
+  "output": [
+   "speech"
+  ],
+  "permaslug": "bytedance-seed/seed-audio-1-5-20261128",
   "price": {
    "input": 0,
    "output": 2500
@@ -1341,6 +1434,49 @@
    "output": 0
   }
  },
+ "cohere/embed-english-v3.0": {
+  "input": [
+   "text"
+  ],
+  "name": "Cohere: Embed English v3",
+  "output": [
+   "embeddings"
+  ],
+  "permaslug": "cohere/embed-english-v3.0-20261203",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
+ },
+ "cohere/embed-multilingual-v3.0": {
+  "input": [
+   "text"
+  ],
+  "name": "Cohere: Embed Multilingual v3",
+  "output": [
+   "embeddings"
+  ],
+  "permaslug": "cohere/embed-multilingual-v3.0-20261203",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
+ },
+ "cohere/embed-v4": {
+  "input": [
+   "image",
+   "text"
+  ],
+  "name": "Cohere: Embed v4",
+  "output": [
+   "embeddings"
+  ],
+  "permaslug": "cohere/embed-v4.0",
+  "price": {
+   "input": 0.12,
+   "output": 0
+  }
+ },
  "cohere/north-mini-code": {
   "delisted": "2026-11-20",
   "formerly": [
@@ -1513,8 +1649,9 @@
   ],
   "permaslug": "deepseek/deepseek-r1-0528",
   "price": {
+   "cache_read": 0.35,
    "input": 0.5,
-   "output": 2.18
+   "output": 2.15
   }
  },
  "deepseek/deepseek-v3.1-terminus": {
@@ -1543,9 +1680,9 @@
   ],
   "permaslug": "deepseek/deepseek-v3.2-20251201",
   "price": {
-   "cache_read": 0.13,
-   "input": 0.26,
-   "output": 0.38
+   "cache_read": 0.14,
+   "input": 0.259,
+   "output": 0.8
   }
  },
  "deepseek/deepseek-v3.2-exp": {
@@ -1574,9 +1711,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-flash-20260423",
   "price": {
-   "cache_read": 0.024,
-   "input": 0.12,
-   "output": 0.17
+   "cache_read": 0.018,
+   "input": 0.09,
+   "output": 0.18
   }
  },
  "deepseek/deepseek-v4-flash-0731": {
@@ -1591,7 +1728,7 @@
   "permaslug": "deepseek/deepseek-v4-flash-20260731",
   "price": {
    "cache_read": 0.035,
-   "input": 0.0456,
+   "input": 0.0458,
    "output": 0.27
   }
  },
@@ -1623,9 +1760,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.2,
-   "input": 0.888188,
-   "output": 1.5082
+   "cache_read": 0.23,
+   "input": 0.44292,
+   "output": 1.5356
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1639,9 +1776,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.097,
-   "input": 0.111,
-   "output": 4.3
+   "cache_read": 0.13,
+   "input": 0.1307,
+   "output": 4.4
   }
  },
  "deepseek/deepseek-v4.1-flash": {
@@ -1657,8 +1794,8 @@
   "permaslug": "deepseek/deepseek-v4.1-flash-20260910",
   "price": {
    "cache_read": 0.018,
-   "input": 0.051,
-   "output": 0.567
+   "input": 0.0503,
+   "output": 0.48
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -1950,6 +2087,19 @@
   ],
   "permaslug": "fish-audio/s2.1-pro-free-20260729"
  },
+ "fish-audio/s3-pro": {
+  "formerly": [
+   "fish-audio/s3-pro:free"
+  ],
+  "input": [
+   "text"
+  ],
+  "name": "Fish Audio: S3 Pro",
+  "output": [
+   "speech"
+  ],
+  "permaslug": "fish-audio/s3-pro-20261202"
+ },
  "fish-audio/transcribe-1": {
   "input": [
    "audio"
@@ -1977,6 +2127,19 @@
    "input": 100,
    "output": 0
   }
+ },
+ "fish-audio/transcribe-2-pro": {
+  "formerly": [
+   "fish-audio/transcribe-2-pro:free"
+  ],
+  "input": [
+   "audio"
+  ],
+  "name": "Fish Audio: Transcribe 2 Pro",
+  "output": [
+   "transcription"
+  ],
+  "permaslug": "fish-audio/transcribe-2-pro-20261202"
  },
  "google/chirp-3": {
   "input": [
@@ -2734,9 +2897,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.0425,
-   "input": 0.0765,
-   "output": 0.255
+   "cache_read": 0.0375,
+   "input": 0.0675,
+   "output": 0.225
   }
  },
  "google/gemma-4-31b-it": {
@@ -2824,9 +2987,8 @@
   ],
   "permaslug": "gryphe/mythomax-l2-13b",
   "price": {
-   "cache_read": 0.2,
-   "input": 0.3,
-   "output": 0.5
+   "input": 0.08,
+   "output": 0.11
   }
  },
  "hexgrad/kokoro-82m": {
@@ -3056,9 +3218,9 @@
   ],
   "permaslug": "inclusionai/ling-3.1-flash-20261002",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.075,
-   "output": 0.225
+   "cache_read": 0.06,
+   "input": 0.3,
+   "output": 0.9
   }
  },
  "inclusionai/ling-3.2-air": {
@@ -3448,6 +3610,7 @@
   }
  },
  "mancer/weaver": {
+  "delisted": "2026-12-05",
   "input": [
    "text"
   ],
@@ -3612,7 +3775,6 @@
   "permaslug": "meta/muse-ember-20261109",
   "price": {
    "cache_read": 0.004,
-   "cache_write": 0.125,
    "input": 0.1,
    "output": 0.5
   }
@@ -3914,6 +4076,20 @@
    "output": 0
   }
  },
+ "microsoft/mai-transcribe-2.5": {
+  "input": [
+   "audio"
+  ],
+  "name": "Microsoft AI: MAI-Transcribe 2.5",
+  "output": [
+   "transcription"
+  ],
+  "permaslug": "microsoft/mai-transcribe-2.5-20261203",
+  "price": {
+   "input": 100000,
+   "output": 0
+  }
+ },
  "microsoft/mai-voice-2": {
   "input": [
    "text"
@@ -4145,6 +4321,23 @@
    "cache_read": 0.015,
    "input": 0.15,
    "output": 0.6
+  }
+ },
+ "minimax/minimax-m4": {
+  "input": [
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "MiniMax: MiniMax M4",
+  "output": [
+   "text"
+  ],
+  "permaslug": "minimax/minimax-m4-20261203",
+  "price": {
+   "cache_read": 0.05,
+   "input": 0.8,
+   "output": 3.1
   }
  },
  "minimax/speech-2.8-hd": {
@@ -4836,6 +5029,7 @@
   }
  },
  "moonshotai/kimi-k2-0905": {
+  "delisted": "2026-12-05",
   "hf": "moonshotai/Kimi-K2-Instruct-0905",
   "input": [
    "text"
@@ -4874,8 +5068,9 @@
   ],
   "permaslug": "moonshotai/kimi-k2.5-0127",
   "price": {
-   "input": 0.6,
-   "output": 3
+   "cache_read": 0.15,
+   "input": 0.5,
+   "output": 2.5
   }
  },
  "moonshotai/kimi-k2.6": {
@@ -4890,9 +5085,9 @@
   ],
   "permaslug": "moonshotai/kimi-k2.6-20260420",
   "price": {
-   "cache_read": 0.15,
-   "input": 0.65,
-   "output": 3.41
+   "cache_read": 0.16,
+   "input": 0.95,
+   "output": 4
   }
  },
  "moonshotai/kimi-k2.7-code": {
@@ -4927,7 +5122,7 @@
   "price": {
    "cache_read": 0.182,
    "input": 0.192,
-   "output": 16
+   "output": 15.9
   }
  },
  "moonshotai/kimi-k3.1-pro": {
@@ -5318,8 +5513,8 @@
   ],
   "permaslug": "nvidia/nemotron-3.5-lightning-20260807",
   "price": {
-   "cache_read": 0.01,
-   "input": 0.05,
+   "cache_read": 0.03,
+   "input": 0.06,
    "output": 0.16
   }
  },
@@ -5437,6 +5632,7 @@
   }
  },
  "openai/gpt-4-turbo": {
+  "delisted": "2026-12-05",
   "formerly": [
    "openai/gpt-4-turbo:batch"
   ],
@@ -6000,6 +6196,23 @@
    "output": 180
   }
  },
+ "openai/gpt-5.6-cyber": {
+  "input": [
+   "image",
+   "text"
+  ],
+  "name": "OpenAI: GPT-5.6 Cyber",
+  "output": [
+   "text"
+  ],
+  "permaslug": "openai/gpt-5.6-cyber-20260807",
+  "price": {
+   "cache_read": 1.25,
+   "cache_write": 15.625,
+   "input": 12.5,
+   "output": 75
+  }
+ },
  "openai/gpt-5.6-luna": {
   "input": [
    "file",
@@ -6435,6 +6648,7 @@
   }
  },
  "openai/gpt-image-1": {
+  "delisted": "2026-12-05",
   "input": [
    "image",
    "text"
@@ -6560,9 +6774,8 @@
   ],
   "permaslug": "openai/gpt-oss-120b",
   "price": {
-   "cache_read": 0.03,
-   "input": 0.03,
-   "output": 0.187
+   "input": 0.09,
+   "output": 0.36
   }
  },
  "openai/gpt-oss-20b": {
@@ -6629,6 +6842,7 @@
   }
  },
  "openai/o3-mini": {
+  "delisted": "2026-12-05",
   "formerly": [
    "openai/o3-mini:batch"
   ],
@@ -6659,6 +6873,7 @@
   }
  },
  "openai/o4-mini": {
+  "delisted": "2026-12-05",
   "formerly": [
    "openai/o4-mini:batch"
   ],
@@ -7104,6 +7319,34 @@
   "permaslug": "qwen/qwen-audio-3.0-tts-plus-20260723",
   "price": {
    "input": 20,
+   "output": 0
+  }
+ },
+ "qwen/qwen-audio-3.1-tts-flash": {
+  "input": [
+   "text"
+  ],
+  "name": "Qwen: Qwen-Audio-3.1-TTS Flash",
+  "output": [
+   "speech"
+  ],
+  "permaslug": "qwen/qwen-audio-3.1-tts-flash-20261202",
+  "price": {
+   "input": 0.23,
+   "output": 1.87
+  }
+ },
+ "qwen/qwen-audio-3.1-tts-plus": {
+  "input": [
+   "text"
+  ],
+  "name": "Qwen: Qwen-Audio-3.1-TTS Plus",
+  "output": [
+   "speech"
+  ],
+  "permaslug": "qwen/qwen-audio-3.1-tts-plus-20261202",
+  "price": {
+   "input": 30,
    "output": 0
   }
  },
@@ -7602,9 +7845,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.0765,
-   "input": 0.085,
-   "output": 0.125
+   "cache_read": 0.071,
+   "input": 0.079,
+   "output": 0.116
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -7687,9 +7930,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.035,
-   "input": 0.1,
-   "output": 0.89
+   "cache_read": 0.098,
+   "input": 0.109,
+   "output": 0.815
   }
  },
  "qwen/qwen3.6-flash": {
@@ -7881,6 +8124,24 @@
    "output": 0.47
   }
  },
+ "qwen/qwen4-35b-a3b": {
+  "hf": "Qwen/Qwen4-35B-A3B",
+  "input": [
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "Qwen: Qwen4 35B A3B",
+  "output": [
+   "text"
+  ],
+  "permaslug": "qwen/qwen4-35b-a3b-20261203",
+  "price": {
+   "cache_read": 0.003,
+   "input": 0.06,
+   "output": 0.36
+  }
+ },
  "qwen/qwen4-max": {
   "input": [
    "image",
@@ -7915,6 +8176,16 @@
    "input": 0.15,
    "output": 1.875
   }
+ },
+ "recraft/recraft-v2": {
+  "input": [
+   "text"
+  ],
+  "name": "Recraft: Recraft V2",
+  "output": [
+   "image"
+  ],
+  "permaslug": "recraft/recraft-v2-20261203"
  },
  "recraft/recraft-v3": {
   "input": [
@@ -8102,6 +8373,7 @@
   "permaslug": "recraft/recraft-v4.1-vector-20260514"
  },
  "recursive/flint-v1.0": {
+  "delisted": "2026-12-05",
   "formerly": [
    "recursive/flint-v1.0:free"
   ],
@@ -8115,6 +8387,20 @@
   ],
   "permaslug": "recursive/flint-v1.0-20261021"
  },
+ "recursive/flint-v1.1": {
+  "formerly": [
+   "recursive/flint-v1.1:free"
+  ],
+  "hf": "RecursiveSI/flint-v1.1",
+  "input": [
+   "text"
+  ],
+  "name": "Recursive: Flint 1.1",
+  "output": [
+   "text"
+  ],
+  "permaslug": "recursive/flint-v1.1-20261202"
+ },
  "reflection/beam-1.0-501b-a23b": {
   "hf": "reflection/Beam-1.0-501B-A23B",
   "input": [
@@ -8126,8 +8412,8 @@
   ],
   "permaslug": "reflection/beam-1.0-501b-a23b-20261016",
   "price": {
-   "cache_read": 0.05,
-   "input": 0.25,
+   "cache_read": 0.04,
+   "input": 0.3,
    "output": 1
   }
  },
@@ -8241,9 +8527,9 @@
   ],
   "permaslug": "ricursiveai/ripple-65b-preview-20261104",
   "price": {
-   "cache_read": 0.025,
-   "input": 0.1,
-   "output": 0.3
+   "cache_read": 0.02,
+   "input": 0.2,
+   "output": 0.6
   }
  },
  "runway/aleph-2": {
@@ -8331,9 +8617,9 @@
   ],
   "permaslug": "sakana/namazu-20260811",
   "price": {
-   "cache_read": 0.15,
-   "input": 0.95,
-   "output": 4
+   "cache_read": 0.3,
+   "input": 1.9,
+   "output": 6
   }
  },
  "sao10k/l3-lunaris-8b": {
@@ -8582,9 +8868,23 @@
   ],
   "permaslug": "speechify/simba-3.5-20261111",
   "price": {
-   "input": 11.25,
+   "input": 15,
    "output": 0
   }
+ },
+ "stealth/tinsel-alpha": {
+  "input": [
+   "audio",
+   "file",
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "Tinsel Alpha",
+  "output": [
+   "text"
+  ],
+  "permaslug": "stealth/tinsel-alpha"
  },
  "stepfun/step-3.5-flash": {
   "delisted": "2026-11-15",
@@ -8617,6 +8917,7 @@
   }
  },
  "stepfun/step-5": {
+  "hf": "stepfun-ai/Step-5",
   "input": [
    "image",
    "text",
@@ -8634,6 +8935,7 @@
   }
  },
  "stepfun/step-5-preview": {
+  "delisted": "2026-12-05",
   "hf": "stepfun-ai/Step-5-Preview",
   "input": [
    "image",
@@ -8780,9 +9082,9 @@
   ],
   "permaslug": "tencent/hy4-20261104",
   "price": {
-   "cache_read": 0.021,
-   "input": 0.417,
-   "output": 1.2505
+   "cache_read": 0.042,
+   "input": 0.834,
+   "output": 2.501
   }
  },
  "tencent/hy4-flash": {
@@ -9066,6 +9368,7 @@
   "permaslug": "unbiased/pareto-26.9-20260917"
  },
  "undi95/remm-slerp-l2-13b": {
+  "delisted": "2026-12-05",
   "hf": "Undi95/ReMM-SLERP-L2-13B",
   "input": [
    "text"
@@ -9127,6 +9430,7 @@
   }
  },
  "upstage/solar-mini4": {
+  "delisted": "2026-12-05",
   "input": [
    "text"
   ],
@@ -9443,9 +9747,9 @@
   ],
   "permaslug": "xiaomi/mimo-v2.6-flash-mopd-20260927",
   "price": {
-   "cache_read": 0.05,
-   "input": 0.5,
-   "output": 1
+   "cache_read": 0.025,
+   "input": 0.25,
+   "output": 0.5
   }
  },
  "xiaomi/mimo-v2.6-pro": {
@@ -9674,7 +9978,7 @@
   "permaslug": "z-ai/glm-5.3-20260816",
   "price": {
    "cache_read": 0.0689,
-   "input": 0.0699,
+   "input": 0.0697,
    "output": 1.4
   }
  },
@@ -9743,6 +10047,24 @@
    "cache_read": 0.336,
    "input": 1.68,
    "output": 5.28
+  }
+ },
+ "z-ai/glm-5.4": {
+  "hf": "zai-org/GLM-5.4",
+  "input": [
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "Z.ai: GLM 5.4",
+  "output": [
+   "text"
+  ],
+  "permaslug": "z-ai/glm-5.4-20261202",
+  "price": {
+   "cache_read": 0.26,
+   "input": 1.4,
+   "output": 4.4
   }
  },
  "z-ai/glm-5v-turbo": {
@@ -9853,6 +10175,10 @@
  "~perplexity/pplx-decider-latest": {
   "floating": true,
   "name": "Perplexity: Decider Latest"
+ },
+ "~recursive/flint-latest": {
+  "floating": true,
+  "name": "Recursive: Flint Latest"
  },
  "~typesafe/jev-latest": {
   "floating": true,

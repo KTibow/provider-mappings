@@ -2,6 +2,10 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["amazon/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -524,3 +528,7 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 free = true
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"

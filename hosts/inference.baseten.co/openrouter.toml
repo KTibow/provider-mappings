@@ -69,6 +69,11 @@ model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "fp8"
 
+["zai-org/GLM-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "fp8"
+
 # ---------------------------------------------------------------------------
 # Rows below need a person to check them, so they are commented out.
 # Once verified, copy the row (uncommented) into manual.toml.

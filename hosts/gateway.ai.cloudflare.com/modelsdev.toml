@@ -182,6 +182,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax/m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["moonshotai/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

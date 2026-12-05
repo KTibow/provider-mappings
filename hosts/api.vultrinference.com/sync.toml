@@ -43,6 +43,11 @@ model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "nvfp4"
 
+["kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+quant = "mxfp4"
+
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -61,11 +66,6 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 quant = "nvfp4"
-
-["nemotron-3-nano-omni-30b-a3b-reasoning"]
-model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-pin = "pinned"
-quant = "bf16"
 
 ["nemotron-3.5-content-safety"]
 model = "nvidia/nemotron-3.5-content-safety"
@@ -102,6 +102,11 @@ model = "qwen/qwen3.8-flash"
 pin = "pinned"
 quant = "fp8"
 free = true
+
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+quant = "fp8"
 
 ["whisper-large-v3-turbo"]
 model = "openai/whisper-large-v3-turbo"

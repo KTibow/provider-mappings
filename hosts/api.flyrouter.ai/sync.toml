@@ -99,6 +99,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
@@ -237,8 +241,4 @@ pin = "pinned"
 
 ["seedance-2.5"]
 model = "bytedance/seedance-2.5"
-pin = "pinned"
-
-["wan3.0-video"]
-model = "alibaba/wan-3.0"
 pin = "pinned"

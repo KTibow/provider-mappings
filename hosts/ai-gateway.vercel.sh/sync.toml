@@ -87,6 +87,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
+["alibaba/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["alibaba/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -235,6 +239,10 @@ pin = "pinned"
 model = "black-forest-labs/flux-3-video"
 pin = "pinned"
 
+["bfl/flux-3.1-image"]
+model = "black-forest-labs/flux-3-1-image"
+pin = "pinned"
+
 ["bytedance/seed-2.1-turbo"]
 model = "bytedance-seed/seed-2-1-turbo"
 pin = "pinned"
@@ -281,6 +289,10 @@ pin = "pinned"
 
 ["cohere/command-a"]
 model = "cohere/command-a"
+pin = "pinned"
+
+["cohere/embed-v4.0"]
+model = "cohere/embed-v4"
 pin = "pinned"
 
 ["cohere/rerank-v3.5"]
@@ -395,8 +407,21 @@ pin = "pinned"
 model = "fish-audio/s2.1-pro"
 pin = "pinned"
 
+["fish-audio/s3-pro"]
+model = "fish-audio/s3-pro"
+pin = "pinned"
+
+["fish-audio/s3-pro-free"]
+model = "fish-audio/s3-pro"
+pin = "pinned"
+free = true
+
 ["fish-audio/transcribe-1"]
 model = "fish-audio/transcribe-1"
+pin = "pinned"
+
+["fish-audio/transcribe-2-pro"]
+model = "fish-audio/transcribe-2-pro"
 pin = "pinned"
 
 ["google/gemini-2.5-flash"]
@@ -643,6 +668,10 @@ pin = "pinned"
 model = "microsoft/mai-transcribe-2"
 pin = "pinned"
 
+["microsoft/mai-transcribe-2.5"]
+model = "microsoft/mai-transcribe-2.5"
+pin = "pinned"
+
 ["microsoft/mai-voice-2"]
 model = "microsoft/mai-voice-2"
 pin = "pinned"
@@ -689,6 +718,10 @@ pin = "pinned"
 
 ["minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["mistral/mistral-large-3"]
@@ -1020,6 +1053,10 @@ pin = "pinned"
 model = "perplexity/sonar"
 pin = "pinned"
 
+["recraft/recraft-v2"]
+model = "recraft/recraft-v2"
+pin = "pinned"
+
 ["recraft/recraft-v3"]
 model = "recraft/recraft-v3"
 pin = "pinned"
@@ -1056,8 +1093,8 @@ pin = "pinned"
 model = "recraft/recraft-v4.1-utility-pro"
 pin = "pinned"
 
-["recursive/flint-v1.0"]
-model = "recursive/flint-v1.0"
+["recursive/flint-v1.1"]
+model = "recursive/flint-v1.1"
 pin = "pinned"
 
 ["reflection/beam"]
@@ -1130,6 +1167,10 @@ pin = "pinned"
 
 ["spacexai/grok-imagine-video-1.5-lite"]
 model = "x-ai/grok-imagine-video-1.5-lite"
+pin = "pinned"
+
+["stealth/tinsel-alpha"]
+model = "stealth/tinsel-alpha"
 pin = "pinned"
 
 ["stepfun/step-3.7-flash"]
@@ -1274,6 +1315,10 @@ pin = "pinned"
 
 ["zai/glm-5.3-flashx-legal"]
 model = "z-ai/glm-5.3-flashx-legal"
+pin = "pinned"
+
+["zai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["zai/glm-5v-turbo"]

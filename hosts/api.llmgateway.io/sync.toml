@@ -331,6 +331,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-prime"
 pin = "pinned"
 
+["glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
@@ -507,10 +511,6 @@ pin = "pinned"
 model = "openai/gpt-transcribe"
 pin = "pinned"
 
-["granite-4.2-8b"]
-model = "ibm-granite/granite-4.2-8b"
-pin = "pinned"
-
 ["grok-4"]
 model = "x-ai/grok-4"
 pin = "pinned"
@@ -533,10 +533,6 @@ pin = "pinned"
 
 ["grok-4-7"]
 model = "x-ai/grok-4.7"
-pin = "pinned"
-
-["grok-build-0-1"]
-model = "x-ai/grok-build-0.1"
 pin = "pinned"
 
 ["grok-imagine-image"]
@@ -641,18 +637,6 @@ pin = "pinned"
 
 ["ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
-pin = "pinned"
-
-["llama-3.1-70b-instruct"]
-model = "meta-llama/llama-3.1-70b-instruct"
-pin = "pinned"
-
-["llama-4-maverick-17b-instruct"]
-model = "meta-llama/llama-4-maverick"
-pin = "pinned"
-
-["llama-4-scout-17b-instruct"]
-model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
 ["lyria-3-clip-preview"]
@@ -943,6 +927,10 @@ pin = "pinned"
 model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"
 
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -1009,6 +997,10 @@ pin = "pinned"
 
 ["step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["step-5-preview"]

@@ -355,6 +355,10 @@ pin = "pinned"
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
+["ricursiveai/ripple-65b-preview"]
+model = "ricursiveai/ripple-65b-preview"
+pin = "pinned"
+
 ["x-ai/grok-4.20"]
 model = "x-ai/grok-4.20"
 pin = "pinned"

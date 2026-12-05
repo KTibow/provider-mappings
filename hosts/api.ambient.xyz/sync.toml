@@ -3,26 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["google/gemma-4-26b-a4b-it"]
-model = "google/gemma-4-26b-a4b-it"
-pin = "pinned"
-quant = "nvfp4"
-
 ["minimax/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
-
-["qwen/qwen3-30b-a3b-instruct-2507"]
-model = "qwen/qwen3-30b-a3b-instruct-2507"
-pin = "pinned"
-quant = "fp8"
-
-["qwen/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
-pin = "pinned"
-quant = "fp8"
-
-["qwen/qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-quant = "fp8"

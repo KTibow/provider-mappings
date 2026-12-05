@@ -1486,6 +1486,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["doubleword/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["doubleword/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -1689,6 +1693,10 @@ pin = "pinned"
 model = "meta/muse-wonder"
 pin = "pinned"
 
+["minimaxi/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistral/glm-5-2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -1696,6 +1704,11 @@ pin = "pinned"
 ["mistral/glm-5-3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
+
+["mistral/glm-5-4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "fp8"
 
 ["mistral/mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
@@ -2096,6 +2109,10 @@ model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "fp4"
 
+["sference/mammoth-1"]
+model = "baseten/mammoth-1"
+pin = "pinned"
+
 ["tencent/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -2209,6 +2226,11 @@ pin = "pinned"
 ["tensorx/qwen3.8-flash-next"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
+
+["tensorx/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+quant = "bf16"
 
 ["thinkingmachines/inkling"]
 model = "thinkingmachines/inkling"
@@ -2347,10 +2369,6 @@ model = "anthropic/claude-opus-5"
 pin = "pinned"
 
 ["vertex/claude-sonnet-4-5"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
-["vertex/claude-sonnet-4-5@europe-west1"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
@@ -2783,3 +2801,8 @@ quant = "fp8"
 ["zai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
+
+["zai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "fp8"

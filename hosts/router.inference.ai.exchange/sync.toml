@@ -103,10 +103,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
-["claude-opus-4-5-20251101"]
-model = "anthropic/claude-opus-4.5"
-pin = "pinned"
-
 ["claude-opus-4-5:thinking"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
@@ -411,14 +407,6 @@ pin = "pinned"
 model = "google/gemini-2.5-flash-lite"
 pin = "pinned"
 
-["gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
-pin = "pinned"
-
-["gemini-2.5-pro-preview-06-05"]
-model = "google/gemini-2.5-pro-preview"
-pin = "pinned"
-
 ["gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
@@ -633,6 +621,10 @@ pin = "pinned"
 
 ["glm-5.3:thinking"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["glm-5:thinking"]
@@ -854,6 +846,14 @@ mode = "pro"
 model = "~openai/gpt-astra-latest"
 pin = "floating"
 
+["gpt-audio"]
+model = "openai/gpt-audio"
+pin = "pinned"
+
+["gpt-audio-2025-08-28"]
+model = "openai/gpt-audio"
+pin = "pinned"
+
 ["gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -940,10 +940,6 @@ pin = "pinned"
 
 ["happyhorse-1-1"]
 model = "alibaba/happyhorse-1.1"
-pin = "pinned"
-
-["hermes-4-405b"]
-model = "nousresearch/hermes-4-405b"
 pin = "pinned"
 
 ["hy3"]
@@ -1074,10 +1070,6 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
-["ling-3.2-flash"]
-model = "inclusionai/ling-3.2-flash"
-pin = "pinned"
-
 ["lingsante-3.1-air-vl"]
 model = "inclusionai/lingsante-3.1-air-vl"
 pin = "pinned"
@@ -1178,6 +1170,10 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
 pin = "pinned"
 
+["minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["ministral-14b-2512"]
 model = "mistralai/ministral-14b-2512"
 pin = "pinned"
@@ -1199,6 +1195,10 @@ model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
 ["mistral-large-4-1t-a52b"]
+model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
+["mistral-large-4.0"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
@@ -1366,10 +1366,6 @@ pin = "pinned"
 model = "amazon/nova-pro-v1"
 pin = "pinned"
 
-["nvidia-nemotron-3-nano-30b-a3b-bf16"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
-pin = "pinned"
-
 ["nvidia-nemotron-3-super-120b-a12b-fp8"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
@@ -1391,6 +1387,10 @@ model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
 ["o3"]
+model = "openai/o3"
+pin = "pinned"
+
+["o3-2025-04-16"]
 model = "openai/o3"
 pin = "pinned"
 
@@ -1434,10 +1434,6 @@ pin = "pinned"
 model = "orcacyber/orcacyber-zero-1.5"
 pin = "pinned"
 
-["particle-1"]
-model = "particle-ai/particle-1"
-pin = "pinned"
-
 ["perceptron-mk1"]
 model = "perceptron/perceptron-mk1"
 pin = "pinned"
@@ -1472,6 +1468,10 @@ pin = "pinned"
 
 ["qwen-2.5-72b-instruct"]
 model = "qwen/qwen-2.5-72b-instruct"
+pin = "pinned"
+
+["qwen-audio-3-1-tts-plus"]
+model = "qwen/qwen-audio-3.1-tts-plus"
 pin = "pinned"
 
 ["qwen-plus"]
@@ -1726,10 +1726,6 @@ pin = "pinned"
 model = "rekaai/reka-edge"
 pin = "pinned"
 
-["remm-slerp-l2-13b"]
-model = "undi95/remm-slerp-l2-13b"
-pin = "pinned"
-
 ["ripple-65b-preview"]
 model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"
@@ -1806,14 +1802,6 @@ pin = "pinned"
 model = "upstage/solar-mini-4-5"
 pin = "pinned"
 
-["solar-mini4"]
-model = "upstage/solar-mini4"
-pin = "pinned"
-
-["solar-mini4:thinking"]
-model = "upstage/solar-mini4"
-pin = "pinned"
-
 ["solar-pro-4-contributor"]
 model = "upstage/solar-pro-4-contributor"
 pin = "pinned"
@@ -1830,12 +1818,24 @@ pin = "pinned"
 model = "upstage/solar-pro4"
 pin = "pinned"
 
+["sonar"]
+model = "perplexity/sonar"
+pin = "pinned"
+
+["sonar-pro"]
+model = "perplexity/sonar-pro"
+pin = "pinned"
+
 ["stable-diffusion-3.5-large"]
 model = "stabilityai/stable-diffusion-3.5-large"
 pin = "pinned"
 
 ["step-3.7-flash:thinking"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["step-5-preview"]
@@ -1868,6 +1868,14 @@ pin = "pinned"
 
 ["venice-uncensored"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+pin = "pinned"
+
+["veo3.1"]
+model = "google/veo-3.1"
+pin = "pinned"
+
+["veo3.1-fast"]
+model = "google/veo-3.1-fast"
 pin = "pinned"
 
 ["voxtral-mini-2602"]

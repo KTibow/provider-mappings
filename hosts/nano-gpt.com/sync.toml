@@ -11,8 +11,24 @@ pin = "pinned"
 model = "meta-llama/llama-3.1-8b-instruct"
 pin = "pinned"
 
+["TEE/deepseek-v3.2"]
+model = "deepseek/deepseek-v3.2"
+pin = "pinned"
+
 ["TEE/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["TEE/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["TEE/deepseek-v4.1-flash-1017-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["TEE/ergo-1.0"]
+model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["TEE/gemma-4-31b-it"]
@@ -71,6 +87,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["TEE/qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
 ["TEE/qwen3.6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
@@ -109,6 +129,10 @@ pin = "pinned"
 
 ["aion-labs/aion-rp-llama-3.1-8b"]
 model = "aion-labs/aion-rp-llama-3.1-8b"
+pin = "pinned"
+
+["amazon/ergo-1.0"]
+model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["amazon/nova-2-lite-v1"]
@@ -507,6 +531,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
+["inclusionai/ling-3.2-air"]
+model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
 ["inclusionai/lingsante-3.1-air-vl"]
 model = "inclusionai/lingsante-3.1-air-vl"
 pin = "pinned"
@@ -623,6 +651,10 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistralai/codestral-2508"]
 model = "mistralai/codestral-2508"
 pin = "pinned"
@@ -701,6 +733,10 @@ pin = "pinned"
 
 ["moondream/moondream3.1-9b-a2b"]
 model = "moondream/moondream3.1-9b-a2b"
+pin = "pinned"
+
+["moonshotai/Kimi-K2-Instruct-0905"]
+model = "moonshotai/kimi-k2-0905"
 pin = "pinned"
 
 ["moonshotai/kimi-k2.5"]
@@ -1245,6 +1281,10 @@ pin = "floating"
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -1283,6 +1323,10 @@ pin = "pinned"
 
 ["stepfun/step-3.7-flash:thinking"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["stepfun/step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["stepfun/step-5-preview"]
@@ -1343,14 +1387,6 @@ pin = "pinned"
 
 ["upstage/solar-mini-4-5:thinking"]
 model = "upstage/solar-mini-4-5"
-pin = "pinned"
-
-["upstage/solar-mini4"]
-model = "upstage/solar-mini4"
-pin = "pinned"
-
-["upstage/solar-mini4:thinking"]
-model = "upstage/solar-mini4"
 pin = "pinned"
 
 ["upstage/solar-pro-4-contributor"]
@@ -1523,6 +1559,14 @@ pin = "pinned"
 
 ["z-ai/glm-5.3:thinking"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["z-ai/glm-5.4:thinking"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["z-ai/glm-5:thinking"]
