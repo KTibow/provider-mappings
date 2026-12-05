@@ -280,6 +280,12 @@ name = "MiniMax: MiniMax M2.7 Highspeed"
 # (2026-11-11). Operations a host sells separately (text-to-video, image-to-video,
 # edit, ...) are one model; the vendor is the model's maker.
 
+["abliteration-ai/abliterated-model"]
+name = "Abliterated Model"
+
+["abliteration-ai/abliterated-model-large"]
+name = "Abliterated Model Large"
+
 ["abliteration-ai/abliterated-model-large-flash"]
 name = "Abliterated Model Large Flash"
 surplus_legacy = ["abliteration-abliterated-model-large-flash"]
@@ -1279,6 +1285,50 @@ surplus_legacy = ["tts-xai-v1"]
 name = "Firered Image (image-to-image)"
 
 ["z-ai/glm-5.3-uncensored"]
+
+# De-censored models: "uncensored", "abliterated", "heretic" and "obliterated"
+# are one category (abliteration is the usual way to uncensor; Heretic automates
+# it), and the matcher reads them all as "uncensored". "<base>-uncensored" is a
+# bucket: every de-censored build of that exact base, whoever made it, on every
+# host that calls it that. Builds differ by maker, so no host's build defines the
+# bucket. A named product (Venice Uncensored 1.2, Abliterated Large v2) is not a
+# bucket of its base; it keeps its own id. A bucket is declared once two hosts
+# list it, or one documents the base and method; then every host's id joins it.
+# Not for closed models: "claude-opus-4.6-uncensored" is a wrapper, not weights.
+
+["amazon/ergo-1.0-uncensored"]
+name = "Amazon Ergo 1.0 Uncensored"
+
+["google/gemma-4-26b-a4b-it-uncensored"]
+name = "Gemma 4 26B A4B Uncensored"
+aliases = ["gemma-4-26b-a4b-uncensored"]
+
+["google/gemma-4-31b-it-uncensored"]
+name = "Gemma 4 31B Uncensored"
+
+["inclusionai/ling-3.1-flash-uncensored"]
+name = "Ling 3.1 Flash Uncensored"
+
+["meta-llama/llama-3.3-70b-instruct-uncensored"]
+name = "Llama 3.3 70B Instruct Uncensored"
+
+["moonshotai/kimi-k3.1-pro-uncensored"]
+name = "Kimi K3.1 Pro Uncensored"
+
+["qwen/qwen3.8-27b-uncensored"]
+name = "Qwen3.8 27B Uncensored"
+
+["tencent/hy4-uncensored"]
+name = "Hy4 Uncensored"
+
+["thinkingmachines/inkling-2-mini-uncensored"]
+name = "Inkling 2 Mini Uncensored"
+
+["xiaomi/mimo-v2.6-flash-uncensored"]
+name = "MiMo V2.6 Flash Uncensored"
+
+["z-ai/glm-5.3-flash-uncensored"]
+name = "GLM 5.3 Flash Uncensored"
 
 # models.dev's canonical id for Mistral Large 4 ("mistral-large-4", "mistral-large-4-0-8")
 # is OpenRouter's mistral-large-4-0 ("Mistral: Mistral Large 4").

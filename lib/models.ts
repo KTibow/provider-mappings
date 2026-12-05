@@ -487,6 +487,14 @@ export function normalizedForms(id: string): string[] {
 }
 
 /**
+ * "Abliterated", "obliterated" and "heretic" builds are uncensored ones: one
+ * category, so "deepseek-v4.1-flash-1017-abliterated" is the
+ * "deepseek-v4.1-flash-1017-uncensored" bucket. Each such id is a de-censored
+ * build of its base model, whoever made it (see model-aliases.toml).
+ */
+export const uncensoredWord = (id: string): string => id.replace(/(?<![a-z])(abliterated|obliterated|heretic)(?![a-z])/gi, 'uncensored')
+
+/**
  * An id without the routing decorations routers add: a region ("…@eu",
  * "…@us-east-1"; a version pin like "@20250929" starts with a digit and stays),
  * a context window ("…[1m]"), a reasoning switch ("…:thinking": models reason
@@ -499,7 +507,7 @@ export function normalizedForms(id: string): string[] {
  * (sometimes a separate editing model).
  */
 export function undecorate(id: string): string {
-  const s = id
+  const s = uncensoredWord(id)
     .trim()
     .replace(/\[\d+[km]\]$/i, '')
     .replace(/:thinking$/i, '')
@@ -633,8 +641,8 @@ export const reasoningOff = (id: string): boolean => words(shortName(id)).has('n
 
 export function tierMismatch(nativeId: string, canonical: string): string | undefined {
   if (OFF.test(nativeId.slice(nativeId.lastIndexOf('/') + 1)) && !OFF.test(shortName(canonical))) return 'non'
-  const c = words(shortName(canonical))
-  for (const w of words(nativeId.slice(nativeId.lastIndexOf('/') + 1))) if (TIER_WORDS.has(w) && !c.has(w)) return w
+  const c = words(uncensoredWord(shortName(canonical)))
+  for (const w of words(uncensoredWord(nativeId.slice(nativeId.lastIndexOf('/') + 1)))) if (TIER_WORDS.has(w) && !c.has(w)) return w
   return undefined
 }
 

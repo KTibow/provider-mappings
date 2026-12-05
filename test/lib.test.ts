@@ -70,6 +70,15 @@ test('tier words block heuristic folding', () => {
   assert.equal(tierMismatch('infer/claude-opus-5-5:low-cost', 'anthropic/claude-opus-5.5'), 'cost')
 })
 
+test('abliterated, obliterated and heretic builds are the uncensored bucket', () => {
+  assert.equal(undecorate('pqhaz/DeepSeek-V4.1-Flash-1017-heretic'), 'pqhaz/DeepSeek-V4.1-Flash-1017-uncensored')
+  assert.equal(undecorate('OBLITERATUS/Qwen3.8-27B-OBLITERATED'), 'OBLITERATUS/Qwen3.8-27B-uncensored')
+  assert.equal(tierMismatch('glm-5.3-abliterated', 'z-ai/glm-5.3-uncensored'), undefined)
+  assert.equal(tierMismatch('glm-5.3-abliterated', 'z-ai/glm-5.3'), 'uncensored') // never the base model
+  assert.equal(tierMismatch('glm-4.7-flash-heretic', 'olafangensan/glm-4.7-flash-heretic'), undefined)
+  assert.equal(undecorate('abliteration-ai/abliterated-model'), 'abliteration-ai/uncensored-model') // only a fallback candidate: the id itself matches first
+})
+
 test('a reasoning mode OpenRouter lists as a model is that model', () => {
   const m = (id: string, description: string) => ({ id, canonical_slug: `${id}-20261117`, description, pricing: { prompt: '0.000002', completion: '0.00001', input_cache_read: '0.0000001' } }) as Parameters<typeof toCatalog>[0][number]
   const c = toCatalog([
@@ -254,7 +263,7 @@ test('routing decorations are not part of the model', () => {
 })
 
 test('fine-tunes and host variants are not their base model', () => {
-  assert.equal(tierMismatch('deepseek-v4.1-flash-1017-abliterated', 'deepseek/deepseek-v4.1-flash-1017'), 'abliterated')
+  assert.equal(tierMismatch('deepseek-v4.1-flash-1017-abliterated', 'deepseek/deepseek-v4.1-flash-1017'), 'uncensored')
   assert.equal(tierMismatch('glm-4.7:web', 'z-ai/glm-4.7'), 'web')
   assert.equal(tierMismatch('minimax/minimax-m2.1-lightning', 'minimax/minimax-m2.1'), 'lightning')
   assert.equal(tierMismatch('nvidia/nemotron-3.5-lightning', 'nvidia/nemotron-3.5-lightning'), undefined)
