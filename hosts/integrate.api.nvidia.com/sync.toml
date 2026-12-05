@@ -51,6 +51,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
+["perplexity-ai/pplx-decider-v1.3"]
+model = "perplexity/pplx-decider-v1.3"
+pin = "pinned"
+
 ["stepfun-ai/step-5-preview"]
 model = "stepfun/step-5-preview"
 pin = "pinned"

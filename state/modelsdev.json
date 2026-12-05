@@ -773,6 +773,9 @@
       "nvidia/synthetic-video-detector",
       "qwen/qwen-image-edit"
     ],
+    "kenari.id": [
+      "qwen4-35b-a3b-uncensored"
+    ],
     "llm.chutes.ai": [
       "google/gemma-4-31B-turbo-TEE",
       "zai-org/GLM-5.2-Fast"

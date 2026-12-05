@@ -15,12 +15,12 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
-["Qwen/Qwen3-14B"]
-model = "qwen/qwen3-14b"
-pin = "pinned"
-
 ["Qwen/Qwen3-Coder-Next"]
 model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
+["Qwen/Qwen3-Embedding-8B"]
+model = "qwen/qwen3-embedding-8b"
 pin = "pinned"
 
 ["Qwen/Qwen3.5-9B"]
@@ -33,6 +33,10 @@ pin = "pinned"
 
 ["Qwen/Qwen3.8-27B"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["Qwen/Qwen3.8-Flash-Next"]
+model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
 ["RadixArk/DaisyRose-27B"]

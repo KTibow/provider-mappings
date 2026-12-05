@@ -7,11 +7,6 @@ model = "amazon/ergo-1.0"
 pin = "pinned"
 quant = "mxfp4"
 
-["Qwen/Qwen3.8-Flash-Next"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-quant = "fp8"
-
 ["Qwen/Qwen4-35B-A3B"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"

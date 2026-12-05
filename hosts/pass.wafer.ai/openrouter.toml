@@ -17,6 +17,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "mxfp4"
 
+["Ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+quant = "mxfp4"
+
 ["GLM-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"

@@ -874,14 +874,6 @@ mode = "pro"
 model = "~openai/gpt-astra-latest"
 pin = "floating"
 
-["gpt-audio"]
-model = "openai/gpt-audio"
-pin = "pinned"
-
-["gpt-audio-2025-08-28"]
-model = "openai/gpt-audio"
-pin = "pinned"
-
 ["gpt-audio-mini"]
 model = "openai/gpt-audio-mini"
 pin = "pinned"
@@ -1878,14 +1870,6 @@ pin = "pinned"
 model = "upstage/solar-pro4"
 pin = "pinned"
 
-["sonar"]
-model = "perplexity/sonar"
-pin = "pinned"
-
-["sonar-pro"]
-model = "perplexity/sonar-pro"
-pin = "pinned"
-
 ["stable-diffusion-3.5-large"]
 model = "stabilityai/stable-diffusion-3.5-large"
 pin = "pinned"
@@ -1928,10 +1912,6 @@ pin = "pinned"
 
 ["venice-uncensored"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
-pin = "pinned"
-
-["veo3.1"]
-model = "google/veo-3.1"
 pin = "pinned"
 
 ["voxtral-mini-2602"]

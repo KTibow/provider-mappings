@@ -23,6 +23,34 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["bytedance-seed/seed-2.0-mini"]
+model = "bytedance-seed/seed-2.0-mini"
+pin = "pinned"
+
+["bytedance-seed/seed-2.1-turbo"]
+model = "bytedance-seed/seed-2-1-turbo"
+pin = "pinned"
+
+["cohere/command-a-plus"]
+model = "cohere/command-a-plus"
+pin = "pinned"
+
+["deepseek/deepseek-r1"]
+model = "deepseek/deepseek-r1"
+pin = "pinned"
+
+["deepseek/deepseek-v3.2"]
+model = "deepseek/deepseek-v3.2"
+pin = "pinned"
+
+["deepseek/deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
+["deepseek/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
 ["deepseek/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -51,6 +79,82 @@ pin = "pinned"
 model = "google/gemini-4-carbon"
 pin = "pinned"
 
+["google/gemma-4-26b-a4b"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
+["google/gemma-4-31b"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["inclusionai/ling-3.0-flash"]
+model = "inclusionai/ling-3.0-flash"
+pin = "pinned"
+
+["meta-llama/llama-4-maverick"]
+model = "meta-llama/llama-4-maverick"
+pin = "pinned"
+
+["meta/muse-ember"]
+model = "meta/muse-ember"
+pin = "pinned"
+
+["meta/muse-spark-1.3"]
+model = "meta/muse-spark-1.3"
+pin = "pinned"
+
+["meta/muse-wonder"]
+model = "meta/muse-wonder"
+pin = "pinned"
+
+["minimax/minimax-m3"]
+model = "minimax/minimax-m3"
+pin = "pinned"
+
+["minimax/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
+["mistral/mistral-large-4"]
+model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
+["mistral/mistral-medium-3.5"]
+model = "mistralai/mistral-medium-3-5"
+pin = "pinned"
+
+["mistral/mistral-small-4"]
+model = "mistralai/mistral-small-2603"
+pin = "pinned"
+
+["moonshotai/kimi-k2.7-code"]
+model = "moonshotai/kimi-k2.7-code"
+pin = "pinned"
+
+["moonshotai/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["nvidia/nemotron-3-ultra"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+
+["nvidia/nemotron-3.5-lightning"]
+model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+
+["nvidia/nemotron-3.5-super-vl"]
+model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
 ["openai/gpt-6-astra"]
 model = "openai/gpt-6-astra"
 pin = "pinned"
@@ -67,14 +171,90 @@ pin = "pinned"
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
+["openai/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["openai/gpt-oss-20b"]
+model = "openai/gpt-oss-20b"
+pin = "pinned"
+
+["qwen/qwen3-coder-next"]
+model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
+["qwen/qwen3.5-397b-a17b"]
+model = "qwen/qwen3.5-397b-a17b"
+pin = "pinned"
+
 ["qwen/qwen3.7-flash"]
 model = "qwen/qwen3.7-flash"
+pin = "pinned"
+
+["qwen/qwen3.7-max"]
+model = "qwen/qwen3.7-max"
 pin = "pinned"
 
 ["qwen/qwen3.7-plus"]
 model = "qwen/qwen3.7-plus"
 pin = "pinned"
 
+["qwen/qwen3.8-2.4t-a95b"]
+model = "qwen/qwen3.8-2.4t-a95b"
+pin = "pinned"
+
+["qwen/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["qwen/qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["qwen/qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+
+["qwen/qwen3.8-max-prime"]
+model = "qwen/qwen3.8-max-prime"
+pin = "pinned"
+
+["qwen/qwen3.8-omni-flash"]
+model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["qwen/qwen4-max"]
+model = "qwen/qwen4-max"
+pin = "pinned"
+
+["stepfun/step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
+["tencent/hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+
+["tencent/hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+
+["x-ai/grok-4.3"]
+model = "x-ai/grok-4.3"
+pin = "pinned"
+
+["x-ai/grok-4.7"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+
 ["xiaomi/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
+["xiaomi/mimo-v2.6-pro"]
+model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"

@@ -218,11 +218,6 @@ pin = "pinned"
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
 
-["gemini-2.5-flash:free"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-free = true
-
 ["gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
 pin = "pinned"
@@ -681,15 +676,5 @@ free = true
 
 ["voyage-code-4:free"]
 model = "mongodb/voyage-code-4"
-pin = "pinned"
-free = true
-
-["whisper-large-v3-turbo:free"]
-model = "openai/whisper-large-v3-turbo"
-pin = "pinned"
-free = true
-
-["whisper-large-v3:free"]
-model = "openai/whisper-large-v3"
 pin = "pinned"
 free = true

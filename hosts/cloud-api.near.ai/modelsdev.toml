@@ -114,6 +114,14 @@ pin = "pinned"
 model = "google/gemini-4-carbon"
 pin = "pinned"
 
+["google/gemini-4-hydrogen"]
+model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["google/gemini-4-neon"]
+model = "google/gemini-4-neon"
+pin = "pinned"
+
 ["moonshotai/kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"
@@ -176,6 +184,10 @@ pin = "pinned"
 
 ["openai/gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
+pin = "pinned"
+
+["openai/gpt-5.6-terra"]
+model = "openai/gpt-5.6-terra"
 pin = "pinned"
 
 ["openai/gpt-6-astra"]

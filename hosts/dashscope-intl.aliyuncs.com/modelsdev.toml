@@ -22,6 +22,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-prime"
 pin = "pinned"
 
+["glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

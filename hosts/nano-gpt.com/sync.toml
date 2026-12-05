@@ -19,10 +19,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["TEE/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-
 ["TEE/deepseek-v4.1-flash-1017-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
@@ -75,10 +71,6 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
-["TEE/inkling-2-mini-uncensored"]
-model = "thinkingmachines/inkling-2-mini-uncensored"
-pin = "pinned"
-
 ["TEE/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
@@ -101,6 +93,10 @@ pin = "pinned"
 
 ["TEE/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["TEE/qwen3.8-27b-uncensored-fp8"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["abliteration-ai/abliterated-model"]
@@ -549,14 +545,6 @@ pin = "pinned"
 
 ["inclusionai/ling-3.0-flash:thinking"]
 model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
-["inclusionai/ling-3.0-tiny"]
-model = "inclusionai/ling-3.0-tiny"
-pin = "pinned"
-
-["inclusionai/ling-3.0-tiny:thinking"]
-model = "inclusionai/ling-3.0-tiny"
 pin = "pinned"
 
 ["inclusionai/ling-3.1-flash"]

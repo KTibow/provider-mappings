@@ -1039,10 +1039,6 @@ pin = "pinned"
 model = "openai/o3-pro"
 pin = "pinned"
 
-["open-mistral-nemo-2407"]
-model = "mistralai/mistral-nemo"
-pin = "pinned"
-
 ["open-mixtral-8x22b"]
 model = "mistralai/mixtral-8x22b-instruct"
 pin = "pinned"

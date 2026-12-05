@@ -383,11 +383,6 @@ model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 quant = "fp16"
 
-["deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-quant = "fp16"
-
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -754,6 +749,16 @@ model = "openai/gpt-5-nano"
 pin = "pinned"
 quant = "fp16"
 
+["gpt-5.2"]
+model = "openai/gpt-5.2"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-5.3-codex"]
+model = "openai/gpt-5.3-codex"
+pin = "pinned"
+quant = "fp16"
+
 ["gpt-5.4-image-2"]
 model = "openai/gpt-5.4-image-2"
 pin = "pinned"
@@ -1061,6 +1066,11 @@ quant = "fp16"
 
 ["qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+quant = "fp16"
+
+["qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
 pin = "pinned"
 quant = "fp16"
 

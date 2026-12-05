@@ -1,6 +1,16 @@
 {
   "conflicts": [],
   "unlisted": {
+    "ai-gateway.kilo.ai": [
+      "mistralai/devstral-2512",
+      "mistralai/mistral-large",
+      "mistralai/mistral-large-2407",
+      "mistralai/mistral-saba",
+      "mistralai/mixtral-8x22b-instruct",
+      "openai/gpt-3.5-turbo-0613",
+      "openai/gpt-3.5-turbo-16k",
+      "openai/gpt-4"
+    ],
     "aihubmix.com": [
       "gemini-2.5-pro",
       "gpt-image-1.5",
@@ -829,8 +839,7 @@
       "anthropic/claude-haiku-5.5"
     ],
     "api.unorouter.com": [
-      "gemma-4-31b-it:free",
-      "glm-4.5-flash:free"
+      "gemma-4-31b-it:free"
     ],
     "api.uplinkswitch.com": [
       "gpt-5.5"
@@ -874,8 +883,11 @@
       "trendyol-asure-12b"
     ],
     "nano-gpt.com": [
+      "TEE/deepseek-v4.1-flash-1017",
+      "TEE/inkling-2-mini-uncensored",
       "TEE/qwen3.6-27b",
-      "TEE/qwen3.8-27b-uncensored-fp8"
+      "inclusionai/ling-3.0-tiny",
+      "inclusionai/ling-3.0-tiny:thinking"
     ],
     "oai.endpoints.kepler.ai.cloud.ovh.net": [
       "deepseek-v4.1-flash-1017",
@@ -972,16 +984,28 @@
       "step-5-preview-free",
       "trinity-large-preview-free"
     ],
+    "openrouter.ai": [
+      "mistralai/devstral-2512",
+      "mistralai/mistral-large",
+      "mistralai/mistral-large-2407",
+      "mistralai/mistral-saba",
+      "mistralai/mixtral-8x22b-instruct",
+      "openai/gpt-3.5-turbo-0613",
+      "openai/gpt-3.5-turbo-16k",
+      "openai/gpt-4"
+    ],
+    "pass.wafer.ai": [
+      "Ergo"
+    ],
     "routellm.abacus.ai": [
       "moonshotai/Kimi-K2.7-Code"
     ],
     "router.huggingface.co": [
-      "Qwen/Qwen3-30B-A3B-Instruct-2507",
       "Qwen/Qwen3-Embedding-4B",
       "Qwen/Qwen3-Embedding-8B",
+      "Qwen/Qwen3.8-Flash-Next",
       "Undi95/ReMM-SLERP-L2-13B",
-      "anthracite-org/magnum-v4-72b",
-      "ibm-granite/granite-4.2-8b"
+      "anthracite-org/magnum-v4-72b"
     ],
     "router.requesty.ai": [
       "claude-fable-5",
@@ -2760,6 +2784,7 @@
       "gpt-oss-20b:latest",
       "gpt-oss-safeguard:latest",
       "hermes-4-405b:latest",
+      "inkling-2-mini:latest",
       "inkling-2-small:latest",
       "kimi-k2:latest",
       "kimi-k3:latest",
@@ -2806,6 +2831,7 @@
       "qwen-3-guard-0.6b:latest",
       "qwen-3-guard-8b:latest",
       "qwen-3-vl-235b:latest",
+      "qwen-4-35b:latest",
       "qwen3guard-gen-0.6b",
       "qwen3guard-gen-8b",
       "voxtral-small:latest"
@@ -3023,6 +3049,7 @@
       "olmocr-7b-0725-fp8",
       "open-mistral-7b",
       "open-mistral-nemo",
+      "open-mistral-nemo-2407",
       "open-mixtral-8x7b",
       "ornith-1.0-35b",
       "palmyra-x4",
@@ -3546,8 +3573,6 @@
       "ltxv-2.3-pro",
       "lucid-origin",
       "lucid-realism",
-      "mai/muse-ember-1.0",
-      "mai/muse-wonder-1.0",
       "minimax-m2.1-highspeed",
       "minimax-m3.1-flash-preview",
       "minimax-video-h3",
@@ -4598,7 +4623,6 @@
       "Qwen3 VL 235B",
       "Qwen3 VL 30B A3B",
       "Venice Role Play Uncensored",
-      "Vireonix Auto",
       "claude-fable-5:web",
       "clause-opus-4.8:web",
       "deepseek-v4-flash:web",
@@ -5576,7 +5600,12 @@
       "coder"
     ],
     "api.sparrowcodes.com": [
+      "deepseek/deepseek-v4-flash-vision",
+      "meta-llama/llama-3.3-70b",
+      "mistral/codestral",
+      "mistral/ministral-14b",
       "qwen/qwen3-coder-30b",
+      "qwen/qwen3-vl-235b",
       "sparrow/auto",
       "sparrow/free"
     ],
@@ -6137,6 +6166,7 @@
       "deepseek/deepseek-v4.1-flash-1017-fast",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
       "deepseek/deepseek-v4.1-flash-fast",
+      "deepseek/e2ee-deepseek-v4.1-flash-1017",
       "google/gemini-3-flash-preview-nothinking",
       "google/gemini-3-pro-preview",
       "google/gemini-4-neon-fast",
@@ -6144,7 +6174,8 @@
       "moonshotai/kimi-k2.7-code-highspeed",
       "openai/gpt-4o-fast",
       "openai/gpt-5-mini-fast",
-      "qwen/qwen3-vl-235b-a22b-thinking"
+      "qwen/qwen3-vl-235b-a22b-thinking",
+      "z-ai/e2ee-glm-5.3-flash"
     ],
     "api.uncensored.com": [
       "Seedream-4.5-uncensored",
@@ -6245,7 +6276,6 @@
       "custom-civitai",
       "cyberrealistic-pony",
       "cyberrealistic-pony:free",
-      "deepseek-flash:free",
       "deliberate:free",
       "dreamshaper-v8",
       "dreamshaper-xl",
@@ -6257,13 +6287,13 @@
       "flux.2-dev",
       "flux.2-klein-9b",
       "fustercluck:free",
-      "gemini-flash-lite-latest:free",
       "gemma-4-26b-a4b-it-chimerax:free",
       "gemma-4-26b-a4b-it-darksoul:free",
       "gemma-4-26b-a4b-it-luminous:free",
       "gemma-4-26b-a4b-it-meromero:free",
       "gemma-4-26b-a4b-it-moonlight:free",
       "gemma-4-26b:free",
+      "glm-4.5-flash:free",
       "glm-4.7-thinking",
       "gpt-4o-image",
       "gpt-6:free",
@@ -6296,14 +6326,12 @@
       "jina-embeddings-v5-text-small:free",
       "juggernaut-xl",
       "juggernaut-xl:free",
+      "k-exaone-2.5:free",
       "k2-horizon:free",
-      "l3-70b-euryale-v2.1:free",
       "l3-8b-stheno-v3.2:free",
-      "l3.3-ms-nevoria-70b:free",
       "laguna-xs-2.1:free",
       "llama-3.1-8b:free",
       "majicmix-realistic",
-      "manta-flash-1.0:free",
       "manta-mini-1.0:free",
       "mercury-decide:free",
       "minicpm5-2b:free",
@@ -6328,7 +6356,6 @@
       "or-kimi-k2.7-code",
       "or-kimi-k3",
       "or-kimi-k3.1-pro",
-      "orca-fusion:free",
       "plamo-3.0-prime:free",
       "plamo-3.1-prime:free",
       "plamo-embedding-1b:free",
@@ -6750,6 +6777,9 @@
       "e2ee-glm-5-3-p",
       "e2ee-kimi-k3-1-pro-p",
       "e2ee-qwen3-8-27b",
+      "flux-3-1-image-edit",
+      "flux-3-1-image-fast",
+      "flux-3-1-image-fast-edit",
       "flux-3-extend-video",
       "flux-3-first-last-frame-to-video",
       "flux-3-image-to-video",
@@ -7051,6 +7081,7 @@
     "inference.phala.com": [
       "ath-maas/ovisocr3",
       "paddlepaddle/paddleocr-vl-1.6",
+      "phala/qwen4-35b-a3b-uncensored",
       "qwen/qwen-2.5-7b-instruct",
       "xiaomi/xiaomi-ocr-0",
       "z-ai/glm-ocr"
@@ -7121,8 +7152,7 @@
     ],
     "llm.chutes.ai": [
       "google/gemma-4-31B-turbo-TEE",
-      "zai-org/GLM-5.2-Fast",
-      "zai-org/GLM-5.2-W4AFP8-TEE"
+      "zai-org/GLM-5.2-Fast"
     ],
     "llmtr.com": [
       "169pi/alpie-core",
@@ -7195,12 +7225,10 @@
       "llmtr/leyla",
       "llmtr/leyla-english",
       "llmtr/leyla-typed-decisions",
-      "llmtr/magibu-11b-v8",
       "llmtr/muse-glimmer-30b-tr",
       "llmtr/nanbeige4-2-3b",
       "llmtr/qwen3-5-4b",
       "llmtr/qwen3-6-35b",
-      "llmtr/trendyol-asure-12b",
       "marscompute/mimo-v2.6-flash-marscompute",
       "marscompute/qwen-sea-lion-v4.5-27b",
       "meta/muse-image-1.0",
@@ -7237,7 +7265,6 @@
       "qwen/qwen-mt-flash",
       "qwen/qwen-mt-plus",
       "qwen/qwen-plus-2025-04-28",
-      "qwen/qwen-plus-2025-07-14",
       "qwen/qwen-plus-character-ja",
       "qwen/qwen-plus-latest",
       "qwen/qwen-vl-ocr",
@@ -7726,12 +7753,10 @@
       "qwen/qwen4-35b-a3b-uncensored",
       "readyart/wicked-tutu-31b-final",
       "sophosympatheia/glistening-gem-31b-v2.1",
-      "speakleash/bielik-11b-v3.0-instruct",
       "surogate/rune-26b-a4b",
       "tee/llama-3.3-70b",
       "typesafe/jev-router",
       "vllm-sr/decision-large",
-      "vllm-sr/decision-medium",
       "vllm-sr/decision-small",
       "z-ai/glm-5.3-flash-apex",
       "z-ai/glm-5.3-flash:tee"
@@ -8152,7 +8177,6 @@
       "grok-3-fast-beta",
       "grok-3-fast-latest",
       "grok-3-latest",
-      "grok-3-mini-beta",
       "grok-3-mini-fast",
       "grok-3-mini-fast-beta",
       "grok-3-mini-fast-latest",
@@ -8212,8 +8236,6 @@
       "long-form",
       "longcat-2.5-preview",
       "longcat-image",
-      "ltxv-2",
-      "ltxv-2-fast",
       "magnum-v2-72b",
       "manta-flash-1.0",
       "manta-mini-1.0",
@@ -8312,7 +8334,6 @@
       "qwen3-5-omni-flash",
       "qwen3-5-omni-plus",
       "qwen3-8b",
-      "qwen3-vl-plus",
       "qwen3.5-27b-claude-4.6-opus-reasoning-distilled-derestricted",
       "qwen3.5-27b-claude-4.6-opus-reasoning-distilled-derestricted-lite",
       "qwen3.6-max-preview",
@@ -8331,6 +8352,8 @@
       "qwen3.8-27b-uncensored-fast",
       "qwerky-72b",
       "qwq-32b",
+      "ray-2",
+      "ray-flash-2",
       "recraft-v4-style",
       "recraft-v4-style-pro",
       "recraft-v4.1-pro-text-to-image-utility",

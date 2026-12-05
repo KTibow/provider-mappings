@@ -255,6 +255,10 @@ pin = "pinned"
 model = "nousresearch/hermes-4-405b"
 pin = "pinned"
 
+["inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
 ["inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
@@ -413,6 +417,10 @@ pin = "pinned"
 
 ["qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["voxtral-small-2507"]

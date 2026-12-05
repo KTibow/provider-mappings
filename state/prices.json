@@ -5128,11 +5128,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.036,
+   "cache_read": 0.031,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.04,
-   "output": 0.059
+   "input": 0.034,
+   "output": 0.05
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -6274,8 +6274,8 @@
  "xiaomi/mimo-v2.6-flash-mopd": {
   "cheapest": {
    "cache_read": 0.025,
-   "host": "router.huggingface.co",
-   "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+   "host": "openrouter.ai",
+   "id": "xiaomi/mimo-v2.6-flash-mopd",
    "input": 0.25,
    "output": 0.5
   }
