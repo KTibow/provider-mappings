@@ -128,10 +128,6 @@ pin = "pinned"
 model = "bytedance/seedance-2.0-fast"
 pin = "pinned"
 
-["cohere/command-a-plus"]
-model = "cohere/command-a-plus"
-pin = "pinned"
-
 ["deepseek-ai/DeepSeek-R1-0528"]
 model = "deepseek/deepseek-r1-0528"
 pin = "pinned"
@@ -255,6 +251,10 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
+["mistralai/mistral-large-3"]
+model = "mistralai/mistral-large-2512"
+pin = "pinned"
+
 ["mistralai/mistral-large-4-0"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
@@ -325,10 +325,6 @@ pin = "pinned"
 
 ["openai/whisper-large-v3-turbo"]
 model = "openai/whisper-large-v3-turbo"
-pin = "pinned"
-
-["reflection/beam-1.0-501b-a23b"]
-model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
 ["stabilityai/stable-diffusion-3-5-large"]

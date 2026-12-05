@@ -1325,6 +1325,10 @@ model = "scaledown/toolcall"
 pin = "pinned"
 free = true
 
+["stealth/tinsel-alpha"]
+model = "stealth/tinsel-alpha"
+pin = "pinned"
+
 ["stepfun/step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
@@ -1447,10 +1451,6 @@ pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
-["xiaomi/mimo-v2.6-flash-mopd"]
-model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]

@@ -50,10 +50,6 @@ pin = "pinned"
 model = "amazon/nova-pro-v1"
 pin = "pinned"
 
-["anthracite-org/magnum-v4-72b"]
-model = "anthracite-org/magnum-v4-72b"
-pin = "pinned"
-
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -429,10 +425,6 @@ pin = "pinned"
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 free = true
-
-["mancer/weaver"]
-model = "mancer/weaver"
-pin = "pinned"
 
 ["meta-llama/llama-3.1-70b-instruct"]
 model = "meta-llama/llama-3.1-70b-instruct"
@@ -1191,6 +1183,10 @@ model = "scaledown/toolcall"
 pin = "pinned"
 free = true
 
+["stealth/tinsel-alpha"]
+model = "stealth/tinsel-alpha"
+pin = "pinned"
+
 ["stepfun/step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
@@ -1259,10 +1255,6 @@ pin = "pinned"
 model = "tngtech/deepseek-r1t2-chimera"
 pin = "pinned"
 
-["undi95/remm-slerp-l2-13b"]
-model = "undi95/remm-slerp-l2-13b"
-pin = "pinned"
-
 ["upstage/solar-mini-4-5"]
 model = "upstage/solar-mini-4-5"
 pin = "pinned"
@@ -1305,10 +1297,6 @@ pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
-["xiaomi/mimo-v2.6-flash-mopd"]
-model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]

@@ -175,6 +175,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["deepseek/deepseek-v4.1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -906,10 +910,6 @@ pin = "pinned"
 
 ["writer/palmyra-vision-7b"]
 model = "writer/palmyra-vision-7b"
-pin = "pinned"
-
-["x-ai/grok-4.20"]
-model = "x-ai/grok-4.20"
 pin = "pinned"
 
 ["x-ai/grok-4.20-beta"]

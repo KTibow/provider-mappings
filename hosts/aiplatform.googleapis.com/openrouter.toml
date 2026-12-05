@@ -233,3 +233,17 @@ pin = "pinned"
 ["veo-3.1-lite-generate-001"]
 model = "google/veo-3.1-lite"
 pin = "pinned"
+
+# ---------------------------------------------------------------------------
+# Rows below need a person to check them, so they are commented out.
+# Once verified, copy the row (uncommented) into manual.toml.
+
+# needs review: endpoint disabled on OpenRouter (google-vertex/global)
+# ["claude-mythos-5"]
+# model = "anthropic/claude-mythos-5"
+# pin = "pinned"
+
+# needs review: endpoint disabled on OpenRouter (google-vertex/global)
+# ["claude-mythos-5-1"]
+# model = "anthropic/claude-mythos-5.1"
+# pin = "pinned"

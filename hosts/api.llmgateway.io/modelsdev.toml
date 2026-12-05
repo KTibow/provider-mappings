@@ -134,6 +134,10 @@ pin = "pinned"
 model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"
 
+["alibaba/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["alibaba/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -196,6 +200,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["atlascloud/grok-4-5"]
+model = "x-ai/grok-4.5"
 pin = "pinned"
 
 ["aws-bedrock/claude-fable-5"]
@@ -1410,6 +1418,18 @@ pin = "pinned"
 model = "openai/gpt-oss-20b"
 pin = "pinned"
 
+["hetzner/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["hetzner/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["hetzner/kolibri-1"]
+model = "aleph-alpha/kolibri-1"
+pin = "pinned"
+
 ["hy-mt2-plus"]
 model = "tencent/hy-mt2-7b"
 pin = "pinned"
@@ -1500,6 +1520,10 @@ pin = "pinned"
 
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["kolibri-1"]
+model = "aleph-alpha/kolibri-1"
 pin = "pinned"
 
 ["ling-3.0-flash"]
@@ -2160,6 +2184,10 @@ pin = "pinned"
 
 ["qwen35-397b-a17b"]
 model = "qwen/qwen3.5-397b-a17b"
+pin = "pinned"
+
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["qwen4-max"]

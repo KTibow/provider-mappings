@@ -75,6 +75,10 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
+["TEE/inkling-2-mini-uncensored"]
+model = "thinkingmachines/inkling-2-mini-uncensored"
+pin = "pinned"
+
 ["TEE/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
@@ -89,10 +93,6 @@ pin = "pinned"
 
 ["TEE/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["TEE/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
 ["TEE/qwen3.6-35b-a3b"]

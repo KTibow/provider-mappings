@@ -308,6 +308,11 @@ free = true
 model = "sakana/fugu-ultra"
 pin = "pinned"
 
+["stealth/tinsel-alpha:free"]
+model = "stealth/tinsel-alpha"
+pin = "pinned"
+free = true
+
 ["stepfun/Step-3.5-Flash"]
 model = "stepfun/step-3.5-flash"
 pin = "pinned"

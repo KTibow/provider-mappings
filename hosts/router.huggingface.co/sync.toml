@@ -43,6 +43,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["NousResearch/Hermes-4-405B"]
+model = "nousresearch/hermes-4-405b"
+pin = "pinned"
+
 ["Qwen/Qwen2.5-72B-Instruct"]
 model = "qwen/qwen-2.5-72b-instruct"
 pin = "pinned"
@@ -73,6 +77,10 @@ pin = "pinned"
 
 ["Qwen/Qwen3-Coder-30B-A3B-Instruct"]
 model = "qwen/qwen3-coder-30b-a3b-instruct"
+pin = "pinned"
+
+["Qwen/Qwen3-Coder-480B-A35B-Instruct"]
+model = "qwen/qwen3-coder"
 pin = "pinned"
 
 ["Qwen/Qwen3-Coder-Next"]
@@ -231,10 +239,6 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["ibm-granite/granite-4.2-8b"]
-model = "ibm-granite/granite-4.2-8b"
-pin = "pinned"
-
 ["inclusionAI/Ling-3.0-flash"]
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
@@ -309,6 +313,10 @@ pin = "pinned"
 
 ["moonshotai/Kimi-K3.1-Pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"]
+model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8"]

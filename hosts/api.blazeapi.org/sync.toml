@@ -754,16 +754,6 @@ model = "openai/gpt-5-nano"
 pin = "pinned"
 quant = "fp16"
 
-["gpt-5.2"]
-model = "openai/gpt-5.2"
-pin = "pinned"
-quant = "fp16"
-
-["gpt-5.3-codex"]
-model = "openai/gpt-5.3-codex"
-pin = "pinned"
-quant = "fp16"
-
 ["gpt-5.4-image-2"]
 model = "openai/gpt-5.4-image-2"
 pin = "pinned"
@@ -1034,11 +1024,6 @@ model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 quant = "fp16"
 
-["qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
-pin = "pinned"
-quant = "fp16"
-
 ["qwen3-32b"]
 model = "qwen/qwen3-32b"
 pin = "pinned"
@@ -1066,11 +1051,6 @@ quant = "fp16"
 
 ["qwen3-vl-235b-a22b-instruct"]
 model = "qwen/qwen3-vl-235b-a22b-instruct"
-pin = "pinned"
-quant = "fp16"
-
-["qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
 pin = "pinned"
 quant = "fp16"
 

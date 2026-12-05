@@ -106,6 +106,16 @@ pin = "pinned"
 # Rows below need a person to check them, so they are commented out.
 # Once verified, copy the row (uncommented) into manual.toml.
 
+# needs review: endpoint disabled on OpenRouter (azure)
+# ["claude-mythos-5"]
+# model = "anthropic/claude-mythos-5"
+# pin = "pinned"
+
+# needs review: endpoint disabled on OpenRouter (azure)
+# ["claude-mythos-5-1"]
+# model = "anthropic/claude-mythos-5.1"
+# pin = "pinned"
+
 # needs review: native id is the name of openai/gpt-6-luna, not openai/gpt-6-luna-decisions
 # ["gpt-6-luna"]
 # model = "openai/gpt-6-luna-decisions"

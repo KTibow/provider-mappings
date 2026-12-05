@@ -1199,6 +1199,10 @@ pin = "pinned"
 model = "x-ai/grok-tts"
 pin = "pinned"
 
+["stealth/tinsel-alpha"]
+model = "stealth/tinsel-alpha"
+pin = "pinned"
+
 ["stepfun/step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
 pin = "pinned"

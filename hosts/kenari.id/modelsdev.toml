@@ -325,10 +325,6 @@ pin = "floating"
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
-["step-5-preview"]
-model = "stepfun/step-5-preview"
-pin = "pinned"
-
 ["whisper-1"]
 model = "openai/whisper-1"
 pin = "pinned"

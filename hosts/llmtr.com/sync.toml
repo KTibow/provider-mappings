@@ -416,6 +416,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistral/mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
@@ -753,6 +757,10 @@ pin = "pinned"
 ["qwen/qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
+
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
 
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"

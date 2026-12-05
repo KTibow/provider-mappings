@@ -1664,14 +1664,6 @@ model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 quant = "fp8"
 
-["empiriolabs/mimo-v2-6-flash"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
-["empiriolabs/mimo-v2-6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
 ["empiriolabs/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
@@ -1689,10 +1681,6 @@ quant = "nvfp4"
 
 ["empiriolabs/qwen4-35b-a3b"]
 model = "qwen/qwen4-35b-a3b"
-pin = "pinned"
-
-["empiriolabs/qwen4-max"]
-model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["entrim/Qwen/Qwen3-Embedding-8B"]

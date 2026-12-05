@@ -27,11 +27,6 @@ model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 quant = "fp8"
 
-["deepseek-ai/DeepSeek-V3.2"]
-model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-quant = "fp8"
-
 ["deepseek-ai/DeepSeek-V4-Flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
