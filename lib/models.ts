@@ -227,7 +227,14 @@ export function toCatalog(models: OrModel[], previous: Catalog = {}, today = new
     if (price) e.price = price
     out[id] = e
   }
-  for (const m of models) if (m.id.startsWith('~')) out[m.id] = { ...(m.name ? { name: m.name } : {}), floating: true }
+  // Floating aliases too: "~recursive/flint-latest:free" is a tier of "~recursive/flint-latest".
+  for (const m of models) {
+    if (!m.id.startsWith('~')) continue
+    const id = m.id.includes(':') ? m.id.slice(0, m.id.indexOf(':')) : m.id
+    if (id !== m.id && out[id]) continue
+    const name = m.name && (id === m.id ? m.name : m.name.replace(/\s*\((free|batch|[a-z]+)\)$/i, ''))
+    out[id] = { ...(name ? { name } : {}), floating: true }
+  }
   // Models OpenRouter stopped listing stay, marked delisted (unless they were renamed).
   const renamed = new Set(Object.values(out).flatMap((e) => e.formerly ?? []))
   for (const [id, e] of Object.entries(previous))

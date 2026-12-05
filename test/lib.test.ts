@@ -230,6 +230,9 @@ test('catalog: a variant-only OpenRouter id becomes its plain id', () => {
   assert.deepEqual(c['nvidia/rerank-vl'], { permaslug: 'nvidia/rerank-vl', name: 'NVIDIA: Rerank VL', formerly: ['nvidia/rerank-vl:free'] })
   assert.equal(c['nvidia/rerank-vl:free'], undefined)
   assert.ok(c['a/x'] && !c['a/x:free']) // plain id listed: variant dropped as before
+  const f = toCatalog([m('~r/flint-latest:free', '~r/flint-latest', 'Flint Latest (free)'), m('~a/y-latest', '~a/y-latest', 'Y'), m('~a/y-latest:tee', '~a/y-latest', 'Y (tee)')])
+  assert.deepEqual(f['~r/flint-latest'], { name: 'Flint Latest', floating: true })
+  assert.ok(f['~a/y-latest'] && !f['~r/flint-latest:free'] && !f['~a/y-latest:tee'])
 })
 
 test('routing decorations are not part of the model', () => {
