@@ -3,11 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["OpenUncensored/Inkling-2-Mini-Uncensored-TEE"]
-model = "thinkingmachines/inkling-2-mini-uncensored"
-pin = "pinned"
-quant = "bf16"
-
 ["Qwen/Qwen3.5-397B-A17B-TEE"]
 model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"
@@ -20,11 +15,6 @@ pin = "pinned"
 ["Qwen/Qwen3.8-Max-0902"]
 model = "qwen/qwen3.8-max-0902"
 pin = "pinned"
-
-["Qwen/Qwen4-35B-A3B-TEE"]
-model = "qwen/qwen4-35b-a3b"
-pin = "pinned"
-quant = "fp4"
 
 ["Qwen/Qwen4-Max"]
 model = "qwen/qwen4-max"
@@ -57,11 +47,6 @@ pin = "pinned"
 ["deepseek-ai/DeepSeek-V4.1-Flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
-
-["google/gemma-4-26B-A4B-it-TEE"]
-model = "google/gemma-4-26b-a4b-it"
-pin = "pinned"
-quant = "fp4"
 
 ["moonshotai/Kimi-K2.7-Code"]
 model = "moonshotai/kimi-k2.7-code"

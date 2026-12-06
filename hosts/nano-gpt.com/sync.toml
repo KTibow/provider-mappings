@@ -75,20 +75,12 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
-["TEE/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
 ["TEE/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["TEE/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["TEE/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
 ["TEE/qwen3.6-35b-a3b"]
@@ -1391,10 +1383,6 @@ pin = "pinned"
 
 ["tencent/hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["tencent/hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["thinkingmachines/Inkling-Small"]

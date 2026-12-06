@@ -5834,11 +5834,11 @@
  },
  "thinkingmachines/inkling-2-mini": {
   "cheapest": {
-   "cache_read": 0.01176,
+   "cache_read": 0.0025,
    "host": "ai-gateway.kilo.ai",
    "id": "thinkingmachines/inkling-2-mini",
-   "input": 0.02625,
-   "output": 0.105
+   "input": 0.025,
+   "output": 0.1
   },
   "official": {
    "cache_read": 0.015,

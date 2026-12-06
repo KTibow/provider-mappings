@@ -239,6 +239,10 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["ibm-granite/granite-4.2-8b"]
+model = "ibm-granite/granite-4.2-8b"
+pin = "pinned"
+
 ["inclusionAI/Ling-3.0-flash"]
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"

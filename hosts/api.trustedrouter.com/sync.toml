@@ -555,10 +555,6 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
-["mistralai/codestral-2508"]
-model = "mistralai/codestral-2508"
-pin = "pinned"
-
 ["mistralai/devstral-2-123b"]
 model = "mistralai/devstral-2512"
 pin = "pinned"

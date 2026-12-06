@@ -35,14 +35,6 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["amazon/nova-lite-v1"]
-model = "amazon/nova-lite-v1"
-pin = "pinned"
-
-["amazon/nova-micro"]
-model = "amazon/nova-micro-v1"
-pin = "pinned"
-
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -77,10 +69,6 @@ pin = "pinned"
 
 ["anthropic/claude-opus-4.8"]
 model = "anthropic/claude-opus-4.8"
-pin = "pinned"
-
-["anthropic/claude-opus-4.8-fast"]
-model = "anthropic/claude-opus-4.8-fast"
 pin = "pinned"
 
 ["anthropic/claude-opus-5"]
@@ -227,12 +215,12 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
-["google/gemini-3.1-flash-lite-image"]
-model = "google/gemini-3.1-flash-lite-image"
-pin = "pinned"
-
 ["google/gemini-3.1-flash-lite-preview"]
 model = "google/gemini-3.1-flash-lite-preview"
+pin = "pinned"
+
+["google/gemini-3.1-pro"]
+model = "google/gemini-3.1-pro"
 pin = "pinned"
 
 ["google/gemini-3.1-pro-preview"]
@@ -299,28 +287,8 @@ pin = "pinned"
 model = "google/gemma-4-E2B-it"
 pin = "pinned"
 
-["inception/mercury-3"]
-model = "inception/mercury-3"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash-vl"]
-model = "inclusionai/ling-3.0-flash-vl"
-pin = "pinned"
-
 ["inclusionai/ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
-pin = "pinned"
-
-["inference-net/schematron-v2-small"]
-model = "inference-net/schematron-v2-small"
-pin = "pinned"
-
-["inference-net/schematron-v2-turbo"]
-model = "inference-net/schematron-v2-turbo"
 pin = "pinned"
 
 ["liquid/lfm-2.5-24b-a2b"]
@@ -403,6 +371,10 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistralai/devstral-2-123b"]
 model = "mistralai/devstral-2512"
 pin = "pinned"
@@ -435,10 +407,6 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
-["mistralai/mistral-nemo"]
-model = "mistralai/mistral-nemo"
-pin = "pinned"
-
 ["mistralai/mistral-small-3.2-24b-instruct"]
 model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
@@ -457,10 +425,6 @@ pin = "pinned"
 
 ["mistralai/voxtral-small-24b-2507"]
 model = "mistralai/voxtral-small-24b-2507"
-pin = "pinned"
-
-["moonshotai/kimi-k2"]
-model = "moonshotai/kimi-k2"
 pin = "pinned"
 
 ["moonshotai/kimi-k2-thinking"]
@@ -489,10 +453,6 @@ pin = "pinned"
 
 ["moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["morph/morph-v3-fast"]
-model = "morph/morph-v3-fast"
 pin = "pinned"
 
 ["nvidia/nemotron-3-5-lightning-30b-a3b"]
@@ -912,10 +872,6 @@ pin = "pinned"
 model = "writer/palmyra-vision-7b"
 pin = "pinned"
 
-["x-ai/grok-4.20"]
-model = "x-ai/grok-4.20"
-pin = "pinned"
-
 ["x-ai/grok-4.20-beta"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
@@ -938,10 +894,6 @@ pin = "pinned"
 
 ["x-ai/grok-4.7"]
 model = "x-ai/grok-4.7"
-pin = "pinned"
-
-["x-ai/grok-build-0.1"]
-model = "x-ai/grok-build-0.1"
 pin = "pinned"
 
 ["xiaomi/mimo-v2-5"]

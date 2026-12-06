@@ -15,6 +15,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
+["Qwen/Qwen3-14B"]
+model = "qwen/qwen3-14b"
+pin = "pinned"
+
 ["Qwen/Qwen3-Coder-Next"]
 model = "qwen/qwen3-coder-next"
 pin = "pinned"

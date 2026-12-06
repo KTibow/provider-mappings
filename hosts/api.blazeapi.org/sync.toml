@@ -383,6 +383,11 @@ model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 quant = "fp16"
 
+["deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+quant = "fp16"
+
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -674,11 +679,6 @@ model = "google/gemma-4-E2B-it"
 pin = "pinned"
 quant = "fp16"
 
-["glm-4.5"]
-model = "z-ai/glm-4.5"
-pin = "pinned"
-quant = "fp16"
-
 ["glm-4.5-air"]
 model = "z-ai/glm-4.5-air"
 pin = "pinned"
@@ -759,16 +759,6 @@ model = "openai/gpt-5-nano"
 pin = "pinned"
 quant = "fp16"
 
-["gpt-5.2"]
-model = "openai/gpt-5.2"
-pin = "pinned"
-quant = "fp16"
-
-["gpt-5.3-codex"]
-model = "openai/gpt-5.3-codex"
-pin = "pinned"
-quant = "fp16"
-
 ["gpt-5.4-image-2"]
 model = "openai/gpt-5.4-image-2"
 pin = "pinned"
@@ -811,6 +801,11 @@ quant = "fp16"
 
 ["gpt-6-sol"]
 model = "openai/gpt-6-sol"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
 pin = "pinned"
 quant = "fp16"
 
@@ -964,6 +959,11 @@ model = "mistralai/mistral-large-2512"
 pin = "pinned"
 quant = "fp16"
 
+["mistral-large-4-0"]
+model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+quant = "fp16"
+
 ["nano-banana-2"]
 model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
@@ -1039,11 +1039,6 @@ model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 quant = "fp16"
 
-["qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
-pin = "pinned"
-quant = "fp16"
-
 ["qwen3-32b"]
 model = "qwen/qwen3-32b"
 pin = "pinned"
@@ -1071,6 +1066,11 @@ quant = "fp16"
 
 ["qwen3-vl-235b-a22b-instruct"]
 model = "qwen/qwen3-vl-235b-a22b-instruct"
+pin = "pinned"
+quant = "fp16"
+
+["qwen3.8-2.4t-a95b"]
+model = "qwen/qwen3.8-2.4t-a95b"
 pin = "pinned"
 quant = "fp16"
 

@@ -844,6 +844,7 @@
       "anthropic/claude-sonnet-latest",
       "arnict/sillying-beta",
       "arnict/sillying-beta:thinking",
+      "astorias/kimi-k3.1-pro-uncensored:non-zdr",
       "auto-model",
       "auto-model-basic",
       "auto-model-premium",
