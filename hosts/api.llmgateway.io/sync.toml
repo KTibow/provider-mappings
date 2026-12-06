@@ -147,6 +147,10 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
+["ergo-1.0-abliterated"]
+model = "amazon/ergo-1.0-uncensored"
+pin = "pinned"
+
 ["flux-2-klein-4b"]
 model = "black-forest-labs/flux.2-klein-4b"
 pin = "pinned"

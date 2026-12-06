@@ -26,6 +26,11 @@ quant = "fp8"
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
+["google/gemma-4-31B-it"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+quant = "fp8"
+
 ["moonshotai/Kimi-K3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

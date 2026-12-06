@@ -622,14 +622,6 @@ pin = "pinned"
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
 
-["inclusionai/ling-3.0-tiny"]
-model = "inclusionai/ling-3.0-tiny"
-pin = "pinned"
-
-["inclusionai/ling-3.0-tiny:thinking"]
-model = "inclusionai/ling-3.0-tiny"
-pin = "pinned"
-
 ["inclusionai/ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"

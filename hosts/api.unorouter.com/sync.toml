@@ -218,6 +218,11 @@ pin = "pinned"
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
 
+["gemini-2.5-flash:free"]
+model = "google/gemini-2.5-flash"
+pin = "pinned"
+free = true
+
 ["gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
 pin = "pinned"
@@ -430,6 +435,11 @@ pin = "pinned"
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
+["gpt-6.1-sol:free"]
+model = "openai/gpt-6.1-sol"
+pin = "pinned"
+free = true
+
 ["gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
@@ -484,6 +494,11 @@ pin = "pinned"
 ["grok-4.7"]
 model = "x-ai/grok-4.7"
 pin = "pinned"
+
+["grok-4.7:free"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+free = true
 
 ["hy3"]
 model = "tencent/hy3"
@@ -547,6 +562,11 @@ pin = "pinned"
 ["minimax-m2.7"]
 model = "minimax/minimax-m2.7"
 pin = "pinned"
+
+["minimax-m2.7:free"]
+model = "minimax/minimax-m2.7"
+pin = "pinned"
+free = true
 
 ["minimax-m3"]
 model = "minimax/minimax-m3"

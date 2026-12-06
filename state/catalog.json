@@ -1603,8 +1603,8 @@
   ],
   "permaslug": "deepseek/deepseek-chat-v3",
   "price": {
-   "input": 0.2574,
-   "output": 1.0287
+   "input": 0.32,
+   "output": 0.89
   }
  },
  "deepseek/deepseek-chat-v3-0324": {
@@ -1680,9 +1680,9 @@
   ],
   "permaslug": "deepseek/deepseek-v3.2-20251201",
   "price": {
-   "cache_read": 0.028,
-   "input": 0.28,
-   "output": 0.42
+   "cache_read": 0.14,
+   "input": 0.259,
+   "output": 0.8
   }
  },
  "deepseek/deepseek-v3.2-exp": {
@@ -1727,9 +1727,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-flash-20260731",
   "price": {
-   "cache_read": 0.035,
-   "input": 0.0458,
-   "output": 0.27
+   "cache_read": 0.015,
+   "input": 0.06,
+   "output": 0.18
   }
  },
  "deepseek/deepseek-v4-flash-vision-exp": {
@@ -4318,9 +4318,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -7938,9 +7938,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.104,
-   "input": 0.116,
-   "output": 0.867
+   "cache_read": 0.097,
+   "input": 0.107,
+   "output": 0.805
   }
  },
  "qwen/qwen3.6-flash": {
@@ -9061,9 +9061,9 @@
   ],
   "permaslug": "tencent/hy3-20260706",
   "price": {
-   "cache_read": 0.020625,
-   "input": 0.0825,
-   "output": 0.33
+   "cache_read": 0.033,
+   "input": 0.132,
+   "output": 0.528
   }
  },
  "tencent/hy3-preview": {
@@ -9123,9 +9123,9 @@
   ],
   "permaslug": "tencent/hy4-preview-20260827",
   "price": {
-   "cache_read": 0.0378,
-   "input": 0.7506,
-   "output": 2.2509
+   "cache_read": 0.042,
+   "input": 0.834,
+   "output": 2.501
   }
  },
  "thedrummer/cydonia-24b-v4.1": {

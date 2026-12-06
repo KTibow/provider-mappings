@@ -91,6 +91,10 @@ pin = "floating"
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
+["claude-haiku-4-5-20251001"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
 ["claude-haiku-4-5:thinking"]
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
@@ -429,6 +433,10 @@ pin = "pinned"
 
 ["gemini-2.5-flash-lite"]
 model = "google/gemini-2.5-flash-lite"
+pin = "pinned"
+
+["gemini-2.5-pro"]
+model = "google/gemini-2.5-pro"
 pin = "pinned"
 
 ["gemini-3-flash-preview"]
@@ -874,8 +882,12 @@ mode = "pro"
 model = "~openai/gpt-astra-latest"
 pin = "floating"
 
-["gpt-audio-mini"]
-model = "openai/gpt-audio-mini"
+["gpt-audio"]
+model = "openai/gpt-audio"
+pin = "pinned"
+
+["gpt-audio-2025-08-28"]
+model = "openai/gpt-audio"
 pin = "pinned"
 
 ["gpt-image-2"]
@@ -1542,10 +1554,6 @@ pin = "pinned"
 model = "qwen/qwen3-235b-a22b-thinking-2507"
 pin = "pinned"
 
-["qwen3-30b-a3b"]
-model = "qwen/qwen3-30b-a3b"
-pin = "pinned"
-
 ["qwen3-30b-a3b-instruct-2507"]
 model = "qwen/qwen3-30b-a3b-instruct-2507"
 pin = "pinned"
@@ -1868,6 +1876,14 @@ pin = "pinned"
 
 ["solar-pro4:thinking"]
 model = "upstage/solar-pro4"
+pin = "pinned"
+
+["sonar"]
+model = "perplexity/sonar"
+pin = "pinned"
+
+["sonar-pro"]
+model = "perplexity/sonar-pro"
 pin = "pinned"
 
 ["stable-diffusion-3.5-large"]

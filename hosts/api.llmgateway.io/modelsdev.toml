@@ -870,6 +870,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["deepseek-v4.1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -900,6 +904,10 @@ pin = "pinned"
 
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["ergo-1.0-abliterated"]
+model = "amazon/ergo-1.0-uncensored"
 pin = "pinned"
 
 ["fireworks/deepseek-v4.1-flash"]
@@ -1522,6 +1530,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["kolibri-1"]
 model = "aleph-alpha/kolibri-1"
 pin = "pinned"
@@ -1774,8 +1786,16 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["morph/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["morph/ergo-1.0"]
 model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["morph/ergo-1.0-abliterated"]
+model = "amazon/ergo-1.0-uncensored"
 pin = "pinned"
 
 ["morph/glm-5.2"]
@@ -1800,6 +1820,10 @@ pin = "pinned"
 
 ["morph/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["morph/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["muse-ember-1.0"]
