@@ -1143,6 +1143,10 @@ pin = "floating"
 model = "qwen/qwen3.8-max-0902"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"

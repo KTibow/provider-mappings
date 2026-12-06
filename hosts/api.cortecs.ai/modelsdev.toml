@@ -434,6 +434,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["voxtral-small-2507"]
 model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"

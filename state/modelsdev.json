@@ -922,6 +922,7 @@
       "openai/gpt-luna-latest",
       "openai/gpt-sol-latest",
       "openai/gpt-terra-latest",
+      "orca/orcacyber-ergo-1.0",
       "orca/orcacyber-glm-5.3",
       "orca/orcacyber-hy4",
       "orca/orcacyber-hy4-flash",

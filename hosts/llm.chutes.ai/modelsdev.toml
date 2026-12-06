@@ -34,6 +34,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-max-0902"
 pin = "pinned"
 
+["Qwen/Qwen4-35B-A3B-TEE"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["Qwen/Qwen4-Max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -66,8 +70,8 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+["google/gemma-4-26B-A4B-it-TEE"]
+model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
 ["moonshotai/Kimi-K2.6-TEE"]
@@ -84,6 +88,10 @@ pin = "pinned"
 
 ["orcarouter/Qwen3.8-27B-Uncensored-TEE"]
 model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
+["thinkingmachines/Inkling-2-Mini-TEE"]
+model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
 ["zai-org/GLM-5.1-TEE"]

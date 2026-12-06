@@ -3,6 +3,16 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["bge-base-en-v1.5:free"]
+model = "baai/bge-base-en-v1.5"
+pin = "pinned"
+free = true
+
+["bge-large-en-v1.5:free"]
+model = "baai/bge-large-en-v1.5"
+pin = "pinned"
+free = true
+
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -217,6 +227,11 @@ pin = "pinned"
 ["flux.2-pro"]
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
+
+["gemini-2.5-flash-lite:free"]
+model = "google/gemini-2.5-flash-lite"
+pin = "pinned"
+free = true
 
 ["gemini-2.5-flash:free"]
 model = "google/gemini-2.5-flash"
@@ -435,11 +450,6 @@ pin = "pinned"
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
-["gpt-6.1-sol:free"]
-model = "openai/gpt-6.1-sol"
-pin = "pinned"
-free = true
-
 ["gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
@@ -495,11 +505,6 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["grok-4.7:free"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-free = true
-
 ["hy3"]
 model = "tencent/hy3"
 pin = "pinned"
@@ -508,10 +513,6 @@ pin = "pinned"
 model = "tencent/hy3"
 pin = "pinned"
 free = true
-
-["hy4"]
-model = "tencent/hy4"
-pin = "pinned"
 
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
@@ -578,6 +579,11 @@ pin = "pinned"
 
 ["minimax-m3.1-flash:free"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+free = true
+
+["minimax-m3:free"]
+model = "minimax/minimax-m3"
 pin = "pinned"
 free = true
 

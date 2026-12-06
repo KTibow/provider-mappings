@@ -5112,11 +5112,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.036,
+   "cache_read": 0.035,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.04,
-   "output": 0.059
+   "input": 0.039,
+   "output": 0.057
   }
  },
  "qwen/qwen3.5-flash-02-23": {

@@ -674,6 +674,11 @@ model = "google/gemma-4-E2B-it"
 pin = "pinned"
 quant = "fp16"
 
+["glm-4.5"]
+model = "z-ai/glm-4.5"
+pin = "pinned"
+quant = "fp16"
+
 ["glm-4.5-air"]
 model = "z-ai/glm-4.5-air"
 pin = "pinned"
@@ -1066,11 +1071,6 @@ quant = "fp16"
 
 ["qwen3-vl-235b-a22b-instruct"]
 model = "qwen/qwen3-vl-235b-a22b-instruct"
-pin = "pinned"
-quant = "fp16"
-
-["qwen3.8-2.4t-a95b"]
-model = "qwen/qwen3.8-2.4t-a95b"
 pin = "pinned"
 quant = "fp16"
 

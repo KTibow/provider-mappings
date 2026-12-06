@@ -37,6 +37,11 @@ model = "moonshotai/kimi-k3"
 pin = "pinned"
 quant = "mxfp4"
 
+["thinkingmachines/Inkling-2-Mini-TEE"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+quant = "fp4"
+
 ["zai-org/GLM-5.1-TEE"]
 model = "z-ai/glm-5.1"
 pin = "pinned"

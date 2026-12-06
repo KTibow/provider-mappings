@@ -61,7 +61,7 @@ pin = "pinned"
 ["google/gemma-4-26B-A4B-it-TEE"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
-quant = "bf16"
+quant = "fp4"
 
 ["moonshotai/Kimi-K2.7-Code"]
 model = "moonshotai/kimi-k2.7-code"
@@ -71,11 +71,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 quant = "fp8"
-
-["thinkingmachines/Inkling-2-Mini-TEE"]
-model = "thinkingmachines/inkling-2-mini"
-pin = "pinned"
-quant = "fp4"
 
 ["zai-org/GLM-5.2-TEE"]
 model = "z-ai/glm-5.2"
