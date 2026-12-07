@@ -1603,8 +1603,8 @@
   ],
   "permaslug": "deepseek/deepseek-chat-v3",
   "price": {
-   "input": 0.2574,
-   "output": 1.0287
+   "input": 0.32,
+   "output": 0.89
   }
  },
  "deepseek/deepseek-chat-v3-0324": {
@@ -1776,8 +1776,8 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.13,
-   "input": 0.1307,
+   "cache_read": 0.3,
+   "input": 0.3,
    "output": 4.4
   }
  },
@@ -2863,9 +2863,8 @@
   ],
   "permaslug": "google/gemma-3-27b-it",
   "price": {
-   "cache_read": 0.04,
    "input": 0.08,
-   "output": 0.45
+   "output": 0.16
   }
  },
  "google/gemma-3-4b-it": {
@@ -4318,9 +4317,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -6270,10 +6269,10 @@
   ],
   "permaslug": "openai/gpt-5.6-sol-20260709",
   "price": {
-   "cache_read": 0.5,
-   "cache_write": 6.25,
-   "input": 5,
-   "output": 30
+   "cache_read": 0.55,
+   "cache_write": 6.875,
+   "input": 5.5,
+   "output": 33
   }
  },
  "openai/gpt-5.6-sol-pro": {
@@ -7938,9 +7937,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.107,
-   "input": 0.119,
-   "output": 0.894
+   "cache_read": 0.108,
+   "input": 0.12,
+   "output": 0.9
   }
  },
  "qwen/qwen3.6-flash": {
@@ -9061,9 +9060,9 @@
   ],
   "permaslug": "tencent/hy3-20260706",
   "price": {
-   "cache_read": 0.020625,
-   "input": 0.0825,
-   "output": 0.33
+   "cache_read": 0.033,
+   "input": 0.132,
+   "output": 0.528
   }
  },
  "tencent/hy3-preview": {
@@ -9123,9 +9122,9 @@
   ],
   "permaslug": "tencent/hy4-preview-20260827",
   "price": {
-   "cache_read": 0.0378,
-   "input": 0.7506,
-   "output": 2.2509
+   "cache_read": 0.042,
+   "input": 0.834,
+   "output": 2.501
   }
  },
  "thedrummer/cydonia-24b-v4.1": {

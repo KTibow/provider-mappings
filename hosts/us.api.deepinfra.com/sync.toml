@@ -127,6 +127,10 @@ pin = "pinned"
 model = "google/veo-3.1-fast"
 pin = "pinned"
 
+["mistralai/Voxtral-Small-24B-2507"]
+model = "mistralai/voxtral-small-24b-2507"
+pin = "pinned"
+
 ["nvidia/llama-nemotron-embed-vl-1b-v2"]
 model = "nvidia/llama-nemotron-embed-vl-1b-v2"
 pin = "pinned"

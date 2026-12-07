@@ -107,6 +107,18 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["baai/bge-base-en-v1.5"]
+model = "baai/bge-base-en-v1.5"
+pin = "pinned"
+
+["baai/bge-large-en-v1.5"]
+model = "baai/bge-large-en-v1.5"
+pin = "pinned"
+
+["baai/bge-m3"]
+model = "baai/bge-m3"
+pin = "pinned"
+
 ["black-forest-labs/flux-2-flex"]
 model = "black-forest-labs/flux.2-flex"
 pin = "pinned"
@@ -431,6 +443,18 @@ pin = "pinned"
 model = "inclusionai/lingsante-3.1-air-vl"
 pin = "pinned"
 
+["intfloat/e5-base-v2"]
+model = "intfloat/e5-base-v2"
+pin = "pinned"
+
+["intfloat/e5-large-v2"]
+model = "intfloat/e5-large-v2"
+pin = "pinned"
+
+["intfloat/multilingual-e5-large"]
+model = "intfloat/multilingual-e5-large"
+pin = "pinned"
+
 ["kling/o3-pro"]
 model = "openai/o3-pro"
 pin = "pinned"
@@ -599,10 +623,6 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
-["mistralai/mistral-large-4-1t-a52b"]
-model = "mistralai/mistral-large-4-0"
-pin = "pinned"
-
 ["mistralai/mistral-medium-3.5-128b"]
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
@@ -693,6 +713,10 @@ pin = "pinned"
 
 ["morph/morph-v3-large"]
 model = "morph/morph-v3-large"
+pin = "pinned"
+
+["nvidia/nemotron-3-embed-1b-bf16"]
+model = "nvidia/nemotron-3-embed-1b"
 pin = "pinned"
 
 ["nvidia/nemotron-3-nano-30b-a3b"]
@@ -913,10 +937,6 @@ pin = "pinned"
 
 ["openai/whisper-large-v3-turbo"]
 model = "openai/whisper-large-v3-turbo"
-pin = "pinned"
-
-["openuncensored/inkling-2-mini-uncensored"]
-model = "thinkingmachines/inkling-2-mini-uncensored"
 pin = "pinned"
 
 ["orcarouter/qwen3.8-27b-uncensored"]
@@ -1219,6 +1239,26 @@ pin = "pinned"
 model = "scaledown/toolcall"
 pin = "pinned"
 
+["sentence-transformers/all-minilm-l12-v2"]
+model = "sentence-transformers/all-minilm-l12-v2"
+pin = "pinned"
+
+["sentence-transformers/all-minilm-l6-v2"]
+model = "sentence-transformers/all-minilm-l6-v2"
+pin = "pinned"
+
+["sentence-transformers/all-mpnet-base-v2"]
+model = "sentence-transformers/all-mpnet-base-v2"
+pin = "pinned"
+
+["sentence-transformers/multi-qa-mpnet-base-dot-v1"]
+model = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
+pin = "pinned"
+
+["sentence-transformers/paraphrase-minilm-l6-v2"]
+model = "sentence-transformers/paraphrase-minilm-l6-v2"
+pin = "pinned"
+
 ["stepfun-ai/step-3.5-flash"]
 model = "stepfun/step-3.5-flash"
 pin = "pinned"
@@ -1275,6 +1315,14 @@ pin = "pinned"
 model = "thedrummer/skyfall-36b-v2"
 pin = "pinned"
 
+["thenlper/gte-base"]
+model = "thenlper/gte-base"
+pin = "pinned"
+
+["thenlper/gte-large"]
+model = "thenlper/gte-large"
+pin = "pinned"
+
 ["thinkingmachines/inkling"]
 model = "thinkingmachines/inkling"
 pin = "pinned"
@@ -1313,6 +1361,22 @@ pin = "pinned"
 
 ["voyage/rerank-3-lite"]
 model = "mongodb/rerank-3-lite"
+pin = "pinned"
+
+["voyage/voyage-4"]
+model = "mongodb/voyage-4"
+pin = "pinned"
+
+["voyage/voyage-4-large"]
+model = "mongodb/voyage-4-large"
+pin = "pinned"
+
+["voyage/voyage-4-lite"]
+model = "mongodb/voyage-4-lite"
+pin = "pinned"
+
+["voyage/voyage-code-4"]
+model = "mongodb/voyage-code-4"
 pin = "pinned"
 
 ["writer/palmyra-vision-7b"]

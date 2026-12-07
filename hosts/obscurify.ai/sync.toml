@@ -63,6 +63,10 @@ pin = "pinned"
 model = "amazon/nova-pro-v1"
 pin = "pinned"
 
+["anthracite-org/magnum-v4-72b"]
+model = "anthracite-org/magnum-v4-72b"
+pin = "pinned"
+
 ["anthropic/claude-fable-5.1"]
 model = "anthropic/claude-fable-5.1"
 pin = "pinned"

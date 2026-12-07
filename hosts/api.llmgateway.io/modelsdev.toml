@@ -746,6 +746,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["consensusprotocol/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["deepinfra/deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"

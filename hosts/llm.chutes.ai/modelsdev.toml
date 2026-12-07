@@ -6,10 +6,6 @@
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["OpenUncensored/Inkling-2-Mini-Uncensored-TEE"]
-model = "thinkingmachines/inkling-2-mini-uncensored"
-pin = "pinned"
-
 ["Qwen/Qwen3.5-27B-TEE"]
 model = "qwen/qwen3.5-27b"
 pin = "pinned"

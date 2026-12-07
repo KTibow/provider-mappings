@@ -749,10 +749,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
-["baidu:cn/ernie-5.5-flash-preview"]
-model = "baidu/ernie-5.5-flash-preview"
-pin = "pinned"
-
 ["baidu:cn/glm-5.1"]
 model = "z-ai/glm-5.1"
 pin = "pinned"
@@ -1709,10 +1705,6 @@ quant = "nvfp4"
 
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
-pin = "pinned"
-
-["ernie-5.5-flash-preview"]
-model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
 
 ["evroc/google/gemma-4-26B-A4B-it"]

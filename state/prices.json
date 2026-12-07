@@ -5112,11 +5112,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.035,
+   "cache_read": 0.03825,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.039,
-   "output": 0.057
+   "input": 0.0425,
+   "output": 0.0625
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5657,8 +5657,8 @@
  "subquadratic/subq-savant-1.4": {
   "cheapest": {
    "cache_read": 0.01,
-   "host": "ai-gateway.vercel.sh",
-   "id": "subquadratic/subq-savant-1.4",
+   "host": "api.subq.ai",
+   "id": "subq-savant-1.4",
    "input": 0.1,
    "output": 0.5
   }
@@ -5851,8 +5851,8 @@
  "thinkingmachines/inkling-2-mini-uncensored": {
   "cheapest": {
    "cache_read": 0.01,
-   "host": "llm.chutes.ai",
-   "id": "OpenUncensored/Inkling-2-Mini-Uncensored-TEE",
+   "host": "nano-gpt.com",
+   "id": "TEE/inkling-2-mini-uncensored",
    "input": 0.1,
    "output": 0.4
   }

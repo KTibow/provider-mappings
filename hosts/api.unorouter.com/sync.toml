@@ -218,6 +218,11 @@ model = "google/gemini-2.5-flash-lite"
 pin = "pinned"
 free = true
 
+["gemini-2.5-flash:free"]
+model = "google/gemini-2.5-flash"
+pin = "pinned"
+free = true
+
 ["gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
 pin = "pinned"
@@ -228,6 +233,11 @@ pin = "pinned"
 
 ["gemini-3-flash:free"]
 model = "google/gemini-3-flash-preview"
+pin = "pinned"
+free = true
+
+["gemini-3.1-flash-lite:free"]
+model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 free = true
 
@@ -248,6 +258,11 @@ model = "google/gemini-3.5-flash-lite"
 pin = "pinned"
 free = true
 
+["gemini-3.5-flash:free"]
+model = "google/gemini-3.5-flash"
+pin = "pinned"
+free = true
+
 ["gemini-3.6-flash:free"]
 model = "google/gemini-3.6-flash"
 pin = "pinned"
@@ -260,6 +275,11 @@ pin = "pinned"
 ["gemini-3.8-flash"]
 model = "google/gemini-3.8-flash"
 pin = "pinned"
+
+["gemini-3.8-flash:free"]
+model = "google/gemini-3.8-flash"
+pin = "pinned"
+free = true
 
 ["gemini-4-argon"]
 model = "google/gemini-4-argon"
@@ -298,6 +318,11 @@ free = true
 ["gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
+
+["gemma-4-31b:free"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+free = true
 
 ["glm-4.6"]
 model = "z-ai/glm-4.6"
@@ -420,11 +445,6 @@ pin = "pinned"
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
-["gpt-6.1-sol:free"]
-model = "openai/gpt-6.1-sol"
-pin = "pinned"
-free = true
-
 ["gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
@@ -472,22 +492,36 @@ pin = "pinned"
 model = "x-ai/grok-4.5"
 pin = "pinned"
 
+["grok-4.5:free"]
+model = "x-ai/grok-4.5"
+pin = "pinned"
+free = true
+
 ["grok-4.6"]
 model = "x-ai/grok-4.6"
 pin = "pinned"
+
+["grok-4.6:free"]
+model = "x-ai/grok-4.6"
+pin = "pinned"
+free = true
 
 ["grok-4.7"]
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
+["grok-4.7:free"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+free = true
+
 ["hy3"]
 model = "tencent/hy3"
 pin = "pinned"
 
-["hy3:free"]
-model = "tencent/hy3"
+["hy4"]
+model = "tencent/hy4"
 pin = "pinned"
-free = true
 
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
@@ -539,6 +573,16 @@ pin = "pinned"
 model = "minimax/minimax-m2.7"
 pin = "pinned"
 
+["minimax-m2.7:free"]
+model = "minimax/minimax-m2.7"
+pin = "pinned"
+free = true
+
+["minimax-m2:free"]
+model = "minimax/minimax-m2"
+pin = "pinned"
+free = true
+
 ["minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
@@ -549,6 +593,11 @@ pin = "pinned"
 
 ["minimax-m3.1-flash:free"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+free = true
+
+["minimax-m3:free"]
+model = "minimax/minimax-m3"
 pin = "pinned"
 free = true
 
@@ -601,9 +650,24 @@ model = "qwen/qwen3-embedding-8b"
 pin = "pinned"
 free = true
 
+["qwen3.5-flash:free"]
+model = "alibaba/qwen3.5-flash"
+pin = "pinned"
+free = true
+
 ["qwen3.7-max"]
 model = "qwen/qwen3.7-max"
 pin = "pinned"
+
+["qwen3.7-plus:free"]
+model = "qwen/qwen3.7-plus"
+pin = "pinned"
+free = true
+
+["qwen3.8-27b-uncensored:free"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+free = true
 
 ["qwen3.8-27b:free"]
 model = "qwen/qwen3.8-27b"
@@ -613,11 +677,6 @@ free = true
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
-
-["qwen3.8-flash-next:free"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-free = true
 
 ["qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
