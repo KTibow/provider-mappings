@@ -804,11 +804,6 @@ model = "openai/gpt-6-sol"
 pin = "pinned"
 quant = "fp16"
 
-["gpt-6.1-terra"]
-model = "openai/gpt-6.1-terra"
-pin = "pinned"
-quant = "fp16"
-
 ["gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
@@ -836,11 +831,6 @@ quant = "fp16"
 
 ["grok-4.3"]
 model = "x-ai/grok-4.3"
-pin = "pinned"
-quant = "fp16"
-
-["grok-4.5"]
-model = "x-ai/grok-4.5"
 pin = "pinned"
 quant = "fp16"
 
@@ -1074,6 +1064,11 @@ model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"
 quant = "fp16"
 
+["qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+quant = "fp16"
+
 ["qwen3.8-2.4t-a95b"]
 model = "qwen/qwen3.8-2.4t-a95b"
 pin = "pinned"
@@ -1084,19 +1079,9 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 quant = "fp16"
 
-["qwen3.8-flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-quant = "fp16"
-
 ["qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
-quant = "fp16"
-
-["qwen3.8-max-0902"]
-model = "qwen/qwen3.8-max-0902"
-pin = "pinned"
 quant = "fp16"
 
 ["qwen3.8-omni-flash"]

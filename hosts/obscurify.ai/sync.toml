@@ -885,6 +885,10 @@ mode = "pro"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
+["openai/gpt-terra-latest"]
+model = "~openai/gpt-terra-latest"
+pin = "floating"
+
 ["openai/o3"]
 model = "openai/o3"
 pin = "pinned"
@@ -1147,6 +1151,10 @@ pin = "pinned"
 
 ["scaledown/summarize"]
 model = "scaledown/summarize"
+pin = "pinned"
+
+["scaledown/toolcall"]
+model = "scaledown/toolcall"
 pin = "pinned"
 
 ["stealth/tinsel-alpha"]

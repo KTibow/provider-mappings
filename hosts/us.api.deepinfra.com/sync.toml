@@ -39,10 +39,6 @@ pin = "floating"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
-["Wan-AI/Wan2.6-T2V"]
-model = "alibaba/wan-2.6"
-pin = "pinned"
-
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"

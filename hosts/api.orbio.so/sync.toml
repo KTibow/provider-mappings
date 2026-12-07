@@ -183,6 +183,10 @@ pin = "pinned"
 model = "baai/bge-m3"
 pin = "pinned"
 
+["baidu/ernie-5.5-flash-preview"]
+model = "baidu/ernie-5.5-flash-preview"
+pin = "pinned"
+
 ["baidu/ernie-light-dt-1.0-intl"]
 model = "baidu/ernie-light-dt-1.0-intl"
 pin = "pinned"

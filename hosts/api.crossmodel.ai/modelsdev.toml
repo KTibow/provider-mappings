@@ -122,6 +122,10 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["moonshot/kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"
@@ -304,4 +308,8 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"

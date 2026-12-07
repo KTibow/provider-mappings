@@ -135,10 +135,6 @@ pin = "pinned"
 model = "radixark/daisyrose-27b"
 pin = "pinned"
 
-["Wan-AI/Wan2.6-T2V"]
-model = "alibaba/wan-2.6"
-pin = "pinned"
-
 ["XiaomiMiMo/MiMo-V2.6-Flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"

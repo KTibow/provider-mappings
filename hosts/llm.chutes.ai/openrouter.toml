@@ -2,11 +2,6 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
-["Amazon-FMR/Ergo-TEE"]
-model = "amazon/ergo-1.0"
-pin = "pinned"
-quant = "mxfp4"
-
 ["Qwen/Qwen3.5-27B-TEE"]
 model = "qwen/qwen3.5-27b"
 pin = "pinned"
@@ -56,11 +51,6 @@ quant = "fp4"
 model = "z-ai/glm-5.1"
 pin = "pinned"
 quant = "fp8"
-
-["zai-org/GLM-5.2-W4AFP8-TEE"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-quant = "int4"
 
 # ---------------------------------------------------------------------------
 # Rows below need a person to check them, so they are commented out.

@@ -15,10 +15,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
-["Qwen/Qwen3-14B"]
-model = "qwen/qwen3-14b"
-pin = "pinned"
-
 ["Qwen/Qwen3-Coder-Next"]
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
@@ -77,14 +73,6 @@ pin = "pinned"
 
 ["meta-llama/Llama-3.2-3B-Instruct"]
 model = "meta-llama/llama-3.2-3b-instruct"
-pin = "pinned"
-
-["meta-llama/Llama-3.3-70B-Instruct"]
-model = "meta-llama/llama-3.3-70b-instruct"
-pin = "pinned"
-
-["meta-models/Muse-Glimmer-30B"]
-model = "meta/muse-glimmer-30b"
 pin = "pinned"
 
 ["moonshotai/Kimi-K3"]

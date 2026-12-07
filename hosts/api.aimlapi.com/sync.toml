@@ -231,10 +231,6 @@ pin = "pinned"
 model = "amazon/nova-pro-v1"
 pin = "pinned"
 
-["anthracite-org/magnum-v4-72b"]
-model = "anthracite-org/magnum-v4-72b"
-pin = "pinned"
-
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -1023,10 +1019,6 @@ pin = "pinned"
 model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
-["mistralai/mixtral-8x22b-instruct"]
-model = "mistralai/mixtral-8x22b-instruct"
-pin = "pinned"
-
 ["mistralai/pixtral-large-2502"]
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"
@@ -1109,10 +1101,6 @@ pin = "pinned"
 
 ["nvidia/nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
-pin = "pinned"
-
-["openai/gpt-3.5-turbo-0613"]
-model = "openai/gpt-3.5-turbo-0613"
 pin = "pinned"
 
 ["openai/gpt-3.5-turbo-16k"]
@@ -1595,10 +1583,6 @@ pin = "pinned"
 model = "unbiased/pareto-26.10-preview"
 pin = "pinned"
 
-["undi95/remm-slerp-l2-13b"]
-model = "undi95/remm-slerp-l2-13b"
-pin = "pinned"
-
 ["upstage/solar-mini4"]
 model = "upstage/solar-mini4"
 pin = "pinned"
@@ -1689,10 +1673,6 @@ pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
-["xiaomi/mimo-v2.6-flash-mopd"]
-model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]

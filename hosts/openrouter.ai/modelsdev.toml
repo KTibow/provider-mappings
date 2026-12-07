@@ -114,10 +114,9 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["baidu/ernie-5.5-flash-preview:free"]
+["baidu/ernie-5.5-flash-preview"]
 model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
-free = true
 
 ["baidu/ernie-light-dt-1.0-intl"]
 model = "baidu/ernie-light-dt-1.0-intl"

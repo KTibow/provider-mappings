@@ -170,6 +170,10 @@ pin = "pinned"
 model = "aleph-alpha/kolibri-1"
 pin = "pinned"
 
+["alibaba/qwen-flash"]
+model = "alibaba/qwen-flash"
+pin = "pinned"
+
 ["amazon/ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -1498,6 +1502,10 @@ pin = "pinned"
 
 ["sarvam-105b"]
 model = "sarvam/sarvam-105b"
+pin = "pinned"
+
+["scaledown/toolcall"]
+model = "scaledown/toolcall"
 pin = "pinned"
 
 ["stepfun/step-3.7-flash:thinking"]

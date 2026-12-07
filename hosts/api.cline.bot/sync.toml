@@ -127,10 +127,9 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["baidu/ernie-5.5-flash-preview:free"]
+["baidu/ernie-5.5-flash-preview"]
 model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
-free = true
 
 ["baidu/ernie-light-dt-1.0-intl"]
 model = "baidu/ernie-light-dt-1.0-intl"
@@ -178,6 +177,10 @@ pin = "pinned"
 
 ["deepseek/deepseek-chat"]
 model = "deepseek/deepseek-chat"
+pin = "pinned"
+
+["deepseek/deepseek-chat-v3-0324"]
+model = "deepseek/deepseek-chat-v3-0324"
 pin = "pinned"
 
 ["deepseek/deepseek-chat-v3.1"]
@@ -1182,10 +1185,6 @@ pin = "pinned"
 
 ["tencent/hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["tencent/hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["thedrummer/cydonia-24b-v4.1"]

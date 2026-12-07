@@ -277,6 +277,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["obsidian/Qwen3.6-35B-A3B"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"

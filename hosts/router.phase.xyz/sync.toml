@@ -435,10 +435,6 @@ pin = "pinned"
 model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
-["lingsante-3.1-air-vl"]
-model = "inclusionai/lingsante-3.1-air-vl"
-pin = "pinned"
-
 ["llama-3.1-70b-instruct"]
 model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"

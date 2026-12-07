@@ -99,6 +99,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["TEE/qwen3.8-27b-uncensored-fp8"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
 ["abliteration-ai/abliterated-model"]
 model = "abliteration-ai/abliterated-model"
 pin = "pinned"
@@ -1367,6 +1371,10 @@ pin = "pinned"
 
 ["sakana/fugu-ultra"]
 model = "sakana/fugu-ultra"
+pin = "pinned"
+
+["scaledown/toolcall"]
+model = "scaledown/toolcall"
 pin = "pinned"
 
 ["stepfun/step-3.7-flash:thinking"]

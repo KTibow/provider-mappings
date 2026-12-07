@@ -251,10 +251,6 @@ pin = "pinned"
 model = "mistralai/ministral-3b-2512"
 pin = "pinned"
 
-["mistralai/ministral-3-8b-instruct"]
-model = "mistralai/ministral-8b-2512"
-pin = "pinned"
-
 ["mistralai/mistral-large-3"]
 model = "mistralai/mistral-large-2512"
 pin = "pinned"

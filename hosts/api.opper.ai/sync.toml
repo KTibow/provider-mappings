@@ -1523,10 +1523,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["deepseek_v3"]
-model = "deepseek/deepseek-chat"
-pin = "pinned"
-
 ["digitalocean/deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -1559,10 +1555,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
-["digitalocean/llama-4-maverick"]
-model = "meta-llama/llama-4-maverick"
-pin = "pinned"
-
 ["digitalocean/minimax-m2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"
@@ -1575,24 +1567,12 @@ pin = "pinned"
 model = "mistralai/ministral-14b-2512"
 pin = "pinned"
 
-["digitalocean/nemotron-3-ultra-550b"]
-model = "nvidia/nemotron-3-ultra-550b-a55b"
-pin = "pinned"
-
 ["digitalocean/nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
-["digitalocean/nemotron-nano-12b-v2-vl"]
-model = "nvidia/nemotron-nano-12b-v2-vl"
-pin = "pinned"
-
 ["digitalocean/openai-gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["digitalocean/qwen3.5-397b-a17b"]
-model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"
 
 ["digitalocean/qwen3.8-max"]
@@ -1809,11 +1789,6 @@ pin = "pinned"
 ["fireworks/glm-5p3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
-
-["fireworks/gpt-oss-120b"]
-model = "openai/gpt-oss-120b"
-pin = "pinned"
-quant = "fp4"
 
 ["fireworks/hy4-flash"]
 model = "tencent/hy4-flash"
@@ -2291,16 +2266,8 @@ quant = "fp8"
 model = "z-ai/glm-4.5-air"
 pin = "pinned"
 
-["glm-4.5v"]
-model = "z-ai/glm-4.5v"
-pin = "pinned"
-
 ["glm-4.6"]
 model = "z-ai/glm-4.6"
-pin = "pinned"
-
-["glm-4.6v"]
-model = "z-ai/glm-4.6v"
 pin = "pinned"
 
 ["glm-4.7"]
@@ -3044,10 +3011,6 @@ pin = "pinned"
 
 ["lyceum/moonshotai/kimi-k2.7-code"]
 model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["lyceum/moonshotai/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["lyceum/moonshotai/kimi-k3.1-pro"]
@@ -3875,19 +3838,10 @@ quant = "fp8"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["novita/deepseek/deepseek_v3"]
-model = "deepseek/deepseek-chat"
-pin = "pinned"
-
 ["novita/glm-4.7"]
 model = "z-ai/glm-4.7"
 pin = "pinned"
 quant = "fp8"
-
-["novita/glm-4.7-flash"]
-model = "z-ai/glm-4.7-flash"
-pin = "pinned"
-quant = "bf16"
 
 ["novita/glm-5"]
 model = "z-ai/glm-5"
@@ -3914,10 +3868,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k2-0905"
 pin = "pinned"
 quant = "fp8"
-
-["novita/kimi-k2.5"]
-model = "moonshotai/kimi-k2.5"
-pin = "pinned"
 
 ["novita/kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
@@ -3966,11 +3916,6 @@ model = "qwen/qwen3.5-35b-a3b"
 pin = "pinned"
 quant = "bf16"
 
-["novita/qwen/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
-pin = "pinned"
-quant = "bf16"
-
 ["novita/qwen/qwen3.6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
@@ -3995,6 +3940,10 @@ pin = "pinned"
 ["novita/qwen/qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
+
+["novita/qwen/qwen4-max"]
+model = "qwen/qwen4-max"
+pin = "pinned"
 
 ["novita/qwen3.5-397b-a17b"]
 model = "qwen/qwen3.5-397b-a17b"
@@ -4040,18 +3989,8 @@ model = "z-ai/glm-4.5-air"
 pin = "pinned"
 quant = "bf16"
 
-["novita/zai-org/glm-4.5v"]
-model = "z-ai/glm-4.5v"
-pin = "pinned"
-quant = "fp8"
-
 ["novita/zai-org/glm-4.6"]
 model = "z-ai/glm-4.6"
-pin = "pinned"
-quant = "bf16"
-
-["novita/zai-org/glm-4.6v"]
-model = "z-ai/glm-4.6v"
 pin = "pinned"
 quant = "bf16"
 
@@ -4901,6 +4840,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["tencent:sg/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
 ["tencent:sg/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -4917,12 +4860,20 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flashx"
 pin = "pinned"
 
+["tencent:sg/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["tencent:sg/hy-image-3.5-preview"]
 model = "tencent/hy-image-v3.5-preview"
 pin = "pinned"
 
 ["tencent:sg/hy3"]
 model = "tencent/hy3"
+pin = "pinned"
+
+["tencent:sg/hy4"]
+model = "tencent/hy4"
 pin = "pinned"
 
 ["tencent:sg/hy4-flash"]
@@ -4945,6 +4896,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
+["tencent:sg/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["tencent:sg/mimo-v2.5-pro"]
 model = "xiaomi/mimo-v2.5-pro"
 pin = "pinned"
@@ -4963,6 +4918,10 @@ pin = "pinned"
 
 ["tencent:sg/minimax-m3"]
 model = "minimax/minimax-m3"
+pin = "pinned"
+
+["tencent:sg/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["tencent:sg/step-5"]

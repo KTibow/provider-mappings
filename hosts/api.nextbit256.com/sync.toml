@@ -22,3 +22,7 @@ quant = "fp8"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 quant = "fp8"
+
+["inkling:2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"

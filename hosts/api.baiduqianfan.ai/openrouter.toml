@@ -37,6 +37,10 @@ model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 quant = "fp8"
 
+["ernie-5.5-flash-preview-intl"]
+model = "baidu/ernie-5.5-flash-preview"
+pin = "pinned"
+
 ["ernie-light-dt-1.0-intl"]
 model = "baidu/ernie-light-dt-1.0-intl"
 pin = "pinned"

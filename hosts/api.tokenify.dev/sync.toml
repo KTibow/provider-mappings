@@ -51,6 +51,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["wan-ai/wan-3.0"]
+model = "alibaba/wan-3.0"
+pin = "pinned"
+
+["wan-ai/wan-3.0-prime"]
+model = "alibaba/wan-3.0-prime"
+pin = "pinned"
+
 ["z-ai/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"

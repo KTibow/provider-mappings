@@ -11,16 +11,8 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["ag/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
-pin = "pinned"
-
-["ag/gemini-4-neon"]
-model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["ali/qwen3.8-2.4t-a95b"]
@@ -117,6 +109,10 @@ pin = "pinned"
 
 ["alitp/glm-5.3"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["alitp/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["alitp/qwen3.6-flash"]
@@ -451,91 +447,6 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["cbcn/deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
-["cbcn/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
-["cbcn/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["cbcn/glm-5.1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-
-["cbcn/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["cbcn/glm-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
-["cbcn/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["cbcn/glm-5.4"]
-model = "z-ai/glm-5.4"
-pin = "pinned"
-
-["cbcn/hy4-preview"]
-model = "tencent/hy4-preview"
-pin = "pinned"
-
-["cbcn/hy4flash-free"]
-model = "tencent/hy4-flash"
-pin = "pinned"
-free = true
-
-["cbcn/kimi-k2.5"]
-model = "moonshotai/kimi-k2.5"
-pin = "pinned"
-
-["cbcn/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["cbcn/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["cbcn/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["cbcn/mimo-v2.6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
-["cbcn/minimax-m2.7"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-
-["cbcn/minimax-m3"]
-model = "minimax/minimax-m3"
-pin = "pinned"
-
-["cbcn/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
-["cbcn/minimax-m4"]
-model = "minimax/minimax-m4"
-pin = "pinned"
-
-["cbcn/step-5"]
-model = "stepfun/step-5"
-pin = "pinned"
-
-["cbcn/step-5-preview"]
-model = "stepfun/step-5-preview"
-pin = "pinned"
-
 ["cc/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -782,6 +693,10 @@ pin = "pinned"
 
 ["cmc/zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["cp/zai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["cx/gpt-5.6-luna"]
@@ -1438,18 +1353,6 @@ pin = "pinned"
 
 ["mmcn/MiniMax-M4"]
 model = "minimax/minimax-m4"
-pin = "pinned"
-
-["moon/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["moon/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["moon/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["muse-ember-1.0"]

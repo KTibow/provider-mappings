@@ -287,10 +287,6 @@ pin = "pinned"
 model = "x-ai/grok-4.3"
 pin = "pinned"
 
-["grok-4.5"]
-model = "x-ai/grok-4.5"
-pin = "pinned"
-
 ["grok-4.6"]
 model = "x-ai/grok-4.6"
 pin = "pinned"
@@ -459,12 +455,20 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["sao10k/l31-70b-euryale-v2.2"]
 model = "sao10k/l3.1-euryale-70b"
+pin = "pinned"
+
+["stepfun/step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["tencent/hy4"]
