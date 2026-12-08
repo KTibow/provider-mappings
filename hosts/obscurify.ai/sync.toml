@@ -495,6 +495,10 @@ pin = "pinned"
 model = "meta-llama/llama-3.1-8b-instruct"
 pin = "pinned"
 
+["meta-llama/llama-3.2-3b-instruct"]
+model = "meta-llama/llama-3.2-3b-instruct"
+pin = "pinned"
+
 ["meta-llama/llama-3.3-70b-instruct"]
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
@@ -1075,10 +1079,6 @@ pin = "pinned"
 
 ["qwen/qwen3.8-27b:thinking"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["qwen/qwen3.8-flash"]
-model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
 ["qwen/qwen3.8-max"]

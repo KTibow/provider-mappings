@@ -235,6 +235,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["openai/gpt-3.5-turbo"]
 model = "openai/gpt-3.5-turbo"
 pin = "pinned"

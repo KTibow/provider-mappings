@@ -65,6 +65,14 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["alibaba:global/happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["alibaba:global/happywan-prime"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
 ["alibaba:global/kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -143,6 +151,14 @@ pin = "pinned"
 
 ["alibaba:global/wan3.0-prime"]
 model = "alibaba/wan-3.0-prime"
+pin = "pinned"
+
+["alibaba:sg/happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["alibaba:sg/happywan-prime"]
+model = "alibaba/happywan-prime"
 pin = "pinned"
 
 ["alibaba:sg/qwen-image-2.1-pro"]
@@ -778,11 +794,6 @@ model = "cloudflare/clef-flash"
 pin = "pinned"
 quant = "bf16"
 
-["berget/Qwen/Qwen3.8-27B-FP8"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-quant = "fp8"
-
 ["berget/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -797,10 +808,6 @@ quant = "fp16"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 quant = "mxfp4"
-
-["berget/mistral-small-3.1-24b-instruct"]
-model = "mistralai/mistral-small-3.1-24b-instruct"
-pin = "pinned"
 
 ["berget/mistralai/Mistral-Small-3.2-24B-Instruct-2506"]
 model = "mistralai/mistral-small-3.2-24b-instruct"
@@ -2222,11 +2229,6 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 quant = "fp8"
 
-["geodd:no/qwen3.8-flash-next"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-quant = "fp8"
-
 ["geodd:us/deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -2687,6 +2689,14 @@ pin = "pinned"
 
 ["happyhorse-1.1-t2v"]
 model = "alibaba/happyhorse-1.1"
+pin = "pinned"
+
+["happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["happywan-prime"]
+model = "alibaba/happywan-prime"
 pin = "pinned"
 
 ["heabsy/glm53-flash-unc"]
@@ -3228,10 +3238,6 @@ pin = "pinned"
 
 ["mistral-small-2603"]
 model = "mistralai/mistral-small-2603"
-pin = "pinned"
-
-["mistral-small-3.1-24b-instruct-2503"]
-model = "mistralai/mistral-small-3.1-24b-instruct"
 pin = "pinned"
 
 ["mistral-small-3.2-24b-instruct-2506"]
@@ -4516,10 +4522,6 @@ model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["qwen3.8-flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
-["qwen3.8-flash-next"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 

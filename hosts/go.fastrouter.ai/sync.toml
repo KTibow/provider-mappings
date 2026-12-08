@@ -363,6 +363,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistralai/Mistral-Nemo-Instruct-2407"]
 model = "mistralai/mistral-nemo"
 pin = "pinned"
@@ -752,6 +756,10 @@ pin = "pinned"
 ["qwen/qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
+
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
 
 ["reflection/beam-1.0-501b-a23b"]
 model = "reflection/beam-1.0-501b-a23b"

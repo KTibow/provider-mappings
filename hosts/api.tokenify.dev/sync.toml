@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["bytedance/seed-tts-3.0"]
+model = "bytedance-seed/seed-tts-3-0"
+pin = "pinned"
+
 ["bytedance/seedance-2.0"]
 model = "bytedance/seedance-2.0"
 pin = "pinned"

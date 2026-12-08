@@ -2,6 +2,10 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["solar-mini-4-5"]
+model = "upstage/solar-mini-4-5"
+pin = "pinned"
+
 ["solar-mini4"]
 model = "upstage/solar-mini4"
 pin = "pinned"

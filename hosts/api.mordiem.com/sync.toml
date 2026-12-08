@@ -395,10 +395,6 @@ pin = "pinned"
 model = "venice/e2ee-gemma-4-26b-a4b-uncensored"
 pin = "pinned"
 
-["e2ee-glm-5-2-p"]
-model = "venice/e2ee-glm-5.2"
-pin = "pinned"
-
 ["e2ee-qwen-2-5-7b-p"]
 model = "venice/e2ee-qwen2.5-7b"
 pin = "pinned"

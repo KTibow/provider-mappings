@@ -1596,6 +1596,34 @@
   ],
   "permaslug": "cohere/rerank-v3.5"
  },
+ "cohere/transcribe-2": {
+  "input": [
+   "audio"
+  ],
+  "name": "Cohere: Transcribe 2",
+  "output": [
+   "transcription"
+  ],
+  "permaslug": "cohere/transcribe-2-20261207",
+  "price": {
+   "input": 25,
+   "output": 0
+  }
+ },
+ "cohere/transcribe-2-nano": {
+  "input": [
+   "audio"
+  ],
+  "name": "Cohere: Transcribe 2 Nano",
+  "output": [
+   "transcription"
+  ],
+  "permaslug": "cohere/transcribe-2-nano-20261207",
+  "price": {
+   "input": 8.33,
+   "output": 0
+  }
+ },
  "deepgram/aura-2": {
   "input": [
    "text"
@@ -1773,9 +1801,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-flash-20260731",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.06,
-   "output": 0.18
+   "cache_read": 0.035,
+   "input": 0.0458,
+   "output": 0.27
   }
  },
  "deepseek/deepseek-v4-flash-vision-exp": {
@@ -1807,8 +1835,8 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.89,
-   "output": 1.5069
+   "input": 0.85866,
+   "output": 1.5217
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1822,8 +1850,8 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.3,
-   "input": 0.3,
+   "cache_read": 0.17,
+   "input": 0.1746,
    "output": 4.4
   }
  },
@@ -1840,7 +1868,7 @@
   "permaslug": "deepseek/deepseek-v4.1-flash-20260910",
   "price": {
    "cache_read": 0.018,
-   "input": 0.0503,
+   "input": 0.05,
    "output": 0.48
   }
  },
@@ -8111,10 +8139,10 @@
   ],
   "permaslug": "qwen/qwen3.7-plus-20260602",
   "price": {
-   "cache_read": 0.064,
-   "cache_write": 0.4,
-   "input": 0.32,
-   "output": 1.28
+   "cache_read": 0.0448,
+   "cache_write": 0.2752,
+   "input": 0.2208,
+   "output": 0.8808
   }
  },
  "qwen/qwen3.8-2.4t-a95b": {
@@ -8164,9 +8192,10 @@
   ],
   "permaslug": "qwen/qwen3.8-flash-20260826",
   "price": {
-   "cache_read": 0.016,
-   "input": 0.15,
-   "output": 0.47
+   "cache_read": 0.014,
+   "cache_write": 0.177,
+   "input": 0.113,
+   "output": 0.382
   }
  },
  "qwen/qwen3.8-max-0902": {

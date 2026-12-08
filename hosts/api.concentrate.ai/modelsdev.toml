@@ -110,6 +110,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
+["ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
@@ -334,10 +338,6 @@ pin = "pinned"
 model = "ibm/granite-4-h-micro"
 pin = "pinned"
 
-["inkling"]
-model = "thinkingmachines/inkling"
-pin = "pinned"
-
 ["kimi-k2-5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -364,6 +364,10 @@ pin = "pinned"
 
 ["ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
+pin = "pinned"
+
+["ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["mercury-3"]
@@ -616,6 +620,10 @@ pin = "floating"
 
 ["qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["qwen4-max"]

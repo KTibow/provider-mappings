@@ -447,6 +447,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.2-air"
 pin = "pinned"
 
+["ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
+pin = "pinned"
+
 ["llama-3.1-70b-instruct"]
 model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"
@@ -493,6 +497,10 @@ pin = "pinned"
 
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
+["mimo-v2.6-flash-mopd"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["mimo-v2.6-flash-rl"]
@@ -589,10 +597,6 @@ pin = "pinned"
 
 ["mistral-small-3.1-24b-instruct"]
 model = "mistralai/mistral-small-3.1-24b-instruct"
-pin = "pinned"
-
-["mistral-small-3.2-24b-instruct"]
-model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
 ["mistral-small-3.2-24b-instruct-2506"]
@@ -705,10 +709,6 @@ pin = "pinned"
 
 ["nvidia-nemotron-3-nano-30b-a3b"]
 model = "nvidia/nemotron-3-nano-30b-a3b"
-pin = "pinned"
-
-["nvidia-nemotron-3.5-lightning"]
-model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 
 ["nvidia-nemotron-3.5-lightning-30b-a3b-bf16"]
@@ -1009,14 +1009,6 @@ pin = "pinned"
 
 ["voxtral-small-24b-2507"]
 model = "mistralai/voxtral-small-24b-2507"
-pin = "pinned"
-
-["wan2.6-i2v"]
-model = "alibaba/wan-2.6:image-to-video"
-pin = "pinned"
-
-["wan2.6-t2v"]
-model = "alibaba/wan-2.6"
 pin = "pinned"
 
 ["wan2.7-i2v"]

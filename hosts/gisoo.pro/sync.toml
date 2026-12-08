@@ -447,6 +447,14 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["openrouter/alibaba/happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["openrouter/alibaba/happywan-prime"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
 ["openrouter/alibaba/wan-3.0"]
 model = "alibaba/wan-3.0"
 pin = "pinned"
@@ -469,10 +477,6 @@ pin = "pinned"
 
 ["openrouter/amazon/nova-micro-v1"]
 model = "amazon/nova-micro-v1"
-pin = "pinned"
-
-["openrouter/amazon/nova-premier-v1"]
-model = "amazon/nova-premier-v1"
 pin = "pinned"
 
 ["openrouter/amazon/nova-pro-v1"]
@@ -557,6 +561,10 @@ pin = "pinned"
 
 ["openrouter/assemblyai/assemblyai-tts-1"]
 model = "assemblyai/assemblyai-tts-1"
+pin = "pinned"
+
+["openrouter/assemblyai/assemblyai-tts-1-1"]
+model = "assemblyai/assemblyai-tts-1-1"
 pin = "pinned"
 
 ["openrouter/assemblyai/universal-3-5-pro"]
@@ -1043,6 +1051,10 @@ pin = "pinned"
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
+["openrouter/google/gemma-4-26b-a4b-it:tee"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
 ["openrouter/google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -1101,6 +1113,10 @@ pin = "pinned"
 
 ["openrouter/inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
+["openrouter/inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["openrouter/inclusionai/lingsante-3.1-air-vl"]
@@ -1829,8 +1845,20 @@ pin = "pinned"
 model = "qwen/qwen-audio-3.0-tts-plus"
 pin = "pinned"
 
+["openrouter/qwen/qwen-audio-3.1-asr-flash"]
+model = "qwen/qwen-audio-3.1-asr-flash"
+pin = "pinned"
+
+["openrouter/qwen/qwen-audio-3.1-asr-flash-filetrans"]
+model = "qwen/qwen-audio-3.1-asr-flash-filetrans"
+pin = "pinned"
+
 ["openrouter/qwen/qwen-audio-3.1-tts-flash"]
 model = "qwen/qwen-audio-3.1-tts-flash"
+pin = "pinned"
+
+["openrouter/qwen/qwen-audio-3.1-tts-next"]
+model = "qwen/qwen-audio-3.1-tts-next"
 pin = "pinned"
 
 ["openrouter/qwen/qwen-audio-3.1-tts-plus"]
@@ -2018,6 +2046,10 @@ model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
 ["openrouter/qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["openrouter/qwen/qwen4-35b-a3b:tee"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
@@ -2277,6 +2309,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
+["openrouter/thinkingmachines/inkling-2-mini:tee"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
 ["openrouter/thinkingmachines/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
@@ -2409,7 +2445,15 @@ pin = "pinned"
 model = "z-ai/glm-5.1"
 pin = "pinned"
 
+["openrouter/z-ai/glm-5.1:tee"]
+model = "z-ai/glm-5.1"
+pin = "pinned"
+
 ["openrouter/z-ai/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["openrouter/z-ai/glm-5.2:tee"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
 

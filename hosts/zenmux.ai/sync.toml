@@ -3,6 +3,14 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["alibaba/happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["alibaba/happywan-prime"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -217,10 +225,6 @@ pin = "pinned"
 
 ["meituan/longcat-2.0"]
 model = "meituan/longcat-2.0"
-pin = "pinned"
-
-["meta/llama-4-scout-17b-16e-instruct"]
-model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
 ["meta/muse-spark-1.1"]

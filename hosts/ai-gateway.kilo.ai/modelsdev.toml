@@ -50,10 +50,6 @@ pin = "pinned"
 model = "amazon/nova-micro-v1"
 pin = "pinned"
 
-["amazon/nova-premier-v1"]
-model = "amazon/nova-premier-v1"
-pin = "pinned"
-
 ["amazon/nova-pro"]
 model = "amazon/nova-pro-v1"
 pin = "pinned"
@@ -418,6 +414,10 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 free = true
+
+["google/gemma-4-31b-it:tee"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
 
 ["google/lyria-3-clip-preview"]
 model = "google/lyria-3-clip-preview"
@@ -1514,10 +1514,6 @@ model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["z-ai/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["z-ai/glm-5.2:tee"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
 

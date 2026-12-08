@@ -5,3 +5,11 @@
 ["deepseek-ai/DeepSeek-V4.1-Flash"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
+
+["zai-org/GLM-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["zai-org/GLM-5.3-Flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"

@@ -86,12 +86,20 @@ pin = "pinned"
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
+["kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["llama-3.3-70b-instruct"]
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
 ["minimax-m2.5"]
-model = "minimax/minimax-m2.5"
+model = "minimax/minimax-m3"
+pin = "pinned"
+
+["minimax-m3"]
+model = "minimax/minimax-m3"
 pin = "pinned"
 
 ["mistral-medium-3.5-128b"]

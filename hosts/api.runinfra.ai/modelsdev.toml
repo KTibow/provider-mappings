@@ -2,20 +2,8 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["Inferact/Qwen3.8-2.4T-A95B-NVFP4"]
-model = "qwen/qwen3.8-2.4t-a95b"
-pin = "pinned"
-
 ["Qwen/Qwen3.8-27B"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["deepseek-ai/DeepSeek-V4-Flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
-pin = "pinned"
-
-["deepseek-ai/DeepSeek-V4-Pro-0813"]
-model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
 ["nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"]
@@ -24,10 +12,6 @@ pin = "pinned"
 
 ["ornith-ai/Ornith-1.5-35B-A3B"]
 model = "deepreinforce/ornith-1.5-35b-a3b"
-pin = "pinned"
-
-["stepfun-ai/Step-5-Preview"]
-model = "stepfun/step-5-preview"
 pin = "pinned"
 
 ["zai-org/GLM-5.3"]

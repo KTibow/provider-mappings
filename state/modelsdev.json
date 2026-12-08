@@ -18,6 +18,7 @@
       "sonar-reasoning"
     ],
     "ai-gateway.kilo.ai": [
+      "amazon/ergo-1.0:tee",
       "anthropic/claude-fable-5.2-fast",
       "anthropic/claude-opus-5.5-fast",
       "callstack/apex",
@@ -359,7 +360,8 @@
     ],
     "api.lithosai.cloud": [
       "deepseek-ai/DeepSeek-V4.1-Flash-fast",
-      "deepseek-ai/DeepSeek-V4.1-Flash-ultra"
+      "deepseek-ai/DeepSeek-V4.1-Flash-ultra",
+      "zai-org/GLM-5.3-Flash-ultra"
     ],
     "api.lkeap.cloud.tencent.com": [
       "tc-code-latest"
@@ -1008,6 +1010,7 @@
       "x-preview-f-free"
     ],
     "openrouter.ai": [
+      "amazon/ergo-1.0:tee",
       "openai/gpt-chat-latest",
       "openrouter/auto",
       "openrouter/free",
@@ -1020,7 +1023,7 @@
       "route-llm"
     ],
     "router.inference.ai.exchange": [
-      "liquid.auto"
+      "architect.auto"
     ],
     "router.neosmith.ai": [
       "neosmith.intelligent-basic",

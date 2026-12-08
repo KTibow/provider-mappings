@@ -563,6 +563,22 @@ pin = "pinned"
 model = "x-ai/grok-stt-1.0"
 pin = "pinned"
 
+["happyhorse-1-0"]
+model = "alibaba/happyhorse-1.0"
+pin = "pinned"
+
+["happyhorse-1-1"]
+model = "alibaba/happyhorse-1.1"
+pin = "pinned"
+
+["happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["happywan-prime"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
 ["hy-image-v3.5-preview"]
 model = "tencent/hy-image-v3.5-preview"
 pin = "pinned"

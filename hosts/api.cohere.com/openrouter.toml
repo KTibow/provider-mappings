@@ -2,6 +2,14 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
+["cohere-transcribe-2.0"]
+model = "cohere/transcribe-2"
+pin = "pinned"
+
+["cohere-transcribe-2.0-nano"]
+model = "cohere/transcribe-2-nano"
+pin = "pinned"
+
 ["command-a-03-2025"]
 model = "cohere/command-a"
 pin = "pinned"

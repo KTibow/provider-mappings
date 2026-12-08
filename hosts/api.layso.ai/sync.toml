@@ -248,10 +248,6 @@ pin = "pinned"
 model = "openai/gpt-4o-2024-11-20"
 pin = "pinned"
 
-["gpt-4o-mini"]
-model = "openai/gpt-4o-mini"
-pin = "pinned"
-
 ["gpt-4o-mini-2024-07-18"]
 model = "openai/gpt-4o-mini-2024-07-18"
 pin = "pinned"
