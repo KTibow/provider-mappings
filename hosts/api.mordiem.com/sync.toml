@@ -779,6 +779,30 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["happywan-image-to-video"]
+model = "alibaba/happywan:image-to-video"
+pin = "pinned"
+
+["happywan-prime-image-to-video"]
+model = "alibaba/happywan-prime:image-to-video"
+pin = "pinned"
+
+["happywan-prime-reference-to-video"]
+model = "alibaba/happywan-prime:reference-to-video"
+pin = "pinned"
+
+["happywan-prime-text-to-video"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
+["happywan-reference-to-video"]
+model = "alibaba/happywan:reference-to-video"
+pin = "pinned"
+
+["happywan-text-to-video"]
+model = "alibaba/happywan"
+pin = "pinned"
+
 ["hexgrad/Kokoro-82M"]
 model = "hexgrad/kokoro-82m"
 pin = "pinned"

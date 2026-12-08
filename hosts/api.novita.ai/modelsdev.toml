@@ -67,7 +67,7 @@ model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
 ["inclusionai/ling-3.1-flash"]
-model = "inclusionai/ling-3.1-flash"
+model = "inclusionai/ling-3.1-flash-1019"
 pin = "pinned"
 
 ["meta-llama/llama-3.1-8b-instruct"]
@@ -218,12 +218,20 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["stepfun/step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["stepfun/step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["stepfun/step-5-preview"]

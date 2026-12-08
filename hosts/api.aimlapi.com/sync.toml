@@ -43,6 +43,10 @@ pin = "pinned"
 model = "z-ai/glm-5.2"
 pin = "pinned"
 
+["alibaba/happy-wan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
 ["alibaba/happyhorse-1-0"]
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"

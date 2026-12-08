@@ -35,6 +35,14 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["alibaba/happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["alibaba/happywan-prime"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
 ["alibaba/wan-3.0"]
 model = "alibaba/wan-3.0"
 pin = "pinned"
@@ -57,10 +65,6 @@ pin = "pinned"
 
 ["amazon/nova-micro-v1"]
 model = "amazon/nova-micro-v1"
-pin = "pinned"
-
-["amazon/nova-premier-v1"]
-model = "amazon/nova-premier-v1"
 pin = "pinned"
 
 ["amazon/nova-pro-v1"]
@@ -161,6 +165,10 @@ pin = "pinned"
 
 ["assemblyai/assemblyai-tts-1"]
 model = "assemblyai/assemblyai-tts-1"
+pin = "pinned"
+
+["assemblyai/assemblyai-tts-1-1"]
+model = "assemblyai/assemblyai-tts-1-1"
 pin = "pinned"
 
 ["assemblyai/universal-3-5-pro"]
@@ -793,6 +801,10 @@ pin = "pinned"
 
 ["inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
+["inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["inclusionai/lingsante-3.1-air-vl"]
@@ -1661,8 +1673,20 @@ pin = "pinned"
 model = "qwen/qwen-audio-3.0-tts-plus"
 pin = "pinned"
 
+["qwen/qwen-audio-3.1-asr-flash"]
+model = "qwen/qwen-audio-3.1-asr-flash"
+pin = "pinned"
+
+["qwen/qwen-audio-3.1-asr-flash-filetrans"]
+model = "qwen/qwen-audio-3.1-asr-flash-filetrans"
+pin = "pinned"
+
 ["qwen/qwen-audio-3.1-tts-flash"]
 model = "qwen/qwen-audio-3.1-tts-flash"
+pin = "pinned"
+
+["qwen/qwen-audio-3.1-tts-next"]
+model = "qwen/qwen-audio-3.1-tts-next"
 pin = "pinned"
 
 ["qwen/qwen-audio-3.1-tts-plus"]

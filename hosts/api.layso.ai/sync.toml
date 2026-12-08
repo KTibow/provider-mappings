@@ -87,6 +87,11 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-free"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+free = true
+
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
@@ -241,6 +246,10 @@ pin = "pinned"
 
 ["gpt-4o-2024-11-20"]
 model = "openai/gpt-4o-2024-11-20"
+pin = "pinned"
+
+["gpt-4o-mini"]
+model = "openai/gpt-4o-mini"
 pin = "pinned"
 
 ["gpt-4o-mini-2024-07-18"]

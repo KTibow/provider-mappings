@@ -82,10 +82,6 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
-["TEE/inkling-2-mini-uncensored"]
-model = "thinkingmachines/inkling-2-mini-uncensored"
-pin = "pinned"
-
 ["TEE/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
@@ -632,6 +628,10 @@ pin = "pinned"
 
 ["inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
+["inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["inclusionai/lingsante-3.1-air-vl"]

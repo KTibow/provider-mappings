@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["amazon-ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["bge-m3"]
 model = "baai/bge-m3"
 pin = "pinned"
@@ -49,10 +53,6 @@ pin = "pinned"
 
 ["claude-opus-5-5"]
 model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["claude-sonnet-4-5"]
-model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
 ["claude-sonnet-4-6"]

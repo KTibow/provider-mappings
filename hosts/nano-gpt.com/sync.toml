@@ -87,20 +87,12 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["TEE/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
-pin = "pinned"
-
 ["TEE/qwen3.6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
 ["TEE/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["TEE/qwen3.8-27b-uncensored-fp8"]
-model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["abliteration-ai/abliterated-model"]
@@ -557,6 +549,10 @@ pin = "pinned"
 
 ["inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
+["inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["inclusionai/lingsante-3.1-air-vl"]

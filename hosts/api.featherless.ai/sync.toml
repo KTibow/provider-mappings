@@ -19,10 +19,6 @@ pin = "pinned"
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
 
-["Qwen/Qwen3-Embedding-8B"]
-model = "qwen/qwen3-embedding-8b"
-pin = "pinned"
-
 ["Qwen/Qwen3.5-9B"]
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
@@ -45,6 +41,10 @@ pin = "pinned"
 
 ["dphn/Dolphin-Mistral-24B-Venice-Edition"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+pin = "pinned"
+
+["google/gemma-3-4b-it"]
+model = "google/gemma-3-4b-it"
 pin = "pinned"
 
 ["google/gemma-4-26B-A4B-it"]
@@ -73,6 +73,10 @@ pin = "pinned"
 
 ["meta-llama/Llama-3.2-3B-Instruct"]
 model = "meta-llama/llama-3.2-3b-instruct"
+pin = "pinned"
+
+["meta-models/Muse-Glimmer-30B"]
+model = "meta/muse-glimmer-30b"
 pin = "pinned"
 
 ["moonshotai/Kimi-K3"]

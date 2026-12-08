@@ -355,6 +355,10 @@ model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 free = true
 
+["google/gemma-4-26b-a4b-it:tee"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
 ["google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -394,6 +398,10 @@ pin = "pinned"
 
 ["inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
+["inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["inclusionai/lingsante-3.1-air-vl"]
@@ -1080,6 +1088,10 @@ pin = "pinned"
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b:tee"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -1210,6 +1222,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
+["thinkingmachines/inkling-2-mini:tee"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
 ["thinkingmachines/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
@@ -1318,7 +1334,15 @@ pin = "pinned"
 model = "z-ai/glm-5.1"
 pin = "pinned"
 
+["z-ai/glm-5.1:tee"]
+model = "z-ai/glm-5.1"
+pin = "pinned"
+
 ["z-ai/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["z-ai/glm-5.2:tee"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
 

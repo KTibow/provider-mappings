@@ -234,6 +234,10 @@ pin = "pinned"
 model = "google/veo-3.1-lite"
 pin = "pinned"
 
+["xai/grok-4.7"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+
 # ---------------------------------------------------------------------------
 # Rows below need a person to check them, so they are commented out.
 # Once verified, copy the row (uncommented) into manual.toml.

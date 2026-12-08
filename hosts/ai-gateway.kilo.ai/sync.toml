@@ -51,10 +51,6 @@ pin = "pinned"
 model = "amazon/nova-micro-v1"
 pin = "pinned"
 
-["amazon/nova-premier-v1"]
-model = "amazon/nova-premier-v1"
-pin = "pinned"
-
 ["amazon/nova-pro"]
 model = "amazon/nova-pro-v1"
 pin = "pinned"
@@ -115,8 +111,16 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
 
+["anthropic/claude-opus-4.8-fast"]
+model = "anthropic/claude-opus-4.8-fast"
+pin = "pinned"
+
 ["anthropic/claude-opus-5"]
 model = "anthropic/claude-opus-5"
+pin = "pinned"
+
+["anthropic/claude-opus-5-fast"]
+model = "anthropic/claude-opus-5-fast"
 pin = "pinned"
 
 ["anthropic/claude-opus-5.5"]
@@ -391,6 +395,11 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["google/gemma-4-31b-it:free"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+free = true
+
 ["google/lyria-3-clip-preview"]
 model = "google/lyria-3-clip-preview"
 pin = "pinned"
@@ -429,6 +438,10 @@ pin = "pinned"
 
 ["inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
+["inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["inclusionai/lingsante-3.1-air-vl"]

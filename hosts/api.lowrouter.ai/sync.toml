@@ -327,6 +327,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
+["auto/inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
+pin = "pinned"
+
 ["auto/inclusionai/lingsante-3.1-air-vl"]
 model = "inclusionai/lingsante-3.1-air-vl"
 pin = "pinned"
@@ -767,6 +771,10 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["auto/qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["auto/qwen/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -897,10 +905,6 @@ pin = "pinned"
 
 ["aws-bedrock/anthropic/claude-haiku-5.5"]
 model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-
-["aws-bedrock/anthropic/claude-opus-4.5"]
-model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
 ["aws-bedrock/anthropic/claude-opus-4.6"]
@@ -1241,6 +1245,10 @@ pin = "pinned"
 
 ["deepinfra/inclusionai/ling-3.0-flash-vl"]
 model = "inclusionai/ling-3.0-flash-vl"
+pin = "pinned"
+
+["deepinfra/inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["deepinfra/inclusionai/lingsante-3.1-air-vl"]
@@ -1613,6 +1621,18 @@ pin = "pinned"
 
 ["groq/qwen/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["hetzner/baai/bge-m3"]
+model = "baai/bge-m3"
+pin = "pinned"
+
+["hetzner/z-ai/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["hetzner/z-ai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["infercom/google/gemma-4-31b-it"]
@@ -2129,6 +2149,10 @@ pin = "pinned"
 
 ["tensorx/qwen/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["tensorx/qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["tensorx/z-ai/glm-5.2"]

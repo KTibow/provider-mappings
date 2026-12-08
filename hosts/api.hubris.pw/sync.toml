@@ -43,10 +43,6 @@ pin = "pinned"
 model = "amazon/nova-micro-v1"
 pin = "pinned"
 
-["amazon/nova-premier-v1"]
-model = "amazon/nova-premier-v1"
-pin = "pinned"
-
 ["amazon/nova-pro-v1"]
 model = "amazon/nova-pro-v1"
 pin = "pinned"
@@ -383,6 +379,10 @@ pin = "pinned"
 
 ["inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
+["inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["inclusionai/lingsante-3.1-air-vl"]

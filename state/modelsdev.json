@@ -18,6 +18,8 @@
       "sonar-reasoning"
     ],
     "ai-gateway.kilo.ai": [
+      "anthropic/claude-fable-5.2-fast",
+      "anthropic/claude-opus-5.5-fast",
       "callstack/apex",
       "deepseek/deepseek-v4.1-flash-1017-fast",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
@@ -67,7 +69,6 @@
       "scaledown/scaledown-extract-1",
       "scaledown/scaledown-summarize-1",
       "stealth/glyph-cluster",
-      "subquadratic/subq-savant-1.4",
       "tencent/hy-mt2-lite",
       "tencent/hy-mt2-pro",
       "x-ai/grok-4.20-non-reasoning",
@@ -569,6 +570,9 @@
       "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
       "meta-llama/Llama-3.3-70B-Instruct-Turbo"
     ],
+    "api.saygm.com": [
+      "gemma-4-31b-turbo-tee"
+    ],
     "api.siliconflow.cn": [
       "ByteDance-Seed/Seed-OSS-36B-Instruct",
       "PaddlePaddle/PaddleOCR-VL-1.5",
@@ -643,7 +647,8 @@
       "claude-opus-5-5-fast",
       "deepseek-v4-1-flash-1017-ultrafast",
       "openai-gpt-61-sol-ultrafast",
-      "qwen3-coder-480b-a35b-instruct-turbo"
+      "qwen3-coder-480b-a35b-instruct-turbo",
+      "qwen3-vl-235b-a22b"
     ],
     "api.x.ai": [
       "grok-4.20-0309-non-reasoning"

@@ -759,6 +759,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
+["ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
+pin = "pinned"
+
 ["lingsante-3.1-air-vl"]
 model = "inclusionai/lingsante-3.1-air-vl"
 pin = "pinned"
@@ -1129,10 +1133,6 @@ pin = "pinned"
 
 ["qwen3-next-80b-a3b-instruct"]
 model = "qwen/qwen3-next-80b-a3b-instruct"
-pin = "pinned"
-
-["qwen3-vl-235b-a22b"]
-model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"
 
 ["qwen3-vl-235b-a22b-instruct"]

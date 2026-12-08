@@ -114,8 +114,16 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
 
+["anthropic/claude-opus-4.8-fast"]
+model = "anthropic/claude-opus-4.8-fast"
+pin = "pinned"
+
 ["anthropic/claude-opus-5"]
 model = "anthropic/claude-opus-5"
+pin = "pinned"
+
+["anthropic/claude-opus-5-fast"]
+model = "anthropic/claude-opus-5-fast"
 pin = "pinned"
 
 ["anthropic/claude-opus-5.5"]
@@ -398,9 +406,18 @@ pin = "pinned"
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
+["google/gemma-4-26b-a4b-it:tee"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
 ["google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
+
+["google/gemma-4-31b-it:free"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+free = true
 
 ["google/lyria-3-clip-preview"]
 model = "google/lyria-3-clip-preview"
@@ -444,6 +461,10 @@ pin = "pinned"
 
 ["inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
+pin = "pinned"
+
+["inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["inclusionai/lingsante-3.1-air-vl"]
@@ -1214,6 +1235,10 @@ pin = "pinned"
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b:tee"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -1308,6 +1333,10 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
+["subquadratic/subq-savant-1.4"]
+model = "subquadratic/subq-savant-1.4"
+pin = "pinned"
+
 ["tencent/hy-mt2-1.8b"]
 model = "tencent/hy-mt2-1.8b"
 pin = "pinned"
@@ -1357,6 +1386,10 @@ model = "thinkingmachines/inkling"
 pin = "pinned"
 
 ["thinkingmachines/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
+["thinkingmachines/inkling-2-mini:tee"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
@@ -1476,7 +1509,15 @@ pin = "pinned"
 model = "z-ai/glm-5.1"
 pin = "pinned"
 
+["z-ai/glm-5.1:tee"]
+model = "z-ai/glm-5.1"
+pin = "pinned"
+
 ["z-ai/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["z-ai/glm-5.2:tee"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
 

@@ -399,6 +399,10 @@ pin = "pinned"
 model = "z-ai/glm-4.7-flash"
 pin = "pinned"
 
+["zai-org/GLM-5"]
+model = "z-ai/glm-5"
+pin = "pinned"
+
 ["zai-org/GLM-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"

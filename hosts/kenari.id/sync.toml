@@ -55,11 +55,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
-["ernie-5-5-flash-preview:free"]
-model = "baidu/ernie-5.5-flash-preview"
-pin = "pinned"
-free = true
-
 ["flint-v1-0:free"]
 model = "recursive/flint-v1.0"
 pin = "pinned"
@@ -379,6 +374,11 @@ free = true
 ["step-3-7-flash"]
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
+
+["tinsel-alpha:free"]
+model = "stealth/tinsel-alpha"
+pin = "pinned"
+free = true
 
 ["veo-3.1-lite"]
 model = "google/veo-3.1-lite"

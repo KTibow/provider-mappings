@@ -1,6 +1,6 @@
 {
  "api.aile.sh": {
-  "error": "list shrank to 298 entries (had 850 mapped rows)",
+  "error": "list shrank to 303 entries (had 850 mapped rows)",
   "failing_since": "2026-12-06"
  },
  "api.cedarllm.com": {
@@ -8,7 +8,7 @@
   "failing_since": "2026-12-02"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261207131858531213193x5DGpQnq)\",\"type\":\"AgnesAI_error\"}}",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261208030546950959798cFYszhOI)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-07"
  }
 }

@@ -456,10 +456,6 @@ pin = "pinned"
 model = "qwen/qwen3-next-80b-a3b-instruct"
 pin = "pinned"
 
-["qwen3-vl-235b-a22b"]
-model = "qwen/qwen3-vl-235b-a22b-instruct"
-pin = "pinned"
-
 ["seed-2-1-turbo"]
 model = "bytedance-seed/seed-2-1-turbo"
 pin = "pinned"

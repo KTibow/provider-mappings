@@ -299,10 +299,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["deepseek/deepseek-v4.1-flash-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
 ["deepseek/deepseek-v4.1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -431,6 +427,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.2-air"
 pin = "pinned"
 
+["inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
+pin = "pinned"
+
 ["inclusionai/lingsante-3.1-air-vl"]
 model = "inclusionai/lingsante-3.1-air-vl"
 pin = "pinned"
@@ -475,6 +475,10 @@ pin = "pinned"
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
+["lyber/deepseek-v4.1-flash-1017-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
 ["lyber/kimi-k3.1-pro-abliterated"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
@@ -489,10 +493,6 @@ pin = "pinned"
 
 ["meta-llama/llama-3.1-8b-instruct"]
 model = "meta-llama/llama-3.1-8b-instruct"
-pin = "pinned"
-
-["meta-llama/llama-3.2-3b-instruct"]
-model = "meta-llama/llama-3.2-3b-instruct"
 pin = "pinned"
 
 ["meta-llama/llama-3.3-70b-instruct"]
@@ -593,6 +593,14 @@ pin = "pinned"
 
 ["mistralai/mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
+["mistralai/mistral-large-4-0"]
+model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
+["mistralai/mistral-medium-3-5"]
+model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
 
 ["mistralai/mistral-medium-3.5"]
@@ -901,6 +909,10 @@ pin = "pinned"
 model = "orcacyber/orcacyber-flash-1.0"
 pin = "pinned"
 
+["orca/orcacyber-glm-5.3-flash"]
+model = "orcacyber/orcacyber-glm-5.3-flash"
+pin = "pinned"
+
 ["orca/orcacyber-mimo-flash"]
 model = "orcacyber/orcacyber-mimo-flash"
 pin = "pinned"
@@ -1153,10 +1165,6 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
-["scaledown/toolcall"]
-model = "scaledown/toolcall"
-pin = "pinned"
-
 ["stealth/tinsel-alpha"]
 model = "stealth/tinsel-alpha"
 pin = "pinned"
@@ -1207,6 +1215,10 @@ pin = "pinned"
 
 ["tee/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["tee/glm-5.3-uncensored"]
+model = "z-ai/glm-5.3-uncensored"
 pin = "pinned"
 
 ["tee/gpt-oss-120b"]
@@ -1413,16 +1425,8 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
-["z-ai/glm-5.3-abliterated"]
-model = "z-ai/glm-5.3-uncensored"
-pin = "pinned"
-
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["z-ai/glm-5.3-flash-abliterated"]
-model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
 ["z-ai/glm-5.3-flash-uncensored"]

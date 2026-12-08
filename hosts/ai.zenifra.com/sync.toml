@@ -19,10 +19,6 @@ pin = "pinned"
 model = "z-ai/glm-5.2"
 pin = "pinned"
 
-["zenifra/kev-4b"]
-model = "jaredpalmer/kev-4b"
-pin = "pinned"
-
 ["zenifra/kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"

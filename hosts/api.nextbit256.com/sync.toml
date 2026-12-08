@@ -26,3 +26,4 @@ quant = "fp8"
 ["inkling:2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
+quant = "fp4"

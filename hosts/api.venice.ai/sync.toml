@@ -107,6 +107,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash-0731-fast"
 pin = "pinned"
 
+["deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
+["deepseek-v4-pro-0813"]
+model = "deepseek/deepseek-v4-pro-0813"
+pin = "pinned"
+
 ["e2ee-gemma-4-26b-a4b-uncensored-p"]
 model = "venice/e2ee-gemma-4-26b-a4b-uncensored"
 pin = "pinned"
@@ -263,6 +271,14 @@ pin = "pinned"
 model = "google/gemma-3-27b-it"
 pin = "pinned"
 
+["google-gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
+["google-gemma-4-31b-it"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+
 ["gpt-image-1-5"]
 model = "openai/gpt-image-1.5"
 pin = "pinned"
@@ -391,6 +407,30 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["happywan-image-to-video"]
+model = "alibaba/happywan:image-to-video"
+pin = "pinned"
+
+["happywan-prime-image-to-video"]
+model = "alibaba/happywan-prime:image-to-video"
+pin = "pinned"
+
+["happywan-prime-reference-to-video"]
+model = "alibaba/happywan-prime:reference-to-video"
+pin = "pinned"
+
+["happywan-prime-text-to-video"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
+["happywan-reference-to-video"]
+model = "alibaba/happywan:reference-to-video"
+pin = "pinned"
+
+["happywan-text-to-video"]
+model = "alibaba/happywan"
+pin = "pinned"
+
 ["hunyuan-image-v3"]
 model = "tencent/hunyuan-image-3.0"
 pin = "pinned"
@@ -418,6 +458,10 @@ pin = "pinned"
 ["jev-latest"]
 model = "~typesafe/jev-latest"
 pin = "floating"
+
+["kimi-k2-6"]
+model = "moonshotai/kimi-k2.6"
+pin = "pinned"
 
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
@@ -639,6 +683,10 @@ pin = "pinned"
 model = "minimax/hailuo-3"
 pin = "pinned"
 
+["minimax-m3-preview"]
+model = "minimax/minimax-m3"
+pin = "pinned"
+
 ["minimax-m4"]
 model = "minimax/minimax-m4"
 pin = "pinned"
@@ -653,6 +701,10 @@ pin = "pinned"
 
 ["minimax-music-v26"]
 model = "minimax/music-2.6"
+pin = "pinned"
+
+["mistral-small-3-2-24b-instruct"]
+model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
 ["mmaudio-v2-text-to-audio"]
@@ -705,6 +757,18 @@ pin = "pinned"
 
 ["nano-banana-pro-edit"]
 model = "google/gemini-3-pro-image-preview:edit"
+pin = "pinned"
+
+["nvidia-nemotron-3-5-lightning-30b-a3b"]
+model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+
+["nvidia-nemotron-3-5-super-vl-120b-a12b"]
+model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
+["nvidia-nemotron-3-ultra-550b-a55b"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
 ["nvidia/parakeet-tdt-0.6b-v3"]
@@ -869,6 +933,10 @@ pin = "pinned"
 model = "qwen/qwen3.7-plus"
 pin = "pinned"
 
+["qwen-3-8-2-4t-a95b"]
+model = "qwen/qwen3.8-2.4t-a95b"
+pin = "pinned"
+
 ["qwen-3-8-27b"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
@@ -925,8 +993,28 @@ pin = "pinned"
 model = "qwen/qwen-image-3-pro"
 pin = "pinned"
 
+["qwen3-235b-a22b-instruct-2507"]
+model = "qwen/qwen3-235b-a22b-2507"
+pin = "pinned"
+
+["qwen3-5-397b-a17b"]
+model = "qwen/qwen3.5-397b-a17b"
+pin = "pinned"
+
+["qwen3-6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
+["qwen3-6-35b-a3b"]
+model = "qwen/qwen3.6-35b-a3b"
+pin = "pinned"
+
 ["qwen3-next-80b"]
 model = "qwen/qwen3-next-80b-a3b-instruct"
+pin = "pinned"
+
+["qwen3-vl-235b-a22b"]
+model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"
 
 ["recraft-v4"]
@@ -1253,10 +1341,22 @@ pin = "pinned"
 model = "alibaba/wan-3.0"
 pin = "pinned"
 
+["z-ai-glm-5-3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
 ["z-ai-glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
 
 ["z-image-turbo"]
 model = "alibaba/z-image-turbo"
+pin = "pinned"
+
+["zai-org-glm-4.6"]
+model = "z-ai/glm-4.6"
+pin = "pinned"
+
+["zai-org-glm-4.7"]
+model = "z-ai/glm-4.7"
 pin = "pinned"

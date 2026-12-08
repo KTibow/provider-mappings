@@ -6,6 +6,10 @@
 model = "assemblyai/assemblyai-tts-1"
 pin = "pinned"
 
+["assemblyai-tts-1-1"]
+model = "assemblyai/assemblyai-tts-1-1"
+pin = "pinned"
+
 ["universal-3-5-pro"]
 model = "assemblyai/universal-3-5-pro"
 pin = "pinned"

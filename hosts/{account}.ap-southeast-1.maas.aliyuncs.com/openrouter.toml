@@ -66,8 +66,20 @@ pin = "pinned"
 model = "qwen/qwen-audio-3.0-tts-plus"
 pin = "pinned"
 
+["qwen-audio-3.1-asr-flash"]
+model = "qwen/qwen-audio-3.1-asr-flash"
+pin = "pinned"
+
+["qwen-audio-3.1-asr-flash-filetrans"]
+model = "qwen/qwen-audio-3.1-asr-flash-filetrans"
+pin = "pinned"
+
 ["qwen-audio-3.1-tts-flash"]
 model = "qwen/qwen-audio-3.1-tts-flash"
+pin = "pinned"
+
+["qwen-audio-3.1-tts-next"]
+model = "qwen/qwen-audio-3.1-tts-next"
 pin = "pinned"
 
 ["qwen-audio-3.1-tts-plus"]

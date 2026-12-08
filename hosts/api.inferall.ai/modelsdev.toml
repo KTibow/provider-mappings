@@ -13,7 +13,3 @@ pin = "pinned"
 ["nvidia/nemotron-3.5-super-vl-120b-a12b"]
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
-
-["z-ai/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"

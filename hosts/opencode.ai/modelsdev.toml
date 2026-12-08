@@ -2,6 +2,10 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["amazon-ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["beam-free"]
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
