@@ -378,6 +378,10 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["qwen3.8-omni-flash"]
+model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
 ["seedance-2.5"]
 model = "bytedance/seedance-2.5"
 pin = "pinned"

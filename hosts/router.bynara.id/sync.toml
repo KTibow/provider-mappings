@@ -35,6 +35,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["d1.3-ultra"]
+model = "liquid/d1.3-ultra"
+pin = "pinned"
+
 ["deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -115,6 +119,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
+["lfm3-1.7b"]
+model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -130,6 +138,11 @@ pin = "pinned"
 ["minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
+
+["muse-ember-1.1-free"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+free = true
 
 ["muse-spark-1.2"]
 model = "meta/muse-spark-1.2"

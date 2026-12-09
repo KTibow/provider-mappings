@@ -97,6 +97,11 @@ pin = "pinned"
 # model = "z-ai/glm-5.3"
 # pin = "pinned"
 
+# needs review: native id has "flex", which z-ai/glm-5.3 lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/glm-5p3-flex-spot"]
+# model = "z-ai/glm-5.3"
+# pin = "pinned"
+
 # needs review: native id has "spot", which z-ai/glm-5.3 lacks: a tier or variant, not the model itself
 # ["accounts/fireworks/routers/glm-5p3-spot"]
 # model = "z-ai/glm-5.3"

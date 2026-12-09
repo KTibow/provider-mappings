@@ -6,6 +6,10 @@
 model = "meta/muse-ember"
 pin = "pinned"
 
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["muse-spark-1.1"]
 model = "meta/muse-spark-1.1"
 pin = "pinned"

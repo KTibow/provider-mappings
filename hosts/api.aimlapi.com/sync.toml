@@ -1011,10 +1011,6 @@ pin = "pinned"
 model = "mistralai/mistral-nemo"
 pin = "pinned"
 
-["mistralai/mistral-saba"]
-model = "mistralai/mistral-saba"
-pin = "pinned"
-
 ["mistralai/mistral-small-24b-instruct-2501"]
 model = "mistralai/mistral-small-24b-instruct-2501"
 pin = "pinned"

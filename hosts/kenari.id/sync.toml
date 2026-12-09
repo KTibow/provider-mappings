@@ -286,6 +286,10 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
+["muse-ember-1-1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["muse-image"]
 model = "meta/muse-image"
 pin = "pinned"

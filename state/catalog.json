@@ -1835,8 +1835,8 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.89,
-   "output": 1.5069
+   "input": 0.8688,
+   "output": 1.5217
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1850,8 +1850,8 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.3,
-   "input": 0.3,
+   "cache_read": 0.18,
+   "input": 0.1805,
    "output": 4.4
   }
  },
@@ -2969,9 +2969,8 @@
   ],
   "permaslug": "google/gemma-3-4b-it",
   "price": {
-   "cache_read": 0.02,
-   "input": 0.04,
-   "output": 0.05
+   "input": 0.05,
+   "output": 0.1
   }
  },
  "google/gemma-4-26b-a4b-it": {
@@ -2987,9 +2986,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.03825,
-   "input": 0.0765,
-   "output": 0.2295
+   "cache_read": 0.045,
+   "input": 0.09,
+   "output": 0.27
   }
  },
  "google/gemma-4-31b-it": {
@@ -4425,9 +4424,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -5550,9 +5549,9 @@
   ],
   "permaslug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
   "price": {
-   "cache_read": 0.1,
-   "input": 0.5,
-   "output": 2.2
+   "cache_read": 0.12,
+   "input": 0.6,
+   "output": 2.4
   }
  },
  "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b": {
@@ -7611,9 +7610,8 @@
   ],
   "permaslug": "qwen/qwen3-235b-a22b-07-25",
   "price": {
-   "cache_read": 0.05,
-   "input": 0.14,
-   "output": 0.8
+   "input": 0.09,
+   "output": 0.55
   }
  },
  "qwen/qwen3-235b-a22b-thinking-2507": {
@@ -8070,7 +8068,7 @@
   ],
   "permaslug": "qwen/qwen3.6-27b-20260422",
   "price": {
-   "cache_read": 0.0249,
+   "cache_read": 0.09462,
    "input": 0.249,
    "output": 2.43
   }
@@ -8088,9 +8086,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.05,
-   "input": 0.1,
-   "output": 0.9
+   "cache_read": 0.104,
+   "input": 0.116,
+   "output": 0.867
   }
  },
  "qwen/qwen3.6-flash": {
@@ -8296,9 +8294,9 @@
   ],
   "permaslug": "qwen/qwen4-35b-a3b-20261203",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.06,
-   "output": 0.36
+   "cache_read": 0.0012,
+   "input": 0.024,
+   "output": 0.144
   }
  },
  "qwen/qwen4-max": {
@@ -9265,6 +9263,7 @@
   }
  },
  "tencent/hy4-preview": {
+  "delisted": "2026-12-09",
   "hf": "tencent/Hy4-preview",
   "input": [
    "text"
@@ -10106,9 +10105,9 @@
   ],
   "permaslug": "z-ai/glm-5.1-20260406",
   "price": {
-   "cache_read": 0.26,
-   "input": 1.4,
-   "output": 4.4
+   "cache_read": 0.17446,
+   "input": 0.9394,
+   "output": 2.9524
   }
  },
  "z-ai/glm-5.2": {
@@ -10156,9 +10155,9 @@
   ],
   "permaslug": "z-ai/glm-5.3-flash-20260826",
   "price": {
-   "cache_read": 0.02,
-   "input": 0.105,
-   "output": 0.34
+   "cache_read": 0.041,
+   "input": 0.042,
+   "output": 0.184
   }
  },
  "z-ai/glm-5.3-flashx": {

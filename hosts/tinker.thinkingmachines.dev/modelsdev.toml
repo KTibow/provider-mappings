@@ -50,6 +50,14 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["Qwen/Qwen4-35B-A3B"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["Qwen/Qwen4-35B-A3B:peft:262144"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["deepseek-ai/DeepSeek-V4.1-Flash-1017:peft:262144"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"

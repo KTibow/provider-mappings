@@ -83,6 +83,10 @@ pin = "pinned"
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
+["google/gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
 ["gpt-5.3-codex"]
 model = "openai/gpt-5.3-codex"
 pin = "pinned"

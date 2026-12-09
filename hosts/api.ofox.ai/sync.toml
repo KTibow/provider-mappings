@@ -11,6 +11,14 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["alibaba/happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["alibaba/happywan-prime"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
 ["alibaba/wan-2.6"]
 model = "alibaba/wan-2.6"
 pin = "pinned"
@@ -27,52 +35,20 @@ pin = "pinned"
 model = "alibaba/wan-3.0-prime"
 pin = "pinned"
 
-["anthropic/claude-fable-5"]
-model = "anthropic/claude-fable-5"
-pin = "pinned"
-
-["anthropic/claude-fable-5.1"]
-model = "anthropic/claude-fable-5.1"
-pin = "pinned"
-
-["anthropic/claude-fable-5.2"]
-model = "anthropic/claude-fable-5.2"
-pin = "pinned"
-
-["anthropic/claude-haiku-5.5"]
-model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-
-["anthropic/claude-opus-4.7"]
-model = "anthropic/claude-opus-4.7"
-pin = "pinned"
-
-["anthropic/claude-opus-4.8"]
-model = "anthropic/claude-opus-4.8"
-pin = "pinned"
-
-["anthropic/claude-opus-5"]
-model = "anthropic/claude-opus-5"
-pin = "pinned"
-
-["anthropic/claude-opus-5.5"]
-model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["anthropic/claude-sonnet-4.6"]
-model = "anthropic/claude-sonnet-4.6"
-pin = "pinned"
-
-["anthropic/claude-sonnet-5"]
-model = "anthropic/claude-sonnet-5"
-pin = "pinned"
-
-["anthropic/claude-sonnet-5.5"]
-model = "anthropic/claude-sonnet-5.5"
-pin = "pinned"
-
 ["bytedance/seedance-2.0"]
 model = "bytedance/seedance-2.0"
+pin = "pinned"
+
+["bytedance/seedance-2.0-fast"]
+model = "bytedance/seedance-2.0-fast"
+pin = "pinned"
+
+["bytedance/seedance-2.0-mini"]
+model = "bytedance/seedance-2.0-mini"
+pin = "pinned"
+
+["bytedance/seedance-2.5"]
+model = "bytedance/seedance-2.5"
 pin = "pinned"
 
 ["bytedance/seedance-2.5-flash"]
@@ -185,6 +161,10 @@ pin = "pinned"
 
 ["google/gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+
+["google/gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
 pin = "pinned"
 
 ["microsoft/mai-image-2.6"]

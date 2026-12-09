@@ -467,6 +467,10 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
+["openrouter/amazon/ergo-1.0:tee"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["openrouter/amazon/nova-2-lite-v1"]
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
@@ -741,6 +745,14 @@ pin = "pinned"
 
 ["openrouter/cohere/embed-v4"]
 model = "cohere/embed-v4"
+pin = "pinned"
+
+["openrouter/cohere/transcribe-2"]
+model = "cohere/transcribe-2"
+pin = "pinned"
+
+["openrouter/cohere/transcribe-2-nano"]
+model = "cohere/transcribe-2-nano"
 pin = "pinned"
 
 ["openrouter/deepgram/aura-2"]
@@ -1023,6 +1035,10 @@ pin = "pinned"
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
+["openrouter/google/gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
 ["openrouter/google/gemini-omni-1.1-flash"]
 model = "google/gemini-omni-1.1-flash"
 pin = "pinned"
@@ -1056,6 +1072,10 @@ model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
 ["openrouter/google/gemma-4-31b-it"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["openrouter/google/gemma-4-31b-it:tee"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
@@ -1969,6 +1989,10 @@ pin = "pinned"
 model = "qwen/qwen3.5-27b"
 pin = "pinned"
 
+["openrouter/qwen/qwen3.5-27b:tee"]
+model = "qwen/qwen3.5-27b"
+pin = "pinned"
+
 ["openrouter/qwen/qwen3.5-35b-a3b"]
 model = "qwen/qwen3.5-35b-a3b"
 pin = "pinned"
@@ -1994,6 +2018,10 @@ model = "qwen/qwen3.5-plus-20260420"
 pin = "pinned"
 
 ["openrouter/qwen/qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
+["openrouter/qwen/qwen3.6-27b:tee"]
 model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
@@ -2026,6 +2054,10 @@ model = "qwen/qwen3.8-2.4t-a95b"
 pin = "pinned"
 
 ["openrouter/qwen/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["openrouter/qwen/qwen3.8-27b:tee"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
@@ -2450,10 +2482,6 @@ model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["openrouter/z-ai/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["openrouter/z-ai/glm-5.2:tee"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
 

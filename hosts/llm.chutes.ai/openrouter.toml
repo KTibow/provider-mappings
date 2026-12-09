@@ -32,11 +32,6 @@ model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 quant = "fp4"
 
-["moonshotai/Kimi-K2.6-TEE"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-quant = "int4"
-
 ["moonshotai/Kimi-K3-TEE"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

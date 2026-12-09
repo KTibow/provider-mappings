@@ -55,10 +55,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
-["anthropic/claude-sonnet-4.5"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
 ["anthropic/claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -225,6 +221,10 @@ pin = "pinned"
 
 ["meituan/longcat-2.0"]
 model = "meituan/longcat-2.0"
+pin = "pinned"
+
+["meta/muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
 pin = "pinned"
 
 ["meta/muse-spark-1.1"]
@@ -489,6 +489,10 @@ pin = "pinned"
 
 ["qwen/qwen-audio-3.1-asr-flash"]
 model = "qwen/qwen-audio-3.1-asr-flash"
+pin = "pinned"
+
+["qwen/qwen-audio-3.1-tts-flash"]
+model = "qwen/qwen-audio-3.1-tts-flash"
 pin = "pinned"
 
 ["qwen/qwen-audio-3.1-tts-next"]

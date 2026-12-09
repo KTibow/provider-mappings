@@ -67,10 +67,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.7"
 pin = "pinned"
 
-["anthropic/claude-opus-4.7-fast"]
-model = "anthropic/claude-opus-4.7-fast"
-pin = "pinned"
-
 ["anthropic/claude-opus-4.8"]
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
@@ -696,10 +692,6 @@ pin = "floating"
 model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 
-["qwen/qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
-pin = "pinned"
-
 ["qwen/qwen3-30b-a3b"]
 model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
@@ -882,10 +874,6 @@ pin = "pinned"
 
 ["writer/palmyra-vision-7b"]
 model = "writer/palmyra-vision-7b"
-pin = "pinned"
-
-["x-ai/grok-4.20"]
-model = "x-ai/grok-4.20"
 pin = "pinned"
 
 ["x-ai/grok-4.20-beta"]

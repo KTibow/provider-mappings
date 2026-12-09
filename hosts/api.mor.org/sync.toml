@@ -433,6 +433,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["Qwen 3.8 Flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
 ["Qwen 3.8 Max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"

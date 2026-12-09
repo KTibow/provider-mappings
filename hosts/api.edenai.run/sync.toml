@@ -299,10 +299,6 @@ pin = "pinned"
 model = "z-ai/glm-4.5-air"
 pin = "pinned"
 
-["glm-4.5-air-fp8"]
-model = "z-ai/glm-4.5-air"
-pin = "pinned"
-
 ["glm-4.5v"]
 model = "z-ai/glm-4.5v"
 pin = "pinned"

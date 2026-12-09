@@ -257,18 +257,6 @@ pin = "pinned"
 model = "minimax/minimax-m2.5"
 pin = "pinned"
 
-["minimax/minimax-m2.5-highspeed"]
-model = "minimax/minimax-m2.5-highspeed"
-pin = "pinned"
-
-["minimax/minimax-m2.7"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-
-["minimax/minimax-m2.7-highspeed"]
-model = "minimax/minimax-m2.7-highspeed"
-pin = "pinned"
-
 ["minimax/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
@@ -525,14 +513,6 @@ pin = "pinned"
 model = "openai/text-embedding-ada-002"
 pin = "pinned"
 
-["qwen/qwen3-vl-235b-a22b-instruct"]
-model = "qwen/qwen3-vl-235b-a22b-instruct"
-pin = "pinned"
-
-["qwen/qwen3-vl-8b-instruct"]
-model = "qwen/qwen3-vl-8b-instruct"
-pin = "pinned"
-
 ["qwen/qwen3.5-122b-a10b"]
 model = "qwen/qwen3.5-122b-a10b"
 pin = "pinned"
@@ -649,18 +629,6 @@ pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
-["z-ai/glm-4.5"]
-model = "z-ai/glm-4.5"
-pin = "pinned"
-
-["z-ai/glm-4.5-air"]
-model = "z-ai/glm-4.5-air"
-pin = "pinned"
-
-["z-ai/glm-4.6"]
-model = "z-ai/glm-4.6"
 pin = "pinned"
 
 ["z-ai/glm-4.7"]

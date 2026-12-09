@@ -338,6 +338,14 @@ pin = "pinned"
 model = "ibm/granite-4-h-micro"
 pin = "pinned"
 
+["inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
+["inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["kimi-k2-5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -428,6 +436,10 @@ pin = "pinned"
 
 ["muse-ember"]
 model = "meta/muse-ember"
+pin = "pinned"
+
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
 pin = "pinned"
 
 ["muse-spark-1.1"]

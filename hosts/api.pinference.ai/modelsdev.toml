@@ -118,16 +118,8 @@ pin = "pinned"
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
 
-["mistralai/mistral-nemo"]
-model = "mistralai/mistral-nemo"
-pin = "pinned"
-
 ["mistralai/mistral-small-2603"]
 model = "mistralai/mistral-small-2603"
-pin = "pinned"
-
-["mistralai/mixtral-8x22b-instruct"]
-model = "mistralai/mixtral-8x22b-instruct"
 pin = "pinned"
 
 ["moonshotai/kimi-k3"]
