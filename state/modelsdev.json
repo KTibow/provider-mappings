@@ -18,7 +18,6 @@
       "sonar-reasoning"
     ],
     "ai-gateway.kilo.ai": [
-      "amazon/ergo-1.0:tee",
       "anthropic/claude-fable-5.2-fast",
       "anthropic/claude-opus-5.5-fast",
       "callstack/apex",
@@ -378,6 +377,8 @@
       "bytedance/seed-2-0-pro-260328",
       "canopywave/deepseek-v4.1-flash-latest",
       "cloudflare/deepseek-v4.1-flash-latest",
+      "consensusprotocol/dsv41-flash-1017",
+      "consensusprotocol/glm-5.3-flash-cybersecurity",
       "custom",
       "deepinfra/deepseek-v4.1-flash-latest",
       "deepinfra/nemotron-3-ultra-550b",
@@ -385,6 +386,7 @@
       "deepseek-v4.1-flash-cyber",
       "deepseek-v4.1-flash-latest",
       "deepseek/deepseek-v4.1-flash-latest",
+      "dsv41-flash-1017",
       "entrim/deepseek-v4.1-flash-latest",
       "fireworks/deepseek-v4.1-flash-1017-ultrafast",
       "fireworks/deepseek-v4.1-flash-latest",
@@ -395,6 +397,7 @@
       "glm-4.6v-flashx",
       "glm-5.2-fast",
       "glm-5.3-fast",
+      "glm-5.3-flash-cybersecurity",
       "google-ai-studio/gemini-pro-latest",
       "grok-4-20-beta-0309-non-reasoning",
       "grok-4-20-non-reasoning",
@@ -1010,7 +1013,6 @@
       "x-preview-f-free"
     ],
     "openrouter.ai": [
-      "amazon/ergo-1.0:tee",
       "openai/gpt-chat-latest",
       "openrouter/auto",
       "openrouter/free",

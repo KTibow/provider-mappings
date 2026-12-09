@@ -215,10 +215,6 @@ pin = "pinned"
 model = "deepseek/deepseek-chat"
 pin = "pinned"
 
-["deepseek/deepseek-chat-v3-0324"]
-model = "deepseek/deepseek-chat-v3-0324"
-pin = "pinned"
-
 ["deepseek/deepseek-chat-v3.1"]
 model = "deepseek/deepseek-chat-v3.1"
 pin = "pinned"
@@ -357,6 +353,10 @@ pin = "pinned"
 
 ["google/gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+
+["google/gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
 pin = "pinned"
 
 ["google/gemini-omni-1.1-flash"]
@@ -1165,10 +1165,6 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
-["stealth/tinsel-alpha"]
-model = "stealth/tinsel-alpha"
-pin = "pinned"
-
 ["stepfun/step-5"]
 model = "stepfun/step-5"
 pin = "pinned"
@@ -1255,10 +1251,6 @@ pin = "pinned"
 
 ["tee/qwen3.8-27b-uncensored:thinking"]
 model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-
-["tencent/hy-mt2-1.8b"]
-model = "tencent/hy-mt2-1.8b"
 pin = "pinned"
 
 ["tencent/hy3"]

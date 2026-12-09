@@ -409,8 +409,10 @@
  },
  "amazon/nova-2-lite-v1": {
   "cheapest": {
-   "host": "api.concentrate.ai",
-   "id": "nova-2-lite",
+   "cache_read": 0.03,
+   "cache_write": 0.375,
+   "host": "api-gateway.merge.dev",
+   "id": "amazon/nova-2-lite",
    "input": 0.3,
    "output": 2.5
   }
@@ -444,11 +446,11 @@
  },
  "anthracite-org/magnum-v4-72b": {
   "cheapest": {
-   "cache_read": 2.5,
-   "host": "router.huggingface.co",
+   "cache_read": 1.325,
+   "host": "nano-gpt.com",
    "id": "anthracite-org/magnum-v4-72b",
-   "input": 2.5,
-   "output": 5
+   "input": 2.65,
+   "output": 5.3
   }
  },
  "anthropic/claude-3-5-haiku-20241022": {
@@ -2003,6 +2005,14 @@
    "output": 7.5
   }
  },
+ "google/gemini-nano-banana-3": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "google/gemini-nano-banana-3",
+   "input": 1.5,
+   "output": 7.5
+  }
+ },
  "google/gemini-omni-1.1-flash": {
   "cheapest": {
    "host": "ai-gateway.kilo.ai",
@@ -2111,15 +2121,6 @@
    "id": "consensusprotocol/gemma-4-31b-it",
    "input": 0.1,
    "output": 0.25
-  }
- },
- "google/gemma-4-31b-it-uncensored": {
-  "cheapest": {
-   "cache_read": 0.012,
-   "host": "llm.chutes.ai",
-   "id": "coder3101/gemma-4-31B-it-heretic-TEE",
-   "input": 0.12,
-   "output": 0.37
   }
  },
  "google/gemma-4-E2B-it": {
@@ -5124,11 +5125,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.037,
+   "cache_read": 0.03825,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.041,
-   "output": 0.061
+   "input": 0.0425,
+   "output": 0.0625
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5854,11 +5855,11 @@
  },
  "thinkingmachines/inkling-2-mini": {
   "cheapest": {
-   "cache_read": 0.01176,
+   "cache_read": 0.00241,
    "host": "ai-gateway.kilo.ai",
    "id": "thinkingmachines/inkling-2-mini",
-   "input": 0.02475,
-   "output": 0.099
+   "input": 0.0241,
+   "output": 0.0965
   },
   "official": {
    "cache_read": 0.015,
@@ -5949,15 +5950,6 @@
    "id": "pareto",
    "input": 0.8,
    "output": 3.2
-  }
- },
- "undi95/remm-slerp-l2-13b": {
-  "cheapest": {
-   "cache_read": 0.2,
-   "host": "router.huggingface.co",
-   "id": "Undi95/ReMM-SLERP-L2-13B",
-   "input": 0.3,
-   "output": 0.5
   }
  },
  "upstage/solar-mini-4-5": {

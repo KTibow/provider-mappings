@@ -321,6 +321,11 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["solar-mini-4-5:free"]
+model = "upstage/solar-mini-4-5"
+pin = "pinned"
+free = true
+
 ["step-3-7-flash"]
 model = "stepfun/step-3.7-flash"
 pin = "pinned"

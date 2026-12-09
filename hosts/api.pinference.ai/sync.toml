@@ -3,10 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["Qwen/Qwen3-235B-A22B-Instruct-2507"]
-model = "qwen/qwen3-235b-a22b-2507"
-pin = "pinned"
-
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -21,10 +17,6 @@ pin = "pinned"
 
 ["anthropic/claude-haiku-4.5"]
 model = "anthropic/claude-haiku-4.5"
-pin = "pinned"
-
-["anthropic/claude-opus-4.1"]
-model = "anthropic/claude-opus-4.1"
 pin = "pinned"
 
 ["anthropic/claude-opus-4.5"]
@@ -71,10 +63,6 @@ pin = "pinned"
 model = "deepseek/deepseek-chat-v3.1"
 pin = "pinned"
 
-["deepseek/deepseek-v3.2"]
-model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-
 ["deepseek/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -87,16 +75,8 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
-["google/gemini-2.5-flash"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-
 ["google/gemini-2.5-flash-lite"]
 model = "google/gemini-2.5-flash-lite"
-pin = "pinned"
-
-["google/gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
 pin = "pinned"
 
 ["google/gemini-3-flash-preview"]
@@ -143,20 +123,8 @@ pin = "pinned"
 model = "google/gemma-3-27b-it"
 pin = "pinned"
 
-["meta-llama/Llama-3.2-1B-Instruct"]
-model = "meta-llama/llama-3.2-1b-instruct"
-pin = "pinned"
-
-["meta-llama/Llama-3.2-3B-Instruct"]
-model = "meta-llama/llama-3.2-3b-instruct"
-pin = "pinned"
-
 ["meta-llama/llama-3.3-70b-instruct"]
 model = "meta-llama/llama-3.3-70b-instruct"
-pin = "pinned"
-
-["meta-llama/llama-4-maverick"]
-model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
 ["meta/muse-spark-open"]
@@ -179,16 +147,8 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
-["mistralai/mistral-nemo"]
-model = "mistralai/mistral-nemo"
-pin = "pinned"
-
 ["mistralai/mistral-small-2603"]
 model = "mistralai/mistral-small-2603"
-pin = "pinned"
-
-["mistralai/mixtral-8x22b-instruct"]
-model = "mistralai/mixtral-8x22b-instruct"
 pin = "pinned"
 
 ["moonshotai/kimi-k2.5"]
@@ -339,16 +299,8 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["qwen/qwen3-235b-a22b-2507"]
-model = "qwen/qwen3-235b-a22b-2507"
-pin = "pinned"
-
 ["qwen/qwen3-30b-a3b-instruct-2507"]
 model = "qwen/qwen3-30b-a3b-instruct-2507"
-pin = "pinned"
-
-["qwen/qwen3-coder"]
-model = "qwen/qwen3-coder"
 pin = "pinned"
 
 ["reflection/beam-1.0-501b-a23b"]
@@ -375,16 +327,8 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["xiaomi/mimo-v2.5-pro"]
-model = "xiaomi/mimo-v2.5-pro"
-pin = "pinned"
-
 ["z-ai/glm-4.7-flash"]
 model = "z-ai/glm-4.7-flash"
-pin = "pinned"
-
-["z-ai/glm-5"]
-model = "z-ai/glm-5"
 pin = "pinned"
 
 ["z-ai/glm-5.2"]

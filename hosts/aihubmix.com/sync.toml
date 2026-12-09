@@ -732,6 +732,11 @@ pin = "pinned"
 model = "mistralai/mistral-nemo"
 pin = "pinned"
 
+["muse-ember-1.1-free"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+free = true
+
 ["muse-spark-1.1"]
 model = "meta/muse-spark-1.1"
 pin = "pinned"
@@ -961,11 +966,6 @@ pin = "pinned"
 ["tencent/Hunyuan-A13B-Instruct"]
 model = "tencent/hunyuan-a13b-instruct"
 pin = "pinned"
-
-["tinsel-alpha-free"]
-model = "stealth/tinsel-alpha"
-pin = "pinned"
-free = true
 
 ["unsloth/gemma-3-12b-it"]
 model = "google/gemma-3-12b-it"

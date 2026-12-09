@@ -331,6 +331,11 @@ pin = "pinned"
 model = "meta/muse-ember"
 pin = "pinned"
 
+["muse-ember-1.1-free"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+free = true
+
 ["muse-spark-1.2"]
 model = "meta/muse-spark-1.2"
 pin = "pinned"
@@ -373,6 +378,14 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["seedance-2.5"]
+model = "bytedance/seedance-2.5"
+pin = "pinned"
+
+["seedance-2.5-flash"]
+model = "bytedance/seedance-2.5-flash"
+pin = "pinned"
+
 ["text-embedding-3-large"]
 model = "openai/text-embedding-3-large"
 pin = "pinned"
@@ -381,10 +394,13 @@ pin = "pinned"
 model = "openai/text-embedding-3-small"
 pin = "pinned"
 
-["tinsel-alpha-free"]
-model = "stealth/tinsel-alpha"
+["veo-3.1"]
+model = "google/veo-3.1"
 pin = "pinned"
-free = true
+
+["veo-3.1-fast"]
+model = "google/veo-3.1-fast"
+pin = "pinned"
 
 ["voyage-4"]
 model = "mongodb/voyage-4"

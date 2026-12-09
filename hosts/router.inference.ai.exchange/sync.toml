@@ -647,6 +647,10 @@ pin = "pinned"
 model = "openai/gpt-5-nano"
 pin = "pinned"
 
+["gpt-5-nano-2025-08-07"]
+model = "openai/gpt-5-nano"
+pin = "pinned"
+
 ["gpt-5-pro"]
 model = "openai/gpt-5-pro"
 pin = "pinned"
@@ -753,6 +757,18 @@ mode = "pro"
 ["gpt-astra-latest"]
 model = "~openai/gpt-astra-latest"
 pin = "floating"
+
+["gpt-audio"]
+model = "openai/gpt-audio"
+pin = "pinned"
+
+["gpt-audio-2025-08-28"]
+model = "openai/gpt-audio"
+pin = "pinned"
+
+["gpt-audio-mini"]
+model = "openai/gpt-audio-mini"
+pin = "pinned"
 
 ["gpt-image-2"]
 model = "openai/gpt-image-2"
@@ -896,6 +912,10 @@ pin = "pinned"
 
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["kimi-k3.1-pro-uncensored"]
@@ -1730,8 +1750,8 @@ pin = "pinned"
 model = "upstage/solar-pro4"
 pin = "pinned"
 
-["sonar"]
-model = "perplexity/sonar"
+["sonar-pro"]
+model = "perplexity/sonar-pro"
 pin = "pinned"
 
 ["stable-diffusion-3.5-large"]

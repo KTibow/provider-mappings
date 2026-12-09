@@ -147,6 +147,10 @@ pin = "pinned"
 model = "mistralai/mistral-small-2603"
 pin = "pinned"
 
+["muse-ember-1-1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"

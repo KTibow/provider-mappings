@@ -699,6 +699,10 @@ pin = "pinned"
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
+["google/gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
 ["google/gemini-omni-1.1-flash"]
 model = "google/gemini-omni-1.1-flash"
 pin = "pinned"
@@ -2095,10 +2099,6 @@ pin = "pinned"
 
 ["speechify/simba-3.5"]
 model = "speechify/simba-3.5"
-pin = "pinned"
-
-["stealth/tinsel-alpha"]
-model = "stealth/tinsel-alpha"
 pin = "pinned"
 
 ["stepfun/step-3.7-flash"]

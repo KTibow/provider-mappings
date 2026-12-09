@@ -528,6 +528,10 @@ pin = "pinned"
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
+["google/gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
 ["google/gemini-omni-1.2-flash"]
 model = "google/gemini-omni-1.2-flash"
 pin = "pinned"
@@ -610,6 +614,10 @@ pin = "pinned"
 
 ["meta/muse-ember"]
 model = "meta/muse-ember"
+pin = "pinned"
+
+["meta/muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
 pin = "pinned"
 
 ["meta/muse-glimmer-30b"]
@@ -1167,10 +1175,6 @@ pin = "pinned"
 
 ["spacexai/grok-imagine-video-1.5-lite"]
 model = "x-ai/grok-imagine-video-1.5-lite"
-pin = "pinned"
-
-["stealth/tinsel-alpha"]
-model = "stealth/tinsel-alpha"
 pin = "pinned"
 
 ["stepfun/step-3.7-flash"]

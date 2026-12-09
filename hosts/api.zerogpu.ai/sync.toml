@@ -7,6 +7,10 @@
 model = "sentence-transformers/all-minilm-l6-v2"
 pin = "pinned"
 
+["d1.2"]
+model = "liquid/d1.2"
+pin = "pinned"
+
 ["deepseek/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"

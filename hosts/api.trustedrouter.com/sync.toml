@@ -171,6 +171,18 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
+["cohere/command-r-08-2024"]
+model = "cohere/command-r-08-2024"
+pin = "pinned"
+
+["cohere/command-r-plus-08-2024"]
+model = "cohere/command-r-plus-08-2024"
+pin = "pinned"
+
+["cohere/command-r7b-12-2024"]
+model = "cohere/command-r7b-12-2024"
+pin = "pinned"
+
 ["cohere/embed-5-fast"]
 model = "cohere/embed-5-fast"
 pin = "pinned"
@@ -467,6 +479,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.2-air"
 pin = "pinned"
 
+["inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
+pin = "pinned"
+
 ["inclusionai/lingsante-3.1-air-vl"]
 model = "inclusionai/lingsante-3.1-air-vl"
 pin = "pinned"
@@ -679,6 +695,10 @@ pin = "pinned"
 model = "mistralai/mistral-small-3.1-24b-instruct"
 pin = "pinned"
 
+["mistralai/mistral-small-3.1-24b-instruct-2503"]
+model = "mistralai/mistral-small-3.1-24b-instruct"
+pin = "pinned"
+
 ["mistralai/mistral-small-3.2-24b-instruct-2506"]
 model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
@@ -785,6 +805,10 @@ pin = "pinned"
 
 ["nvidia/nemotron-3.5-super-vl-120b-a12b"]
 model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
+["nvidia/nemotron-3.5-transcribe"]
+model = "nvidia/nemotron-3.5-transcribe"
 pin = "pinned"
 
 ["nvidia/nemotron-3_5-lightning"]
@@ -1071,6 +1095,14 @@ pin = "pinned"
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
+["qwen/qwen3-asr-0.6b"]
+model = "qwen/qwen3-asr-0.6b"
+pin = "pinned"
+
+["qwen/qwen3-asr-1.7b"]
+model = "qwen/qwen3-asr-1.7b"
+pin = "pinned"
+
 ["qwen/qwen3-coder-30b-a3b-instruct"]
 model = "qwen/qwen3-coder-30b-a3b-instruct"
 pin = "pinned"
@@ -1097,6 +1129,14 @@ pin = "pinned"
 
 ["qwen/qwen3-next-80b-a3b-instruct"]
 model = "qwen/qwen3-next-80b-a3b-instruct"
+pin = "pinned"
+
+["qwen/qwen3-reranker-0.6b"]
+model = "qwen/qwen3-reranker-0.6b"
+pin = "pinned"
+
+["qwen/qwen3-reranker-8b"]
+model = "qwen/qwen3-reranker-8b"
 pin = "pinned"
 
 ["qwen/qwen3-vl-235b-a22b-instruct"]
@@ -1349,10 +1389,6 @@ pin = "pinned"
 
 ["thedrummer/cydonia-24b-v4.1"]
 model = "thedrummer/cydonia-24b-v4.1"
-pin = "pinned"
-
-["thedrummer/skyfall-36b-v2"]
-model = "thedrummer/skyfall-36b-v2"
 pin = "pinned"
 
 ["thedrummer/unslopnemo-12b"]

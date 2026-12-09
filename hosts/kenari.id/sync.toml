@@ -375,11 +375,6 @@ free = true
 model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
-["tinsel-alpha:free"]
-model = "stealth/tinsel-alpha"
-pin = "pinned"
-free = true
-
 ["veo-3.1-lite"]
 model = "google/veo-3.1-lite"
 pin = "pinned"

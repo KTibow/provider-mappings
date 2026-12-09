@@ -433,10 +433,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
-["Qwen 3.8 Flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
 ["Qwen 3.8 Max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
@@ -449,6 +445,10 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["Qwen/Qwen2.5-72B-Instruct"]
+model = "qwen/qwen-2.5-72b-instruct"
+pin = "pinned"
+
 ["Qwen/Qwen3-235B-A22B-Instruct-2507"]
 model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
@@ -457,8 +457,16 @@ pin = "pinned"
 model = "qwen/qwen3-embedding-4b"
 pin = "pinned"
 
+["Qwen/Qwen3-VL-30B-A3B-Instruct"]
+model = "qwen/qwen3-vl-30b-a3b-instruct"
+pin = "pinned"
+
 ["Qwen/Qwen3.6-35B-A3B"]
 model = "qwen/qwen3.6-35b-a3b"
+pin = "pinned"
+
+["Qwen/Qwen3.7-Max"]
+model = "qwen/qwen3.7-max"
 pin = "pinned"
 
 ["Qwen/Qwen3.8-27B"]
@@ -468,6 +476,10 @@ pin = "pinned"
 ["Qwen/Qwen3.8-Max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
+
+["Qwen/Qwen4-Max"]
+model = "qwen/qwen4-max"
+pin = "pinned"
 
 ["Qwen3 Embedding 8B"]
 model = "qwen/qwen3-embedding-8b"
@@ -493,6 +505,10 @@ pin = "pinned"
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
+["anthropic/claude-opus-4-7"]
+model = "anthropic/claude-opus-4.7"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -511,6 +527,10 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V3"]
 model = "deepseek/deepseek-chat"
+pin = "pinned"
+
+["deepseek-ai/DeepSeek-V3.2"]
+model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4-Pro-0813"]
@@ -646,6 +666,10 @@ pin = "pinned"
 model = "mistralai/mistral-small-3.1-24b-instruct"
 pin = "pinned"
 
+["moonshotai/Kimi-K3.1-Pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["nvidia/NVIDIA-Nemotron-3.5-Super-VL"]
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
@@ -672,10 +696,6 @@ pin = "pinned"
 
 ["qwen3.5-flash"]
 model = "alibaba/qwen3.5-flash"
-pin = "pinned"
-
-["qwen3.6-plus"]
-model = "qwen/qwen3.6-plus"
 pin = "pinned"
 
 ["qwen3.7-flash"]
@@ -724,6 +744,10 @@ pin = "pinned"
 
 ["seedream-5.0-lite"]
 model = "bytedance-seed/seedream-5-0-lite"
+pin = "pinned"
+
+["sentence-transformers/all-mpnet-base-v2"]
+model = "sentence-transformers/all-mpnet-base-v2"
 pin = "pinned"
 
 ["tencent/Hy3"]

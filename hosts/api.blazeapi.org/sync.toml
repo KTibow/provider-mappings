@@ -393,6 +393,11 @@ model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 quant = "fp16"
 
+["deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+quant = "fp16"
+
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -469,8 +474,23 @@ model = "google/gemini-3-flash-preview"
 pin = "pinned"
 free = true
 
+["free/gemini-3.1-pro"]
+model = "google/gemini-3.1-pro"
+pin = "pinned"
+free = true
+
 ["free/gemini-3.5-flash-lite"]
 model = "google/gemini-3.5-flash-lite"
+pin = "pinned"
+free = true
+
+["free/gemini-3.6-flash"]
+model = "google/gemini-3.6-flash"
+pin = "pinned"
+free = true
+
+["free/gemini-4-argon"]
+model = "google/gemini-4-argon"
 pin = "pinned"
 free = true
 
@@ -496,6 +516,21 @@ pin = "pinned"
 quant = "fp16"
 free = true
 
+["free/gpt-5.6-luna"]
+model = "openai/gpt-5.6-luna"
+pin = "pinned"
+free = true
+
+["free/gpt-6-astra"]
+model = "openai/gpt-6-astra"
+pin = "pinned"
+free = true
+
+["free/gpt-6-sol"]
+model = "openai/gpt-6-sol"
+pin = "pinned"
+free = true
+
 ["free/gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -504,6 +539,21 @@ free = true
 
 ["free/gpt-oss-20b"]
 model = "openai/gpt-oss-20b"
+pin = "pinned"
+free = true
+
+["free/grok-4.5"]
+model = "x-ai/grok-4.5"
+pin = "pinned"
+free = true
+
+["free/grok-4.6"]
+model = "x-ai/grok-4.6"
+pin = "pinned"
+free = true
+
+["free/grok-4.7"]
+model = "x-ai/grok-4.7"
 pin = "pinned"
 free = true
 
@@ -585,6 +635,12 @@ free = true
 
 ["free/qwen3.7-max"]
 model = "qwen/qwen3.7-max"
+pin = "pinned"
+quant = "fp16"
+free = true
+
+["free/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
 pin = "pinned"
 quant = "fp16"
 free = true
@@ -764,6 +820,16 @@ model = "openai/gpt-5-nano"
 pin = "pinned"
 quant = "fp16"
 
+["gpt-5.2"]
+model = "openai/gpt-5.2"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-5.3-codex"]
+model = "openai/gpt-5.3-codex"
+pin = "pinned"
+quant = "fp16"
+
 ["gpt-5.4-image-2"]
 model = "openai/gpt-5.4-image-2"
 pin = "pinned"
@@ -806,6 +872,11 @@ quant = "fp16"
 
 ["gpt-6-sol"]
 model = "openai/gpt-6-sol"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
 pin = "pinned"
 quant = "fp16"
 
@@ -1074,8 +1145,18 @@ model = "qwen/qwen3.6-27b"
 pin = "pinned"
 quant = "fp16"
 
+["qwen3.8-2.4t-a95b"]
+model = "qwen/qwen3.8-2.4t-a95b"
+pin = "pinned"
+quant = "fp16"
+
 ["qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+quant = "fp16"
+
+["qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
 pin = "pinned"
 quant = "fp16"
 

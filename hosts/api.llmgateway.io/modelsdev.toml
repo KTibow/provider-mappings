@@ -798,10 +798,6 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
-["deepinfra/hy4-preview"]
-model = "tencent/hy4-preview"
-pin = "pinned"
-
 ["deepinfra/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
@@ -992,6 +988,10 @@ pin = "pinned"
 
 ["flexai/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["flexai/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["fugu-max"]
