@@ -87,6 +87,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["gemini-3.1-flash-lite-image"]
+model = "google/gemini-3.1-flash-lite-image"
+pin = "pinned"
+
 ["gemini-3.8-flash"]
 model = "google/gemini-3.8-flash"
 pin = "pinned"
@@ -191,6 +195,14 @@ pin = "pinned"
 model = "x-ai/grok-imagine-video"
 pin = "pinned"
 
+["happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["happywan-prime"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
 ["hy3"]
 model = "tencent/hy3"
 pin = "pinned"
@@ -253,4 +265,16 @@ pin = "pinned"
 
 ["seedance-2.5"]
 model = "bytedance/seedance-2.5"
+pin = "pinned"
+
+["seedance-2.5-flash"]
+model = "bytedance/seedance-2.5-flash"
+pin = "pinned"
+
+["wan3.0-video"]
+model = "alibaba/wan-3.0"
+pin = "pinned"
+
+["wan3.0-video-prime"]
+model = "alibaba/wan-3.0-prime"
 pin = "pinned"

@@ -3,6 +3,16 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["bge-base-en-v1.5:free"]
+model = "baai/bge-base-en-v1.5"
+pin = "pinned"
+free = true
+
+["bge-large-en-v1.5:free"]
+model = "baai/bge-large-en-v1.5"
+pin = "pinned"
+free = true
+
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -188,10 +198,6 @@ model = "dots-studio/dots-3-note-preview"
 pin = "pinned"
 free = true
 
-["ergo-1.0"]
-model = "amazon/ergo-1.0"
-pin = "pinned"
-
 ["flux.2-flex"]
 model = "black-forest-labs/flux.2-flex"
 pin = "pinned"
@@ -211,11 +217,6 @@ pin = "pinned"
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
-
-["gemini-2.5-flash:free"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-free = true
 
 ["gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
@@ -249,6 +250,11 @@ pin = "pinned"
 
 ["gemini-3.5-flash-lite:free"]
 model = "google/gemini-3.5-flash-lite"
+pin = "pinned"
+free = true
+
+["gemini-3.5-flash:free"]
+model = "google/gemini-3.5-flash"
 pin = "pinned"
 free = true
 
@@ -302,11 +308,6 @@ free = true
 ["gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
-
-["gemma-4-31b:free"]
-model = "google/gemma-4-31b-it"
-pin = "pinned"
-free = true
 
 ["glm-4.6"]
 model = "z-ai/glm-4.6"
@@ -400,11 +401,6 @@ pin = "pinned"
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
 
-["gpt-5.6-luna:free"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-free = true
-
 ["gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
@@ -433,6 +429,11 @@ pin = "pinned"
 ["gpt-6.1-sol"]
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
+
+["gpt-6.1-sol:free"]
+model = "openai/gpt-6.1-sol"
+pin = "pinned"
+free = true
 
 ["gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
@@ -485,14 +486,15 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
+["grok-4.7:free"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+free = true
+
 ["hy3:free"]
 model = "tencent/hy3"
 pin = "pinned"
 free = true
-
-["hy4"]
-model = "tencent/hy4"
-pin = "pinned"
 
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
@@ -531,28 +533,13 @@ pin = "pinned"
 model = "minimax/minimax-m2.7"
 pin = "pinned"
 
-["minimax-m2.7:free"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-free = true
-
 ["minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
 
-["minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
+["minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
-
-["minimax-m3.1-flash:free"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-free = true
-
-["minimax-m3:free"]
-model = "minimax/minimax-m3"
-pin = "pinned"
-free = true
 
 ["mistral-large-3"]
 model = "mistralai/mistral-large-2512"
@@ -607,6 +594,11 @@ free = true
 model = "qwen/qwen3.7-max"
 pin = "pinned"
 
+["qwen3.8-27b-uncensored:free"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+free = true
+
 ["qwen3.8-27b:free"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
@@ -615,6 +607,11 @@ free = true
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
+
+["qwen3.8-flash-next:free"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+free = true
 
 ["qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
@@ -630,11 +627,6 @@ pin = "pinned"
 
 ["solar-pro4:free"]
 model = "upstage/solar-pro4"
-pin = "pinned"
-free = true
-
-["step-3.7-flash:free"]
-model = "stepfun/step-3.7-flash"
 pin = "pinned"
 free = true
 

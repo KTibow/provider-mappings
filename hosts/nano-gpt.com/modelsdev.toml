@@ -334,6 +334,10 @@ pin = "pinned"
 model = "cohere/command-a-reasoning-08-2025"
 pin = "pinned"
 
+["coralbricks/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["deepseek-ai/DeepSeek-R1-0528"]
 model = "deepseek/deepseek-r1-0528"
 pin = "pinned"
@@ -682,8 +686,8 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash-uncensored"
 pin = "pinned"
 
-["meituan/longcat-2.5-preview"]
-model = "meituan/longcat-2.5-preview"
+["meituan/longcat-2.5"]
+model = "meituan/longcat-2.5"
 pin = "pinned"
 
 ["mercury-2"]
@@ -1304,6 +1308,10 @@ pin = "pinned"
 model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"
 
+["qwen/qwen3-vl-8b-instruct"]
+model = "qwen/qwen3-vl-8b-instruct"
+pin = "pinned"
+
 ["qwen/qwen3.5-122b-a10b"]
 model = "qwen/qwen3.5-122b-a10b"
 pin = "pinned"
@@ -1486,6 +1494,14 @@ pin = "pinned"
 
 ["reka/reka-flash-3"]
 model = "rekaai/reka-flash-3"
+pin = "pinned"
+
+["relace/relace-apply-3"]
+model = "relace/relace-apply-3"
+pin = "pinned"
+
+["relace/relace-search"]
+model = "relace/relace-search"
 pin = "pinned"
 
 ["ricursiveai/ripple-65b-preview"]

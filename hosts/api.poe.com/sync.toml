@@ -263,10 +263,6 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
-["inkling"]
-model = "thinkingmachines/inkling"
-pin = "pinned"
-
 ["kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"

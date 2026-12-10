@@ -132,18 +132,6 @@ pin = "pinned"
 # Rows below need a person to check them, so they are commented out.
 # Once verified, copy the row (uncommented) into manual.toml.
 
-# needs review: native id has "fast", which google/gemma-4-26b-a4b-it lacks: a tier or variant, not the model itself
-# ["google/gemma-4-26b-a4b-it-fast"]
-# model = "google/gemma-4-26b-a4b-it"
-# pin = "pinned"
-# quant = "bf16"
-
-# needs review: native id has "flex", which google/gemma-4-26b-a4b-it lacks: a tier or variant, not the model itself
-# ["google/gemma-4-26b-a4b-it-flex"]
-# model = "google/gemma-4-26b-a4b-it"
-# pin = "pinned"
-# quant = "bf16"
-
 # needs review: native id has "fast", which qwen/qwen3.5-9b lacks: a tier or variant, not the model itself
 # ["qwen/qwen3.5-9b-fast"]
 # model = "qwen/qwen3.5-9b"

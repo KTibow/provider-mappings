@@ -218,6 +218,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
+["global.zai.glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["moonshotai.kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -372,6 +376,10 @@ pin = "pinned"
 
 ["us.writer.palmyra-x5-v1:0"]
 model = "writer/palmyra-x5"
+pin = "pinned"
+
+["us.zai.glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["xai.grok-4.6"]

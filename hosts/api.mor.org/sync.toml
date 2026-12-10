@@ -365,10 +365,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
 
-["MiMo-V2.6-Flash"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
 ["MiniMax M3 Preview"]
 model = "minimax/minimax-m3"
 pin = "pinned"
@@ -760,10 +756,6 @@ pin = "pinned"
 
 ["moonshotai/Kimi-K2.6"]
 model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["moonshotai/Kimi-K3.1-Pro"]
-model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["nvidia/NVIDIA-Nemotron-3-Super-120B-A12B"]

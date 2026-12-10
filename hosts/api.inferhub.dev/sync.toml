@@ -3,24 +3,8 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["ag/claude-opus-5-5"]
-model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["ag/claude-sonnet-5-5"]
-model = "anthropic/claude-sonnet-5.5"
-pin = "pinned"
-
-["ag/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
-pin = "pinned"
-
-["ag/gemini-4-neon"]
-model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["ali/deepseek-v4-flash-0731"]
@@ -65,6 +49,10 @@ pin = "pinned"
 
 ["ali/qwen3.8-2.4t-a95b"]
 model = "qwen/qwen3.8-2.4t-a95b"
+pin = "pinned"
+
+["ali/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["ali/qwen3.8-flash"]
@@ -273,10 +261,6 @@ pin = "pinned"
 
 ["az/DeepSeek-V4-Pro"]
 model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
-["az/DeepSeek-V4.1-Flash"]
-model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
 ["az/DeepSeek-V4.1-Flash-1017"]
@@ -1304,10 +1288,6 @@ pin = "pinned"
 model = "z-ai/glm-5"
 pin = "pinned"
 
-["kiro/gpt-5.6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
 ["kiro/gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
@@ -1524,18 +1504,6 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
-["moon/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["moon/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["moon/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["muse-ember-1.0"]
 model = "meta/muse-ember"
 pin = "pinned"
@@ -1668,10 +1636,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
-["ocg/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
 ["ocg/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -1684,28 +1648,8 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
-["ocg/gpt-5.6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
-["ocg/gpt-6-luna"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-
-["ocg/grok-4.6"]
-model = "x-ai/grok-4.6"
-pin = "pinned"
-
-["ocg/grok-4.7"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-
 ["ocg/hy4"]
 model = "tencent/hy4"
-pin = "pinned"
-
-["ocg/hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["ocg/kimi-k2.6"]
@@ -1714,10 +1658,6 @@ pin = "pinned"
 
 ["ocg/kimi-k2.7-code"]
 model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["ocg/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["ocg/kimi-k3.1-pro"]
@@ -1736,10 +1676,6 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
-["ocg/mimo-v2.6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
 ["ocg/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
@@ -1755,14 +1691,6 @@ pin = "pinned"
 ["ocg/qwen3.7-plus"]
 model = "qwen/qwen3.7-plus"
 pin = "pinned"
-
-["ocg/qwen3.8-flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
-["ocg/qwen3.8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
 
 ["ocg/step-5-preview"]
 model = "stepfun/step-5-preview"

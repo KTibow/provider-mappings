@@ -111,6 +111,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
+["claude-opus-4-5-20251101"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
 ["claude-opus-4-5:thinking"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
@@ -359,6 +363,10 @@ pin = "pinned"
 model = "fireworks/ember-1"
 pin = "pinned"
 
+["ernie-5.5-flash-preview"]
+model = "baidu/ernie-5.5-flash-preview"
+pin = "pinned"
+
 ["ernie-light-dt-1.0-intl"]
 model = "baidu/ernie-light-dt-1.0-intl"
 pin = "pinned"
@@ -409,10 +417,6 @@ pin = "pinned"
 
 ["gemini-3.7-flash"]
 model = "google/gemini-3.7-flash"
-pin = "pinned"
-
-["gemini-3.8-flash"]
-model = "google/gemini-3.8-flash"
 pin = "pinned"
 
 ["gemini-4-argon"]
@@ -619,16 +623,16 @@ pin = "pinned"
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
-["gpt-4o"]
-model = "openai/gpt-4o"
-pin = "pinned"
-
 ["gpt-4o-2024-08-06"]
 model = "openai/gpt-4o-2024-08-06"
 pin = "pinned"
 
 ["gpt-4o-2024-11-20"]
 model = "openai/gpt-4o-2024-11-20"
+pin = "pinned"
+
+["gpt-4o-mini"]
+model = "openai/gpt-4o-mini"
 pin = "pinned"
 
 ["gpt-5"]
@@ -643,15 +647,7 @@ pin = "pinned"
 model = "openai/gpt-5-mini"
 pin = "pinned"
 
-["gpt-5-mini-2025-08-07"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
 ["gpt-5-nano"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
-["gpt-5-nano-2025-08-07"]
 model = "openai/gpt-5-nano"
 pin = "pinned"
 
@@ -673,6 +669,10 @@ pin = "pinned"
 
 ["gpt-5.1-codex-mini"]
 model = "openai/gpt-5.1-codex-mini"
+pin = "pinned"
+
+["gpt-5.2-2025-12-11"]
+model = "openai/gpt-5.2"
 pin = "pinned"
 
 ["gpt-5.2-codex"]
@@ -768,6 +768,10 @@ pin = "pinned"
 
 ["gpt-audio-2025-08-28"]
 model = "openai/gpt-audio"
+pin = "pinned"
+
+["gpt-audio-mini"]
+model = "openai/gpt-audio-mini"
 pin = "pinned"
 
 ["gpt-image-2"]
@@ -1318,10 +1322,6 @@ pin = "pinned"
 model = "openai/o3"
 pin = "pinned"
 
-["o3-2025-04-16"]
-model = "openai/o3"
-pin = "pinned"
-
 ["orcacyber-flash-1.0"]
 model = "orcacyber/orcacyber-flash-1.0"
 pin = "pinned"
@@ -1804,14 +1804,6 @@ pin = "pinned"
 
 ["venice-uncensored"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
-pin = "pinned"
-
-["veo3.1"]
-model = "google/veo-3.1"
-pin = "pinned"
-
-["veo3.1-fast"]
-model = "google/veo-3.1-fast"
 pin = "pinned"
 
 ["wan-2-6"]

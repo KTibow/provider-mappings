@@ -55,32 +55,12 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
-["gemini-3-1-flash-lite"]
-model = "google/gemini-3.1-flash-lite"
-pin = "pinned"
-
-["gemini-3-1-pro"]
-model = "google/gemini-3.1-pro"
-pin = "pinned"
-
-["gemini-3-6-flash"]
-model = "google/gemini-3.6-flash"
-pin = "pinned"
-
-["gemini-3-7-flash"]
-model = "google/gemini-3.7-flash"
-pin = "pinned"
-
 ["gemini-3-8-flash"]
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
 ["gemini-3-8-flash-lite-tts"]
 model = "google/gemini-3.8-flash-lite-tts"
-pin = "pinned"
-
-["gemini-4-argon"]
-model = "google/gemini-4-argon"
 pin = "pinned"
 
 ["gemini-4-carbon"]
@@ -103,10 +83,6 @@ pin = "pinned"
 model = "z-ai/glm-4.7-flash"
 pin = "pinned"
 free = true
-
-["glm-5-2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
 
 ["glm-5-3"]
 model = "z-ai/glm-5.3"

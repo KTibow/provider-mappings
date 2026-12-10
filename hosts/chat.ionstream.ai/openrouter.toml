@@ -9,8 +9,3 @@ pin = "pinned"
 ["deepseek-ai/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
-
-["qwen/qwen3.8-27b-fp8"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-quant = "fp8"

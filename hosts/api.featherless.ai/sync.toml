@@ -3,10 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["Cloudflare/clairic"]
-model = "cloudflare/clairic"
-pin = "pinned"
-
 ["MiniMaxAI/MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"

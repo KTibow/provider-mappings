@@ -1617,6 +1617,14 @@ pin = "pinned"
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
+["google/gemini-nano-banana-2.1"]
+model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+
+["google/gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
 ["google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -2256,10 +2264,6 @@ quant = "bf16"
 model = "thinkingmachines/inkling"
 pin = "pinned"
 
-["together/deepseek-v4-pro-0813"]
-model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
 ["together/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -2743,6 +2747,14 @@ pin = "pinned"
 
 ["vertex/gemini-4-neon@us"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["vertex/gemini-nano-banana-2.1"]
+model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+
+["vertex/gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
 pin = "pinned"
 
 ["xai/grok-4"]

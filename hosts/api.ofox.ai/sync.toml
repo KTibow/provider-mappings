@@ -35,6 +35,38 @@ pin = "pinned"
 model = "alibaba/wan-3.0-prime"
 pin = "pinned"
 
+["anthropic/claude-haiku-5.5"]
+model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
+["anthropic/claude-opus-4.7"]
+model = "anthropic/claude-opus-4.7"
+pin = "pinned"
+
+["anthropic/claude-opus-4.8"]
+model = "anthropic/claude-opus-4.8"
+pin = "pinned"
+
+["anthropic/claude-opus-5"]
+model = "anthropic/claude-opus-5"
+pin = "pinned"
+
+["anthropic/claude-opus-5.5"]
+model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-4.6"]
+model = "anthropic/claude-sonnet-4.6"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5"]
+model = "anthropic/claude-sonnet-5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5.5"]
+model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
 ["bytedance/seedance-2.0"]
 model = "bytedance/seedance-2.0"
 pin = "pinned"
@@ -212,6 +244,26 @@ model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["ofox/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
+["ofox/deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["ofox/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["ofox/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["ofox/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 

@@ -751,6 +751,10 @@ pin = "pinned"
 model = "qwen/qwen3.7-max"
 pin = "pinned"
 
+["auto/qwen/qwen3.8-2.4t-a95b"]
+model = "qwen/qwen3.8-2.4t-a95b"
+pin = "pinned"
+
 ["auto/qwen/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
@@ -762,6 +766,10 @@ pin = "pinned"
 ["auto/qwen/qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
+
+["auto/qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
 
 ["auto/qwen/qwen4-max"]
 model = "qwen/qwen4-max"
@@ -1771,10 +1779,6 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
-["nebius/minimax/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
 ["nebius/moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -2085,6 +2089,54 @@ pin = "pinned"
 
 ["scaleway/z-ai/glm-5.3"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["tensorx/deepseek/deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
+pin = "pinned"
+
+["tensorx/deepseek/deepseek-v4-pro-0813"]
+model = "deepseek/deepseek-v4-pro-0813"
+pin = "pinned"
+
+["tensorx/deepseek/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["tensorx/minimax/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["tensorx/moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["tensorx/qwen/qwen3-embedding-8b"]
+model = "qwen/qwen3-embedding-8b"
+pin = "pinned"
+
+["tensorx/qwen/qwen3.8-2.4t-a95b"]
+model = "qwen/qwen3.8-2.4t-a95b"
+pin = "pinned"
+
+["tensorx/qwen/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["tensorx/qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["tensorx/z-ai/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["tensorx/z-ai/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["tensorx/z-ai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["vertex/deepseek/deepseek-v4.1-flash"]

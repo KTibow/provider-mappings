@@ -187,6 +187,10 @@ pin = "pinned"
 model = "bytedance-seed/seed-2.0-mini"
 pin = "pinned"
 
+["bytedance/ui-tars-1.5-7b"]
+model = "bytedance/ui-tars-1.5-7b"
+pin = "pinned"
+
 ["cloudflare/clef"]
 model = "cloudflare/clef"
 pin = "pinned"
@@ -205,6 +209,10 @@ pin = "pinned"
 
 ["cohere/command-a-plus"]
 model = "cohere/command-a-plus"
+pin = "pinned"
+
+["coralbricks/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
 ["deepseek/deepseek-chat"]
@@ -489,6 +497,10 @@ pin = "pinned"
 
 ["meta-llama/llama-3.1-8b-instruct"]
 model = "meta-llama/llama-3.1-8b-instruct"
+pin = "pinned"
+
+["meta-llama/llama-3.2-3b-instruct"]
+model = "meta-llama/llama-3.2-3b-instruct"
 pin = "pinned"
 
 ["meta-llama/llama-3.3-70b-instruct"]
@@ -889,10 +901,6 @@ model = "openai/gpt-6.2-sol"
 pin = "pinned"
 mode = "pro"
 
-["openai/gpt-oss-120b"]
-model = "openai/gpt-oss-120b"
-pin = "pinned"
-
 ["openai/gpt-terra-latest"]
 model = "~openai/gpt-terra-latest"
 pin = "floating"
@@ -1007,6 +1015,10 @@ pin = "pinned"
 
 ["qwen/qwen3-vl-30b-a3b-instruct"]
 model = "qwen/qwen3-vl-30b-a3b-instruct"
+pin = "pinned"
+
+["qwen/qwen3-vl-8b-instruct"]
+model = "qwen/qwen3-vl-8b-instruct"
 pin = "pinned"
 
 ["qwen/qwen3.5-122b-a10b"]
@@ -1127,6 +1139,10 @@ pin = "pinned"
 
 ["reka/reka-flash-3"]
 model = "rekaai/reka-flash-3"
+pin = "pinned"
+
+["relace/relace-apply-3"]
+model = "relace/relace-apply-3"
 pin = "pinned"
 
 ["relace/relace-search"]
@@ -1267,6 +1283,10 @@ pin = "pinned"
 
 ["thedrummer/cydonia-24b-v4.1"]
 model = "thedrummer/cydonia-24b-v4.1"
+pin = "pinned"
+
+["thedrummer/unslopnemo-12b"]
+model = "thedrummer/unslopnemo-12b"
 pin = "pinned"
 
 ["thinkingmachines/inkling-2-mini"]

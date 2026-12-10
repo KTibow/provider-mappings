@@ -408,6 +408,11 @@ model = "poolside/laguna-s-2.1"
 pin = "pinned"
 free = true
 
+["ling-2.6-flash-free"]
+model = "inclusionai/ling-2.6-flash"
+pin = "pinned"
+free = true
+
 ["ling-3.0-flash-fin-free"]
 model = "inclusionai/ling-3.0-flash-fin"
 pin = "pinned"
@@ -643,6 +648,11 @@ pin = "pinned"
 
 ["qwen4-max-free"]
 model = "qwen/qwen4-max"
+pin = "pinned"
+free = true
+
+["ring-2.6-1t-free"]
+model = "inclusionai/ring-2.6-1t"
 pin = "pinned"
 free = true
 

@@ -167,6 +167,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["elevenlabs/scribe-v2"]
+model = "elevenlabs/scribe-v2"
+pin = "pinned"
+
 ["google/gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"

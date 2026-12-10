@@ -363,8 +363,8 @@ pin = "pinned"
 model = "bytedance-seed/seedream-5-5"
 pin = "pinned"
 
-["thinkingmachines/Inkling"]
-model = "thinkingmachines/inkling"
+["thinkingmachines/Inkling-2-Small"]
+model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
 ["us.amazon.ergo-1.0"]

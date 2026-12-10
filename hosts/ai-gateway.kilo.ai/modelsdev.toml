@@ -1039,11 +1039,6 @@ pin = "pinned"
 model = "particle-ai/particle-1"
 pin = "pinned"
 
-["particle-ai/particle-1:free"]
-model = "particle-ai/particle-1"
-pin = "pinned"
-free = true
-
 ["particle/particle-1"]
 model = "particle-ai/particle-1"
 pin = "pinned"

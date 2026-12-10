@@ -7,6 +7,10 @@
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["aimlapi/ergo-1.0-uncensored"]
+model = "amazon/ergo-1.0-uncensored"
+pin = "pinned"
+
 ["aimlapi/inkling-2-mini-uncensored"]
 model = "thinkingmachines/inkling-2-mini-uncensored"
 pin = "pinned"
@@ -1545,10 +1549,6 @@ pin = "pinned"
 
 ["tencent/hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["tencent/hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["thedrummer/cydonia-24b-v4.1"]
