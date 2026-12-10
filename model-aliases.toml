@@ -1288,6 +1288,8 @@ aliases = ["stt-xai-v1"]
 
 ["x-ai/grok-voice-tts-1.0"]
 surplus_legacy = ["tts-xai-v1"]
+# models.dev's id (Vercel's "Grok TTS": released 2026-03-16, $15/1M chars, as OpenRouter's).
+aliases = ["x-ai/grok-tts"]
 
 ["xiaohongshu/firered-image-edit"]
 name = "Firered Image (image-to-image)"

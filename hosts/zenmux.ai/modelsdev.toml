@@ -303,7 +303,7 @@ model = "x-ai/grok-voice-transcribe-2.0"
 pin = "pinned"
 
 ["x-ai/grok-voice-tts-1.0"]
-model = "x-ai/grok-tts"
+model = "x-ai/grok-voice-tts-1.0"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]

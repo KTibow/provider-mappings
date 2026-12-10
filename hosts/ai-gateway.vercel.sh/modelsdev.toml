@@ -1204,7 +1204,7 @@ model = "x-ai/grok-imagine-video-1.5-lite"
 pin = "pinned"
 
 ["spacexai/grok-tts"]
-model = "x-ai/grok-tts"
+model = "x-ai/grok-voice-tts-1.0"
 pin = "pinned"
 
 ["stepfun/step-3.7-flash"]
