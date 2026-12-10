@@ -29,7 +29,3 @@ model = "uncensored-ai/uncensored-ltx-distilled"
 
 ["wan-2.2-ultra-fast-t2v"]
 model = "uncensored-ai/uncensored-wan-2.2-ultra-fast"
-
-# "Grok Imagine Reference-to-Video": one operation of xAI's Grok Imagine video model.
-["grok-imagine-video-reference"]
-model = "x-ai/grok-imagine-video:reference-to-video"
