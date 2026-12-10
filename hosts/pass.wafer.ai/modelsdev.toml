@@ -3,7 +3,7 @@
 # and additions in manual.toml next to it.
 
 ["DeepSeek-V4-Flash-0423"]
-model = "deepseek/deepseek-v4-flash-0423"
+model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
 ["DeepSeek-V4-Flash-0731-Fast"]

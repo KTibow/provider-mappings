@@ -383,11 +383,11 @@ model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
 ["deepseek/deepseek-v4-flash-0423"]
-model = "deepseek/deepseek-v4-flash-0423"
+model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
 ["deepseek/deepseek-v4-flash-0423:thinking"]
-model = "deepseek/deepseek-v4-flash-0423"
+model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
 ["deepseek/deepseek-v4-flash-0731"]

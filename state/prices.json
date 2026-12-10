@@ -1321,15 +1321,6 @@
    "output": 0.125
   }
  },
- "deepseek/deepseek-v4-flash-0423": {
-  "cheapest": {
-   "cache_read": 0.018,
-   "host": "api.concentrate.ai",
-   "id": "deepseek-v4-flash-0423",
-   "input": 0.09,
-   "output": 0.18
-  }
- },
  "deepseek/deepseek-v4-flash-0731": {
   "cheapest": {
    "host": "gate.joingonka.ai",
@@ -1362,14 +1353,6 @@
    "id": "deepseek-v4-pro",
    "input": 0.348,
    "output": 0.696
-  }
- },
- "deepseek/deepseek-v4-pro-0423": {
-  "cheapest": {
-   "host": "api-gateway.merge.dev",
-   "id": "deepseek/deepseek-v4-pro-0423",
-   "input": 1.65,
-   "output": 3.3
   }
  },
  "deepseek/deepseek-v4-pro-0813": {

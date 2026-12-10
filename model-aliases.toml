@@ -144,6 +144,14 @@ surplus_legacy = ["mistral-large-3"]
 ["nvidia/nemotron-3-super-120b-a12b"]
 surplus_legacy = ["nvidia-nemotron-3-super-120b"]
 
+# models.dev dates the 0423 checkpoints; OpenRouter's undated ids are them
+# (permaslugs deepseek/deepseek-v4-{flash,pro}-20260423, named "… 0423").
+["deepseek/deepseek-v4-flash"]
+aliases = ["deepseek/deepseek-v4-flash-0423"]
+
+["deepseek/deepseek-v4-pro"]
+aliases = ["deepseek/deepseek-v4-pro-0423"]
+
 ["x-ai/grok-4.20"]
 # models.dev splits it by mode; OpenRouter's id is the reasoning one (permaslug x-ai/grok-4.20-20260309).
 aliases = ["x-ai/grok-4.20-0309-reasoning"]
