@@ -3,6 +3,14 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["alibaba/happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["alibaba/happywan-prime"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
 ["alibaba/qwen-3-14b"]
 model = "qwen/qwen3-14b"
 pin = "pinned"
@@ -241,6 +249,10 @@ pin = "pinned"
 
 ["bfl/flux-3.1-image"]
 model = "black-forest-labs/flux-3-1-image"
+pin = "pinned"
+
+["bfl/flux-3.1-video"]
+model = "black-forest-labs/flux-3-1-video"
 pin = "pinned"
 
 ["bytedance/seed-2.1-turbo"]

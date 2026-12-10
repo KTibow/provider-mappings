@@ -2284,6 +2284,11 @@ pin = "pinned"
 model = "meta/muse-spark-open"
 pin = "pinned"
 
+["together/step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+quant = "nvfp4"
+
 ["vertex/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"

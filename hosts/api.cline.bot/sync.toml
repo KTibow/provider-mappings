@@ -539,24 +539,6 @@ model = "openai/gpt-6.1-terra"
 pin = "pinned"
 mode = "pro"
 
-["openai/gpt-6.2-astra"]
-model = "openai/gpt-6.2-astra"
-pin = "pinned"
-
-["openai/gpt-6.2-astra-pro"]
-model = "openai/gpt-6.2-astra"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-6.2-sol"]
-model = "openai/gpt-6.2-sol"
-pin = "pinned"
-
-["openai/gpt-6.2-sol-pro"]
-model = "openai/gpt-6.2-sol"
-pin = "pinned"
-mode = "pro"
-
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
@@ -691,6 +673,10 @@ pin = "pinned"
 
 ["qwen/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["qwen/qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
 ["qwen/qwen4-35b-a3b"]

@@ -131,6 +131,10 @@ pin = "pinned"
 model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
 
+["gemini-3.5-flash-lite"]
+model = "google/gemini-3.5-flash-lite"
+pin = "pinned"
+
 ["gemini-4-argon"]
 model = "google/gemini-4-argon"
 pin = "pinned"
@@ -461,10 +465,6 @@ pin = "pinned"
 
 ["qwen3-235b-a22b-2507"]
 model = "qwen/qwen3-235b-a22b-2507"
-pin = "pinned"
-
-["qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
 pin = "pinned"
 
 ["qwen3-30b-a3b"]

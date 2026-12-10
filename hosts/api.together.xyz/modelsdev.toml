@@ -30,10 +30,6 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
-["deepseek-ai/DeepSeek-V4-Pro-0813"]
-model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
 ["deepseek-ai/DeepSeek-V4.1-Flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -66,10 +62,6 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
-["openai/gpt-oss-120b"]
-model = "openai/gpt-oss-120b"
-pin = "pinned"
-
 ["reflection/Beam-1.0-501B-A23B"]
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
@@ -84,10 +76,6 @@ pin = "pinned"
 
 ["tencent/Hy4"]
 model = "tencent/hy4"
-pin = "pinned"
-
-["thinkingmachines/Inkling"]
-model = "thinkingmachines/inkling"
 pin = "pinned"
 
 ["thinkingmachines/Inkling-2-Small"]

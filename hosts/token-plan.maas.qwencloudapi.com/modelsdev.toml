@@ -70,6 +70,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
+["kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["qwen3.6-flash"]
 model = "qwen/qwen3.6-flash"
 pin = "pinned"

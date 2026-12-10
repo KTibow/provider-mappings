@@ -819,10 +819,6 @@ pin = "pinned"
 model = "meta/muse-wonder"
 pin = "pinned"
 
-["o3"]
-model = "openai/o3"
-pin = "pinned"
-
 ["pixtral-large-2502"]
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"

@@ -23,6 +23,10 @@ pin = "pinned"
 model = "liquid/lfm-2.5-24b-a2b"
 pin = "pinned"
 
+["LiquidAI/LFM3-1.7B"]
+model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+
 ["MiniMaxAI/MiniMax-M2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"
@@ -133,6 +137,10 @@ pin = "pinned"
 
 ["Qwen/Qwen3.8-27B"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["Qwen/Qwen3.8-Flash-Next"]
+model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
 ["Qwen/Qwen4-35B-A3B"]

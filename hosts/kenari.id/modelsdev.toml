@@ -208,20 +208,12 @@ pin = "pinned"
 model = "x-ai/grok-imagine-image-quality"
 pin = "pinned"
 
-["hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
 ["hy4"]
 model = "tencent/hy4"
 pin = "pinned"
 
 ["hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["inkling-2-mini-uncensored"]
-model = "thinkingmachines/inkling-2-mini-uncensored"
 pin = "pinned"
 
 ["kimi-k2-6"]
@@ -242,6 +234,10 @@ pin = "pinned"
 
 ["lyria-3-5"]
 model = "google/lyria-3.5"
+pin = "pinned"
+
+["mimo-v2-6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
 ["minimax-m2-7"]
@@ -267,6 +263,15 @@ pin = "pinned"
 ["muse-ember-1-0"]
 model = "meta/muse-ember"
 pin = "pinned"
+
+["muse-ember-1-1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
+["muse-ember-1-1:free"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+free = true
 
 ["muse-spark-1-2"]
 model = "meta/muse-spark-1.2"

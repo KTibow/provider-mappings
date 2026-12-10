@@ -55,6 +55,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -70,6 +74,11 @@ pin = "pinned"
 ["glm-5.3-flash-abliterated"]
 model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
+
+["glm-5.3-flash-free"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+free = true
 
 ["glm-5.4"]
 model = "z-ai/glm-5.4"

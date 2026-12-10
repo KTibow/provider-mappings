@@ -26,6 +26,10 @@ pin = "pinned"
 model = "black-forest-labs/flux-3-1-image"
 pin = "pinned"
 
+["flux-3.1-video"]
+model = "black-forest-labs/flux-3-1-video"
+pin = "pinned"
+
 ["flux-tools/video-edit-v1"]
 model = "black-forest-labs/flux-video-edit"
 pin = "pinned"

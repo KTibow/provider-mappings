@@ -31,6 +31,10 @@ pin = "pinned"
 model = "black-forest-labs/flux.2-klein-4b"
 pin = "pinned"
 
+["gemma-4-26b-a4b"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
 ["gemma-4-31b"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -93,6 +97,10 @@ pin = "pinned"
 
 ["qwen3.6-27b"]
 model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
+["qwen3.6-35b-a3b"]
+model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
 ["qwen3.8-27b"]

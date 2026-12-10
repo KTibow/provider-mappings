@@ -146,6 +146,18 @@ pin = "pinned"
 model = "microsoft/mai-transcribe-2"
 pin = "pinned"
 
+["mai-voice-2"]
+model = "microsoft/mai-voice-2"
+pin = "pinned"
+
+["mai-voice-2.1"]
+model = "microsoft/mai-voice-2.1"
+pin = "pinned"
+
+["mai-voice-2.1-flash"]
+model = "microsoft/mai-voice-2.1-flash"
+pin = "pinned"
+
 ["openai/gpt-4o-mini"]
 model = "openai/gpt-4o-mini"
 pin = "pinned"

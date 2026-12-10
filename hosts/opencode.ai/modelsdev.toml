@@ -114,6 +114,11 @@ model = "recursive/flint"
 pin = "pinned"
 free = true
 
+["flint-v1.1-free"]
+model = "recursive/flint-v1.1"
+pin = "pinned"
+free = true
+
 ["gemini-3-flash"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"

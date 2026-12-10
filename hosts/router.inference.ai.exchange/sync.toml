@@ -11,6 +11,10 @@ pin = "pinned"
 model = "minimax/hailuo-3-max"
 pin = "pinned"
 
+["MiniMax-M2.1"]
+model = "minimax/minimax-m2.1"
+pin = "pinned"
+
 ["MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -379,6 +383,10 @@ pin = "pinned"
 model = "google/gemini-2.5-flash-lite"
 pin = "pinned"
 
+["gemini-2.5-pro"]
+model = "google/gemini-2.5-pro"
+pin = "pinned"
+
 ["gemini-3-pro-image-preview"]
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
@@ -621,14 +629,6 @@ pin = "pinned"
 
 ["gpt-4o-2024-11-20"]
 model = "openai/gpt-4o-2024-11-20"
-pin = "pinned"
-
-["gpt-4o-mini"]
-model = "openai/gpt-4o-mini"
-pin = "pinned"
-
-["gpt-4o-mini-2024-07-18"]
-model = "openai/gpt-4o-mini-2024-07-18"
 pin = "pinned"
 
 ["gpt-5"]
@@ -942,6 +942,10 @@ pin = "pinned"
 model = "liquid/lfm-2.5-24b-a2b"
 pin = "pinned"
 
+["lfm3-1.7b"]
+model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+
 ["lightricks-ltx-2-fast"]
 model = "lightricks/ltx-2-fast"
 pin = "pinned"
@@ -1122,6 +1126,10 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
+["mistral-medium-3"]
+model = "mistralai/mistral-medium-3"
+pin = "pinned"
+
 ["mistral-medium-3.5"]
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
@@ -1172,6 +1180,10 @@ pin = "pinned"
 
 ["muse-ember"]
 model = "meta/muse-ember"
+pin = "pinned"
+
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
 pin = "pinned"
 
 ["muse-glimmer-30b"]
@@ -1252,6 +1264,14 @@ pin = "pinned"
 
 ["nex-n2.5-mini"]
 model = "nex-agi/nex-n2.5-mini"
+pin = "pinned"
+
+["nex-n2.5-pro"]
+model = "nex-agi/nex-n2.5-pro"
+pin = "pinned"
+
+["nex-n2.6"]
+model = "nex-agi/nex-n2.6"
 pin = "pinned"
 
 ["nova-2-lite-v1"]
@@ -1396,6 +1416,10 @@ pin = "pinned"
 
 ["qwen3-235b-a22b-instruct-2507"]
 model = "qwen/qwen3-235b-a22b-2507"
+pin = "pinned"
+
+["qwen3-235b-a22b-thinking-2507"]
+model = "qwen/qwen3-235b-a22b-thinking-2507"
 pin = "pinned"
 
 ["qwen3-30b-a3b"]

@@ -69,11 +69,6 @@ model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "nvfp4"
 
-["mimo-v2-6-flash"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-quant = "fp8"
-
 ["rerank-v3.5"]
 model = "cohere/rerank-v3.5"
 pin = "pinned"

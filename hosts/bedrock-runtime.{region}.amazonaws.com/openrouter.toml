@@ -90,6 +90,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["eu.cohere.embed-v4:0"]
+model = "cohere/embed-v4"
+pin = "pinned"
+
 ["global.amazon.ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"

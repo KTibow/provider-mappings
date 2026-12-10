@@ -87,12 +87,20 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["TEE/qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
 ["TEE/qwen3.6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
 ["TEE/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["TEE/qwen3.8-27b-uncensored-fp8"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["abliteration-ai/abliterated-model"]
@@ -273,6 +281,10 @@ pin = "floating"
 
 ["astorias/kimi-k3.1-pro-uncensored"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
+["baidu/ernie-5.5-flash-preview"]
+model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
 
 ["baidu/ernie-light-dt-1.0-intl"]
@@ -623,6 +635,10 @@ pin = "pinned"
 model = "meta/muse-ember"
 pin = "pinned"
 
+["meta/muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["meta/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
@@ -802,14 +818,6 @@ pin = "pinned"
 ["moonshotai/kimi-latest"]
 model = "~moonshotai/kimi-latest"
 pin = "floating"
-
-["nex-agi/nex-n2.5-mini"]
-model = "nex-agi/nex-n2.5-mini"
-pin = "pinned"
-
-["nex-agi/nex-n2.5-pro"]
-model = "nex-agi/nex-n2.5-pro"
-pin = "pinned"
 
 ["nex-agi/nex-n2.6"]
 model = "nex-agi/nex-n2.6"
@@ -1413,6 +1421,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
+["thinkingmachines/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["thinkingmachines/inkling:thinking"]
 model = "thinkingmachines/inkling"
 pin = "pinned"
@@ -1487,14 +1499,6 @@ pin = "floating"
 
 ["xiaomi/mimo-v2.5"]
 model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-
-["xiaomi/mimo-v2.5-pro"]
-model = "xiaomi/mimo-v2.5-pro"
-pin = "pinned"
-
-["xiaomi/mimo-v2.5-pro:thinking"]
-model = "xiaomi/mimo-v2.5-pro"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.5:thinking"]

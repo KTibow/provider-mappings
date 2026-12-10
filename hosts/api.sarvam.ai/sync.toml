@@ -27,20 +27,8 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
-["kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["mimo-v2.6-flash"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
-["mimo-v2.6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
 
 ["qwen38-27b"]

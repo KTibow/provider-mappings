@@ -72,6 +72,11 @@ pin = "pinned"
 # model = "deepseek/deepseek-v4.1-flash-1017"
 # pin = "pinned"
 
+# needs review: native id has "flex", which deepseek/deepseek-v4.1-flash-1017 lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot"]
+# model = "deepseek/deepseek-v4.1-flash-1017"
+# pin = "pinned"
+
 # needs review: native id has "spot", which deepseek/deepseek-v4.1-flash-1017 lacks: a tier or variant, not the model itself
 # ["accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot"]
 # model = "deepseek/deepseek-v4.1-flash-1017"
@@ -92,6 +97,16 @@ pin = "pinned"
 # model = "z-ai/glm-5.3-flash"
 # pin = "pinned"
 
+# needs review: native id has "flex", which z-ai/glm-5.3-flash lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/glm-5p3-flash-flex-spot"]
+# model = "z-ai/glm-5.3-flash"
+# pin = "pinned"
+
+# needs review: native id has "spot", which z-ai/glm-5.3-flash lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/glm-5p3-flash-spot"]
+# model = "z-ai/glm-5.3-flash"
+# pin = "pinned"
+
 # needs review: native id has "flex", which z-ai/glm-5.3 lacks: a tier or variant, not the model itself
 # ["accounts/fireworks/routers/glm-5p3-flex"]
 # model = "z-ai/glm-5.3"
@@ -107,6 +122,11 @@ pin = "pinned"
 # model = "z-ai/glm-5.3"
 # pin = "pinned"
 
+# needs review: native id has "spot", which tencent/hy4-flash lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/hy4-flash-spot"]
+# model = "tencent/hy4-flash"
+# pin = "pinned"
+
 # needs review: native id has "fast", which moonshotai/kimi-k3 lacks: a tier or variant, not the model itself
 # ["accounts/fireworks/routers/kimi-k3-fast"]
 # model = "moonshotai/kimi-k3"
@@ -115,4 +135,19 @@ pin = "pinned"
 # needs review: native id has "spot", which moonshotai/kimi-k3 lacks: a tier or variant, not the model itself
 # ["accounts/fireworks/routers/kimi-k3-spot"]
 # model = "moonshotai/kimi-k3"
+# pin = "pinned"
+
+# needs review: native id has "spot", which moonshotai/kimi-k3.1-pro lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/kimi-k3p1-pro-spot"]
+# model = "moonshotai/kimi-k3.1-pro"
+# pin = "pinned"
+
+# needs review: native id has "spot", which nvidia/nemotron-3-ultra-550b-a55b lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot"]
+# model = "nvidia/nemotron-3-ultra-550b-a55b"
+# pin = "pinned"
+
+# needs review: native id has "spot", which nvidia/nemotron-3.5-lightning lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot"]
+# model = "nvidia/nemotron-3.5-lightning"
 # pin = "pinned"

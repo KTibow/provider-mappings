@@ -947,6 +947,19 @@
   ],
   "permaslug": "black-forest-labs/flux-3-1-image-20261203"
  },
+ "black-forest-labs/flux-3-1-video": {
+  "input": [
+   "audio",
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "Black Forest Labs: FLUX 3.1 Video",
+  "output": [
+   "video"
+  ],
+  "permaslug": "black-forest-labs/flux-3-1-video-20261209"
+ },
  "black-forest-labs/flux-3-image": {
   "input": [
    "image",
@@ -1801,9 +1814,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-flash-20260731",
   "price": {
-   "cache_read": 0.035,
-   "input": 0.0458,
-   "output": 0.27
+   "cache_read": 0.015,
+   "input": 0.06,
+   "output": 0.18
   }
  },
  "deepseek/deepseek-v4-flash-vision-exp": {
@@ -1834,9 +1847,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.2,
-   "input": 0.8688,
-   "output": 1.5217
+   "cache_read": 0.23,
+   "input": 0.49362,
+   "output": 1.5004
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1850,8 +1863,8 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.18,
-   "input": 0.1805,
+   "cache_read": 0.13,
+   "input": 0.1294,
    "output": 4.4
   }
  },
@@ -1884,9 +1897,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.001,
-   "input": 0.02,
-   "output": 0.2
+   "cache_read": 0.0025,
+   "input": 0.045,
+   "output": 0.25
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -2986,9 +2999,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.045,
-   "input": 0.09,
-   "output": 0.27
+   "cache_read": 0.0125,
+   "input": 0.04455,
+   "output": 0.16335
   }
  },
  "google/gemma-4-31b-it": {
@@ -3004,8 +3017,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "input": 0.2,
-   "output": 0.4
+   "cache_read": 0.1,
+   "input": 0.1,
+   "output": 0.34
   }
  },
  "google/lyria-3-clip-preview": {
@@ -5549,9 +5563,9 @@
   ],
   "permaslug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
   "price": {
-   "cache_read": 0.12,
-   "input": 0.6,
-   "output": 2.4
+   "cache_read": 0.06,
+   "input": 0.3,
+   "output": 1.2
   }
  },
  "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b": {
@@ -5625,9 +5639,9 @@
   ],
   "permaslug": "nvidia/nemotron-3.5-lightning-20260807",
   "price": {
-   "cache_read": 0.03,
-   "input": 0.06,
-   "output": 0.16
+   "cache_read": 0.005,
+   "input": 0.025,
+   "output": 0.1
   }
  },
  "nvidia/nemotron-3.5-rerank-8b": {
@@ -8001,9 +8015,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.0765,
-   "input": 0.085,
-   "output": 0.125
+   "cache_read": 0.075,
+   "input": 0.083,
+   "output": 0.122
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -8086,9 +8100,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.104,
-   "input": 0.116,
-   "output": 0.867
+   "cache_read": 0.105,
+   "input": 0.117,
+   "output": 0.875
   }
  },
  "qwen/qwen3.6-flash": {
@@ -9369,9 +9383,9 @@
   ],
   "permaslug": "thinkingmachines/inkling-20260715",
   "price": {
-   "cache_read": 0.17,
-   "input": 1,
-   "output": 4.05
+   "cache_read": 0.2125,
+   "input": 1.25,
+   "output": 5.0625
   }
  },
  "thinkingmachines/inkling-2-mini": {
@@ -10155,9 +10169,9 @@
   ],
   "permaslug": "z-ai/glm-5.3-flash-20260826",
   "price": {
-   "cache_read": 0.041,
-   "input": 0.042,
-   "output": 0.184
+   "cache_read": 0.02,
+   "input": 0.105,
+   "output": 0.34
   }
  },
  "z-ai/glm-5.3-flashx": {

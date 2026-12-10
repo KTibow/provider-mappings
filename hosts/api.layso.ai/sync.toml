@@ -120,10 +120,6 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
-["gemini-3.1-flash-lite-preview"]
-model = "google/gemini-3.1-flash-lite-preview"
-pin = "pinned"
-
 ["gemini-3.1-pro-preview"]
 model = "google/gemini-3.1-pro-preview"
 pin = "pinned"

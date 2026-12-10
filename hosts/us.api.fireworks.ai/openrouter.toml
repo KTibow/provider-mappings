@@ -21,3 +21,32 @@ pin = "pinned"
 ["accounts/fireworks/routers/kimi-k3p1-pro-us"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
+
+# ---------------------------------------------------------------------------
+# Rows below need a person to check them, so they are commented out.
+# Once verified, copy the row (uncommented) into manual.toml.
+
+# needs review: native id has "spot", which deepseek/deepseek-v4.1-flash-1017 lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot"]
+# model = "deepseek/deepseek-v4.1-flash-1017"
+# pin = "pinned"
+
+# needs review: native id has "spot", which deepseek/deepseek-v4.1-flash lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/deepseek-v4p1-flash-us-spot"]
+# model = "deepseek/deepseek-v4.1-flash"
+# pin = "pinned"
+
+# needs review: native id has "spot", which z-ai/glm-5.3-flash lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/glm-5p3-flash-us-spot"]
+# model = "z-ai/glm-5.3-flash"
+# pin = "pinned"
+
+# needs review: native id has "spot", which z-ai/glm-5.3 lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/glm-5p3-us-spot"]
+# model = "z-ai/glm-5.3"
+# pin = "pinned"
+
+# needs review: native id has "spot", which moonshotai/kimi-k3.1-pro lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/kimi-k3p1-pro-us-spot"]
+# model = "moonshotai/kimi-k3.1-pro"
+# pin = "pinned"

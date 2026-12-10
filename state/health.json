@@ -1,7 +1,11 @@
 {
  "api.aile.sh": {
-  "error": "list shrank to 305 entries (had 850 mapped rows)",
+  "error": "list shrank to 303 entries (had 850 mapped rows)",
   "failing_since": "2026-12-06"
+ },
+ "api.blazeapi.org": {
+  "error": "list shrank to 97 entries (had 288 mapped rows)",
+  "failing_since": "2026-12-10"
  },
  "api.cedarllm.com": {
   "error": "GET https://api.cedarllm.com/v1/models -> HTTP 410: {\"error\":{\"message\":\"CedarLLM has shut down (2026-12-01). This API is no longer available.\",\"type\":\"service_discontinued\",\"code\":\"service_discontinu",
@@ -12,15 +16,7 @@
   "failing_since": "2026-12-09"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 202612091251467925465961ukQFgYy)\",\"type\":\"AgnesAI_error\"}}",
-  "failing_since": "2026-12-09"
- },
- "llms.krea.ai": {
-  "error": "GET https://llms.krea.ai/v1/models -> HTTP 522: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-522/\",\"title\":\"Error 522: Connection ti",
-  "failing_since": "2026-12-09"
- },
- "zro.moonmath.ai": {
-  "error": "GET https://zro.moonmath.ai/models -> HTTP 521: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-521/\",\"title\":\"Error 521: Web server is",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261210041534897684311Hdoj2smP)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-09"
  }
 }

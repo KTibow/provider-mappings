@@ -18,10 +18,6 @@ pin = "pinned"
 model = "canopylabs/orpheus-3b-0.1-ft"
 pin = "pinned"
 
-["deepseek-ai/DeepSeek-V4-Pro-0813"]
-model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
 ["deepseek-ai/DeepSeek-V4.1-Flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -84,10 +80,6 @@ pin = "pinned"
 
 ["tencent/Hy4"]
 model = "tencent/hy4"
-pin = "pinned"
-
-["thinkingmachines/Inkling"]
-model = "thinkingmachines/inkling"
 pin = "pinned"
 
 ["thinkingmachines/Inkling-2-Small"]
