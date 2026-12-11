@@ -15,6 +15,10 @@ pin = "pinned"
 model = "perplexity/pplx-decider-v1.3"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["thinkingmachines/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"

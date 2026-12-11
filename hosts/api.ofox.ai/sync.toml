@@ -87,8 +87,16 @@ pin = "pinned"
 model = "bytedance/seedance-2.5-flash"
 pin = "pinned"
 
+["deepseek/deepseek-v4-flash-0423"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
 ["deepseek/deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
+pin = "pinned"
+
+["deepseek/deepseek-v4-pro-0423"]
+model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["deepseek/deepseek-v4-pro-0813"]

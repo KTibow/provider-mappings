@@ -12,8 +12,3 @@ quant = "fp4"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp4"
-
-["zai-org/GLM-5.3-Flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-quant = "fp4"

@@ -27,6 +27,14 @@ pin = "pinned"
 model = "baai/bge-base-en-v1.5"
 pin = "pinned"
 
+["BAAI/bge-large-en-v1.5"]
+model = "baai/bge-large-en-v1.5"
+pin = "pinned"
+
+["ByteDance/Seed-2.0-code"]
+model = "bytedance-seed/seed-2.0-code"
+pin = "pinned"
+
 ["Claude Fable 5.1"]
 model = "anthropic/claude-fable-5.1"
 pin = "pinned"
@@ -363,6 +371,10 @@ pin = "pinned"
 
 ["Kimi-K2.5"]
 model = "moonshotai/kimi-k2.5"
+pin = "pinned"
+
+["MiMo-V2.6-Flash"]
+model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
 ["MiniMax M3 Preview"]
@@ -756,6 +768,10 @@ pin = "pinned"
 
 ["moonshotai/Kimi-K2.6"]
 model = "moonshotai/kimi-k2.6"
+pin = "pinned"
+
+["moonshotai/Kimi-K3.1-Pro"]
+model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["nvidia/NVIDIA-Nemotron-3-Super-120B-A12B"]

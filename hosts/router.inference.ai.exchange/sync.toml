@@ -111,10 +111,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
-["claude-opus-4-5-20251101"]
-model = "anthropic/claude-opus-4.5"
-pin = "pinned"
-
 ["claude-opus-4-5:thinking"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
@@ -391,10 +387,6 @@ pin = "pinned"
 model = "google/gemini-2.5-flash-lite"
 pin = "pinned"
 
-["gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
-pin = "pinned"
-
 ["gemini-3-pro-image-preview"]
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
@@ -611,15 +603,7 @@ pin = "floating"
 model = "openai/gpt-4.1"
 pin = "pinned"
 
-["gpt-4.1-2025-04-14"]
-model = "openai/gpt-4.1"
-pin = "pinned"
-
 ["gpt-4.1-mini"]
-model = "openai/gpt-4.1-mini"
-pin = "pinned"
-
-["gpt-4.1-mini-2025-04-14"]
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
@@ -629,10 +613,6 @@ pin = "pinned"
 
 ["gpt-4o-2024-11-20"]
 model = "openai/gpt-4o-2024-11-20"
-pin = "pinned"
-
-["gpt-4o-mini"]
-model = "openai/gpt-4o-mini"
 pin = "pinned"
 
 ["gpt-5"]
@@ -669,10 +649,6 @@ pin = "pinned"
 
 ["gpt-5.1-codex-mini"]
 model = "openai/gpt-5.1-codex-mini"
-pin = "pinned"
-
-["gpt-5.2-2025-12-11"]
-model = "openai/gpt-5.2"
 pin = "pinned"
 
 ["gpt-5.2-codex"]
@@ -762,16 +738,8 @@ mode = "pro"
 model = "~openai/gpt-astra-latest"
 pin = "floating"
 
-["gpt-audio"]
-model = "openai/gpt-audio"
-pin = "pinned"
-
 ["gpt-audio-2025-08-28"]
 model = "openai/gpt-audio"
-pin = "pinned"
-
-["gpt-audio-mini"]
-model = "openai/gpt-audio-mini"
 pin = "pinned"
 
 ["gpt-image-2"]
@@ -868,10 +836,6 @@ pin = "pinned"
 
 ["inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
-pin = "pinned"
-
-["inkling-2-mini-uncensored"]
-model = "thinkingmachines/inkling-2-mini-uncensored"
 pin = "pinned"
 
 ["inkling-2-small"]
@@ -1322,6 +1286,10 @@ pin = "pinned"
 model = "openai/o3"
 pin = "pinned"
 
+["o3-2025-04-16"]
+model = "openai/o3"
+pin = "pinned"
+
 ["orcacyber-flash-1.0"]
 model = "orcacyber/orcacyber-flash-1.0"
 pin = "pinned"
@@ -1752,14 +1720,6 @@ pin = "pinned"
 
 ["solar-pro4:thinking"]
 model = "upstage/solar-pro4"
-pin = "pinned"
-
-["sonar"]
-model = "perplexity/sonar"
-pin = "pinned"
-
-["sonar-pro"]
-model = "perplexity/sonar-pro"
 pin = "pinned"
 
 ["stable-diffusion-3.5-large"]

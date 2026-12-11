@@ -43,10 +43,6 @@ pin = "pinned"
 model = "aion-labs/aion-rp-llama-3.1-8b"
 pin = "pinned"
 
-["amazon/ergo-1.0"]
-model = "amazon/ergo-1.0"
-pin = "pinned"
-
 ["amazon/nova-2-lite-v1"]
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
@@ -187,10 +183,6 @@ pin = "pinned"
 model = "bytedance-seed/seed-2.0-mini"
 pin = "pinned"
 
-["bytedance/ui-tars-1.5-7b"]
-model = "bytedance/ui-tars-1.5-7b"
-pin = "pinned"
-
 ["cloudflare/clef"]
 model = "cloudflare/clef"
 pin = "pinned"
@@ -236,6 +228,14 @@ model = "deepseek/deepseek-v3.2-exp"
 pin = "pinned"
 
 ["deepseek/deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
+["deepseek/deepseek-v4-flash-0423"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
+["deepseek/deepseek-v4-flash-0423:thinking"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
@@ -499,10 +499,6 @@ pin = "pinned"
 model = "meta-llama/llama-3.1-8b-instruct"
 pin = "pinned"
 
-["meta-llama/llama-3.2-3b-instruct"]
-model = "meta-llama/llama-3.2-3b-instruct"
-pin = "pinned"
-
 ["meta-llama/llama-3.3-70b-instruct"]
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
@@ -607,14 +603,6 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
-["mistralai/mistral-large-4-0"]
-model = "mistralai/mistral-large-4-0"
-pin = "pinned"
-
-["mistralai/mistral-medium-3-5"]
-model = "mistralai/mistral-medium-3-5"
-pin = "pinned"
-
 ["mistralai/mistral-medium-3.5"]
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
@@ -665,10 +653,6 @@ pin = "pinned"
 
 ["morph/morph-v3-large"]
 model = "morph/morph-v3-large"
-pin = "pinned"
-
-["morph/reflex"]
-model = "morph/reflex"
 pin = "pinned"
 
 ["motif-technologies/motif-3"]
@@ -1283,10 +1267,6 @@ pin = "pinned"
 
 ["thedrummer/cydonia-24b-v4.1"]
 model = "thedrummer/cydonia-24b-v4.1"
-pin = "pinned"
-
-["thedrummer/unslopnemo-12b"]
-model = "thedrummer/unslopnemo-12b"
 pin = "pinned"
 
 ["thinkingmachines/inkling-2-mini"]

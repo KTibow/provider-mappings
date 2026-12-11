@@ -3,16 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["bge-base-en-v1.5:free"]
-model = "baai/bge-base-en-v1.5"
-pin = "pinned"
-free = true
-
-["bge-large-en-v1.5:free"]
-model = "baai/bge-large-en-v1.5"
-pin = "pinned"
-free = true
-
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -172,6 +162,11 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
+["deepseek-v4-flash:free"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+free = true
+
 ["deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -271,6 +266,11 @@ pin = "pinned"
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
+["gemini-3.8-flash:free"]
+model = "google/gemini-3.8-flash"
+pin = "pinned"
+free = true
+
 ["gemini-4-argon"]
 model = "google/gemini-4-argon"
 pin = "pinned"
@@ -308,6 +308,11 @@ free = true
 ["gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
+
+["gemma-4-31b:free"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+free = true
 
 ["glm-4.6"]
 model = "z-ai/glm-4.6"
@@ -352,6 +357,11 @@ pin = "pinned"
 
 ["glm-5.3-flash:free"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+free = true
+
+["glm-5.3:free"]
+model = "z-ai/glm-5.3"
 pin = "pinned"
 free = true
 
@@ -491,11 +501,6 @@ model = "x-ai/grok-4.7"
 pin = "pinned"
 free = true
 
-["hy3:free"]
-model = "tencent/hy3"
-pin = "pinned"
-free = true
-
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
 pin = "pinned"
@@ -525,6 +530,11 @@ free = true
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["mimo-v2.6-flash:free"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+free = true
+
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
@@ -537,6 +547,15 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax-m3.1-flash:free"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+free = true
+
 ["minimax-m4"]
 model = "minimax/minimax-m4"
 pin = "pinned"
@@ -548,11 +567,6 @@ pin = "pinned"
 ["mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
-
-["muse-glimmer-30b:free"]
-model = "meta/muse-glimmer-30b"
-pin = "pinned"
-free = true
 
 ["muse-spark-1.2-contributor"]
 model = "meta/muse-spark-1.2-contributor"
@@ -593,11 +607,6 @@ free = true
 ["qwen3.7-max"]
 model = "qwen/qwen3.7-max"
 pin = "pinned"
-
-["qwen3.8-27b-uncensored:free"]
-model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-free = true
 
 ["qwen3.8-27b:free"]
 model = "qwen/qwen3.8-27b"

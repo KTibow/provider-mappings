@@ -10,7 +10,3 @@ pin = "pinned"
 ["qwen3.5:9b"]
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
-
-["qwen4-35b-a3b"]
-model = "qwen/qwen4-35b-a3b"
-pin = "pinned"
