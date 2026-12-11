@@ -1,10 +1,13 @@
 /**
- * What a model takes and returns, for models OpenRouter doesn't describe.
+ * What a model takes and returns: media types (text, image, video, audio, and
+ * file in), or for an API that returns no media, embeddings, rerank or decisions.
  *
- * OpenRouter's catalog is the first source (lib/models.ts toCatalog). For the
- * rest, the host sync and the models.dev sync record what each host says about
- * the id it serves (a "claim"), in OpenRouter's vocabulary; the build takes the
- * claim most hosts agree on (vote). A host's claim is about its own endpoint:
+ * OpenRouter's catalog is the first source (lib/models.ts toCatalog), in these
+ * words: its "speech" (text-to-speech) is audio and its "transcription" text,
+ * since nothing else tells speech from music (Vercel files music under
+ * "speech", its endpoint). For the rest, the host sync and the models.dev sync
+ * record what each host says about the id it serves (a "claim"); the build takes
+ * the claim most hosts agree on (vote). A host's claim is about its own endpoint:
  * one host may not pass video through to a model that takes it, which is why
  * it is a vote and never fills in a model OpenRouter already describes.
  */
@@ -16,9 +19,9 @@ export interface Modalities {
 }
 
 const INPUT = new Set(['text', 'image', 'video', 'audio', 'file'])
-const OUTPUT = new Set(['text', 'image', 'video', 'audio', 'speech', 'transcription', 'embeddings', 'rerank', 'decisions'])
+const OUTPUT = new Set(['text', 'image', 'video', 'audio', 'embeddings', 'rerank', 'decisions'])
 const INPUT_WORD: Record<string, string> = { pdf: 'file', document: 'file', application: 'file', images: 'image' }
-const OUTPUT_WORD: Record<string, string> = { embedding: 'embeddings', vector: 'embeddings', decision: 'decisions' }
+const OUTPUT_WORD: Record<string, string> = { speech: 'audio', transcription: 'text', embedding: 'embeddings', vector: 'embeddings', decision: 'decisions', reranking: 'rerank' }
 
 /** One input word: "image/png" and { type: "image" } are "image"; "pdf" is "file". */
 function inputWord(v: unknown): string {
@@ -27,7 +30,7 @@ function inputWord(v: unknown): string {
 }
 const outputWord = (v: unknown): string => { const s = String(v).toLowerCase(); return OUTPUT_WORD[s] ?? s }
 
-/** A claim in OpenRouter's words, or undefined when either side says nothing we know. */
+/** A claim in these words, or undefined when either side says nothing we know. */
 export function modalities(input: unknown, output: unknown): Modalities | undefined {
   if (!Array.isArray(input) || !Array.isArray(output)) return undefined
   const i = [...new Set(input.map(inputWord))].filter((w) => INPUT.has(w)).sort()
@@ -38,28 +41,13 @@ export function modalities(input: unknown, output: unknown): Modalities | undefi
 const obj = (v: unknown): Record<string, unknown> => (v !== null && typeof v === 'object' && !Array.isArray(v) ? (v as Record<string, unknown>) : {})
 
 /**
- * A claim from a list that only names media types (models.dev, Vercel, most
- * lists), put in OpenRouter's words, where those also name the kind of API:
- * - audio in, text out is `transcription` (as for every audio-only model OpenRouter lists);
- * - audio alone out is no claim: OpenRouter says `speech` for text-to-speech and
- *   `audio` for music, and such a list says `audio` for both.
- */
-export function mediaModalities(input: unknown, output: unknown): Modalities | undefined {
-  const m = modalities(input, output)
-  if (!m) return undefined
-  if (m.output.join() === 'audio') return undefined
-  if (m.input.join() === 'audio' && m.output.join() === 'text') return { input: m.input, output: ['transcription'] }
-  return m
-}
-
-/**
  * The common list shapes: OpenRouter's (`architecture.input_modalities`), the
  * same at top level, and models.dev's / Vercel's (`modalities.input`).
  */
 export function listedModalities(m: Listed): Modalities | undefined {
   const a = obj(m.architecture)
   const md = obj(m.modalities)
-  return mediaModalities(m.input_modalities ?? a.input_modalities ?? md.input, m.output_modalities ?? a.output_modalities ?? md.output)
+  return modalities(m.input_modalities ?? a.input_modalities ?? md.input, m.output_modalities ?? a.output_modalities ?? md.output)
 }
 
 /**
@@ -82,8 +70,8 @@ export function specModalities(m: Listed): Modalities | undefined {
     // Music, sound effects and audio tools: a voice changer takes audio and no prompt.
     case 'music':
       return modalities([...(spec.prompt_character_limit === 0 ? [] : ['text']), ...(spec.accepted_audio_formats || spec.supports_reference_audios ? ['audio'] : [])], ['audio'])
-    case 'tts': return modalities(['text'], ['speech'])
-    case 'asr': return modalities(['audio'], ['transcription'])
+    case 'tts': return modalities(['text'], ['audio'])
+    case 'asr': return modalities(['audio'], ['text'])
     case 'embedding': return modalities(['text'], ['embeddings'])
     default: return undefined
   }

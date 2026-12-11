@@ -18,7 +18,7 @@ import { getText } from '../lib/http.ts'
 import { HOSTS_DIR, LOCK_FILE, hostFile } from '../lib/paths.ts'
 import { byKey, emptyRows, formatRows, guessPin, readRowsFile, stableJson, tomlString, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
 import { PRICES_FILE, writeClaims, writeReport, writeState, type Conflict, type Drop, type Prices } from '../lib/state.ts'
-import { encode, mediaModalities, type Claims, type Modalities } from '../lib/modalities.ts'
+import { encode, modalities, type Claims, type Modalities } from '../lib/modalities.ts'
 import { addRowEvidence, loadHostFiles } from '../lib/store.ts'
 
 /** A run that would remove more than this share of rows writes nothing. */
@@ -173,7 +173,7 @@ async function main() {
       const mode = reg.modeOf(nativeId, model)
       const row: Row = { ...settled, ...(isFree(nativeId) ? { free: true as const } : {}), ...(mode ? { mode } : {}) }
       const price = row.pin === 'pinned' && !row.free && !row.mode ? toPrice(m.cost) : undefined
-      const claim = mediaModalities(m.modalities?.input, m.modalities?.output)
+      const claim = modalities(m.modalities?.input, m.modalities?.output)
       if (!next.has(host)) next.set(host, emptyRows())
       const f = next.get(host)!
       const k = `${host}\0${nativeId}`

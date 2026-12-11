@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { decode, encode, listedModalities, mediaModalities, modalities, operationModalities, specModalities, vote } from '../lib/modalities.ts'
+import { decode, encode, listedModalities, modalities, operationModalities, specModalities, vote } from '../lib/modalities.ts'
 
 test('claims are read in OpenRouter words', () => {
   assert.deepEqual(modalities(['Text', 'image/png', { type: 'image' }, 'pdf'], ['embedding']), { input: ['file', 'image', 'text'], output: ['embeddings'] })
@@ -9,11 +9,10 @@ test('claims are read in OpenRouter words', () => {
   assert.deepEqual(listedModalities({ id: 'a', architecture: { input_modalities: ['text', 'image'], output_modalities: ['text'] } }), { input: ['image', 'text'], output: ['text'] })
   assert.deepEqual(listedModalities({ id: 'a', modalities: { input: ['text', 'image'], output: ['image'] } }), { input: ['image', 'text'], output: ['image'] })
   assert.equal(listedModalities({ id: 'a' }), undefined)
-  // A media-type list's audio: transcription in, no claim out (speech or music?).
-  assert.deepEqual(mediaModalities(['audio'], ['text']), { input: ['audio'], output: ['transcription'] })
-  assert.equal(mediaModalities(['text'], ['audio']), undefined)
-  assert.deepEqual(mediaModalities(['text'], ['speech']), { input: ['text'], output: ['speech'] })
-  assert.deepEqual(mediaModalities(['audio', 'text'], ['audio', 'text']), { input: ['audio', 'text'], output: ['audio', 'text'] })
+  // Media types: OpenRouter's text-to-speech and speech-to-text words are what comes back.
+  assert.deepEqual(modalities(['text'], ['speech']), { input: ['text'], output: ['audio'] })
+  assert.deepEqual(modalities(['audio'], ['transcription']), { input: ['audio'], output: ['text'] })
+  assert.deepEqual(modalities(['text'], ['reranking']), { input: ['text'], output: ['rerank'] })
   assert.deepEqual(decode(encode({ input: ['image', 'text'], output: ['video'] })), { input: ['image', 'text'], output: ['video'] })
 })
 
@@ -22,7 +21,7 @@ test("Venice's list format", () => {
   assert.deepEqual(specModalities({ id: 'v', type: 'video', model_spec: { constraints: { model_type: 'image-to-video', audio_input: true } } }), { input: ['audio', 'image', 'text'], output: ['video'] })
   assert.deepEqual(specModalities({ id: 'v', type: 'video', model_spec: { constraints: { model_type: 'text-to-video' } } }), { input: ['text'], output: ['video'] })
   assert.deepEqual(specModalities({ id: 'm', type: 'music', model_spec: { prompt_character_limit: 0, accepted_audio_formats: ['mp3'] } }), { input: ['audio'], output: ['audio'] })
-  assert.deepEqual(specModalities({ id: 't', type: 'tts', model_spec: {} }), { input: ['text'], output: ['speech'] })
+  assert.deepEqual(specModalities({ id: 't', type: 'tts', model_spec: {} }), { input: ['text'], output: ['audio'] })
   assert.equal(specModalities({ id: 'x', type: 'decision', model_spec: {} }), undefined)
 })
 

@@ -19,7 +19,7 @@ import { loadAliases, resolveHost } from './lib/host.ts'
 import { DIST_DIR, ROOT, SOURCES, STATE_DIR, isMain } from './lib/paths.ts'
 import { byKey, readRowsFile, stableJson } from './lib/rows.ts'
 import { readClaims, readLists, readPrices, readReports, readState, type Conflict, type PriceRef } from './lib/state.ts'
-import { decode, operationModalities, vote, type Modalities } from './lib/modalities.ts'
+import { decode, modalities, operationModalities, vote, type Modalities } from './lib/modalities.ts'
 import hostConfig from './sync/host-config.ts'
 import { loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
 
@@ -157,7 +157,7 @@ export function build(files: HostFiles): BuildOutput {
   for (const [model, byHost] of Object.entries(readClaims('hosts'))) claims[model] = { ...claims[model], ...byHost }
   const modalitiesOf = (id: string): Modalities | undefined => {
     const c = reg.catalog[id]
-    if (reg.describes(id)) return { input: c!.input!, output: c!.output ?? [] }
+    if (reg.describes(id)) return modalities(c!.input, c!.output ?? []) ?? { input: c!.input!, output: [] }
     const voted = vote(Object.values(claims[id] ?? {}).map(decode))
     const v = splitVariant(id)
     const op = v && operationModalities(v[1], modalitiesOf(v[0])?.output)

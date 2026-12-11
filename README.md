@@ -110,22 +110,20 @@ the first of these that exists:
 
 Media models have none: they are not priced per token. Nor do floating `~…` ids.
 
-`input` and `output` say what a model takes and returns, in OpenRouter's words:
-in, `text`, `image`, `video`, `audio`, `file`; out, `text`, `image`, `video`, and
-words that name the kind of API as well as what comes back: `speech`
-(text-to-speech), `audio` (music, sound, or a chat model's spoken reply next to
-`text`), `transcription`, `embeddings`, `rerank`, `decisions`. So they say which
-API a model needs: a model whose `output` is `["embeddings"]` or `["decisions"]`
-(Gemini Decision 1) is not called through chat completions. They come from the
-first of these that says:
+`input` and `output` say what a model takes and returns, as media types: in,
+`text`, `image`, `video`, `audio`, `file`; out, `text`, `image`, `video`, `audio`,
+or for an API that returns no media, `embeddings`, `rerank` or `decisions`
+(Gemini Decision 1). Those three are not called through chat completions. A
+text-to-speech model is `text` → `audio`, like a music model (OpenRouter's
+`speech`; no source tells the two apart reliably), and a transcription model is
+`audio` → `text` (OpenRouter's `transcription`). They come from the first of
+these that says:
 - OpenRouter's catalog;
 - what most hosts that serve the model say about their id for it, each host
   once: its own list (`architecture.input_modalities`, `modalities.input`,
   Venice's `type` and capabilities), else its models.dev entry. A host's list
   describes its endpoint, which may not pass everything through (one host's
-  Kimi K3 takes no video), so this never overrides OpenRouter. Most lists name
-  only media types: their audio in, text out is `transcription`, and their
-  audio alone out says nothing, since it may be speech or music.
+  Kimi K3 takes no video), so this never overrides OpenRouter.
 
 A media operation (`:image-to-video`, `:edit`) takes at least what the operation
 needs (an image and a prompt; for an edit, what the model makes) and returns what

@@ -277,12 +277,18 @@
   "api.venice.ai": "text>audio"
  },
  "elevenlabs/music-v2": {
+  "ai-gateway.vercel.sh": "text>audio",
+  "api.opper.ai": "audio,text>audio",
+  "api.poe.com": "text>audio",
   "api.venice.ai": "text>audio"
  },
  "elevenlabs/music-v2.5": {
+  "ai-gateway.vercel.sh": "text>audio",
+  "api.opper.ai": "audio,text,video>audio",
   "api.venice.ai": "text>audio"
  },
  "elevenlabs/sound-effects-v2": {
+  "ai-gateway.vercel.sh": "text>audio",
   "api.venice.ai": "text>audio"
  },
  "elevenlabs/voice-changer": {
@@ -363,7 +369,7 @@
   "llmtr.com": "text>text"
  },
  "inworld/inworld-tts-1.5-max": {
-  "api.venice.ai": "text>speech"
+  "api.venice.ai": "text>audio"
  },
  "krea/krea-2-turbo": {
   "api.venice.ai": "text>image",
@@ -542,7 +548,8 @@
   "api.venice.ai": "text>audio"
  },
  "minimax/speech-02-hd": {
-  "api.venice.ai": "text>speech"
+  "api.venice.ai": "text>audio",
+  "router-api.0g.ai": "text>audio"
  },
  "mistralai/magistral-small-2509": {
   "api.lowrouter.ai": "image,text>text",
@@ -685,7 +692,7 @@
   "api.uberllm.dev": "text>text"
  },
  "qwen/qwen3-tts-0.6b": {
-  "api.venice.ai": "text>speech"
+  "api.venice.ai": "text>audio"
  },
  "qwen/qwen3.8-27b-uncensored": {
   "api.opper.ai": "text>text",
@@ -695,7 +702,7 @@
   "llm.chutes.ai": "image,text>text"
  },
  "resemble-ai/chatterbox-hd": {
-  "api.venice.ai": "text>speech"
+  "api.venice.ai": "text>audio"
  },
  "runway/gen-4-turbo": {
   "api.venice.ai": "image,text>video",
@@ -711,6 +718,9 @@
   "api.venice.ai": "text>audio"
  },
  "stabilityai/stable-audio-2.5": {
+  "api.empiriolabs.ai": "text>audio",
+  "api.opper.ai": "audio,text>audio",
+  "api.poe.com": "audio,text>audio",
   "api.venice.ai": "text>audio"
  },
  "stabilityai/stable-diffusion-3.5-large": {
