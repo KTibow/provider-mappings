@@ -8,6 +8,7 @@
  *     (see lib/hostsync.ts).
  */
 import { defaults, type HostConfig, type Listed } from '../lib/hostsync.ts'
+import { specModalities } from '../lib/modalities.ts'
 import { OPERATIONS, operationOf } from '../lib/models.ts'
 
 /**
@@ -44,6 +45,7 @@ const config: Record<string, HostConfig> = {
     // "qwen-3-6-plus" is "Qwen 3.6 Plus Uncensored".
     name: (m) => (m.model_spec as { name?: unknown } | undefined)?.name as string | undefined,
     operation: specOperation,
+    modalities: specModalities,
   },
 
   // "hf:<repo>" ids are fixed checkpoints; "syn:*" / "infinite:*" are aliases
@@ -88,7 +90,7 @@ const config: Record<string, HostConfig> = {
   // type=all adds image and video models to the default text list.
   // Venice's list format; a bare video id is image-to-video ("seedance-2.0" is
   // "Seedance 2.0 I2V"; "seedance-2.0-t2v" is text-to-video).
-  'api.uncensored.com': { models: 'https://api.uncensored.com/api/v1/models?type=all', operation: specOperation },
+  'api.uncensored.com': { models: 'https://api.uncensored.com/api/v1/models?type=all', operation: specOperation, modalities: specModalities },
   'api.usedot.xyz': { models: 'https://api.usedot.xyz/agent/v1/models' },
   // Capminal: /v1 is deprecated in favour of /api/public (Capminal, 2026-11).
   'gw.capminal.ai': { models: 'https://gw.capminal.ai/api/public/models' },

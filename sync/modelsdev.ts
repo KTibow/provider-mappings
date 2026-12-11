@@ -17,7 +17,8 @@ import { NO_HOST, SDK_DEFAULT_BASE, fillHostVariables } from '../lib/sdk-hosts.t
 import { getText } from '../lib/http.ts'
 import { HOSTS_DIR, LOCK_FILE, hostFile } from '../lib/paths.ts'
 import { byKey, emptyRows, formatRows, guessPin, readRowsFile, stableJson, tomlString, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
-import { PRICES_FILE, writeReport, writeState, type Conflict, type Drop, type Prices } from '../lib/state.ts'
+import { PRICES_FILE, writeClaims, writeReport, writeState, type Conflict, type Drop, type Prices } from '../lib/state.ts'
+import { encode, modalities, type Claims, type Modalities } from '../lib/modalities.ts'
 import { addRowEvidence, loadHostFiles } from '../lib/store.ts'
 
 /** A run that would remove more than this share of rows writes nothing. */
@@ -43,6 +44,7 @@ interface MdModel {
   /** USD per 1M tokens. */
   cost?: { input?: unknown; output?: unknown; cache_read?: unknown; cache_write?: unknown }
   provider?: { api?: string }
+  modalities?: { input?: unknown; output?: unknown }
 }
 interface MdProvider {
   id: string
@@ -92,6 +94,8 @@ async function main() {
   const owner = new Map<string, { provider: string; declared: boolean }>()
   /** host\0id -> what the provider that wrote the row charges for it. */
   const priced = new Map<string, Price>()
+  /** host\0id -> what the provider that wrote the row says the id takes and returns. */
+  const claimed = new Map<string, Modalities>()
   const conflicts = new Map<string, Conflict>()
   const skipped = new Map<string, string>()
 
@@ -169,6 +173,7 @@ async function main() {
       const mode = reg.modeOf(nativeId, model)
       const row: Row = { ...settled, ...(isFree(nativeId) ? { free: true as const } : {}), ...(mode ? { mode } : {}) }
       const price = row.pin === 'pinned' && !row.free && !row.mode ? toPrice(m.cost) : undefined
+      const claim = modalities(m.modalities?.input, m.modalities?.output)
       if (!next.has(host)) next.set(host, emptyRows())
       const f = next.get(host)!
       const k = `${host}\0${nativeId}`
@@ -182,6 +187,7 @@ async function main() {
           f.rows.set(nativeId, row)
           owner.set(k, { provider: pid, declared })
           price ? priced.set(k, price) : priced.delete(k)
+          claim ? claimed.set(k, claim) : claimed.delete(k)
         } else c.others.push({ source: 'modelsdev', model, note: pid })
         conflicts.set(k, c)
         continue
@@ -190,6 +196,7 @@ async function main() {
         f.rows.set(nativeId, row)
         owner.set(k, { provider: pid, declared })
         if (price) priced.set(k, price)
+        if (claim) claimed.set(k, claim)
       }
     }
   }
@@ -233,6 +240,16 @@ async function main() {
     }
   }
   writeIfChanged(PRICES_FILE, stableJson(prices, 1))
+
+  // What each provider says a model takes and returns, where OpenRouter doesn't say.
+  const claims: Claims = {}
+  for (const [k, claim] of claimed) {
+    const [host, id] = k.split('\0') as [string, string]
+    const model = next.get(host)!.rows.get(id)!.model
+    if (reg.describes(model)) continue
+    ;(claims[model] ??= {})[host] = encode(claim)
+  }
+  writeClaims('modelsdev', claims)
 
   // Only move the lock when the content changed, so an unchanged upstream makes no commit.
   const lock = readLock()

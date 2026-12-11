@@ -1,4 +1,5 @@
 import { cleanQuant, guessPin, type Pin } from './rows.ts'
+import type { Modalities } from './modalities.ts'
 
 /** One entry from a host's GET /models. */
 export type Listed = Record<string, unknown> & { id?: unknown }
@@ -27,6 +28,11 @@ export interface HostDef {
    */
   operation?: (m: Listed) => string | undefined
   pin?: (m: Listed) => Pin
+  /**
+   * What the entry takes and returns, when the list says so in a shape
+   * lib/modalities.ts listedModalities doesn't read (Venice's `type`).
+   */
+  modalities?: (m: Listed) => Modalities | undefined
   /** Report ids we cannot map in unmapped.json (default: true unless the list has more than BIG_LIST entries). */
   reportUnmapped?: boolean
   quant?: (m: Listed) => string | undefined

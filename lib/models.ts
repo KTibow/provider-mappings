@@ -351,6 +351,14 @@ export class Registry {
     return new Registry(catalog, declared, problems, extra)
   }
 
+  /**
+   * True when OpenRouter says what the model takes and returns. A variant is never
+   * described: OpenRouter's modalities for its model cover every operation at once.
+   */
+  describes(id: string): boolean {
+    return !splitVariant(id) && !!this.catalog[id]?.input
+  }
+
   /** Exact names only: model ids, permaslugs, former ids, declared aliases and legacy ids. */
   explicit(name: string): string | undefined {
     return this.exact.get(name.trim().toLowerCase())

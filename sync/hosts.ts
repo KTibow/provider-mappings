@@ -38,7 +38,8 @@ import { getJson } from '../lib/http.ts'
 import { isFree, loadRegistry, registryMatcher, operationOf, settlePin, splitFree, splitVariant, withOperation, type MatchVia, type Matcher, type Registry } from '../lib/models.ts'
 import { HOSTS_DIR, STATE_DIR, hostFile, isMain, servedFile, type Source } from '../lib/paths.ts'
 import { byKey, formatRows, readRowsFile, sameRow, stableJson, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
-import { LISTS_FILE, readLists, readState, writeReport, writeState, type Drop } from '../lib/state.ts'
+import { LISTS_FILE, readClaims, readLists, readState, writeClaims, writeReport, writeState, type Drop } from '../lib/state.ts'
+import { encode, listedModalities, type Claims } from '../lib/modalities.ts'
 import { addRowEvidence, formatServed, loadHostFiles } from '../lib/store.ts'
 import config from './host-config.ts'
 
@@ -212,6 +213,9 @@ async function main() {
   const lists = readLists()
   const health = readHealth()
   const state = readState('hosts')
+  /** What hosts synced this run say models take and return (see lib/modalities.ts). */
+  const claims: Claims = {}
+  const claimedHosts = new Set<string>()
 
   // Where each host's list is: its configured URL, else the URL it answered at
   // last time; failing that, <base>/models for every base URL upstream data reports.
@@ -361,6 +365,16 @@ async function main() {
     const mirrorOf = config[host]?.mirrors
     const out = mapEntries({ reg, matcher }, def, entries, prev.rows, others, mirrorOf ? upstreamRows(mirrorOf) : undefined)
     syncedRows.set(host, out.rows)
+    // What the list says each id takes and returns. A mirror's list is its
+    // upstream's, so it doesn't get a second say.
+    claimedHosts.add(host)
+    if (!mirrorOf)
+      for (const m of listed) {
+        const id = String(m.id).trim()
+        const row = out.rows.get(id) ?? others?.get('manual')?.rows.get(id) ?? others?.get('openrouter')?.rows.get(id)
+        const claim = row && !reg.describes(row.model) ? (def?.modalities ?? listedModalities)(m) : undefined
+        if (claim) (claims[row!.model] ??= {})[host] = encode(claim)
+      }
     for (const id of prev.rows.keys())
       if (!out.rows.has(id))
         drops.push({ host, id, reason: others?.get('manual')?.rows.has(id) || others?.get('openrouter')?.rows.has(id) ? 'now mapped by manual.toml or openrouter.toml'
@@ -393,6 +407,12 @@ async function main() {
     for (const h of Object.keys(health)) if (!(h in lists) && !served.has(h)) delete health[h]
   }
   writeState('hosts', state)
+  // Claims of hosts not synced this run (failing, or not asked for) stand.
+  const prevClaims = readClaims('hosts')
+  for (const [model, byHost] of Object.entries(prevClaims))
+    for (const [h, c] of Object.entries(byHost))
+      if (!claimedHosts.has(h) && (only.length || h in lists) && !reg.describes(model)) (claims[model] ??= {})[h] ??= c
+  writeClaims('hosts', claims)
   writeIfChanged(HEALTH_FILE, stableJson(health, 1))
   writeIfChanged(LISTS_FILE, stableJson(Object.fromEntries(Object.entries(lists).sort(([a], [b]) => byKey(a, b))), 1))
   stats.drops = drops.length

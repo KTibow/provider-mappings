@@ -18,7 +18,8 @@ import { Registry, readCatalogFile, splitVariant, variantRoot, type Catalog } fr
 import { loadAliases, resolveHost } from './lib/host.ts'
 import { DIST_DIR, ROOT, SOURCES, STATE_DIR, isMain } from './lib/paths.ts'
 import { byKey, readRowsFile, stableJson } from './lib/rows.ts'
-import { readLists, readPrices, readReports, readState, type Conflict, type PriceRef } from './lib/state.ts'
+import { readClaims, readLists, readPrices, readReports, readState, type Conflict, type PriceRef } from './lib/state.ts'
+import { decode, operationModalities, vote, type Modalities } from './lib/modalities.ts'
 import hostConfig from './sync/host-config.ts'
 import { loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
 
@@ -148,6 +149,21 @@ export function build(files: HostFiles): BuildOutput {
   const reg = Registry.load(readCatalog(), undefined, used.keys())
   const aliasMap = reg.aliasesOf()
   const prices = readPrices()
+  // What a model takes and returns: OpenRouter's word, else what most hosts that
+  // serve it say (a host's own list over its models.dev entry). A media operation
+  // takes at least what the operation needs and returns what it makes, whatever a
+  // host's list says ("text>video" for an image-to-video id is a list's default).
+  const claims = readClaims('modelsdev')
+  for (const [model, byHost] of Object.entries(readClaims('hosts'))) claims[model] = { ...claims[model], ...byHost }
+  const modalitiesOf = (id: string): Modalities | undefined => {
+    const c = reg.catalog[id]
+    if (reg.describes(id)) return { input: c!.input!, output: c!.output ?? [] }
+    const voted = vote(Object.values(claims[id] ?? {}).map(decode))
+    const v = splitVariant(id)
+    const op = v && operationModalities(v[1], modalitiesOf(v[0])?.output)
+    if (!op) return voted
+    return { input: [...new Set([...op.input, ...(voted?.input ?? [])])].sort(), output: op.output }
+  }
   const models: Record<string, ModelEntry> = {}
   const surplusLegacy: Record<string, string> = {}
   // "ByteDance: Seedance 2.0 (image-to-video)": a variant is named after its model.
@@ -172,8 +188,9 @@ export function build(files: HostFiles): BuildOutput {
     if (c?.permaslug && !variant) e.permaslug = c.permaslug
     if (c?.delisted) e.delisted = c.delisted
     if (c?.floating || id.startsWith('~')) e.floating = true
-    if (c?.input) e.input = c.input
-    if (c?.output) e.output = c.output
+    const io = modalitiesOf(id)
+    if (io?.input.length) e.input = io.input
+    if (io?.output.length) e.output = io.output
     const p = prices[id]
     const listed = reg.catalog[id]?.price
     if (!c?.output?.some((o) => ['image', 'video', 'audio'].includes(o))) {

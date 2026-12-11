@@ -1,0 +1,1104 @@
+{
+ "abliteration-ai/abliterated-model": {
+  "api.opper.ai": "image,text>text",
+  "api.trustedrouter.com": "image,text>text"
+ },
+ "abliteration-ai/abliterated-model-large": {
+  "api.trustedrouter.com": "text>text",
+  "llmtr.com": "text>text"
+ },
+ "abliteration-ai/abliterated-model-large-flash": {
+  "api.trustedrouter.com": "image,text>text",
+  "api.uberllm.dev": "image,text>text",
+  "api.venice.ai": "image,text>text"
+ },
+ "abliteration-ai/abliterated-model-large-v2": {
+  "api.opper.ai": "text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text",
+  "api.venice.ai": "text>text",
+  "llmtr.com": "text>text"
+ },
+ "ace-step/ace-step-1.5": {
+  "api.venice.ai": "text>audio"
+ },
+ "alibaba/happyhorse-1.0:image-to-video": {
+  "api.opper.ai": "image,text>video",
+  "api.uncensored.com": "image,text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/happyhorse-1.0:reference-to-video": {
+  "api.opper.ai": "image,text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/happyhorse-1.1:image-to-video": {
+  "api.opper.ai": "image,text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/happyhorse-1.1:reference-to-video": {
+  "api.opper.ai": "image,text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/happywan-prime:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/happywan-prime:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/happywan:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/happywan:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/wan-2.5-preview": {
+  "api.venice.ai": "audio,text>video"
+ },
+ "alibaba/wan-2.5-preview:image-to-video": {
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "alibaba/wan-2.6-flash:image-to-video": {
+  "api.uncensored.com": "image,text>video",
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "alibaba/wan-2.6-ultra:image-to-video": {
+  "api.uncensored.com": "image,text>video"
+ },
+ "alibaba/wan-2.6:image-to-video": {
+  "api.meganova.ai": "text>video",
+  "api.opper.ai": "audio,image,text>video",
+  "api.uncensored.com": "image,text>video",
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "alibaba/wan-2.6:reference-to-video": {
+  "api.meganova.ai": "text>video",
+  "api.opper.ai": "image,text,video>video"
+ },
+ "alibaba/wan-2.7-image": {
+  "api.empiriolabs.ai": "image,text>image",
+  "api.llmgateway.io": "image,text>image,text",
+  "api.poe.com": "text>image",
+  "api.uncensored.com": "text>image",
+  "api.venice.ai": "text>image"
+ },
+ "alibaba/wan-2.7-pro-image": {
+  "api.venice.ai": "text>image"
+ },
+ "alibaba/wan-2.7-pro-image:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "alibaba/wan-2.7-pro:image-to-video": {
+  "api.uncensored.com": "image,text>video"
+ },
+ "alibaba/wan-2.7:image-to-video": {
+  "api.opper.ai": "audio,image,text,video>video",
+  "api.uncensored.com": "image,text>video",
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "alibaba/wan-2.7:reference-to-video": {
+  "api.opper.ai": "audio,image,text,video>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/wan-3.0-prime-pro": {
+  "api.venice.ai": "text>video"
+ },
+ "alibaba/wan-3.0-prime-pro:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/wan-3.0-prime-pro:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/wan-3.0-prime:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/wan-3.0-prime:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/wan-3.0-pro": {
+  "api.venice.ai": "text>video"
+ },
+ "alibaba/wan-3.0-pro:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/wan-3.0-pro:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/wan-3.0:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/wan-3.0:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "alibaba/z-image-turbo": {
+  "api.llmgateway.io": "text>image",
+  "api.meganova.ai": "text>image",
+  "api.uncensored.com": "text>image",
+  "api.venice.ai": "text>image",
+  "go.fastrouter.ai": "text>image",
+  "nokeep.ai": "text>image",
+  "router-api.0g.ai": "text>image"
+ },
+ "amazon/ergo-1.0-uncensored": {
+  "api.llmgateway.io": "text>text"
+ },
+ "anthropic/claude-opus-4.7-fast": {
+  "api.uberllm.dev": "image,text>text"
+ },
+ "anthropic/claude-opus-4.8-fast": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text"
+ },
+ "anthropic/claude-opus-5-fast": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.uberllm.dev": "file,image,text>text",
+  "api.uncensored.com": "image,text>text",
+  "api.venice.ai": "image,text>text"
+ },
+ "black-forest-labs/flux-3-image:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "black-forest-labs/flux.2-max:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "bytedance-seed/seed-2.0-code": {
+  "api.empiriolabs.ai": "file,image,text,video>text",
+  "api.lowrouter.ai": "image,text>text",
+  "api.opper.ai": "image,text>text",
+  "api.poe.com": "image,text,video>text",
+  "go.fastrouter.ai": "image,text>text"
+ },
+ "bytedance-seed/seed-2.0-pro": {
+  "api.empiriolabs.ai": "file,image,text,video>text",
+  "api.lowrouter.ai": "image,text>text",
+  "api.opper.ai": "image,text>text",
+  "api.poe.com": "image,text,video>text",
+  "go.fastrouter.ai": "image,text,video>text"
+ },
+ "bytedance-seed/seedream-4.0": {
+  "ai-gateway.vercel.sh": "text>image",
+  "api.empiriolabs.ai": "image,text>image",
+  "api.llmgateway.io": "text>image,text",
+  "api.opper.ai": "image,text>image",
+  "api.poe.com": "text>image",
+  "go.fastrouter.ai": "text>image"
+ },
+ "bytedance-seed/seedream-4.5:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "bytedance-seed/seedream-5-0-lite:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "bytedance-seed/seedream-5-0-pro:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "bytedance-seed/seedream-5-5:edit": {
+  "api.uncensored.com": "image,text>image",
+  "api.venice.ai": "image,text>image"
+ },
+ "bytedance/seedance-1.5-pro": {
+  "go.fastrouter.ai": "image,text>video"
+ },
+ "bytedance/seedance-2.0-fast:image-to-video": {
+  "api.uncensored.com": "image,text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "bytedance/seedance-2.0-fast:reference-to-video": {
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "bytedance/seedance-2.0-mini:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "bytedance/seedance-2.0-mini:reference-to-video": {
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "bytedance/seedance-2.0:image-to-video": {
+  "api.uncensored.com": "image,text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "bytedance/seedance-2.0:reference-to-video": {
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "bytedance/seedance-2.5-flash:image-to-video": {
+  "api.uncensored.com": "image,text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "bytedance/seedance-2.5-flash:reference-to-video": {
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "bytedance/seedance-2.5:image-to-video": {
+  "api.uncensored.com": "image,text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "bytedance/seedance-2.5:reference-to-video": {
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "character-ai/ovi:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "deepseek/deepseek-r1": {
+  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.vercel.sh": "text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text",
+  "go.fastrouter.ai": "text>text"
+ },
+ "deepseek/deepseek-v4-flash-0731-fast": {
+  "api.opper.ai": "text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text",
+  "api.venice.ai": "text>text"
+ },
+ "deepseek/deepseek-v4.1-flash-1017-uncensored": {
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "image,text>text",
+  "api.venice.ai": "image,text>text",
+  "cloud-api.near.ai": "image,text>text",
+  "inference.phala.com": "image,text>text",
+  "llm.chutes.ai": "image,text>text",
+  "router-api.0g.ai": "image,text>text"
+ },
+ "deepseek/deepseek-v4.1-flash-uncensored": {
+  "api.koscompute.com": "text>text",
+  "api.llmgateway.io": "image,text>text",
+  "api.logits.com": "image,text>text",
+  "api.opper.ai": "image,text>text",
+  "api.orbio.so": "text>text",
+  "api.trustedrouter.com": "image,text>text",
+  "api.uberllm.dev": "text>text",
+  "api.uncensored.com": "image,text>text",
+  "api.venice.ai": "image,text>text",
+  "go.fastrouter.ai": "image,text>text",
+  "inference.coralbricks.ai": "image,text>text",
+  "kenari.id": "file,image,text>text"
+ },
+ "elevenlabs/music": {
+  "api.poe.com": "text>text",
+  "api.venice.ai": "text>audio"
+ },
+ "elevenlabs/music-v2": {
+  "ai-gateway.vercel.sh": "text>audio",
+  "api.opper.ai": "audio,text>audio",
+  "api.poe.com": "text>audio",
+  "api.venice.ai": "text>audio"
+ },
+ "elevenlabs/music-v2.5": {
+  "ai-gateway.vercel.sh": "text>audio",
+  "api.opper.ai": "audio,text,video>audio",
+  "api.venice.ai": "text>audio"
+ },
+ "elevenlabs/sound-effects-v2": {
+  "ai-gateway.vercel.sh": "text>audio",
+  "api.venice.ai": "text>audio"
+ },
+ "elevenlabs/voice-changer": {
+  "api.venice.ai": "audio>audio"
+ },
+ "google/gemini-3-pro-image-preview:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "google/gemini-3.1-flash-image-preview:edit": {
+  "api.uncensored.com": "image,text>image",
+  "api.venice.ai": "image,text>image"
+ },
+ "google/gemini-3.1-flash-lite-image:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "google/gemini-3.1-pro": {
+  "api.lowrouter.ai": "image,text>text",
+  "api.poe.com": "audio,image,text,video>text",
+  "api.uberllm.dev": "image,text>text"
+ },
+ "google/gemini-nano-banana-2.1:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "google/gemini-omni-1.2-flash:image-to-video": {
+  "api.uncensored.com": "image,text>video"
+ },
+ "google/gemini-omni-flash": {
+  "api.venice.ai": "text>video",
+  "kenari.id": "image,video>video"
+ },
+ "google/gemini-omni-flash:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "google/gemini-omni-flash:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "google/gemma-4-26b-a4b-it-uncensored": {
+  "inference.phala.com": "image,text>text"
+ },
+ "google/gemma-4-31b-it-uncensored": {
+  "api.trustedrouter.com": "image,text>text",
+  "llm.chutes.ai": "image,text>text"
+ },
+ "google/gemma-4-E2B-it": {
+  "api.runcrate.ai": "image,text>text",
+  "api.trustedrouter.com": "image,text>text",
+  "api.uberllm.dev": "image,text>text"
+ },
+ "google/veo-3": {
+  "go.fastrouter.ai": "image,text>video"
+ },
+ "google/veo-3-fast": {
+  "go.fastrouter.ai": "image,text>video"
+ },
+ "google/veo-3.1-fast:image-to-video": {
+  "api.meganova.ai": "text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "google/veo-3.1:image-to-video": {
+  "api.meganova.ai": "text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "ideogram/ideogram-v4": {
+  "api.venice.ai": "text>image"
+ },
+ "ideogram/ideogram-v4.5": {
+  "api.opper.ai": "image,text>image",
+  "api.venice.ai": "text>image"
+ },
+ "ideogram/ideogram-v4.5:edit": {
+  "api.opper.ai": "image,text>image",
+  "api.venice.ai": "image,text>image"
+ },
+ "inception/mercury-3": {
+  "ai-gateway.vercel.sh": "text>text",
+  "api.inceptionlabs.ai": "text>text",
+  "api.trustedrouter.com": "text>text",
+  "llmtr.com": "text>text"
+ },
+ "inworld/inworld-tts-1.5-max": {
+  "api.venice.ai": "text>speech"
+ },
+ "krea/krea-2-turbo": {
+  "api.venice.ai": "text>image",
+  "nokeep.ai": "text>image"
+ },
+ "kwaivgi/kling-2.5-turbo-pro": {
+  "api.opper.ai": "text>video",
+  "api.poe.com": "text>video",
+  "api.venice.ai": "text>video"
+ },
+ "kwaivgi/kling-2.5-turbo-pro:image-to-video": {
+  "api.opper.ai": "image,text>video",
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-2.6-pro": {
+  "api.poe.com": "text>video",
+  "api.venice.ai": "text>video"
+ },
+ "kwaivgi/kling-2.6-pro:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-o3-4k": {
+  "api.opper.ai": "image,text,video>video",
+  "api.venice.ai": "text>video"
+ },
+ "kwaivgi/kling-o3-4k:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-o3-4k:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-o3-pro": {
+  "api.opper.ai": "image,text,video>video",
+  "api.venice.ai": "text>video"
+ },
+ "kwaivgi/kling-o3-pro:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-o3-pro:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-o3-std": {
+  "api.venice.ai": "text>video"
+ },
+ "kwaivgi/kling-o3-std:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-o3-std:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-v3.0-4k": {
+  "api.venice.ai": "text>video"
+ },
+ "kwaivgi/kling-v3.0-4k:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-v3.0-pro:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-v3.0-std:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-v3.0-turbo-pro:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "kwaivgi/kling-v3.0-turbo-std:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "lightricks/ltx-2-fast": {
+  "api.poe.com": "image,text>video"
+ },
+ "lightricks/ltx-2.3": {
+  "api.trustedrouter.com": "image,text>video",
+  "api.venice.ai": "text>video"
+ },
+ "lightricks/ltx-2.3-fast": {
+  "api.trustedrouter.com": "image,text>video",
+  "api.venice.ai": "text>video"
+ },
+ "lightricks/ltx-2.3-fast:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "lightricks/ltx-2.3:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "lodestones/chroma": {
+  "api.venice.ai": "text>image",
+  "nokeep.ai": "text>image"
+ },
+ "luma/uni-1": {
+  "api.venice.ai": "text>image"
+ },
+ "luma/uni-1-max": {
+  "api.venice.ai": "text>image"
+ },
+ "luma/uni-1-max:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "luma/uni-1:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "meituan/longcat-video": {
+  "api.venice.ai": "text>video"
+ },
+ "meituan/longcat-video-distilled": {
+  "api.venice.ai": "text>video"
+ },
+ "meituan/longcat-video-distilled:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "meituan/longcat-video:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "meta/muse-image:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "minimax/hailuo-3-max:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "minimax/hailuo-3-max:reference-to-video": {
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "minimax/hailuo-3:enhanced-reference-to-video": {
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "minimax/hailuo-3:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "minimax/hailuo-3:reference-to-video": {
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "minimax/minimax-m2": {
+  "api.cortecs.ai": "text>text",
+  "api.llmgateway.io": "text>text",
+  "api.lowrouter.ai": "text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text",
+  "zenmux.ai": "text>text"
+ },
+ "minimax/minimax-m2.1": {
+  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.vercel.sh": "text>text",
+  "api.cortecs.ai": "text>text",
+  "api.jiekou.ai": "text>text",
+  "api.llmgateway.io": "text>text",
+  "api.lowrouter.ai": "text>text",
+  "api.meganova.ai": "text>text",
+  "api.poe.com": "text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text",
+  "zenmux.ai": "text>text"
+ },
+ "minimax/minimax-m2.5-highspeed": {
+  "api.jiekou.ai": "text>text",
+  "api.llmgateway.io": "text>text",
+  "go.fastrouter.ai": "text>text",
+  "llmtr.com": "text>text",
+  "zenmux.ai": "text>text"
+ },
+ "minimax/minimax-m2.7-highspeed": {
+  "api.jiekou.ai": "text>text",
+  "api.llmgateway.io": "text>text",
+  "api.uberllm.dev": "text>text",
+  "go.fastrouter.ai": "text>text",
+  "kenari.id": "file,text>text",
+  "llmtr.com": "text>text",
+  "zenmux.ai": "text>text"
+ },
+ "minimax/music-2.0": {
+  "api.venice.ai": "text>audio"
+ },
+ "minimax/music-2.5": {
+  "api.venice.ai": "text>audio"
+ },
+ "minimax/music-2.6": {
+  "api.venice.ai": "text>audio"
+ },
+ "minimax/speech-02-hd": {
+  "api.venice.ai": "text>speech",
+  "router-api.0g.ai": "text>audio"
+ },
+ "mistralai/magistral-small-2509": {
+  "api.lowrouter.ai": "image,text>text",
+  "api.runcrate.ai": "image,text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "image,text>text"
+ },
+ "moonshotai/kimi-k3-fast": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.abliteratedllm.dev": "image,text>text",
+  "api.inference.net": "image,text>text",
+  "api.llmgateway.io": "image,text>text",
+  "api.trustedrouter.com": "image,text>text",
+  "api.uberllm.dev": "image,text>text",
+  "api.venice.ai": "image,text>text",
+  "router.hostinger.com": "image,text>text"
+ },
+ "moonshotai/kimi-k3.1-pro-uncensored": {
+  "api.abliteratedllm.dev": "image,text>text",
+  "api.impossibl.com": "image,text>text",
+  "api.llmgateway.io": "text>text",
+  "api.logits.com": "image,text,video>text"
+ },
+ "nousresearch/hermes-3-llama-3.1-405b": {
+  "api.opper.ai": "text>text"
+ },
+ "nvidia/cosmos-predict": {
+  "api.uncensored.com": "text>video"
+ },
+ "nvidia/cosmos-predict:image-to-video": {
+  "api.uncensored.com": "image,text>video"
+ },
+ "nvidia/nemotron-nano-12b-v2-vl": {
+  "ai-gateway.kilo.ai": "image,text>text",
+  "ai-gateway.vercel.sh": "image,text>text",
+  "api.lowrouter.ai": "image,text>text",
+  "api.opper.ai": "image,text>text",
+  "api.runcrate.ai": "image,text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "image,text>text"
+ },
+ "nvidia/nemotron-nano-9b-v2": {
+  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.vercel.sh": "text>text",
+  "api.lowrouter.ai": "text>text",
+  "api.opper.ai": "text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text"
+ },
+ "olafangensan/glm-4.7-flash-heretic": {
+  "api.uberllm.dev": "text>text",
+  "api.venice.ai": "text>text"
+ },
+ "openai/gpt-image-1.5": {
+  "api.ofox.ai": "image,text>image",
+  "go.fastrouter.ai": "text>image",
+  "router.hostinger.com": "text>image",
+  "zenmux.ai": "image,text>image"
+ },
+ "openai/gpt-image-2.5-flare:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "openai/gpt-image-2.5-sunburst:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "openai/gpt-image-2.6-flare:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "openai/gpt-image-2.6-sunburst:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "openai/gpt-image-2:edit": {
+  "api.uncensored.com": "image,text>image",
+  "api.venice.ai": "image,text>image"
+ },
+ "openai/gpt-oss-safeguard-120b": {
+  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.vercel.sh": "text>text",
+  "api.cortecs.ai": "text>text",
+  "api.lowrouter.ai": "text>text",
+  "api.runcrate.ai": "text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text"
+ },
+ "openai/sora-2": {
+  "api.trustedrouter.com": "image,text>video",
+  "go.fastrouter.ai": "text>video"
+ },
+ "openai/sora-2-pro": {
+  "api.trustedrouter.com": "image,text>video",
+  "go.fastrouter.ai": "text>video"
+ },
+ "pixverse/pixverse-c1": {
+  "api.empiriolabs.ai": "image,text>video",
+  "api.trustedrouter.com": "image,text>video",
+  "api.venice.ai": "text>video",
+  "zenmux.ai": "image,text>video"
+ },
+ "pixverse/pixverse-c1:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "pixverse/pixverse-c1:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "pixverse/pixverse-c1:transition": {
+  "api.venice.ai": "image,text>video"
+ },
+ "pixverse/pixverse-v5.6": {
+  "api.empiriolabs.ai": "image,text>video",
+  "api.poe.com": "text>video",
+  "api.venice.ai": "text>video"
+ },
+ "pixverse/pixverse-v5.6:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "pixverse/pixverse-v5.6:transition": {
+  "api.venice.ai": "image,text>video"
+ },
+ "qwen/qwen-image": {
+  "api.runcrate.ai": "text>image",
+  "api.venice.ai": "text>image",
+  "go.fastrouter.ai": "text>image"
+ },
+ "qwen/qwen-image-2": {
+  "api.poe.com": "text>text",
+  "api.venice.ai": "text>image"
+ },
+ "qwen/qwen-image-2-pro": {
+  "api.poe.com": "text>text",
+  "api.venice.ai": "text>image"
+ },
+ "qwen/qwen-image-2-pro:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "qwen/qwen-image-2:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "qwen/qwen3-coder-turbo": {
+  "api.uberllm.dev": "text>text"
+ },
+ "qwen/qwen3-tts-0.6b": {
+  "api.venice.ai": "text>speech"
+ },
+ "qwen/qwen3.8-27b-uncensored": {
+  "api.opper.ai": "text>text",
+  "api.trustedrouter.com": "image,text>text",
+  "cloud-api.near.ai": "image,text>text",
+  "inference.phala.com": "image,text,video>text",
+  "llm.chutes.ai": "image,text>text"
+ },
+ "resemble-ai/chatterbox-hd": {
+  "api.venice.ai": "text>speech"
+ },
+ "runway/gen-4-turbo": {
+  "api.venice.ai": "image,text>video",
+  "go.fastrouter.ai": "image,text>video"
+ },
+ "runway/gen-4.5:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "sonilo/music-v1.1": {
+  "api.venice.ai": "text>audio"
+ },
+ "sonilo/sound-effects-v1.1": {
+  "api.venice.ai": "text>audio"
+ },
+ "stabilityai/stable-audio-2.5": {
+  "api.empiriolabs.ai": "text>audio",
+  "api.opper.ai": "audio,text>audio",
+  "api.poe.com": "audio,text>audio",
+  "api.venice.ai": "text>audio"
+ },
+ "stabilityai/stable-diffusion-3.5-large": {
+  "api.runcrate.ai": "text>image",
+  "api.venice.ai": "text>image"
+ },
+ "tencent/hunyuan-image-3.0": {
+  "api.venice.ai": "text>image"
+ },
+ "tencent/hy4-uncensored": {
+  "api.trustedrouter.com": "text>text"
+ },
+ "topaz-labs/video-upscale": {
+  "api.venice.ai": "text,video>video"
+ },
+ "uncensored-ai/uncensored-av-gen": {
+  "api.uncensored.com": "image,text>video"
+ },
+ "uncensored-ai/uncensored-i2v-pro": {
+  "api.uncensored.com": "image,text>video"
+ },
+ "uncensored-ai/uncensored-i2v-standard": {
+  "api.uncensored.com": "image,text>video"
+ },
+ "uncensored-ai/uncensored-i2v-turbo": {
+  "api.uncensored.com": "image,text>video"
+ },
+ "uncensored-ai/uncensored-ltx-distilled": {
+  "api.uncensored.com": "text>video"
+ },
+ "uncensored-ai/uncensored-t2v-standard": {
+  "api.uncensored.com": "text>video"
+ },
+ "uncensored-ai/uncensored-t2v-turbo": {
+  "api.uncensored.com": "text>video"
+ },
+ "uncensored-ai/uncensored-wan-2.2-ultra-fast": {
+  "api.uncensored.com": "text>video"
+ },
+ "venice/e2ee-deepseek-v4-flash": {
+  "api.uberllm.dev": "text>text"
+ },
+ "venice/e2ee-gemma-4-26b-a4b-uncensored": {
+  "api.uberllm.dev": "text>text",
+  "api.venice.ai": "text>text"
+ },
+ "venice/e2ee-qwen2.5-7b": {
+  "api.uberllm.dev": "text>text",
+  "api.venice.ai": "text>text"
+ },
+ "venice/e2ee-qwen3-vl-30b-a3b": {
+  "api.venice.ai": "image,text>text"
+ },
+ "venice/e2ee-qwen3.6-35b-a3b": {
+  "api.uberllm.dev": "text>text",
+  "api.venice.ai": "text>text"
+ },
+ "venice/e2ee-qwen3.6-35b-a3b-uncensored": {
+  "api.uberllm.dev": "text>text"
+ },
+ "venice/lustify-sdxl": {
+  "api.venice.ai": "text>image"
+ },
+ "venice/lustify-v7": {
+  "api.uncensored.com": "text>image",
+  "api.venice.ai": "text>image"
+ },
+ "venice/lustify-v8": {
+  "api.venice.ai": "text>image"
+ },
+ "venice/mmaudio-v2": {
+  "api.venice.ai": "text>audio"
+ },
+ "venice/qwen-image-edit-uncensored": {
+  "api.venice.ai": "image,text>image"
+ },
+ "venice/qwen3.6-plus-uncensored": {
+  "api.uberllm.dev": "image,text>text",
+  "api.venice.ai": "image,text,video>text"
+ },
+ "venice/venice-uncensored-1.2": {
+  "api.uberllm.dev": "image,text>text"
+ },
+ "venice/venice-uncensored-role-play": {
+  "api.uberllm.dev": "image,text>text",
+  "api.venice.ai": "image,text>text"
+ },
+ "venice/wai-illustrious": {
+  "api.venice.ai": "text>image",
+  "nokeep.ai": "text>image"
+ },
+ "vidu/vidu-q3-image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "vidu/vidu-q3-text-to-video": {
+  "api.venice.ai": "text>video"
+ },
+ "writer/palmyra-vision-7b": {
+  "api.lowrouter.ai": "image,text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "image,text>text"
+ },
+ "x-ai/grok-4": {
+  "api.llmgateway.io": "image,text>text"
+ },
+ "x-ai/grok-4.1-fast": {
+  "api.jiekou.ai": "image,text>text",
+  "api.llmgateway.io": "image,text>text",
+  "api.ofox.ai": "image,text>text",
+  "api.trustedrouter.com": "text>text"
+ },
+ "x-ai/grok-imagine-image": {
+  "ai-gateway.vercel.sh": "text>image",
+  "api.llmgateway.io": "image,text>image",
+  "api.opper.ai": "image,text>image",
+  "api.poe.com": "text>image",
+  "api.venice.ai": "text>image",
+  "go.fastrouter.ai": "text>image",
+  "kenari.id": "text>image",
+  "llmtr.com": "image,text>image",
+  "routellm.abacus.ai": "image,text>image"
+ },
+ "x-ai/grok-imagine-image-2.0:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "x-ai/grok-imagine-image-quality": {
+  "api.opper.ai": "image,text>image",
+  "go.fastrouter.ai": "text>image",
+  "kenari.id": "text>image",
+  "routellm.abacus.ai": "image,text>image"
+ },
+ "x-ai/grok-imagine-image:edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "x-ai/grok-imagine-video-1.5:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "x-ai/grok-imagine-video:image-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "x-ai/grok-imagine-video:reference-to-video": {
+  "api.venice.ai": "image,text>video"
+ },
+ "xiaohongshu/firered-image-edit": {
+  "api.venice.ai": "image,text>image"
+ },
+ "xiaomi/mimo-v2.6-flash-uncensored": {
+  "api.koscompute.com": "text>text"
+ },
+ "z-ai/glm-5.3-flash-uncensored": {
+  "api.abliteratedllm.dev": "image,text>text",
+  "api.impossibl.com": "image,text>text",
+  "api.koscompute.com": "text>text",
+  "api.opper.ai": "image,text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text",
+  "api.uncensored.com": "image,text>text",
+  "api.venice.ai": "image,text>text",
+  "go.fastrouter.ai": "image,text>text",
+  "llm.chutes.ai": "text>text"
+ },
+ "z-ai/glm-5.3-uncensored": {
+  "api.uberllm.dev": "text>text",
+  "go.fastrouter.ai": "text>text",
+  "inference.phala.com": "text>text"
+ },
+ "~anthropic/claude-fable-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.hubris.pw": "file,image,text>text",
+  "api.orbio.so": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~anthropic/claude-haiku-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.hubris.pw": "file,image,text>text",
+  "api.orbio.so": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~anthropic/claude-opus-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.hubris.pw": "file,image,text>text",
+  "api.orbio.so": "file,image,text>text",
+  "api.thegrid.ai": "image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~anthropic/claude-sonnet-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.hubris.pw": "file,image,text>text",
+  "api.orbio.so": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~deepseek/deepseek-flash-latest": {
+  "ai-gateway.kilo.ai": "image,text>text",
+  "api.hubris.pw": "image,text>text",
+  "api.orbio.so": "image,text>text",
+  "api.thegrid.ai": "text>text",
+  "openrouter.ai": "image,text>text"
+ },
+ "~deepseek/deepseek-pro-latest": {
+  "ai-gateway.kilo.ai": "text>text",
+  "api.hubris.pw": "text>text",
+  "api.orbio.so": "text>text",
+  "api.thegrid.ai": "text>text",
+  "openrouter.ai": "text>text"
+ },
+ "~deepseek/deepseek-v4-flash-latest": {
+  "ai-gateway.kilo.ai": "text>text",
+  "api.cortecs.ai": "image,text>text",
+  "api.hubris.pw": "text>text",
+  "api.orbio.so": "text>text",
+  "openrouter.ai": "text>text"
+ },
+ "~google/gemini-carbon-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "api.hubris.pw": "audio,file,image,text,video>text",
+  "api.orbio.so": "audio,file,image,text,video>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~google/gemini-flash-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "api.hubris.pw": "audio,file,image,text,video>text",
+  "api.opper.ai": "audio,file,image,text,video>text",
+  "api.orbio.so": "audio,file,image,text,video>text",
+  "api.trustedrouter.com": "text>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~google/gemini-hydrogen-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "api.hubris.pw": "audio,file,image,text,video>text",
+  "api.orbio.so": "audio,file,image,text,video>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~google/gemini-neon-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "api.hubris.pw": "audio,file,image,text,video>text",
+  "api.orbio.so": "audio,file,image,text,video>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~google/gemini-pro-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "api.hubris.pw": "audio,file,image,text,video>text",
+  "api.llmgateway.io": "audio,image,text>text",
+  "api.opper.ai": "audio,file,image,text,video>text",
+  "api.orbio.so": "audio,file,image,text,video>text",
+  "api.thegrid.ai": "image,text>text",
+  "api.trustedrouter.com": "text>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~liquid/d1-latest": {
+  "api.orbio.so": "image,text>decisions",
+  "openrouter.ai": "image,text>decisions"
+ },
+ "~liquid/d1-ultra-latest": {
+  "api.orbio.so": "image,text>decisions",
+  "openrouter.ai": "image,text>decisions"
+ },
+ "~mistralai/mistral-large-latest": {
+  "api.cortecs.ai": "image,text>text",
+  "api.llmgateway.io": "image,text>text",
+  "llmtr.com": "file,image,text>text"
+ },
+ "~mistralai/mistral-small-latest": {
+  "api.cortecs.ai": "image,text>text",
+  "llmtr.com": "file,image,text>text"
+ },
+ "~moonshotai/kimi-latest": {
+  "ai-gateway.kilo.ai": "image,text,video>text",
+  "api.hubris.pw": "image,text,video>text",
+  "api.orbio.so": "image,text,video>text",
+  "api.thegrid.ai": "image,text>text",
+  "openrouter.ai": "image,text,video>text"
+ },
+ "~moonshotai/kimi-pro-latest": {
+  "ai-gateway.kilo.ai": "image,text,video>text",
+  "api.hubris.pw": "image,text,video>text",
+  "api.orbio.so": "image,text,video>text",
+  "openrouter.ai": "image,text,video>text"
+ },
+ "~openai/gpt-astra-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.hubris.pw": "file,image,text>text",
+  "api.orbio.so": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~openai/gpt-luna-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.hubris.pw": "file,image,text>text",
+  "api.orbio.so": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~openai/gpt-mini-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.hubris.pw": "file,image,text>text",
+  "api.orbio.so": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~openai/gpt-sol-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.hubris.pw": "file,image,text>text",
+  "api.orbio.so": "file,image,text>text",
+  "api.thegrid.ai": "image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~openai/gpt-terra-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.hubris.pw": "file,image,text>text",
+  "api.orbio.so": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~perplexity/pplx-decider-flash-latest": {
+  "api.orbio.so": "image,text>decisions",
+  "openrouter.ai": "image,text>decisions"
+ },
+ "~perplexity/pplx-decider-latest": {
+  "api.orbio.so": "image,text>decisions",
+  "openrouter.ai": "image,text>decisions"
+ },
+ "~qwen/qwen3.8-max-latest": {
+  "ai-gateway.kilo.ai": "image,text>text",
+  "ai-gateway.vercel.sh": "image,text>text",
+  "ai.zenifra.com": "image,text,video>text",
+  "api.abliteratedllm.dev": "image,text>text",
+  "api.empiriolabs.ai": "image,text,video>text",
+  "api.impossibl.com": "image,text>text",
+  "api.jiekou.ai": "image,text,video>text",
+  "api.llmgateway.io": "image,text>text",
+  "api.lowrouter.ai": "file,image,text,video>text",
+  "api.novita.ai": "image,text,video>text",
+  "api.ofox.ai": "image,text,video>text",
+  "api.opper.ai": "image,text,video>text",
+  "api.orcarouter.ai": "image,text,video>text",
+  "api.routing.run": "image,text>text",
+  "api.trustedrouter.com": "image,text>text",
+  "api.uberllm.dev": "text>text",
+  "api.venice.ai": "image,text,video>text",
+  "go.fastrouter.ai": "image,text,video>text",
+  "kenari.id": "file,text>text",
+  "llmtr.com": "image,text,video>text",
+  "opencode.ai": "image,text>text",
+  "routellm.abacus.ai": "image,text,video>text",
+  "router-api.0g.ai": "image,text,video>text",
+  "router.hostinger.com": "image,text,video>text",
+  "zenmux.ai": "image,text,video>text"
+ },
+ "~recursive/flint-latest": {
+  "api.hubris.pw": "text>text",
+  "openrouter.ai": "text>text"
+ },
+ "~typesafe/jev-latest": {
+  "api.llmgateway.io": "image,text>decisions",
+  "api.ofox.ai": "text>text",
+  "api.orbio.so": "image,text>decisions",
+  "go.fastrouter.ai": "image,text>decisions",
+  "openrouter.ai": "image,text>decisions",
+  "routellm.abacus.ai": "text>text",
+  "router.hostinger.com": "text>text"
+ },
+ "~unbiased/pareto-latest": {
+  "api.orbio.so": "image,text>text",
+  "openrouter.ai": "image,text>text"
+ },
+ "~x-ai/grok-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.hubris.pw": "file,image,text>text",
+  "api.orbio.so": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~z-ai/glm-flash-latest": {
+  "ai-gateway.kilo.ai": "image,text,video>text",
+  "api.hubris.pw": "image,text,video>text",
+  "api.orbio.so": "image,text,video>text",
+  "openrouter.ai": "image,text,video>text"
+ },
+ "~z-ai/glm-latest": {
+  "ai-gateway.kilo.ai": "image,text,video>text",
+  "api.hubris.pw": "image,text,video>text",
+  "api.orbio.so": "image,text,video>text",
+  "api.thegrid.ai": "text>text",
+  "openrouter.ai": "image,text,video>text"
+ }
+}

@@ -1,0 +1,1436 @@
+{
+ "abliteration-ai/abliterated-model": {
+  "api.abliteration.ai": "image,text>text",
+  "nano-gpt.com": "image,text>text"
+ },
+ "abliteration-ai/abliterated-model-large": {
+  "api.abliteration.ai": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "abliteration-ai/abliterated-model-large-flash": {
+  "api.abliteration.ai": "image,text>text",
+  "api.venice.ai": "image,text>text",
+  "nano-gpt.com": "image,text>text"
+ },
+ "abliteration-ai/abliterated-model-large-v2": {
+  "api.abliteration.ai": "text>text",
+  "api.venice.ai": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "aisingapore/gemma-sea-lion-v4-27b-it": {
+  "api.cloudflare.com": "text>text",
+  "api.edenai.run": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "aleph-alpha/kolibri-1": {
+  "aki.io": "text>text",
+  "api.cortecs.ai": "text>text",
+  "api.eu.munito.ai": "text>text",
+  "api.llmgateway.io": "text>text",
+  "api.munito.ai": "text>text",
+  "inference.hetzner.com": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "alibaba/happyhorse-1.1:image-to-video": {
+  "token-plan.maas.qianwenaiapi.com": "image,text>video",
+  "token-plan.maas.qwencloudapi.com": "image,text>video"
+ },
+ "alibaba/happyhorse-1.1:reference-to-video": {
+  "token-plan.maas.qianwenaiapi.com": "image,text>video",
+  "token-plan.maas.qwencloudapi.com": "image,text>video"
+ },
+ "alibaba/qwen-flash": {
+  "api-gateway.merge.dev": "text>text",
+  "api.concentrate.ai": "file,text>text",
+  "api.llmgateway.io": "text>text",
+  "api.ofox.ai": "text>text",
+  "dashscope.aliyuncs.com": "text>text",
+  "llmtr.com": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "alibaba/qwen-max": {
+  "api.aimlapi.com": "text>text",
+  "api.edenai.run": "text>text",
+  "api.llmgateway.io": "text>text",
+  "api.qnaigc.com": "text>text",
+  "dashscope.aliyuncs.com": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "alibaba/qwen-mt-plus": {
+  "api.edenai.run": "text>text",
+  "api.novita.ai": "text>text",
+  "dashscope.aliyuncs.com": "text>text"
+ },
+ "alibaba/qwen-turbo": {
+  "api.qnaigc.com": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "alibaba/qwen2.5-7b-instruct": {
+  "api.edenai.run": "text>text",
+  "api.siliconflow.cn": "text>text",
+  "api.siliconflow.com": "text>text",
+  "inference.phala.com": "text>text"
+ },
+ "alibaba/qwen3-235b-a22b": {
+  "api-gateway.merge.dev": "text>text",
+  "api.302.ai": "text>text",
+  "api.jiekou.ai": "text>text",
+  "api.qnaigc.com": "text>text"
+ },
+ "alibaba/qwen3-8b": {
+  "api.siliconflow.cn": "text>text",
+  "api.siliconflow.com": "text>text",
+  "nano-gpt.com": "text>text",
+  "tinker.thinkingmachines.dev": "text>text"
+ },
+ "alibaba/qwen3-coder-plus": {
+  "api-gateway.merge.dev": "text>text"
+ },
+ "alibaba/qwen3-embedding-0.6b": {
+  "ai-gateway.vercel.sh": "text>text",
+  "cloud-api.near.ai": "text>text"
+ },
+ "alibaba/qwen3-max": {
+  "api-gateway.merge.dev": "text>text",
+  "api.302.ai": "text>text",
+  "api.concentrate.ai": "file,text>text",
+  "api.edenai.run": "text>text",
+  "api.orcarouter.ai": "text>text",
+  "api.qnaigc.com": "text>text",
+  "gateway.ai.cloudflare.com": "text>text"
+ },
+ "alibaba/qwen3-max-preview": {
+  "api-gateway.merge.dev": "text>text",
+  "api.qnaigc.com": "text>text"
+ },
+ "alibaba/qwen3-next-80b-a3b-thinking": {
+  "api-gateway.merge.dev": "text>text",
+  "api.jalapeno-cloud.ai": "text>text",
+  "api.jiekou.ai": "text>text",
+  "api.qnaigc.com": "text>text"
+ },
+ "alibaba/qwen3-vl-235b-a22b-thinking": {
+  "api-gateway.merge.dev": "image,text>text",
+  "api.jalapeno-cloud.ai": "image,text>text",
+  "api.orcarouter.ai": "image,text>text"
+ },
+ "alibaba/qwen3-vl-flash": {
+  "api-gateway.merge.dev": "image,text>text"
+ },
+ "alibaba/qwen3-vl-plus": {
+  "aihubmix.com": "image,text,video>text",
+  "api-gateway.merge.dev": "image,text>text",
+  "api.concentrate.ai": "file,image,text>text",
+  "api.llmgateway.io": "image,text,video>text",
+  "api.novita.ai": "image,text,video>text",
+  "dashscope.aliyuncs.com": "image,text,video>text",
+  "llmtr.com": "image,text,video>text"
+ },
+ "alibaba/qwen3.5-2b": {
+  "router.requesty.ai": "image,text,video>text"
+ },
+ "alibaba/qwen3.5-35b-a3b-base": {
+  "tinker.thinkingmachines.dev": "text>text"
+ },
+ "alibaba/qwen3.5-4b": {
+  "api-gateway.merge.dev": "image,text>text",
+  "api.empiriolabs.ai": "image,text,video>text",
+  "api.siliconflow.cn": "image,text,video>text",
+  "tinker.thinkingmachines.dev": "text>text"
+ },
+ "alibaba/qwen3.5-9b-base": {
+  "tinker.thinkingmachines.dev": "text>text"
+ },
+ "alibaba/qwen3.5-omni-flash": {
+  "api-gateway.merge.dev": "image,text>text",
+  "api.empiriolabs.ai": "audio,image,text,video>audio,text",
+  "dashscope-intl.aliyuncs.com": "audio,image,text,video>audio,text",
+  "dashscope.aliyuncs.com": "audio,image,text,video>audio,text",
+  "nano-gpt.com": "audio,image,text,video>text"
+ },
+ "alibaba/qwen3.5-omni-plus": {
+  "api-gateway.merge.dev": "image,text>text",
+  "api.empiriolabs.ai": "audio,image,text,video>audio,text",
+  "dashscope-intl.aliyuncs.com": "audio,image,text,video>audio,text",
+  "dashscope.aliyuncs.com": "audio,image,text,video>audio,text",
+  "nano-gpt.com": "audio,image,text,video>text"
+ },
+ "alibaba/qwen3.6-max-preview": {
+  "api-gateway.merge.dev": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "alibaba/qwen3.8-max-preview": {
+  "ai-gateway.vercel.sh": "image,text>text",
+  "api.llmgateway.io": "image,text>text",
+  "api.venice.ai": "image,text,video>text",
+  "hyper.charm.land": "image,text>text"
+ },
+ "alibaba/wan-2.7-image": {
+  "token-plan.maas.qianwenaiapi.com": "image,text>image",
+  "token-plan.maas.qwencloudapi.com": "image,text>image"
+ },
+ "allenai/olmocr-2-7b": {
+  "llm.stoney-cloud.com": "image,text>text"
+ },
+ "amazon/ergo-1.0-uncensored": {
+  "api.llmgateway.io": "text>text"
+ },
+ "anthropic/claude-3-5-haiku-20241022": {
+  "ai-gateway.helicone.ai": "image,text>text",
+  "api.poe.com": "file,image,text>text",
+  "opencode.ai": "file,image,text>text"
+ },
+ "anthropic/claude-3-5-sonnet-20241022": {
+  "ai-gateway.helicone.ai": "image,text>text",
+  "api.poe.com": "file,image,text>text"
+ },
+ "anthropic/claude-3-7-sonnet-20250219": {
+  "ai-gateway.helicone.ai": "image,text>text",
+  "api.poe.com": "file,image,text>text"
+ },
+ "anthropic/claude-3-haiku-20240307": {
+  "ai-gateway.helicone.ai": "image,text>text",
+  "api.poe.com": "file,image,text>text"
+ },
+ "anthropic/claude-opus-4-0": {
+  "ai-gateway.helicone.ai": "image,text>text",
+  "api.poe.com": "file,image,text>text"
+ },
+ "anthropic/claude-opus-4-20250514": {
+  "aiplatform.googleapis.com": "file,image,text>text"
+ },
+ "anthropic/claude-opus-4.8-fast": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text"
+ },
+ "anthropic/claude-opus-5-fast": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.venice.ai": "image,text>text",
+  "tokenharbor.ai": "file,image,text>text"
+ },
+ "anthropic/claude-sonnet-4-0": {
+  "ai-gateway.helicone.ai": "image,text>text",
+  "api.poe.com": "file,image,text>text",
+  "opencode.ai": "file,image,text>text"
+ },
+ "anthropic/claude-sonnet-4-20250514": {
+  "aiplatform.googleapis.com": "file,image,text>text"
+ },
+ "arcee-ai/trinity-large-preview": {
+  "opencode.ai": "text>text"
+ },
+ "arcee-ai/trinity-large-thinking": {
+  "api.arcee.ai": "text>text",
+  "inference.do-ai.run": "text>text"
+ },
+ "baai/bge-multilingual-gemma2": {
+  "api.scaleway.ai": "text>text"
+ },
+ "baai/bge-reranker-v2-m3": {
+  "inference.do-ai.run": "text>text",
+  "llm.stoney-cloud.com": "text>text"
+ },
+ "baichuan/baichuan-m2-32b": {
+  "api.novita.ai": "text>text"
+ },
+ "baidu/cobuddy": {
+  "api.novita.ai": "text>text"
+ },
+ "bytedance-seed/seed-1-6": {
+  "api.qnaigc.com": "image,text,video>text"
+ },
+ "bytedance-seed/seed-1-6-flash": {
+  "api.qnaigc.com": "image,text,video>text"
+ },
+ "bytedance-seed/seed-1-6-vision": {
+  "api.302.ai": "image,text>text"
+ },
+ "bytedance-seed/seed-1-8": {
+  "api.302.ai": "image,text>text",
+  "zenmux.ai": "image,text,video>text"
+ },
+ "bytedance-seed/seed-2.0-code": {
+  "aihubmix.com": "file,image,text,video>text",
+  "api-gateway.merge.dev": "image,text>text",
+  "api.deepinfra.com": "image,text>text",
+  "api.edenai.run": "image,text>text",
+  "api.empiriolabs.ai": "image,text,video>text",
+  "api.ofox.ai": "image,text,video>text",
+  "api.qnaigc.com": "image,text,video>text",
+  "ark.ap-southeast.bytepluses.com": "image,text,video>text",
+  "nano-gpt.com": "text>text",
+  "router.requesty.ai": "image,text,video>text",
+  "zenmux.ai": "image,text,video>text"
+ },
+ "bytedance-seed/seed-2.0-pro": {
+  "aihubmix.com": "file,image,text,video>text",
+  "api-gateway.merge.dev": "image,text>text",
+  "api.deepinfra.com": "image,text>text",
+  "api.empiriolabs.ai": "image,text,video>text",
+  "api.ofox.ai": "image,text,video>text",
+  "api.qnaigc.com": "image,text,video>text",
+  "ark.ap-southeast.bytepluses.com": "image,text,video>text",
+  "ark.cn-beijing.volces.com": "file,image,text,video>text",
+  "nano-gpt.com": "text>text",
+  "router.requesty.ai": "image,text,video>text",
+  "zenmux.ai": "image,text,video>text"
+ },
+ "bytedance-seed/seed-2.1-lite": {
+  "ark.cn-beijing.volces.com": "audio,image,text,video>text"
+ },
+ "bytedance-seed/seed-2.1-pro": {
+  "adzukiai.com": "image,text,video>text",
+  "api.ofox.ai": "image,text,video>text",
+  "ark.cn-beijing.volces.com": "image,text,video>text"
+ },
+ "bytedance-seed/seed-character": {
+  "api.ofox.ai": "image,text,video>text",
+  "ark.cn-beijing.volces.com": "file,image,text,video>text",
+  "nano-gpt.com": "image,text>text"
+ },
+ "bytedance-seed/seed-evolving": {
+  "api.ofox.ai": "image,text,video>text",
+  "ark.cn-beijing.volces.com": "file,image,text,video>text"
+ },
+ "bytedance-seed/seed-translation": {
+  "ark.cn-beijing.volces.com": "text>text"
+ },
+ "bytedance-seed/seedance-1.0-pro": {
+  "ai-gateway.vercel.sh": "image,text>video"
+ },
+ "bytedance-seed/seedance-1.0-pro-fast": {
+  "ai-gateway.vercel.sh": "image,text>video"
+ },
+ "bytedance-seed/seedream-4.0": {
+  "ai-gateway.vercel.sh": "image,text>image"
+ },
+ "canopylabs/orpheus-arabic-saudi": {
+  "api.groq.com": "text>audio"
+ },
+ "canopylabs/orpheus-v1-english": {
+  "api.groq.com": "text>audio"
+ },
+ "cohere/c4ai-aya-expanse-32b": {
+  "api.cohere.com": "text>text",
+  "api.edenai.run": "text>text"
+ },
+ "cohere/c4ai-aya-vision-32b": {
+  "api.cohere.com": "image,text>text"
+ },
+ "cohere/command-a-reasoning-08-2025": {
+  "api.cohere.com": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "cohere/command-a-translate-08-2025": {
+  "api.cohere.com": "text>text",
+  "api.edenai.run": "text>text"
+ },
+ "cohere/command-a-vision-07-2025": {
+  "api.cohere.com": "image,text>text",
+  "api.edenai.run": "image,text>text"
+ },
+ "cohere/command-r7b-arabic-02-2025": {
+  "api.cohere.com": "text>text"
+ },
+ "cohere/embed-v5.0-fast": {
+  "ai-gateway.vercel.sh": "text>text"
+ },
+ "cohere/embed-v5.0-pro": {
+  "ai-gateway.vercel.sh": "text>text"
+ },
+ "cohere/north-small-translate-1-0": {
+  "api.cohere.com": "text>text"
+ },
+ "cohere/rerank-v4.0-fast": {
+  "ai-gateway.vercel.sh": "text>text"
+ },
+ "cohere/rerank-v4.0-pro": {
+  "ai-gateway.vercel.sh": "text>text"
+ },
+ "cohere/rerank-v5.0-fast": {
+  "ai-gateway.vercel.sh": "text>text"
+ },
+ "cohere/rerank-v5.0-pro": {
+  "ai-gateway.vercel.sh": "text>text"
+ },
+ "cohere/tiny-aya-earth": {
+  "api.cohere.com": "text>text"
+ },
+ "cohere/tiny-aya-fire": {
+  "api.cohere.com": "text>text"
+ },
+ "cohere/tiny-aya-global": {
+  "api.cohere.com": "text>text"
+ },
+ "cohere/tiny-aya-water": {
+  "api.cohere.com": "text>text"
+ },
+ "deepreinforce/ornith-1.0-35b": {
+  "model.inferx.net": "image,text>text"
+ },
+ "deepreinforce/ornith-1.5-122b": {
+  "api.commandcode.ai": "image,text>text"
+ },
+ "deepreinforce/ornith-1.5-35b-a3b": {
+  "api.runinfra.ai": "image,text>text"
+ },
+ "deepseek/deepseek-ocr-2": {
+  "api.regolo.ai": "image,text>text"
+ },
+ "deepseek/deepseek-r1": {
+  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.vercel.sh": "text>text",
+  "api-gateway.merge.dev": "text>text",
+  "api.concentrate.ai": "file,text>text",
+  "api.edenai.run": "text>text",
+  "bedrock-runtime.{region}.amazonaws.com": "text>text",
+  "chat.d.run": "text>text",
+  "{account}.snowflakecomputing.com": "text>text"
+ },
+ "deepseek/deepseek-r1-0528-qwen3-8b": {
+  "api.novita.ai": "text>text"
+ },
+ "deepseek/deepseek-r1-distill-llama-70b": {
+  "ai-gateway.helicone.ai": "text>text"
+ },
+ "deepseek/deepseek-reasoner": {
+  "ai-gateway.helicone.ai": "text>text",
+  "api.anyapi.ai": "text>text",
+  "api.orcarouter.ai": "text>text"
+ },
+ "deepseek/deepseek-v4-flash-0731-fast": {
+  "aihubmix.com": "text>text",
+  "api-gateway.merge.dev": "text>text",
+  "api.venice.ai": "text>text",
+  "pass.wafer.ai": "text>text"
+ },
+ "deepseek/deepseek-v4.1-flash-1017-uncensored": {
+  "api.venice.ai": "image,text>text",
+  "api.withhopper.com": "image,text>text",
+  "cloud-api.near.ai": "text>text",
+  "llm.chutes.ai": "image,text>text",
+  "nano-gpt.com": "image,text>text",
+  "nokeep.ai": "image,text>text"
+ },
+ "deepseek/deepseek-v4.1-flash-uncensored": {
+  "api.llmgateway.io": "image,text>text",
+  "api.refuseless.com": "text>text",
+  "api.unrestricted.sh": "text>text",
+  "api.venice.ai": "image,text>text",
+  "nano-gpt.com": "image,text>text",
+  "nokeep.ai": "image,text>text",
+  "uncensuredai.com": "text>text"
+ },
+ "elevenlabs/music": {
+  "api.poe.com": "text>audio"
+ },
+ "gnani/evon-v3.5": {
+  "api.vachana.ai": "text>text"
+ },
+ "google/deep-research-max-preview-04-2026": {
+  "api.edenai.run": "image,text>text",
+  "generativelanguage.googleapis.com": "audio,file,image,text,video>image,text"
+ },
+ "google/deep-research-preview-04-2026": {
+  "api.edenai.run": "image,text>text",
+  "generativelanguage.googleapis.com": "audio,file,image,text,video>image,text"
+ },
+ "google/diffusiongemma-26b-a4b-it": {
+  "api.trustedtokens.eu": "image,text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "google/gemini-2.0-flash": {
+  "api.poe.com": "audio,image,text,video>text"
+ },
+ "google/gemini-2.0-flash-lite": {
+  "api.302.ai": "image,text>text",
+  "api.poe.com": "audio,image,text,video>text"
+ },
+ "google/gemini-2.5-computer-use-preview-10-2025": {
+  "api-gateway.merge.dev": "image,text>text"
+ },
+ "google/gemini-3-pro-preview": {
+  "ai-gateway.helicone.ai": "audio,image,text,video>text",
+  "api.302.ai": "image,text>text",
+  "api.anyapi.ai": "audio,file,image,text,video>text",
+  "api.qhaigc.net": "audio,image,text,video>text",
+  "opencode.ai": "audio,file,image,text,video>text"
+ },
+ "google/gemini-3.1-flash-live-preview": {
+  "generativelanguage.googleapis.com": "audio,image,text,video>audio,text"
+ },
+ "google/gemini-3.5-live-translate-preview": {
+  "generativelanguage.googleapis.com": "audio>audio,text"
+ },
+ "google/gemini-3.5-transcribe-live": {
+  "ai-gateway.vercel.sh": "audio>text"
+ },
+ "google/gemini-3.8-live": {
+  "ai-gateway.vercel.sh": "audio,text>audio,text"
+ },
+ "google/gemini-3.8-live-extended-thinking": {
+  "ai-gateway.vercel.sh": "audio,text>audio,text"
+ },
+ "google/gemini-omni-flash-preview": {
+  "ai-gateway.kilo.ai": "file,image,text,video>text,video",
+  "ai-gateway.vercel.sh": "file,image,text>video"
+ },
+ "google/gemini-robotics-er-1.6-preview": {
+  "api.orcarouter.ai": "audio,image,text,video>text"
+ },
+ "google/gemini-robotics-er-2-preview": {
+  "api.edenai.run": "audio,file,image,text,video>text"
+ },
+ "google/gemma-4-12b-it": {
+  "api.kitani.ai": "text>text",
+  "api.siliconflow.com": "image,text>text",
+  "nano-gpt.com": "image,text>text"
+ },
+ "google/gemma-4-26b-a4b-it-uncensored": {
+  "nano-gpt.com": "text>text"
+ },
+ "google/gemma-4-31b-it-uncensored": {
+  "llm.chutes.ai": "image,text>text"
+ },
+ "google/gemma-4-E2B-it": {
+  "bedrock-mantle.{region}.api.aws": "audio,image,text,video>text"
+ },
+ "google/gemma-4-E4B-it": {
+  "model.graphn.ai": "audio,image,text>text"
+ },
+ "google/lyria-3.5": {
+  "kenari.id": "image,text>audio,text"
+ },
+ "google/text-embedding-005": {
+  "ai-gateway.vercel.sh": "text>text"
+ },
+ "google/text-multilingual-embedding-002": {
+  "ai-gateway.vercel.sh": "text>text"
+ },
+ "google/veo-3": {
+  "api.poe.com": "text>video"
+ },
+ "google/veo-3-fast": {
+  "api.poe.com": "text>video"
+ },
+ "google/veo-3.1-fast-generate-001": {
+  "ai-gateway.vercel.sh": "image,text,video>video"
+ },
+ "google/veo-3.1-generate-001": {
+  "ai-gateway.vercel.sh": "image,text,video>video"
+ },
+ "google/veo-3.1-lite-generate-001": {
+  "ai-gateway.vercel.sh": "image,text,video>video"
+ },
+ "huawei/openpangu-2.0-flash": {
+  "api.modelarts-maas.com": "text>text"
+ },
+ "huawei/openpangu-2.0-pro": {
+  "api.modelarts-maas.com": "text>text"
+ },
+ "ibm/granite-4-h-micro": {
+  "api.cloudflare.com": "text>text",
+  "api.concentrate.ai": "file,text>text"
+ },
+ "ibm/granite-4-h-small": {
+  "{region}.ml.cloud.ibm.com": "text>text"
+ },
+ "inception/mercury-2": {
+  "api.inceptionlabs.ai": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "inception/mercury-2.5": {
+  "api.inceptionlabs.ai": "text>text"
+ },
+ "inception/mercury-2.5-preview": {
+  "nano-gpt.com": "text>text"
+ },
+ "inception/mercury-3": {
+  "ai-gateway.vercel.sh": "text>text",
+  "api.concentrate.ai": "text>text",
+  "api.inceptionlabs.ai": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "inception/mercury-edit-2": {
+  "api.inceptionlabs.ai": "text>text"
+ },
+ "inclusionai/ling-2.6-flash": {
+  "opencode.ai": "text>text"
+ },
+ "inclusionai/ling-3.1-flash-1019": {
+  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.vercel.sh": "text>text",
+  "api.novita.ai": "text>text",
+  "tokenharbor.ai": "text>text"
+ },
+ "inclusionai/ling-3.1-flash-uncensored": {
+  "nano-gpt.com": "text>text"
+ },
+ "inclusionai/ring-2.6-1t": {
+  "opencode.ai": "text>text"
+ },
+ "lightonai/lightonocr-2-1b": {
+  "llm.stoney-cloud.com": "image,text>text",
+  "nano-gpt.com": "image,text>text"
+ },
+ "lightonai/lightonocr-3-0.8b": {
+  "api.scaleway.ai": "image,text>text"
+ },
+ "meituan/longcat-2.5": {
+  "ai-gateway.kilo.ai": "image,text>text",
+  "ai-gateway.vercel.sh": "image,text>text",
+  "api.longcat.chat": "image,text,video>text",
+  "nano-gpt.com": "text>text",
+  "opencode.ai": "image,text>text"
+ },
+ "meituan/longcat-2.5-preview": {
+  "opencode.ai": "image,text>text"
+ },
+ "meragpt/restyler-1": {
+  "meragpt.com": "text>text"
+ },
+ "meta-llama/llama-3.3-70b-instruct-uncensored": {
+  "nano-gpt.com": "text>text"
+ },
+ "meta/llama-3.2-11b-vision-instruct": {
+  "api.cloudflare.com": "image,text>text",
+  "api.edenai.run": "image,text>text"
+ },
+ "meta/llama-guard-3-8b": {
+  "api.cloudflare.com": "text>text",
+  "api.edenai.run": "text>text"
+ },
+ "meta/llama-prompt-guard-2-22m": {
+  "ai-gateway.helicone.ai": "text>text",
+  "api.edenai.run": "text>text",
+  "api.groq.com": "text>text"
+ },
+ "meta/llama-prompt-guard-2-86m": {
+  "ai-gateway.helicone.ai": "text>text",
+  "api.edenai.run": "text>text",
+  "api.groq.com": "text>text"
+ },
+ "meta/muse-image-1.0": {
+  "ai-gateway.vercel.sh": "image,text>image"
+ },
+ "microsoft/mai-code-1.1-flash": {
+  "api.githubcopilot.com": "file,image,text>text"
+ },
+ "microsoft/mai-code-2": {
+  "api.githubcopilot.com": "image,text>text"
+ },
+ "microsoft/mai-code-2-flash": {
+  "api.githubcopilot.com": "image,text>text"
+ },
+ "microsoft/phi-4-mini": {
+  "nano-gpt.com": "text>text",
+  "{resource}.cognitiveservices.azure.com": "text>text",
+  "{resource}.openai.azure.com": "text>text"
+ },
+ "microsoft/phi-4-mini-reasoning": {
+  "{resource}.cognitiveservices.azure.com": "text>text",
+  "{resource}.openai.azure.com": "text>text"
+ },
+ "microsoft/phi-4-multimodal-instruct": {
+  "nano-gpt.com": "text>text",
+  "{resource}.cognitiveservices.azure.com": "audio,image,text>text",
+  "{resource}.openai.azure.com": "audio,image,text>text"
+ },
+ "microsoft/phi-4-reasoning": {
+  "{resource}.cognitiveservices.azure.com": "text>text",
+  "{resource}.openai.azure.com": "text>text"
+ },
+ "microsoft/wizardlm-2-8x22b": {
+  "api.edenai.run": "text>text",
+  "api.novita.ai": "text>text",
+  "nano-gpt.com": "file,text>text"
+ },
+ "mindlab/macaron-v1-tall": {
+  "api.novita.ai": "text>text",
+  "dashscope-intl.aliyuncs.com": "text>text"
+ },
+ "mindlab/macaron-v1-venti": {
+  "api.novita.ai": "text>text"
+ },
+ "mindlab/macaron-v1.1-venti": {
+  "dashscope-intl.aliyuncs.com": "text>text"
+ },
+ "minimax/MiniMax-H3": {
+  "ai-gateway.vercel.sh": "image,text>video"
+ },
+ "minimax/MiniMax-H3-Max": {
+  "ai-gateway.vercel.sh": "image,text>video"
+ },
+ "minimax/MiniMax-M3.1-Flash-Preview": {
+  "api.minimax.cn": "image,text,video>text",
+  "api.minimax.io": "image,text,video>text"
+ },
+ "minimax/minimax-m1-80k": {
+  "api.jiekou.ai": "text>text",
+  "api.qnaigc.com": "text>text"
+ },
+ "minimax/minimax-m2": {
+  "api-gateway.merge.dev": "text>text",
+  "api.302.ai": "text>text",
+  "api.concentrate.ai": "file,text>text",
+  "api.cortecs.ai": "text>text",
+  "api.edenai.run": "text>text",
+  "api.llmgateway.io": "text>text",
+  "api.minimax.cn": "text>text",
+  "api.minimax.io": "text>text",
+  "api.qnaigc.com": "text>text",
+  "bedrock-runtime.{region}.amazonaws.com": "text>text",
+  "nano-gpt.com": "text>text",
+  "zenmux.ai": "text>text"
+ },
+ "minimax/minimax-m2.1": {
+  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.vercel.sh": "text>text",
+  "api-gateway.merge.dev": "text>text",
+  "api.302.ai": "text>text",
+  "api.concentrate.ai": "file,text>text",
+  "api.cortecs.ai": "text>text",
+  "api.edenai.run": "text>text",
+  "api.jiekou.ai": "text>text",
+  "api.llmgateway.io": "text>text",
+  "api.meganova.ai": "text>text",
+  "api.minimax.cn": "text>text",
+  "api.minimax.io": "text>text",
+  "api.poe.com": "text>text",
+  "api.qnaigc.com": "text>text",
+  "bedrock-runtime.{region}.amazonaws.com": "text>text",
+  "dashscope.aliyuncs.com": "text>text",
+  "nano-gpt.com": "text>text",
+  "opencode.ai": "text>text",
+  "zenmux.ai": "text>text"
+ },
+ "minimax/minimax-m2.5-highspeed": {
+  "api-gateway.merge.dev": "text>text",
+  "api.llmgateway.io": "text>text",
+  "api.minimax.cn": "text>text",
+  "api.minimax.io": "text>text",
+  "api.orcarouter.ai": "text>text",
+  "api.qnaigc.com": "text>text",
+  "zenmux.ai": "text>text"
+ },
+ "minimax/minimax-m2.7-highspeed": {
+  "aihubmix.com": "text>text",
+  "api-gateway.merge.dev": "text>text",
+  "api.auriko.ai": "text>text",
+  "api.concentrate.ai": "file,text>text",
+  "api.llmgateway.io": "text>text",
+  "api.minimax.cn": "text>text",
+  "api.minimax.io": "text>text",
+  "api.novita.ai": "text>text",
+  "api.orcarouter.ai": "text>text",
+  "go.fastrouter.ai": "text>text",
+  "kenari.id": "text>text",
+  "zenmux.ai": "text>text"
+ },
+ "mistralai/magistral-small-2509": {
+  "bedrock-runtime.{region}.amazonaws.com": "image,text>text"
+ },
+ "mistralai/ministral-14b": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.edenai.run": "image,text>text"
+ },
+ "mistralai/ministral-3b": {
+  "ai-gateway.kilo.ai": "image,text>text"
+ },
+ "mistralai/mistral-embed": {
+  "ai-gateway.vercel.sh": "text>text"
+ },
+ "mistralai/mistral-large-2411": {
+  "ai-gateway.helicone.ai": "text>text"
+ },
+ "mistralai/mistral-medium-2604": {
+  "api.edenai.run": "image,text>text",
+  "api.greenpt.ai": "image,text>text",
+  "api.lowrouter.ai": "image,text>text",
+  "api.scaleway.ai": "image,text>text",
+  "models.think.evroc.com": "image,text>text"
+ },
+ "mistralai/mixtral-8x7b-instruct-v0.1": {
+  "api.cortecs.ai": "file,text>text",
+  "api.edenai.run": "text>text"
+ },
+ "mistralai/pixtral-12b": {
+  "api.greenpt.ai": "image,text>text"
+ },
+ "mixedbread/toast-1": {
+  "ai-gateway.vercel.sh": "text>text"
+ },
+ "moonshotai/kimi-k2.7-code-highspeed": {
+  "ai-gateway.kilo.ai": "file,image,text,video>text",
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "aihubmix.com": "image,text,video>text",
+  "api-gateway.merge.dev": "image,text>text",
+  "api.commandcode.ai": "image,text,video>text",
+  "api.edenai.run": "image,text,video>text",
+  "api.empiriolabs.ai": "image,text,video>text",
+  "api.gmi-serving.com": "text>text",
+  "api.kimi.ai": "image,text,video>text",
+  "api.kimi.com": "image,text,video>text",
+  "api.llmgateway.io": "image,text,video>text",
+  "api.moonshot.ai": "image,text,video>text",
+  "api.moonshot.cn": "image,text,video>text",
+  "api.ofox.ai": "image,text,video>text",
+  "nano-gpt.com": "image,text>text",
+  "tokenhub.tencentmaas.com": "image,text,video>text",
+  "zenmux.ai": "image,text,video>text"
+ },
+ "moonshotai/kimi-k2.8-preview": {
+  "api.kimi.ai": "image,text,video>text",
+  "api.kimi.com": "image,text,video>text",
+  "api.llmgateway.io": "image,text,video>text",
+  "ark.cn-beijing.volces.com": "image,text,video>text",
+  "tokenhub.tencentmaas.com": "image,text,video>text"
+ },
+ "moonshotai/kimi-k3-fast": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.abliteratedllm.dev": "image,text>text",
+  "api.edenai.run": "image,text>text",
+  "api.fireworks.ai": "image,text>text",
+  "api.llmgateway.io": "image,text,video>text",
+  "api.venice.ai": "image,text>text",
+  "tokenharbor.ai": "file,image,text>text"
+ },
+ "moonshotai/kimi-k3.1-pro-highspeed": {
+  "ai-gateway.kilo.ai": "image,text>text",
+  "ai-gateway.vercel.sh": "image,text>text",
+  "api.concentrate.ai": "image,text>text",
+  "api.edenai.run": "image,text,video>text",
+  "api.kimi.ai": "image,text,video>text",
+  "api.kimi.com": "image,text,video>text",
+  "api.moonshot.ai": "image,text,video>text",
+  "api.moonshot.cn": "image,text,video>text",
+  "api.novita.ai": "image,text,video>text",
+  "api.venice.ai": "image,text>text",
+  "api.wallabytoken.com": "image,text,video>text",
+  "bedrock-runtime.{region}.amazonaws.com": "image,text>text",
+  "dashscope.aliyuncs.com": "image,text>text",
+  "gateway.ai.cloudflare.com": "image,text,video>text",
+  "nano-gpt.com": "image,text,video>text",
+  "router.requesty.ai": "image,text,video>text",
+  "tokenhub.tencentmaas.com": "image,text,video>text"
+ },
+ "moonshotai/kimi-k3.1-pro-uncensored": {
+  "api.llmgateway.io": "text>text",
+  "nano-gpt.com": "image,text>text"
+ },
+ "nex-agi/nex-n2-pro": {
+  "api.siliconflow.com": "image,text>text"
+ },
+ "nousresearch/hermes-2-pro-llama-3-8b": {
+  "ai-gateway.helicone.ai": "text>text",
+  "api.novita.ai": "text>text"
+ },
+ "nousresearch/hermes-3-llama-3.1-405b": {
+  "api.edenai.run": "text>text"
+ },
+ "nousresearch/hermes-3-llama-3.1-70b": {
+  "api.edenai.run": "text>text"
+ },
+ "nvidia/ising-calibration-1.5-31b": {
+  "integrate.api.nvidia.com": "image,text>text"
+ },
+ "nvidia/llama-3.1-nemotron-70b-instruct": {
+  "api.edenai.run": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "nvidia/llama-3.1-nemotron-safety-guard-8b-v3": {
+  "integrate.api.nvidia.com": "text>text"
+ },
+ "nvidia/nemotron-3.5-bolt-e4b": {
+  "integrate.api.nvidia.com": "text>text"
+ },
+ "nvidia/nemotron-3.5-super-120b-a12b": {
+  "api.perplexity.ai": "text>text"
+ },
+ "nvidia/nemotron-nano-12b-v2-vl": {
+  "ai-gateway.kilo.ai": "image,text>text",
+  "ai-gateway.vercel.sh": "image,text>text",
+  "api.cortecs.ai": "image,text>text",
+  "bedrock-runtime.{region}.amazonaws.com": "image,text>text",
+  "inference.do-ai.run": "image,text,video>text"
+ },
+ "nvidia/nemotron-nano-9b-v2": {
+  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.vercel.sh": "text>text",
+  "api-gateway.merge.dev": "text>text",
+  "bedrock-runtime.{region}.amazonaws.com": "text>text"
+ },
+ "nvidia/riva-translate-4b-instruct-v2": {
+  "integrate.api.nvidia.com": "text>text"
+ },
+ "olafangensan/glm-4.7-flash-heretic": {
+  "api.venice.ai": "text>text"
+ },
+ "openai/gpt-3.5-turbo": {
+  "api-gateway.merge.dev": "text>text",
+  "api.edenai.run": "text>text",
+  "api.orcarouter.ai": "text>text",
+  "api.poe.com": "image,text>text"
+ },
+ "openai/gpt-5-codex": {
+  "ai-gateway.helicone.ai": "text>text",
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.impossibl.com": "image,text>text",
+  "api.poe.com": "image,text>text",
+  "opencode.ai": "image,text>text",
+  "zenmux.ai": "image,text>text"
+ },
+ "openai/gpt-5-search-api": {
+  "api-gateway.merge.dev": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text"
+ },
+ "openai/gpt-5.3-codex-spark": {
+  "api.poe.com": "text>text",
+  "opencode.ai": "text>text"
+ },
+ "openai/gpt-6-astra-fast": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "tokenharbor.ai": "file,image,text>text"
+ },
+ "openai/gpt-6-astra-healthcare": {
+  "api.edenai.run": "file,image,text>text",
+  "api.openai.com": "file,image,text>text"
+ },
+ "openai/gpt-6.1-sol-healthcare": {
+  "api.edenai.run": "file,image,text>text",
+  "api.openai.com": "file,image,text>text"
+ },
+ "openai/gpt-6.2-astra-healthcare": {
+  "api.edenai.run": "file,image,text>text",
+  "api.openai.com": "file,image,text>text"
+ },
+ "openai/gpt-6.2-sol-healthcare": {
+  "api.edenai.run": "file,image,text>text",
+  "api.openai.com": "file,image,text>text"
+ },
+ "openai/gpt-image-1.5": {
+  "aihubmix.com": "image,text>image,text",
+  "api.poe.com": "image,text>image",
+  "{resource}.cognitiveservices.azure.com": "image,text>image,text",
+  "{resource}.openai.azure.com": "image,text>image,text"
+ },
+ "openai/gpt-live-1": {
+  "ai-gateway.vercel.sh": "audio,text>audio,text"
+ },
+ "openai/gpt-live-transcribe": {
+  "api.llmgateway.io": "audio,text>text"
+ },
+ "openai/gpt-oss-safeguard-120b": {
+  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.vercel.sh": "text>text",
+  "api-gateway.merge.dev": "text>text",
+  "api.cortecs.ai": "text>text",
+  "api.lowrouter.ai": "text>text",
+  "bedrock-runtime.{region}.amazonaws.com": "text>text",
+  "inference.tinfoil.sh": "text>text"
+ },
+ "openai/gpt-realtime-1.5": {
+  "ai-gateway.vercel.sh": "audio,text>audio,text"
+ },
+ "openai/gpt-realtime-2": {
+  "ai-gateway.vercel.sh": "audio,text>audio,text"
+ },
+ "openai/gpt-realtime-2.1": {
+  "ai-gateway.vercel.sh": "audio,text>audio,text"
+ },
+ "openai/gpt-realtime-mini": {
+  "ai-gateway.vercel.sh": "audio,text>audio,text"
+ },
+ "openai/gpt-realtime-whisper": {
+  "ai-gateway.vercel.sh": "audio>text"
+ },
+ "openai/o1": {
+  "ai-gateway.helicone.ai": "text>text",
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api-gateway.merge.dev": "file,image,text>text",
+  "api.poe.com": "image,text>text",
+  "inference.do-ai.run": "image,text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "openai/o1-pro": {
+  "api.poe.com": "image,text>text"
+ },
+ "openai/o3-deep-research": {
+  "api.poe.com": "text>text"
+ },
+ "openai/o4-mini-deep-research": {
+  "api.poe.com": "text>text"
+ },
+ "openai/sora-2": {
+  "api.poe.com": "image,text>video"
+ },
+ "openai/sora-2-pro": {
+  "api.poe.com": "image,text>video"
+ },
+ "openai/tts-1": {
+  "ai-gateway.vercel.sh": "text>audio"
+ },
+ "openai/tts-1-hd": {
+  "ai-gateway.vercel.sh": "text>audio"
+ },
+ "openbmb/minicpm-v-4.7-1b": {
+  "api.tokenlab.amd.com": "image,text>text",
+  "developer.amd.com.cn": "image,text>text"
+ },
+ "openbmb/minicpm-v-4.7-35b-a3b": {
+  "api.tokenlab.amd.com": "image,text>text",
+  "developer.amd.com.cn": "image,text>text"
+ },
+ "openbmb/minicpm5-2b": {
+  "api.tokenlab.amd.com": "text>text",
+  "developer.amd.com.cn": "text>text"
+ },
+ "opendatalab/mineru2.5-2509-1.2b": {
+  "llm.stoney-cloud.com": "image,text>text"
+ },
+ "orcacyber/orcacyber-flash-1.0": {
+  "nano-gpt.com": "image,text>text"
+ },
+ "orcacyber/orcacyber-glm-5.3-flash": {
+  "nano-gpt.com": "image,text>text"
+ },
+ "orcacyber/orcacyber-mimo-flash": {
+  "nano-gpt.com": "text>text"
+ },
+ "orcacyber/orcacyber-minimax-m3.1-flash": {
+  "nano-gpt.com": "text>text"
+ },
+ "orcacyber/orcacyber-qwen3.8-flash-next": {
+  "nano-gpt.com": "image,text>text"
+ },
+ "orcacyber/orcacyber-ultra-1.0": {
+  "nano-gpt.com": "text>text"
+ },
+ "orcacyber/orcacyber-zero-1.0": {
+  "nano-gpt.com": "text>text"
+ },
+ "orcacyber/orcacyber-zero-1.5": {
+  "nano-gpt.com": "text>text"
+ },
+ "paddlepaddle/paddleocr-vl": {
+  "api.novita.ai": "image,text>text"
+ },
+ "paperinstruments/ultramarine-1-flash": {
+  "ai-gateway.kilo.ai": "image,text>text",
+  "ai-gateway.vercel.sh": "image,text>text",
+  "api.concentrate.ai": "file,image,text>text",
+  "api.fireworks.ai": "image,text>text",
+  "nano-gpt.com": "image,text>text"
+ },
+ "pipecat-ai/phonellm-mini-alpha-2": {
+  "api.cloudflare.com": "text>text"
+ },
+ "poolside/laguna-m.1": {
+  "inference.poolside.ai": "text>text"
+ },
+ "poolside/laguna-s-2.1": {
+  "inference.poolside.ai": "text>text",
+  "opencode.ai": "text>text"
+ },
+ "poolside/laguna-xs-2.1": {
+  "inference.poolside.ai": "text>text",
+  "integrate.api.nvidia.com": "text>text",
+  "oai.endpoints.kepler.ai.cloud.ovh.net": "text>text"
+ },
+ "quiverai/arrow-2": {
+  "ai-gateway.vercel.sh": "image,text>image,text"
+ },
+ "quiverai/arrow-2-telos": {
+  "ai-gateway.vercel.sh": "image,text>image,text"
+ },
+ "qwen/qwen-image": {
+  "api.regolo.ai": "text>image",
+  "integrate.api.nvidia.com": "text>image"
+ },
+ "qwen/qwen3.8-27b-uncensored": {
+  "api.unrestricted.sh": "text>text",
+  "cloud-api.near.ai": "image,text>text",
+  "llm.chutes.ai": "image,text>text",
+  "nano-gpt.com": "image,text>text"
+ },
+ "recursive/flint": {
+  "opencode.ai": "text>text"
+ },
+ "runway/gen-4-turbo": {
+  "api.poe.com": "image,text>video"
+ },
+ "sakana/fugu": {
+  "api.sakana.ai": "image,text>text"
+ },
+ "sao10k/l3.3-euryale-70b": {
+  "nano-gpt.com": "text>text"
+ },
+ "sarvam/sarvam-105b": {
+  "api.sarvam.ai": "text>text",
+  "go.fastrouter.ai": "text>text",
+  "nano-gpt.com": "text>text"
+ },
+ "sdaia/allam-2-7b": {
+  "api.groq.com": "text>text"
+ },
+ "stabilityai/stable-audio-2.5": {
+  "inference.do-ai.run": "text>audio"
+ },
+ "stabilityai/stable-diffusion-3.5-large": {
+  "inference.do-ai.run": "text>image"
+ },
+ "stepfun/step-1o-turbo-vision": {
+  "api.stepfun.ai": "image,text,video>text",
+  "api.stepfun.com": "image,text,video>text"
+ },
+ "stepfun/step-3.5-flash-2603": {
+  "api.empiriolabs.ai": "text>text",
+  "api.stepfun.ai": "text>text",
+  "api.stepfun.com": "text>text"
+ },
+ "stepfun/stepaudio-2.5-chat": {
+  "api.stepfun.ai": "audio,text>text",
+  "api.stepfun.com": "audio,text>text"
+ },
+ "subquadratic/subq-savant-1.4": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.subq.ai": "file,image,text>text",
+  "opencode.ai": "file,image,text>text"
+ },
+ "substrate-ai/orion-plus": {
+  "api.cortecs.ai": "image,text>text"
+ },
+ "substrate-ai/orion-pro": {
+  "api.cortecs.ai": "image,text>text"
+ },
+ "swiss-ai/apertus-70b": {
+  "api.regolo.ai": "text>text",
+  "llmtr.com": "text>text"
+ },
+ "swiss-ai/apertus-8b": {
+  "llmtr.com": "text>text"
+ },
+ "swiss-ai/apertus-v1.5-70b": {
+  "gateway.inference.coop": "image,text>text"
+ },
+ "swiss-ai/apertus-v1.5-8b": {
+  "llm.stoney-cloud.com": "audio,image,text>text"
+ },
+ "tencent/hy-mt3-7b": {
+  "tokenhub.tencentmaas.com": "text>text"
+ },
+ "trendyol/asure-12b": {
+  "llmtr.com": "image,text>text"
+ },
+ "unbiased/pareto": {
+  "api.aimlapi.com": "image,text>text"
+ },
+ "venice/qwen3.6-plus-uncensored": {
+  "api.venice.ai": "image,text,video>text"
+ },
+ "venice/venice-uncensored-1.2": {
+  "api.venice.ai": "image,text>text"
+ },
+ "venice/venice-uncensored-role-play": {
+  "api.venice.ai": "image,text>text"
+ },
+ "vispark/vision-large": {
+  "api.lab.vispark.in": "audio,file,image,text,video>text"
+ },
+ "vispark/vision-medium": {
+  "api.lab.vispark.in": "audio,file,image,text,video>text"
+ },
+ "vispark/vision-small": {
+  "api.lab.vispark.in": "audio,file,image,text,video>text"
+ },
+ "vivgrid/viv-fast": {
+  "api.vivgrid.com": "image,text>text"
+ },
+ "writer/palmyra-vision-7b": {
+  "api.edenai.run": "image,text>text",
+  "bedrock-runtime.{region}.amazonaws.com": "image,text>text"
+ },
+ "writer/palmyra-x4": {
+  "api-gateway.merge.dev": "text>text",
+  "bedrock-runtime.{region}.amazonaws.com": "text>text"
+ },
+ "x-ai/grok-4": {
+  "ai-gateway.helicone.ai": "text>text",
+  "api.llmgateway.io": "image,text>text",
+  "api.poe.com": "image,text>text"
+ },
+ "x-ai/grok-4-fast": {
+  "ai-gateway.helicone.ai": "image,text>text",
+  "api.302.ai": "image,text>text",
+  "api.poe.com": "image,text>text"
+ },
+ "x-ai/grok-4.1-fast": {
+  "ai-gateway.helicone.ai": "image,text>text",
+  "api.302.ai": "image,text>text",
+  "api.jiekou.ai": "image,text>text",
+  "api.llmgateway.io": "image,text>text",
+  "api.ofox.ai": "image,text>text",
+  "api.poe.com": "image,text>text",
+  "app.frogbot.ai": "image,text>text",
+  "{resource}.cognitiveservices.azure.com": "image,text>text",
+  "{resource}.openai.azure.com": "image,text>text"
+ },
+ "x-ai/grok-code-fast-1": {
+  "ai-gateway.helicone.ai": "text>text",
+  "api.jiekou.ai": "text>text",
+  "api.poe.com": "text>text",
+  "app.frogbot.ai": "text>text",
+  "opencode.ai": "text>text"
+ },
+ "x-ai/grok-imagine-image": {
+  "ai-gateway.vercel.sh": "image,text>image",
+  "api.x.ai": "image,text>image",
+  "kenari.id": "image,text>image"
+ },
+ "x-ai/grok-imagine-image-quality": {
+  "kenari.id": "image,text>image"
+ },
+ "x-ai/grok-voice-transcribe-2.0": {
+  "zenmux.ai": "audio>text"
+ },
+ "xiaomi/mimo-v2-flash": {
+  "api.jiekou.ai": "text>text",
+  "opencode.ai": "text>text"
+ },
+ "xiaomi/mimo-v2-omni": {
+  "opencode.ai": "audio,file,image,text>text"
+ },
+ "xiaomi/mimo-v2-pro": {
+  "opencode.ai": "text>text"
+ },
+ "xiaomi/mimo-v2.6-flash-uncensored": {
+  "nano-gpt.com": "text>text"
+ },
+ "z-ai/glm-4-32b-0414-128k": {
+  "api-gateway.merge.dev": "text>text",
+  "api.llmgateway.io": "text>text",
+  "api.z.ai": "text>text"
+ },
+ "z-ai/glm-4.5-flash": {
+  "api.empiriolabs.ai": "text>text",
+  "api.unorouter.com": "text>text",
+  "api.z.ai": "text>text",
+  "open.bigmodel.cn": "text>text"
+ },
+ "z-ai/glm-4.6v-flash": {
+  "api.empiriolabs.ai": "file,image,text,video>text",
+  "api.z.ai": "image,text,video>text",
+  "kenari.id": "image,text,video>text",
+  "open.bigmodel.cn": "image,text,video>text",
+  "zenmux.ai": "file,image,text,video>text"
+ },
+ "z-ai/glm-4.7-flashx": {
+  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.vercel.sh": "text>text",
+  "api-gateway.merge.dev": "text>text",
+  "api.empiriolabs.ai": "text>text",
+  "api.llmgateway.io": "text>text",
+  "api.ofox.ai": "text>text",
+  "api.z.ai": "text>text",
+  "open.bigmodel.cn": "text>text",
+  "zenmux.ai": "text>text"
+ },
+ "z-ai/glm-5.3-flash-uncensored": {
+  "api.abliteratedllm.dev": "image,text>text",
+  "api.refuseless.com": "image,text>text",
+  "api.unrestricted.sh": "text>text",
+  "api.venice.ai": "image,text>text",
+  "llm.chutes.ai": "text>text",
+  "nano-gpt.com": "image,text>text",
+  "nokeep.ai": "text>text",
+  "uncensuredai.com": "image,text>text"
+ },
+ "z-ai/glm-5.3-uncensored": {
+  "api.refuseless.com": "text>text",
+  "nano-gpt.com": "text>text",
+  "uncensuredai.com": "text>text"
+ },
+ "~anthropic/claude-fable-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~anthropic/claude-haiku-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~anthropic/claude-opus-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~anthropic/claude-sonnet-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~deepseek/deepseek-flash-latest": {
+  "ai-gateway.kilo.ai": "image,text>text",
+  "api.edenai.run": "image,text>text",
+  "api.fireworks.ai": "image,text>text",
+  "openrouter.ai": "image,text>text"
+ },
+ "~deepseek/deepseek-pro-latest": {
+  "ai-gateway.kilo.ai": "text>text",
+  "api.edenai.run": "text>text",
+  "openrouter.ai": "text>text"
+ },
+ "~deepseek/deepseek-v4-flash-latest": {
+  "ai-gateway.kilo.ai": "text>text",
+  "api.arcee.ai": "text>text",
+  "api.edenai.run": "text>text",
+  "nano-gpt.com": "image,text>text",
+  "openrouter.ai": "text>text"
+ },
+ "~google/gemini-carbon-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~google/gemini-flash-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "api-gateway.merge.dev": "audio,file,image,text,video>text",
+  "api.aimlapi.com": "audio,file,image,text,video>text",
+  "api.edenai.run": "audio,file,image,text,video>text",
+  "api.orcarouter.ai": "audio,file,image,text,video>text",
+  "nano-gpt.com": "file,image,text>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~google/gemini-hydrogen-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~google/gemini-neon-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~google/gemini-pro-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "generativelanguage.googleapis.com": "audio,file,image,text,video>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~mistralai/mistral-large-latest": {
+  "api-gateway.merge.dev": "image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "api.llmgateway.io": "image,text>text",
+  "api.mistral.ai": "file,image,text>text"
+ },
+ "~mistralai/mistral-small-latest": {
+  "ai-gateway.vercel.sh": "image,text>text",
+  "api-gateway.merge.dev": "image,text>text",
+  "api.edenai.run": "image,text>text",
+  "api.mistral.ai": "file,image,text>text"
+ },
+ "~moonshotai/kimi-latest": {
+  "ai-gateway.kilo.ai": "image,text,video>text",
+  "api.edenai.run": "image,text,video>text",
+  "api.fireworks.ai": "image,text>text",
+  "openrouter.ai": "image,text,video>text"
+ },
+ "~moonshotai/kimi-pro-latest": {
+  "ai-gateway.kilo.ai": "image,text,video>text",
+  "openrouter.ai": "image,text,video>text"
+ },
+ "~openai/gpt-astra-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~openai/gpt-luna-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~openai/gpt-mini-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~openai/gpt-sol-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~openai/gpt-terra-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~qwen/qwen3.8-max-latest": {
+  "adzukiai.com": "file,image,text,video>text",
+  "ai-gateway.kilo.ai": "image,text>text",
+  "ai.zenifra.com": "image,text,video>text",
+  "aigrow.gg": "image,text>text",
+  "aihubmix.com": "file,image,text,video>text",
+  "api-gateway.merge.dev": "image,text>text",
+  "api.302.ai": "file,image,text,video>text",
+  "api.abliteratedllm.dev": "image,text>text",
+  "api.above.dev": "image,text>text",
+  "api.aimlapi.com": "file,image,text,video>text",
+  "api.cheapest-token.com": "image,text,video>text",
+  "api.cline.bot": "file,image,text,video>text",
+  "api.commandcode.ai": "file,image,text,video>text",
+  "api.concentrate.ai": "file,image,text>text",
+  "api.crossmodel.ai": "image,text,video>text",
+  "api.deepinfra.com": "file,image,text,video>text",
+  "api.edenai.run": "image,text,video>text",
+  "api.empiriolabs.ai": "image,text,video>text",
+  "api.fireworks.ai": "image,text>text",
+  "api.gmi-serving.com": "file,image,text,video>text",
+  "api.iteracompute.com": "image,text>text",
+  "api.llmgateway.io": "file,image,text,video>text",
+  "api.nan.builders": "image,text>text",
+  "api.novita.ai": "image,text,video>text",
+  "api.ofox.ai": "file,image,text,video>text",
+  "api.opper.ai": "image,text>text",
+  "api.orcarouter.ai": "file,image,text,video>text",
+  "api.scnet.cn": "file,image,text,video>text",
+  "api.scx.ai": "image,text,video>text",
+  "api.steadyrouter.com": "file,image,text,video>text",
+  "api.teamorouter.com": "file,image,text,video>text",
+  "dashscope-intl.aliyuncs.com": "file,image,text,video>text",
+  "dashscope.aliyuncs.com": "file,image,text,video>text",
+  "gateway.ai.cloudflare.com": "file,image,text,video>text",
+  "inference.do-ai.run": "image,text,video>text",
+  "inference.us-west.modal.direct": "image,text>text",
+  "jzstoken.com": "file,image,text,video>text",
+  "kenari.id": "text>text",
+  "nano-gpt.com": "file,image,text,video>text",
+  "opencode.ai": "image,text>text",
+  "routellm.abacus.ai": "image,text,video>text",
+  "router.requesty.ai": "file,image,text,video>text",
+  "token-plan.maas.qianwenaiapi.com": "file,image,text,video>text",
+  "token-plan.maas.qwencloudapi.com": "file,image,text,video>text",
+  "tokenharbor.ai": "image,text,video>text",
+  "vancine.com": "file,image,text,video>text"
+ },
+ "~x-ai/grok-latest": {
+  "ai-gateway.kilo.ai": "file,image,text>text",
+  "api.edenai.run": "file,image,text>text",
+  "openrouter.ai": "file,image,text>text"
+ },
+ "~z-ai/glm-flash-latest": {
+  "ai-gateway.kilo.ai": "image,text,video>text",
+  "api.edenai.run": "image,text,video>text",
+  "api.fireworks.ai": "image,text>text",
+  "openrouter.ai": "image,text,video>text"
+ },
+ "~z-ai/glm-latest": {
+  "ai-gateway.kilo.ai": "image,text,video>text",
+  "api.edenai.run": "text>text",
+  "api.fireworks.ai": "text>text",
+  "openrouter.ai": "image,text,video>text"
+ }
+}

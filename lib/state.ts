@@ -3,6 +3,7 @@ import path from 'node:path'
 import { REPORTS_DIR, STATE_DIR } from './paths.ts'
 import { byKey, stableJson, writeIfChanged } from './rows.ts'
 import type { Price } from './models.ts'
+import type { Claims } from './modalities.ts'
 
 /** A native id two sources (or one source, twice) map to different model ids. */
 export interface Conflict {
@@ -43,6 +44,21 @@ export type PriceRef = Price & { host: string; id: string }
 export type Prices = Record<string, { official?: PriceRef; cheapest?: PriceRef }>
 export const PRICES_FILE = path.join(STATE_DIR, 'prices.json')
 export const readPrices = (): Prices => (fs.existsSync(PRICES_FILE) ? (JSON.parse(fs.readFileSync(PRICES_FILE, 'utf8')) as Prices) : {})
+
+/**
+ * state/modalities-<source>.json: what each host says a model takes and returns
+ * (lib/modalities.ts), for models OpenRouter doesn't describe and for variants.
+ */
+export const claimsFile = (source: 'hosts' | 'modelsdev') => path.join(STATE_DIR, `modalities-${source}.json`)
+export const readClaims = (source: 'hosts' | 'modelsdev'): Claims => (fs.existsSync(claimsFile(source)) ? (JSON.parse(fs.readFileSync(claimsFile(source), 'utf8')) as Claims) : {})
+export function writeClaims(source: 'hosts' | 'modelsdev', claims: Claims) {
+  const out: Claims = {}
+  for (const model of Object.keys(claims).sort(byKey)) {
+    const hosts = Object.keys(claims[model]!).sort(byKey)
+    if (hosts.length) out[model] = Object.fromEntries(hosts.map((h) => [h, claims[model]![h]!]))
+  }
+  writeIfChanged(claimsFile(source), stableJson(out, 1))
+}
 
 export function readState(source: string): SourceState {
   const f = stateFile(source)

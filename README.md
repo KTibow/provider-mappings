@@ -110,9 +110,22 @@ the first of these that exists:
 
 Media models have none: they are not priced per token. Nor do floating `~…` ids.
 
-`input` and `output` say which API a model needs: a model whose `output` is
-`["embeddings"]` or `["decisions"]` (Gemini Decision 1) is not called through chat
-completions.
+`input` and `output` say what a model takes and returns, in OpenRouter's words
+(`text`, `image`, `video`, `audio`, `file`; out also `speech`, `transcription`,
+`embeddings`, `rerank`, `decisions`). They say which API a model needs: a model
+whose `output` is `["embeddings"]` or `["decisions"]` (Gemini Decision 1) is not
+called through chat completions. They come from the first of these that says:
+- OpenRouter's catalog;
+- what most hosts that serve the model say about their id for it, each host
+  once: its own list (`architecture.input_modalities`, `modalities.input`,
+  Venice's `type` and capabilities), else its models.dev entry. A host's list
+  describes its endpoint, which may not pass everything through (one host's
+  Kimi K3 takes no video), so this never overrides OpenRouter.
+
+A media operation (`:image-to-video`, `:edit`) takes at least what the operation
+needs (an image and a prompt; for an edit, what the model makes) and returns what
+it makes. OpenRouter's modalities for the model cover all its operations at once,
+so they are not the variant's.
 
 A model OpenRouter stops listing stays in `models.json` with a `delisted` date, its
 rows stay published, and the syncs keep matching other hosts' ids to it, because
@@ -155,6 +168,7 @@ state/<source>.json           what each sync could not map (feeds unmapped.json)
 state/host-lists.json         every host with a keyless /models, and the URL it answers at
 state/health.json             hosts whose list has stopped answering, since when
 state/prices.json             what models.dev says each model costs: on its maker's API, and at the cheapest
+state/modalities-<source>.json what each host's list (hosts) or models.dev entry says a model takes and returns
 sync/host-config.ts           list URLs discovery can't guess; hosts' quirks
 upstream.lock                 sha256 of the models.dev snapshot in use
 ```
