@@ -1,14 +1,19 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { decode, encode, listedModalities, modalities, operationModalities, specModalities, vote } from '../lib/modalities.ts'
+import { decode, encode, listedModalities, mediaModalities, modalities, operationModalities, specModalities, vote } from '../lib/modalities.ts'
 
 test('claims are read in OpenRouter words', () => {
   assert.deepEqual(modalities(['Text', 'image/png', { type: 'image' }, 'pdf'], ['embedding']), { input: ['file', 'image', 'text'], output: ['embeddings'] })
   assert.equal(modalities(['text'], ['scores']), undefined) // nothing we know comes out
   assert.equal(modalities('text', ['text']), undefined)
   assert.deepEqual(listedModalities({ id: 'a', architecture: { input_modalities: ['text', 'image'], output_modalities: ['text'] } }), { input: ['image', 'text'], output: ['text'] })
-  assert.deepEqual(listedModalities({ id: 'a', modalities: { input: ['text'], output: ['audio'] } }), { input: ['text'], output: ['audio'] })
+  assert.deepEqual(listedModalities({ id: 'a', modalities: { input: ['text', 'image'], output: ['image'] } }), { input: ['image', 'text'], output: ['image'] })
   assert.equal(listedModalities({ id: 'a' }), undefined)
+  // A media-type list's audio: transcription in, no claim out (speech or music?).
+  assert.deepEqual(mediaModalities(['audio'], ['text']), { input: ['audio'], output: ['transcription'] })
+  assert.equal(mediaModalities(['text'], ['audio']), undefined)
+  assert.deepEqual(mediaModalities(['text'], ['speech']), { input: ['text'], output: ['speech'] })
+  assert.deepEqual(mediaModalities(['audio', 'text'], ['audio', 'text']), { input: ['audio', 'text'], output: ['audio', 'text'] })
   assert.deepEqual(decode(encode({ input: ['image', 'text'], output: ['video'] })), { input: ['image', 'text'], output: ['video'] })
 })
 

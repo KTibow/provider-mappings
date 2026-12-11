@@ -38,13 +38,28 @@ export function modalities(input: unknown, output: unknown): Modalities | undefi
 const obj = (v: unknown): Record<string, unknown> => (v !== null && typeof v === 'object' && !Array.isArray(v) ? (v as Record<string, unknown>) : {})
 
 /**
+ * A claim from a list that only names media types (models.dev, Vercel, most
+ * lists), put in OpenRouter's words, where those also name the kind of API:
+ * - audio in, text out is `transcription` (as for every audio-only model OpenRouter lists);
+ * - audio alone out is no claim: OpenRouter says `speech` for text-to-speech and
+ *   `audio` for music, and such a list says `audio` for both.
+ */
+export function mediaModalities(input: unknown, output: unknown): Modalities | undefined {
+  const m = modalities(input, output)
+  if (!m) return undefined
+  if (m.output.join() === 'audio') return undefined
+  if (m.input.join() === 'audio' && m.output.join() === 'text') return { input: m.input, output: ['transcription'] }
+  return m
+}
+
+/**
  * The common list shapes: OpenRouter's (`architecture.input_modalities`), the
  * same at top level, and models.dev's / Vercel's (`modalities.input`).
  */
 export function listedModalities(m: Listed): Modalities | undefined {
   const a = obj(m.architecture)
   const md = obj(m.modalities)
-  return modalities(m.input_modalities ?? a.input_modalities ?? md.input, m.output_modalities ?? a.output_modalities ?? md.output)
+  return mediaModalities(m.input_modalities ?? a.input_modalities ?? md.input, m.output_modalities ?? a.output_modalities ?? md.output)
 }
 
 /**

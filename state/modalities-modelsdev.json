@@ -305,12 +305,6 @@
  "bytedance-seed/seedream-4.0": {
   "ai-gateway.vercel.sh": "image,text>image"
  },
- "canopylabs/orpheus-arabic-saudi": {
-  "api.groq.com": "text>audio"
- },
- "canopylabs/orpheus-v1-english": {
-  "api.groq.com": "text>audio"
- },
  "cohere/c4ai-aya-expanse-32b": {
   "api.cohere.com": "text>text",
   "api.edenai.run": "text>text"
@@ -422,9 +416,6 @@
   "nokeep.ai": "image,text>text",
   "uncensuredai.com": "text>text"
  },
- "elevenlabs/music": {
-  "api.poe.com": "text>audio"
- },
  "gnani/evon-v3.5": {
   "api.vachana.ai": "text>text"
  },
@@ -464,7 +455,7 @@
   "generativelanguage.googleapis.com": "audio>audio,text"
  },
  "google/gemini-3.5-transcribe-live": {
-  "ai-gateway.vercel.sh": "audio>text"
+  "ai-gateway.vercel.sh": "audio>transcription"
  },
  "google/gemini-3.8-live": {
   "ai-gateway.vercel.sh": "audio,text>audio,text"
@@ -947,7 +938,7 @@
   "ai-gateway.vercel.sh": "audio,text>audio,text"
  },
  "openai/gpt-realtime-whisper": {
-  "ai-gateway.vercel.sh": "audio>text"
+  "ai-gateway.vercel.sh": "audio>transcription"
  },
  "openai/o1": {
   "ai-gateway.helicone.ai": "text>text",
@@ -972,12 +963,6 @@
  },
  "openai/sora-2-pro": {
   "api.poe.com": "image,text>video"
- },
- "openai/tts-1": {
-  "ai-gateway.vercel.sh": "text>audio"
- },
- "openai/tts-1-hd": {
-  "ai-gateway.vercel.sh": "text>audio"
  },
  "openbmb/minicpm-v-4.7-1b": {
   "api.tokenlab.amd.com": "image,text>text",
@@ -1078,9 +1063,6 @@
  },
  "sdaia/allam-2-7b": {
   "api.groq.com": "text>text"
- },
- "stabilityai/stable-audio-2.5": {
-  "inference.do-ai.run": "text>audio"
  },
  "stabilityai/stable-diffusion-3.5-large": {
   "inference.do-ai.run": "text>image"
@@ -1198,7 +1180,7 @@
   "kenari.id": "image,text>image"
  },
  "x-ai/grok-voice-transcribe-2.0": {
-  "zenmux.ai": "audio>text"
+  "zenmux.ai": "audio>transcription"
  },
  "xiaomi/mimo-v2-flash": {
   "api.jiekou.ai": "text>text",
