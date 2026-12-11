@@ -1264,7 +1264,7 @@ model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
 ["auto/qwen3.5-flash"]
-model = "alibaba/qwen3.5-flash"
+model = "qwen/qwen3.5-flash-02-23"
 pin = "pinned"
 
 ["auto/qwen3.5-flash-02-23"]
@@ -3172,7 +3172,7 @@ model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"
 
 ["orcarouter/qwen/qwen3.5-flash"]
-model = "alibaba/qwen3.5-flash"
+model = "qwen/qwen3.5-flash-02-23"
 pin = "pinned"
 
 ["orcarouter/qwen/qwen3.7-flash"]

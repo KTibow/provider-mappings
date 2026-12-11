@@ -258,13 +258,16 @@ name = "Inception: Mercury 2.5"
 ["inception/mercury-3"]
 name = "Inception: Mercury 3"
 
-# Alibaba's undated Qwen3.5 Flash and Plus (models.dev's ids). OpenRouter
-# lists only dated snapshots (qwen/qwen3.5-flash-02-23, qwen/qwen3.5-plus-02-15).
-["alibaba/qwen3.5-flash"]
-name = "Qwen3.5 Flash"
+# Alibaba's undated Qwen3.5 Flash and Plus (models.dev's ids) are the snapshots
+# OpenRouter lists: "This model version is functionally equivalent to the snapshot
+# model qwen3.5-plus-2026-02-15" (and qwen3.5-flash-2026-02-23), per
+# https://www.alibabacloud.com/help/en/model-studio/qwen3-5-plus and /qwen3-5-flash
+# (2026-12-10). The later qwen3.5-plus-2026-04-20 snapshot did not move it.
+["qwen/qwen3.5-flash-02-23"]
+aliases = ["alibaba/qwen3.5-flash"]
 
-["alibaba/qwen3.5-plus"]
-name = "Qwen3.5 Plus"
+["qwen/qwen3.5-plus-02-15"]
+aliases = ["alibaba/qwen3.5-plus"]
 
 # The catalog's free offer of HY3: a free tier is the model itself.
 ["tencent/hy3"]

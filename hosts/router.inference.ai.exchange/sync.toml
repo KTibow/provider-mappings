@@ -1475,19 +1475,19 @@ model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
 ["qwen3.5-flash"]
-model = "alibaba/qwen3.5-flash"
+model = "qwen/qwen3.5-flash-02-23"
 pin = "pinned"
 
 ["qwen3.5-flash:thinking"]
-model = "alibaba/qwen3.5-flash"
+model = "qwen/qwen3.5-flash-02-23"
 pin = "pinned"
 
 ["qwen3.5-plus"]
-model = "alibaba/qwen3.5-plus"
+model = "qwen/qwen3.5-plus-02-15"
 pin = "pinned"
 
 ["qwen3.5-plus:thinking"]
-model = "alibaba/qwen3.5-plus"
+model = "qwen/qwen3.5-plus-02-15"
 pin = "pinned"
 
 ["qwen3.6-27b"]

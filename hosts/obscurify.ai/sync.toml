@@ -1026,7 +1026,7 @@ model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
 ["qwen/qwen3.5-plus:thinking"]
-model = "alibaba/qwen3.5-plus"
+model = "qwen/qwen3.5-plus-02-15"
 pin = "pinned"
 
 ["qwen/qwen3.6-27b"]

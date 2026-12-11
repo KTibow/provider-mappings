@@ -55,7 +55,7 @@ model = "qwen/qwen-plus"
 pin = "pinned"
 
 ["bailian/qwen3.5-flash"]
-model = "alibaba/qwen3.5-flash"
+model = "qwen/qwen3.5-flash-02-23"
 pin = "pinned"
 
 ["bailian/qwen3.6-flash"]
@@ -291,7 +291,7 @@ model = "qwen/qwen-plus"
 pin = "pinned"
 
 ["qwen/qwen3.5-flash"]
-model = "alibaba/qwen3.5-flash"
+model = "qwen/qwen3.5-flash-02-23"
 pin = "pinned"
 
 ["qwen/qwen3.6-flash"]

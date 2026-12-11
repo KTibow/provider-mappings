@@ -297,24 +297,6 @@
    "output": 0.807
   }
  },
- "alibaba/qwen3.5-flash": {
-  "cheapest": {
-   "cache_read": 0.00282,
-   "cache_write": 0.03525,
-   "host": "aihubmix.com",
-   "id": "qwen3.5-flash",
-   "input": 0.0282,
-   "output": 0.282
-  },
-  "official": {
-   "cache_read": 0.01,
-   "cache_write": 0.125,
-   "host": "dashscope-intl.aliyuncs.com",
-   "id": "qwen3.5-flash",
-   "input": 0.1,
-   "output": 0.4
-  }
- },
  "alibaba/qwen3.5-omni-flash": {
   "cheapest": {
    "host": "dashscope.aliyuncs.com",
@@ -341,23 +323,6 @@
    "id": "qwen3.5-omni-plus",
    "input": 1.4,
    "output": 8.3
-  }
- },
- "alibaba/qwen3.5-plus": {
-  "cheapest": {
-   "cache_read": 0.01096,
-   "cache_write": 0.137,
-   "host": "aihubmix.com",
-   "id": "qwen3.5-plus",
-   "input": 0.1096,
-   "output": 0.6576
-  },
-  "official": {
-   "cache_write": 0.5,
-   "host": "dashscope-intl.aliyuncs.com",
-   "id": "qwen3.5-plus",
-   "input": 0.4,
-   "output": 2.4
   }
  },
  "alibaba/qwen3.6-max-preview": {
@@ -5112,18 +5077,37 @@
  },
  "qwen/qwen3.5-flash-02-23": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
-   "id": "qwen/qwen3.5-flash-02-23",
-   "input": 0.065,
-   "output": 0.26
+   "cache_read": 0.00282,
+   "cache_write": 0.03525,
+   "host": "aihubmix.com",
+   "id": "qwen3.5-flash",
+   "input": 0.0282,
+   "output": 0.282
+  },
+  "official": {
+   "cache_read": 0.01,
+   "cache_write": 0.125,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.5-flash",
+   "input": 0.1,
+   "output": 0.4
   }
  },
  "qwen/qwen3.5-plus-02-15": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
-   "id": "qwen/qwen3.5-plus-02-15",
-   "input": 0.26,
-   "output": 1.56
+   "cache_read": 0.01096,
+   "cache_write": 0.137,
+   "host": "aihubmix.com",
+   "id": "qwen3.5-plus",
+   "input": 0.1096,
+   "output": 0.6576
+  },
+  "official": {
+   "cache_write": 0.5,
+   "host": "dashscope-intl.aliyuncs.com",
+   "id": "qwen3.5-plus",
+   "input": 0.4,
+   "output": 2.4
   }
  },
  "qwen/qwen3.5-plus-20260420": {

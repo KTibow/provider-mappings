@@ -15,7 +15,7 @@ model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 
 ["Qwen/Qwen3.5-Plus"]
-model = "alibaba/qwen3.5-plus"
+model = "qwen/qwen3.5-plus-02-15"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-R1-0528"]
