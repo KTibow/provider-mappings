@@ -183,6 +183,11 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1017:free"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+free = true
+
 ["deepseek-v4.1-flash:free"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -190,6 +195,11 @@ free = true
 
 ["dots-3-note-preview:free"]
 model = "dots-studio/dots-3-note-preview"
+pin = "pinned"
+free = true
+
+["flint-v1.1:free"]
+model = "recursive/flint-v1.1"
 pin = "pinned"
 free = true
 
@@ -212,6 +222,16 @@ pin = "pinned"
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
+
+["gemini-2.5-flash-lite:free"]
+model = "google/gemini-2.5-flash-lite"
+pin = "pinned"
+free = true
+
+["gemini-2.5-flash:free"]
+model = "google/gemini-2.5-flash"
+pin = "pinned"
+free = true
 
 ["gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
@@ -245,11 +265,6 @@ pin = "pinned"
 
 ["gemini-3.5-flash-lite:free"]
 model = "google/gemini-3.5-flash-lite"
-pin = "pinned"
-free = true
-
-["gemini-3.5-flash:free"]
-model = "google/gemini-3.5-flash"
 pin = "pinned"
 free = true
 
@@ -357,11 +372,6 @@ pin = "pinned"
 
 ["glm-5.3-flash:free"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-free = true
-
-["glm-5.3:free"]
-model = "z-ai/glm-5.3"
 pin = "pinned"
 free = true
 
@@ -496,11 +506,6 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["grok-4.7:free"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-free = true
-
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
 pin = "pinned"
@@ -539,6 +544,11 @@ free = true
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
 
+["minimax-m2.5:free"]
+model = "minimax/minimax-m2.5"
+pin = "pinned"
+free = true
+
 ["minimax-m2.7"]
 model = "minimax/minimax-m2.7"
 pin = "pinned"
@@ -553,6 +563,11 @@ pin = "pinned"
 
 ["minimax-m3.1-flash:free"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+free = true
+
+["minimax-m3:free"]
+model = "minimax/minimax-m3"
 pin = "pinned"
 free = true
 
@@ -585,6 +600,11 @@ model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
 pin = "pinned"
 free = true
 
+["nemotron-3-ultra-550b-a55b-free:free"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+free = true
+
 ["nemotron-3-ultra-550b-a55b:free"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
@@ -607,6 +627,11 @@ free = true
 ["qwen3.7-max"]
 model = "qwen/qwen3.7-max"
 pin = "pinned"
+
+["qwen3.8-27b-uncensored:free"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+free = true
 
 ["qwen3.8-27b:free"]
 model = "qwen/qwen3.8-27b"

@@ -770,10 +770,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"
 
-["moonshotai/Kimi-K3.1-Pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
 ["nvidia/NVIDIA-Nemotron-3-Super-120B-A12B"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"

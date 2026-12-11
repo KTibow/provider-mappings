@@ -51,10 +51,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["deepseek-v3.2-tee"]
-model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -140,10 +136,6 @@ model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["glm-5.2-tee"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
 

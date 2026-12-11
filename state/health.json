@@ -1,6 +1,6 @@
 {
  "api.aile.sh": {
-  "error": "list shrank to 301 entries (had 850 mapped rows)",
+  "error": "list shrank to 305 entries (had 850 mapped rows)",
   "failing_since": "2026-12-06"
  },
  "api.blazeapi.org": {
@@ -15,8 +15,8 @@
   "error": "GET https://api.tryaiflow.io/v1/models -> HTTP 403: Forbidden",
   "failing_since": "2026-12-09"
  },
- "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261211000210684155961LxAqio4P)\",\"type\":\"AgnesAI_error\"}}",
-  "failing_since": "2026-12-09"
+ "llms.krea.ai": {
+  "error": "no list at https://llms.krea.ai/v1/models, https://llms.krea.ai/v1/models",
+  "failing_since": "2026-12-11"
  }
 }

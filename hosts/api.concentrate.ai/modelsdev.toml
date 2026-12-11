@@ -234,10 +234,6 @@ pin = "pinned"
 model = "openai/gpt-4o-mini"
 pin = "pinned"
 
-["gpt-5"]
-model = "openai/gpt-5"
-pin = "pinned"
-
 ["gpt-5-mini"]
 model = "openai/gpt-5-mini"
 pin = "pinned"
@@ -500,10 +496,6 @@ pin = "pinned"
 
 ["nova-pro"]
 model = "amazon/nova-pro-v1"
-pin = "pinned"
-
-["o3"]
-model = "openai/o3"
 pin = "pinned"
 
 ["qwen-flash"]

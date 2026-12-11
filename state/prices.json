@@ -1865,11 +1865,10 @@
  },
  "google/gemini-4-carbon": {
   "cheapest": {
-   "cache_read": 0.0824,
-   "host": "api.saygm.com",
-   "id": "gemini-4-carbon",
-   "input": 1.648,
-   "output": 8.24
+   "host": "api.pinference.ai",
+   "id": "google/gemini-4-carbon",
+   "input": 2,
+   "output": 10
   },
   "official": {
    "cache_read": 0.2,
@@ -3051,7 +3050,6 @@
  },
  "mistralai/mistral-large-2512": {
   "cheapest": {
-   "cache_read": 0.05,
    "host": "ai-gateway.kilo.ai",
    "id": "mistralai/mistral-large-2512",
    "input": 0.5,

@@ -974,6 +974,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["flexai/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["flexai/gemma-4-26b-a4b-it"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
@@ -996,6 +1000,10 @@ pin = "pinned"
 
 ["flexai/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["flexai/qwen3.5-9b"]
+model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
 ["flexai/qwen4-35b-a3b"]

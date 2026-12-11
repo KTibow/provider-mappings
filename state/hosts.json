@@ -1,9 +1,6 @@
 {
   "conflicts": [],
   "unlisted": {
-    "ai-gateway.kilo.ai": [
-      "tencent/hy-mt2-plus"
-    ],
     "aihubmix.com": [
       "gemini-2.5-pro",
       "gpt-image-1.5",
@@ -65,10 +62,6 @@
     ],
     "api.commandcode.ai": [
       "stepfun/Step-5-Preview"
-    ],
-    "api.concentrate.ai": [
-      "gpt-5",
-      "o3"
     ],
     "api.confidential.ai": [
       "deepseek-ai/DeepSeek-V4-Flash-0731"
@@ -356,12 +349,14 @@
       "flexai/deepseek-v4-flash",
       "flexai/deepseek-v4-flash-0731",
       "flexai/deepseek-v4.1-flash-1017",
+      "flexai/ergo-1.0",
       "flexai/gemma-4-26b-a4b-it",
       "flexai/glm-5.2",
       "flexai/glm-5.3-flash",
       "flexai/gpt-oss-120b",
       "flexai/mimo-v2.6-flash",
       "flexai/minimax-m3.1-flash",
+      "flexai/qwen3.5-9b",
       "flexai/qwen4-35b-a3b",
       "google-ai-studio/gemini-3-flash-preview",
       "google-ai-studio/gemini-3.1-flash-lite",
@@ -626,7 +621,11 @@
       "auto/mistralai/ministral-8b-2512",
       "auto/mistralai/mistral-large-2512",
       "auto/mistralai/mistral-medium-3.5",
-      "auto/mistralai/mistral-small-2603"
+      "auto/mistralai/mistral-small-2603",
+      "auto/openai/gpt-5",
+      "auto/openai/gpt-5-mini",
+      "auto/openai/gpt-5-nano",
+      "auto/openai/o3"
     ],
     "api.mallardai.co.uk": [
       "qwen/qwen3.6-35b-a3b"
@@ -872,6 +871,8 @@
       "qwen3-embedding-8b"
     ],
     "api.saygm.com": [
+      "deepseek-v3.2-tee",
+      "glm-5.2-tee",
       "kimi-k2.6-tee"
     ],
     "api.sparrowcodes.com": [
@@ -907,9 +908,6 @@
       "gpt-oss-120b",
       "qwen3-30b-a3b-fp8"
     ],
-    "gate.joingonka.ai": [
-      "MiniMaxAI/MiniMax-M2.7"
-    ],
     "gateway.dothoosh.com": [
       "claude-fable-5-1",
       "claude-haiku-5-5",
@@ -936,11 +934,8 @@
       "trendyol-asure-12b"
     ],
     "nano-gpt.com": [
-      "TEE/deepseek-v3.2",
       "TEE/deepseek-v4.1-flash-1017",
-      "TEE/glm-5.1",
-      "TEE/glm-5.1-thinking",
-      "TEE/kimi-k2.6"
+      "TEE/qwen3.6-27b"
     ],
     "oai.endpoints.kepler.ai.cloud.ovh.net": [
       "deepseek-v4.1-flash-1017",
@@ -3588,6 +3583,7 @@
       "mmcn/MiniMax-M3.1-Flash-Preview",
       "motion_2.0",
       "motion_2.0-fast",
+      "ocg/gemini-4-argon-contributor",
       "ocg/space-bunny",
       "p-image-ideogram",
       "phoenix-v0.9",
@@ -4657,7 +4653,6 @@
       "Qwen3 VL 235B",
       "Qwen3 VL 30B A3B",
       "Venice Role Play Uncensored",
-      "Vireonix Auto",
       "claude-fable-5:web",
       "clause-opus-4.8:web",
       "deepseek-v4-1-flash-260910",
@@ -6443,6 +6438,7 @@
     ],
     "api.unorouter.com": [
       "absolutereality:free",
+      "agnes-3.0-flash:free",
       "agnes-image-2.0-flash:free",
       "agnes-image-2.1-flash:free",
       "agnes-image-2.5-flash:free",
@@ -6453,6 +6449,9 @@
       "anything-v5:free",
       "anything-xl",
       "autismmix-sdxl",
+      "axon-1.8-flash:free",
+      "axon-1.8-lightning:free",
+      "axon-1.8-pro:free",
       "beam",
       "claude-opus-4-7-thinking",
       "claude-opus-4-7-thinking[1m]",
@@ -6471,12 +6470,12 @@
       "flux.2-dev",
       "flux.2-klein-9b",
       "fustercluck:free",
+      "gemma-4-12b:free",
       "gemma-4-26b-a4b-it-chimerax:free",
       "gemma-4-26b-a4b-it-darksoul:free",
       "gemma-4-26b-a4b-it-luminous:free",
       "gemma-4-26b-a4b-it-meromero:free",
       "gemma-4-26b-a4b-it-moonlight:free",
-      "gemma-4-26b:free",
       "glm-4.5-flash:free",
       "glm-4.6v-flash:free",
       "glm-4.7-thinking",
@@ -6512,15 +6511,21 @@
       "juggernaut-xl:free",
       "k-exaone-2.5:free",
       "k2-horizon:free",
+      "l3-70b-euryale-v2.1:free",
       "l3-8b-stheno-v3.2:free",
+      "l3.3-ms-nevoria-70b:free",
       "laguna-xs-2.1:free",
       "llama-3.1-8b:free",
       "majicmix-realistic",
+      "manta-flash-1.0:free",
+      "manta-mini-1.0:free",
       "mercury-decide:free",
       "mindshub-air:free",
       "minicpm5-2b:free",
       "mistral-small",
+      "mistral-small-3.2:free",
       "mistral-small:free",
+      "mn-violet-lotus-12b:free",
       "nemotron-3.5-bolt-e4b:free",
       "nemotron-3.5-lightning-30b-a3b:free",
       "nemotron-sea-lion-v4.8-120b-a12b:free",
@@ -6556,6 +6561,7 @@
       "rev-animated",
       "rev-animated:free",
       "riva-translate-4b-instruct-v2:free",
+      "sapphira-l3.3-70b-0.1:free",
       "sea-lion-e5-embedding-600m:free",
       "sea-lion-modernbert-embedding-300m:free",
       "sea-lion-modernbert-embedding-600m:free",
@@ -7093,12 +7099,9 @@
     "apihub.agnes-ai.com": [
       "agnes-2.5-flash",
       "agnes-2.5-pro",
-      "agnes-2.5-pro-alpha",
       "agnes-2.5-pro-beta",
-      "agnes-2.5-pro-theta",
       "agnes-3.0-flash",
       "agnes-3.0-pro",
-      "agnes-image-2.0-flash",
       "agnes-image-2.1-flash",
       "agnes-image-2.5-flash",
       "agnes-sys1-1.0",
@@ -7549,7 +7552,6 @@
       "ERNIE-4.5-Turbo",
       "ERNIE-4.5-Turbo-VL",
       "ERNIE-5.0-Thinking",
-      "FLUX.1-Kontext-dev",
       "FLUX.2-klein-9B",
       "FLUX_1-Krea-dev",
       "Fibo-2.0-edit-turbo",
@@ -8277,7 +8279,6 @@
       "cyberheabsy",
       "dall-e-3",
       "dall-e-3-hd",
-      "deepseek-ai/DeepSeek-V4.1-Flash-1017:eu",
       "deepseek-latest",
       "deepseek-r1-distill-llama-70b-abliterated",
       "deepseek-r1-distill-qwen-32b-abliterated",
@@ -8315,6 +8316,7 @@
       "flux-pro-v1.1-ultra",
       "flux-realism",
       "fugu-ultra-v1.1",
+      "gemini-2.5-flash-lite-preview",
       "gemini-3-flash-preview-thinking",
       "gemini-3.1-pro-preview-high",
       "gemini-3.1-pro-preview-low",
@@ -8384,6 +8386,9 @@
       "gpt-chat-latest",
       "gpt-latest",
       "grayline-qwen3-8b",
+      "grok-3-beta",
+      "grok-3-mini-beta",
+      "grok-4-fast-non-reasoning",
       "hemmingway-1",
       "hemmingway-1.5",
       "hermes-high",
@@ -8421,8 +8426,8 @@
       "llama-3.1-nemotron-70b-instruct-hf",
       "longcat-2.5-preview",
       "longcat-image",
-      "ltxv-2",
-      "m2",
+      "ltxv-2-fast",
+      "m1",
       "magnum-v2-72b",
       "manta-flash-1.0",
       "manta-mini-1.0",
@@ -8506,8 +8511,6 @@
       "qwen3.8-27b-uncensored-fast",
       "qwen4-35b-a3b-abliterated",
       "qwerky-72b",
-      "ray-2",
-      "ray-flash-2",
       "recraft-v4-style",
       "recraft-v4-style-pro",
       "recraft-v4.1-pro-text-to-image-utility",

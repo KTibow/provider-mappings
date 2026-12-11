@@ -67,6 +67,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.7"
 pin = "pinned"
 
+["anthropic/claude-opus-4.7-fast"]
+model = "anthropic/claude-opus-4.7-fast"
+pin = "pinned"
+
 ["anthropic/claude-opus-4.8"]
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"

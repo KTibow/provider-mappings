@@ -6,8 +6,3 @@
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 quant = "bf16"
-
-["zai-org/GLM-5.3-Flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-quant = "fp4"

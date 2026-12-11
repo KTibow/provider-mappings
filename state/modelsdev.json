@@ -69,8 +69,6 @@
       "scaledown/scaledown-extract-1",
       "scaledown/scaledown-summarize-1",
       "stealth/glyph-cluster",
-      "tencent/hy-mt2-lite",
-      "tencent/hy-mt2-pro",
       "x-ai/grok-4.20-non-reasoning",
       "x-ai/grok-4.20-non-reasoning-beta",
       "x-ai/grok-4.20-reasoning",
@@ -741,6 +739,8 @@
     ],
     "hyper.charm.land": [
       "deepseek-v4.1-flash-1017-economy",
+      "glm-5.3-flash-economy",
+      "kimi-k3.1-pro-economy",
       "prism",
       "prism-core",
       "prism-flash"
