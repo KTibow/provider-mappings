@@ -1155,10 +1155,6 @@ pin = "pinned"
 model = "tencent/hy-mt2-7b"
 pin = "pinned"
 
-["tencent/hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
 ["tencent/hy4"]
 model = "tencent/hy4"
 pin = "pinned"

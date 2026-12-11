@@ -157,10 +157,6 @@ pin = "pinned"
 model = "openai/gpt-5"
 pin = "pinned"
 
-["gpt-5-nano"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
 ["gpt-5.1"]
 model = "openai/gpt-5.1"
 pin = "pinned"
@@ -397,6 +393,10 @@ pin = "pinned"
 
 ["seedance-2.5-flash"]
 model = "bytedance/seedance-2.5-flash"
+pin = "pinned"
+
+["seedream-5.5"]
+model = "bytedance-seed/seedream-5-5"
 pin = "pinned"
 
 ["text-embedding-3-large"]

@@ -159,10 +159,6 @@ pin = "pinned"
 model = "sao10k/l3-lunaris-8b"
 pin = "pinned"
 
-["XiaomiMiMo/MiMo-V2.6-Flash-MOPD"]
-model = "xiaomi/mimo-v2.6-flash-mopd"
-pin = "pinned"
-
 ["XiaomiMiMo/MiMo-V2.6-Flash-RL"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"

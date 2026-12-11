@@ -7,6 +7,15 @@ model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 quant = "nvfp4"
 
+["moonshotai/Kimi-K3.1-Pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["thinkingmachines/Inkling-2-Mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+quant = "nvfp4"
+
 ["zai-org/GLM-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"

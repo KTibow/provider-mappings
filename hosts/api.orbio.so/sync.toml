@@ -2137,10 +2137,6 @@ pin = "pinned"
 model = "tencent/hy-world-2.1-panorama"
 pin = "pinned"
 
-["tencent/hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
 ["tencent/hy4"]
 model = "tencent/hy4"
 pin = "pinned"

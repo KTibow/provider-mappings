@@ -159,6 +159,14 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["wan/happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
+["wan/happywan-prime"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+
 ["z-ai/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"

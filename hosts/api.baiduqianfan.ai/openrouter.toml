@@ -59,3 +59,7 @@ quant = "fp8"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "fp8"
+
+["glm-5.4-intl"]
+model = "z-ai/glm-5.4"
+pin = "pinned"

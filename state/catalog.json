@@ -1847,9 +1847,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.22,
-   "input": 0.54263,
-   "output": 1.558
+   "cache_read": 0.2,
+   "input": 0.85697,
+   "output": 1.5299
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -4437,9 +4437,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -8013,9 +8013,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.0765,
-   "input": 0.085,
-   "output": 0.125
+   "cache_read": 0.074,
+   "input": 0.083,
+   "output": 0.122
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -9213,6 +9213,7 @@
   "permaslug": "tencent/hy-world-2.1-panorama-20261112"
  },
  "tencent/hy3": {
+  "delisted": "2026-12-11",
   "hf": "tencent/Hy3",
   "input": [
    "text"

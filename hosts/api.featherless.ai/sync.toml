@@ -15,10 +15,6 @@ pin = "pinned"
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
-["Qwen/Qwen3.6-35B-A3B"]
-model = "qwen/qwen3.6-35b-a3b"
-pin = "pinned"
-
 ["Qwen/Qwen3.8-27B"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
@@ -33,6 +29,10 @@ pin = "pinned"
 
 ["google/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
+pin = "pinned"
+
+["google/gemma-4-26B-A4B"]
+model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
 ["google/gemma-4-26B-A4B-it"]
@@ -61,6 +61,14 @@ pin = "pinned"
 
 ["meta-llama/Llama-3.2-3B-Instruct"]
 model = "meta-llama/llama-3.2-3b-instruct"
+pin = "pinned"
+
+["meta-llama/Llama-3.3-70B-Instruct"]
+model = "meta-llama/llama-3.3-70b-instruct"
+pin = "pinned"
+
+["meta-models/Muse-Glimmer-30B"]
+model = "meta/muse-glimmer-30b"
 pin = "pinned"
 
 ["moonshotai/Kimi-K3"]

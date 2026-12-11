@@ -141,9 +141,6 @@
  "amazon/ergo-1.0-uncensored": {
   "api.llmgateway.io": "text>text"
  },
- "anthropic/claude-opus-4.7-fast": {
-  "api.uberllm.dev": "image,text>text"
- },
  "anthropic/claude-opus-4.8-fast": {
   "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text"
@@ -770,9 +767,6 @@
  "venice/e2ee-qwen3.6-35b-a3b": {
   "api.uberllm.dev": "text>text",
   "api.venice.ai": "text>text"
- },
- "venice/e2ee-qwen3.6-35b-a3b-uncensored": {
-  "api.uberllm.dev": "text>text"
  },
  "venice/lustify-sdxl": {
   "api.venice.ai": "text>image"

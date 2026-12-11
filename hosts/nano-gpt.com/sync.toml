@@ -67,12 +67,12 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
-["TEE/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["TEE/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["TEE/qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
 ["TEE/qwen3.6-35b-a3b"]
@@ -81,10 +81,6 @@ pin = "pinned"
 
 ["TEE/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["TEE/qwen3.8-27b-uncensored-fp8"]
-model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["abliteration-ai/abliterated-model"]
@@ -573,10 +569,6 @@ pin = "pinned"
 
 ["inference-net/schematron-v2-turbo"]
 model = "inference-net/schematron-v2-turbo"
-pin = "pinned"
-
-["liquid/lfm-2.5-2.6b"]
-model = "liquid/lfm-2.5-2.6b"
 pin = "pinned"
 
 ["liquid/lfm-2.5-24b-a2b"]

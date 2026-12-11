@@ -335,6 +335,10 @@ pin = "pinned"
 model = "openai/gpt-5.4-mini"
 pin = "pinned"
 
+["az/gpt-5.5"]
+model = "openai/gpt-5.5"
+pin = "pinned"
+
 ["az/gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
@@ -363,6 +367,10 @@ pin = "pinned"
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
+["az/gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
 ["az/gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
@@ -371,24 +379,8 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["cb/claude-opus-4.6"]
-model = "anthropic/claude-opus-4.6"
-pin = "pinned"
-
 ["cb/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["cb/gemini-3.1-pro"]
-model = "google/gemini-3.1-pro"
-pin = "pinned"
-
-["cb/gemini-4-argon"]
-model = "google/gemini-4-argon"
-pin = "pinned"
-
-["cb/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
 pin = "pinned"
 
 ["cb/glm-5.2"]
@@ -409,54 +401,6 @@ pin = "pinned"
 
 ["cb/gpt-5.3-codex"]
 model = "openai/gpt-5.3-codex"
-pin = "pinned"
-
-["cb/gpt-5.4"]
-model = "openai/gpt-5.4"
-pin = "pinned"
-
-["cb/gpt-5.5"]
-model = "openai/gpt-5.5"
-pin = "pinned"
-
-["cb/gpt-5.6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
-["cb/gpt-5.6-terra"]
-model = "openai/gpt-5.6-terra"
-pin = "pinned"
-
-["cb/gpt-6-astra"]
-model = "openai/gpt-6-astra"
-pin = "pinned"
-
-["cb/gpt-6-luna"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-
-["cb/gpt-6-sol"]
-model = "openai/gpt-6-sol"
-pin = "pinned"
-
-["cb/gpt-6.1-terra"]
-model = "openai/gpt-6.1-terra"
-pin = "pinned"
-
-["cb/gpt-6.2-astra"]
-model = "openai/gpt-6.2-astra"
-pin = "pinned"
-
-["cb/gpt-6.2-sol"]
-model = "openai/gpt-6.2-sol"
-pin = "pinned"
-
-["cb/grok-4.6"]
-model = "x-ai/grok-4.6"
-pin = "pinned"
-
-["cb/grok-4.7"]
-model = "x-ai/grok-4.7"
 pin = "pinned"
 
 ["cb/hy3"]
@@ -1292,6 +1236,10 @@ pin = "pinned"
 model = "z-ai/glm-5"
 pin = "pinned"
 
+["kiro/gpt-5.6-luna"]
+model = "openai/gpt-5.6-luna"
+pin = "pinned"
+
 ["kiro/gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
@@ -1738,242 +1686,6 @@ pin = "floating"
 
 ["ocg/step-5-preview"]
 model = "stepfun/step-5-preview"
-pin = "pinned"
-
-["orca/anthropic/claude-fable-5"]
-model = "anthropic/claude-fable-5"
-pin = "pinned"
-
-["orca/anthropic/claude-fable-5.1"]
-model = "anthropic/claude-fable-5.1"
-pin = "pinned"
-
-["orca/anthropic/claude-fable-5.2"]
-model = "anthropic/claude-fable-5.2"
-pin = "pinned"
-
-["orca/anthropic/claude-haiku-4.5"]
-model = "anthropic/claude-haiku-4.5"
-pin = "pinned"
-
-["orca/anthropic/claude-opus-4.5"]
-model = "anthropic/claude-opus-4.5"
-pin = "pinned"
-
-["orca/anthropic/claude-opus-4.6"]
-model = "anthropic/claude-opus-4.6"
-pin = "pinned"
-
-["orca/anthropic/claude-opus-4.7"]
-model = "anthropic/claude-opus-4.7"
-pin = "pinned"
-
-["orca/anthropic/claude-opus-4.8"]
-model = "anthropic/claude-opus-4.8"
-pin = "pinned"
-
-["orca/anthropic/claude-opus-5"]
-model = "anthropic/claude-opus-5"
-pin = "pinned"
-
-["orca/anthropic/claude-opus-5.5"]
-model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["orca/anthropic/claude-sonnet-4.6"]
-model = "anthropic/claude-sonnet-4.6"
-pin = "pinned"
-
-["orca/anthropic/claude-sonnet-5"]
-model = "anthropic/claude-sonnet-5"
-pin = "pinned"
-
-["orca/anthropic/claude-sonnet-5.5"]
-model = "anthropic/claude-sonnet-5.5"
-pin = "pinned"
-
-["orca/deepseek/deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
-["orca/deepseek/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
-["orca/deepseek/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["orca/deepseek/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-
-["orca/google/gemini-3.1-pro-preview"]
-model = "google/gemini-3.1-pro-preview"
-pin = "pinned"
-
-["orca/google/gemini-3.8-flash"]
-model = "google/gemini-3.8-flash"
-pin = "pinned"
-
-["orca/google/gemini-4-argon"]
-model = "google/gemini-4-argon"
-pin = "pinned"
-
-["orca/google/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
-["orca/grok/grok-4.5"]
-model = "x-ai/grok-4.5"
-pin = "pinned"
-
-["orca/grok/grok-4.6"]
-model = "x-ai/grok-4.6"
-pin = "pinned"
-
-["orca/grok/grok-4.7"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-
-["orca/kimi/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["orca/kimi/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["orca/kimi/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["orca/kimi/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["orca/meta/muse-spark-1.1"]
-model = "meta/muse-spark-1.1"
-pin = "pinned"
-
-["orca/meta/muse-spark-1.2"]
-model = "meta/muse-spark-1.2"
-pin = "pinned"
-
-["orca/minimax/minimax-m2.5"]
-model = "minimax/minimax-m2.5"
-pin = "pinned"
-
-["orca/minimax/minimax-m2.5-highspeed"]
-model = "minimax/minimax-m2.5-highspeed"
-pin = "pinned"
-
-["orca/minimax/minimax-m3"]
-model = "minimax/minimax-m3"
-pin = "pinned"
-
-["orca/minimax/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
-["orca/openai/gpt-5.3-codex"]
-model = "openai/gpt-5.3-codex"
-pin = "pinned"
-
-["orca/openai/gpt-5.4"]
-model = "openai/gpt-5.4"
-pin = "pinned"
-
-["orca/openai/gpt-5.4-mini"]
-model = "openai/gpt-5.4-mini"
-pin = "pinned"
-
-["orca/openai/gpt-5.5"]
-model = "openai/gpt-5.5"
-pin = "pinned"
-
-["orca/openai/gpt-5.6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
-["orca/openai/gpt-5.6-sol"]
-model = "openai/gpt-5.6-sol"
-pin = "pinned"
-
-["orca/openai/gpt-5.6-terra"]
-model = "openai/gpt-5.6-terra"
-pin = "pinned"
-
-["orca/openai/gpt-6-astra"]
-model = "openai/gpt-6-astra"
-pin = "pinned"
-
-["orca/openai/gpt-6-luna"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-
-["orca/openai/gpt-6-sol"]
-model = "openai/gpt-6-sol"
-pin = "pinned"
-
-["orca/openai/gpt-6.1-sol"]
-model = "openai/gpt-6.1-sol"
-pin = "pinned"
-
-["orca/qwen/qwen3.6-flash"]
-model = "qwen/qwen3.6-flash"
-pin = "pinned"
-
-["orca/qwen/qwen3.7-max"]
-model = "qwen/qwen3.7-max"
-pin = "pinned"
-
-["orca/qwen/qwen3.7-plus"]
-model = "qwen/qwen3.7-plus"
-pin = "pinned"
-
-["orca/qwen/qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["orca/qwen/qwen3.8-flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
-["orca/qwen/qwen3.8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
-
-["orca/tencent/hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
-["orca/tencent/hy4-preview"]
-model = "tencent/hy4-preview"
-pin = "pinned"
-
-["orca/xiaomi/mimo-v2.6-flash"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
-["orca/xiaomi/mimo-v2.6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
-["orca/z-ai/glm-5.1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-
-["orca/z-ai/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["orca/z-ai/glm-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
-["orca/z-ai/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["qwen-image-3.0-pro"]

@@ -640,7 +640,8 @@
       "text-standard"
     ],
     "api.together.xyz": [
-      "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast"
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot"
     ],
     "api.tokenfactory.nebius.com": [
       "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast"

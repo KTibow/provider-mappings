@@ -130,6 +130,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["viv-fast"]
 model = "vivgrid/viv-fast"
 pin = "pinned"

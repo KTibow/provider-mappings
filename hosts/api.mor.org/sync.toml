@@ -770,6 +770,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"
 
+["moonshotai/Kimi-K3.1-Pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["nvidia/NVIDIA-Nemotron-3-Super-120B-A12B"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
@@ -864,10 +868,6 @@ pin = "pinned"
 
 ["sentence-transformers/multi-qa-mpnet-base-dot-v1"]
 model = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
-pin = "pinned"
-
-["tencent/Hy3"]
-model = "tencent/hy3"
 pin = "pinned"
 
 ["tencent/Hy4"]

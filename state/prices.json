@@ -1347,11 +1347,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1017": {
   "cheapest": {
-   "cache_read": 0.001,
+   "cache_read": 0.0013,
    "host": "router.huggingface.co",
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "input": 0.02,
-   "output": 0.2
+   "input": 0.026,
+   "output": 0.26
   },
   "official": {
    "cache_read": 0.003,
@@ -5070,7 +5070,7 @@
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
    "input": 0.041,
-   "output": 0.061
+   "output": 0.06
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -6482,11 +6482,11 @@
  },
  "z-ai/glm-5.3": {
   "cheapest": {
-   "cache_read": 0.14,
-   "host": "router.huggingface.co",
-   "id": "zai-org/GLM-5.3",
-   "input": 0.25,
-   "output": 0.3
+   "cache_read": 0.018,
+   "host": "api.edenai.run",
+   "id": "glm-5.3",
+   "input": 0.2,
+   "output": 0.64
   },
   "official": {
    "cache_read": 0.26,
