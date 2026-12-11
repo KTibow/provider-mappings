@@ -265,9 +265,11 @@ name = "Inception: Mercury 3"
 # (2026-12-10). The later qwen3.5-plus-2026-04-20 snapshot did not move it.
 ["qwen/qwen3.5-flash-02-23"]
 aliases = ["alibaba/qwen3.5-flash"]
+surplus_legacy = ["qwen3.5-flash"]
 
 ["qwen/qwen3.5-plus-02-15"]
 aliases = ["alibaba/qwen3.5-plus"]
+surplus_legacy = ["qwen3.5-plus"]
 
 # The catalog's free offer of HY3: a free tier is the model itself.
 ["tencent/hy3"]

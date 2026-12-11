@@ -8,7 +8,7 @@
  *     (see lib/hostsync.ts).
  */
 import { defaults, type HostConfig, type Listed } from '../lib/hostsync.ts'
-import { specModalities } from '../lib/modalities.ts'
+import { listedModalities, specModalities } from '../lib/modalities.ts'
 import { OPERATIONS, operationOf } from '../lib/models.ts'
 
 /**
@@ -77,6 +77,13 @@ const config: Record<string, HostConfig> = {
   // Bedrock's OpenAI-compatible endpoint takes bedrock-runtime's model ids
   // (AWS's model cards list the same id for both).
   'bedrock-mantle.{region}.api.aws': { mirrors: 'bedrock-runtime.{region}.amazonaws.com' },
+
+  // Poe answers every bot through chat completions, and its list says text out
+  // for 7 of the 30 media models OpenRouter describes (Seedream 4.5, Seedance 2.0
+  // Mini, Gemini 2.5 Pro TTS, ...): its "text" says nothing about the model.
+  'api.poe.com': {
+    modalities: (m) => { const c = listedModalities(m); return c?.output.join() === 'text' ? undefined : c },
+  },
 
   // Lists that live somewhere other than <base>/models.
   'ai-gateway.kilo.ai': { models: 'https://ai-gateway.kilo.ai/api/v1/models' },

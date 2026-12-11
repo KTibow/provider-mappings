@@ -165,14 +165,12 @@
   "api.empiriolabs.ai": "file,image,text,video>text",
   "api.lowrouter.ai": "image,text>text",
   "api.opper.ai": "image,text>text",
-  "api.poe.com": "image,text,video>text",
   "go.fastrouter.ai": "image,text>text"
  },
  "bytedance-seed/seed-2.0-pro": {
   "api.empiriolabs.ai": "file,image,text,video>text",
   "api.lowrouter.ai": "image,text>text",
   "api.opper.ai": "image,text>text",
-  "api.poe.com": "image,text,video>text",
   "go.fastrouter.ai": "image,text,video>text"
  },
  "bytedance-seed/seedream-4.0": {
@@ -273,7 +271,6 @@
   "kenari.id": "file,image,text>text"
  },
  "elevenlabs/music": {
-  "api.poe.com": "text>text",
   "api.venice.ai": "text>audio"
  },
  "elevenlabs/music-v2": {
@@ -306,7 +303,6 @@
  },
  "google/gemini-3.1-pro": {
   "api.lowrouter.ai": "image,text>text",
-  "api.poe.com": "audio,image,text,video>text",
   "api.uberllm.dev": "image,text>text"
  },
  "google/gemini-nano-banana-2.1:edit": {
@@ -517,7 +513,6 @@
   "api.llmgateway.io": "text>text",
   "api.lowrouter.ai": "text>text",
   "api.meganova.ai": "text>text",
-  "api.poe.com": "text>text",
   "api.trustedrouter.com": "text>text",
   "api.uberllm.dev": "text>text",
   "zenmux.ai": "text>text"
@@ -675,11 +670,9 @@
   "go.fastrouter.ai": "text>image"
  },
  "qwen/qwen-image-2": {
-  "api.poe.com": "text>text",
   "api.venice.ai": "text>image"
  },
  "qwen/qwen-image-2-pro": {
-  "api.poe.com": "text>text",
   "api.venice.ai": "text>image"
  },
  "qwen/qwen-image-2-pro:edit": {
