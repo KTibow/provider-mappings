@@ -79,6 +79,42 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["arkane/deepseek/deepseek-v3.2"]
+model = "deepseek/deepseek-v3.2"
+pin = "pinned"
+
+["arkane/deepseek/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
+["arkane/google/gemma4-31b"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["arkane/minimax/minimax-m3"]
+model = "minimax/minimax-m3"
+pin = "pinned"
+
+["arkane/minimax/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["arkane/moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["arkane/qwen/qwen3-235b-a22b-instruct-2507"]
+model = "qwen/qwen3-235b-a22b-2507"
+pin = "pinned"
+
+["arkane/qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["arkane/z-ai/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
 ["auto/amazon/nova-2-lite"]
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
@@ -289,6 +325,10 @@ pin = "pinned"
 
 ["auto/google/gemini-embedding-2"]
 model = "google/gemini-embedding-2"
+pin = "pinned"
+
+["auto/google/gemma-2-27b-it"]
+model = "google/gemma-2-27b-it"
 pin = "pinned"
 
 ["auto/google/gemma-3-12b-it"]
@@ -617,6 +657,10 @@ pin = "pinned"
 
 ["auto/openai/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["auto/openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["auto/openai/gpt-oss-120b"]
@@ -1815,6 +1859,30 @@ pin = "pinned"
 model = "z-ai/glm-5.4"
 pin = "pinned"
 
+["nextbit/google/gemma-2-27b-it"]
+model = "google/gemma-2-27b-it"
+pin = "pinned"
+
+["nextbit/google/gemma-3-12b-it"]
+model = "google/gemma-3-12b-it"
+pin = "pinned"
+
+["nextbit/google/gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
+["nextbit/google/gemma-4-31b-it"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["nextbit/mistralai/mistral-nemo-instruct-2407"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
+["nextbit/qwen/qwen3-14b"]
+model = "qwen/qwen3-14b"
+pin = "pinned"
+
 ["openai/openai/gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"
@@ -1905,6 +1973,10 @@ pin = "pinned"
 
 ["openai/openai/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["openai/openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["ovhcloud/baai/bge-m3"]

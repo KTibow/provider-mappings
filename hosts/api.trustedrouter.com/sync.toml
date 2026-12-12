@@ -135,6 +135,14 @@ pin = "pinned"
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
 
+["black-forest-labs/flux-3-1-image"]
+model = "black-forest-labs/flux-3-1-image"
+pin = "pinned"
+
+["black-forest-labs/flux-3-image"]
+model = "black-forest-labs/flux-3-image"
+pin = "pinned"
+
 ["black-forest-labs/flux-3-image-klein"]
 model = "black-forest-labs/flux-3-image-klein"
 pin = "pinned"
@@ -1049,6 +1057,10 @@ pin = "pinned"
 
 ["openai/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["openai/gpt-image-2.5-flare"]

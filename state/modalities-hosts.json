@@ -141,6 +141,9 @@
  "amazon/ergo-1.0-uncensored": {
   "api.llmgateway.io": "text>text"
  },
+ "anthropic/claude-opus-4.7-fast": {
+  "api.uberllm.dev": "image,text>text"
+ },
  "anthropic/claude-opus-4.8-fast": {
   "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text"
@@ -310,7 +313,7 @@
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "text>video",
-  "kenari.id": "image,video>video"
+  "kenari.id": "image,text,video>video"
  },
  "google/gemini-omni-flash:image-to-video": {
   "api.venice.ai": "image,text>video"
@@ -768,6 +771,9 @@
   "api.uberllm.dev": "text>text",
   "api.venice.ai": "text>text"
  },
+ "venice/e2ee-qwen3.6-35b-a3b-uncensored": {
+  "api.uberllm.dev": "text>text"
+ },
  "venice/lustify-sdxl": {
   "api.venice.ai": "text>image"
  },
@@ -987,10 +993,10 @@
   "openrouter.ai": "image,text,video>text"
  },
  "~openai/gpt-astra-latest": {
-  "ai-gateway.kilo.ai": "file,image,text>text",
-  "api.hubris.pw": "file,image,text>text",
-  "api.orbio.so": "file,image,text>text",
-  "openrouter.ai": "file,image,text>text"
+  "ai-gateway.kilo.ai": "audio,file,image,text>text",
+  "api.hubris.pw": "audio,file,image,text>text",
+  "api.orbio.so": "audio,file,image,text>text",
+  "openrouter.ai": "audio,file,image,text>text"
  },
  "~openai/gpt-luna-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",

@@ -283,10 +283,6 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
-["tencent/hy4-uncensored"]
-model = "tencent/hy4-uncensored"
-pin = "pinned"
-
 ["thinkingmachines/inkling-2-mini-uncensored"]
 model = "thinkingmachines/inkling-2-mini-uncensored"
 pin = "pinned"

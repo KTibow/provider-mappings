@@ -39,27 +39,6 @@
         "source": "openrouter"
       },
       "host": "api.openai.com",
-      "id": "gpt-5-2025-08-07",
-      "others": [
-        {
-          "model": "openai/gpt-5",
-          "note": "openai/gpt-5-2025-08-07",
-          "source": "openrouter"
-        },
-        {
-          "model": "openai/gpt-5-image",
-          "note": "openai/gpt-5-image",
-          "source": "openrouter"
-        }
-      ]
-    },
-    {
-      "chosen": {
-        "model": "(none published)",
-        "note": "several OpenRouter models list this id",
-        "source": "openrouter"
-      },
-      "host": "api.openai.com",
       "id": "gpt-5.4-2026-03-05",
       "others": [
         {

@@ -10,6 +10,10 @@ pin = "pinned"
 model = "cloudflare/clef"
 pin = "pinned"
 
+["@cf/cloudflare/clef-2"]
+model = "cloudflare/clef-2"
+pin = "pinned"
+
 ["@cf/cloudflare/clef-flash"]
 model = "cloudflare/clef-flash"
 pin = "pinned"

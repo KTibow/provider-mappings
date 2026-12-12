@@ -214,10 +214,6 @@ pin = "pinned"
 model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
-["mistral-medium-2505"]
-model = "mistralai/mistral-medium-3"
-pin = "pinned"
-
 ["phi-4"]
 model = "microsoft/phi-4"
 pin = "pinned"

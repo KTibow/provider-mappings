@@ -95,6 +95,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["MiniMax-M4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["Qwen3-14B"]
 model = "qwen/qwen3-14b"
 pin = "pinned"
@@ -185,6 +189,10 @@ pin = "pinned"
 
 ["bge-m3"]
 model = "baai/bge-m3"
+pin = "pinned"
+
+["cohere-transcribe-2.0"]
+model = "cohere/transcribe-2"
 pin = "pinned"
 
 ["deepseek-v4-flash-0731"]

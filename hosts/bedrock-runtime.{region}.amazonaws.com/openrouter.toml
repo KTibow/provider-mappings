@@ -210,6 +210,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["global.openai.gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["global.xai.grok-4.7"]
 model = "x-ai/grok-4.7"
 pin = "pinned"
@@ -284,6 +288,10 @@ pin = "pinned"
 
 ["openai.gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["openai.gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["openai.gpt-oss-120b-1:0"]

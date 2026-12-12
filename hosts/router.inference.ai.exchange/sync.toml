@@ -11,10 +11,6 @@ pin = "pinned"
 model = "minimax/hailuo-3-max"
 pin = "pinned"
 
-["MiniMax-M2.1"]
-model = "minimax/minimax-m2.1"
-pin = "pinned"
-
 ["MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -88,6 +84,10 @@ model = "~anthropic/claude-fable-latest"
 pin = "floating"
 
 ["claude-haiku-4-5"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
+["claude-haiku-4-5-20251001"]
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
@@ -375,16 +375,12 @@ pin = "pinned"
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
 
-["fugu-max"]
-model = "sakana/fugu-max"
-pin = "pinned"
-
-["fugu-ultra"]
-model = "sakana/fugu-ultra"
-pin = "pinned"
-
 ["gemini-2.5-flash-lite"]
 model = "google/gemini-2.5-flash-lite"
+pin = "pinned"
+
+["gemini-2.5-pro"]
+model = "google/gemini-2.5-pro"
 pin = "pinned"
 
 ["gemini-3-pro-image-preview"]
@@ -393,10 +389,6 @@ pin = "pinned"
 
 ["gemini-3.1-flash-lite"]
 model = "google/gemini-3.1-flash-lite"
-pin = "pinned"
-
-["gemini-3.1-pro-preview"]
-model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
 
 ["gemini-3.5-flash-lite"]
@@ -611,24 +603,12 @@ pin = "pinned"
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
-["gpt-4.1-mini-2025-04-14"]
-model = "openai/gpt-4.1-mini"
-pin = "pinned"
-
-["gpt-4o"]
-model = "openai/gpt-4o"
-pin = "pinned"
-
 ["gpt-4o-2024-08-06"]
 model = "openai/gpt-4o-2024-08-06"
 pin = "pinned"
 
 ["gpt-4o-2024-11-20"]
 model = "openai/gpt-4o-2024-11-20"
-pin = "pinned"
-
-["gpt-4o-mini"]
-model = "openai/gpt-4o-mini"
 pin = "pinned"
 
 ["gpt-5"]
@@ -643,15 +623,7 @@ pin = "pinned"
 model = "openai/gpt-5-mini"
 pin = "pinned"
 
-["gpt-5-mini-2025-08-07"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
 ["gpt-5-nano"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
-["gpt-5-nano-2025-08-07"]
 model = "openai/gpt-5-nano"
 pin = "pinned"
 
@@ -762,12 +734,12 @@ mode = "pro"
 model = "~openai/gpt-astra-latest"
 pin = "floating"
 
-["gpt-audio"]
+["gpt-audio-2025-08-28"]
 model = "openai/gpt-audio"
 pin = "pinned"
 
-["gpt-audio-2025-08-28"]
-model = "openai/gpt-audio"
+["gpt-audio-mini"]
+model = "openai/gpt-audio-mini"
 pin = "pinned"
 
 ["gpt-image-2"]
@@ -802,7 +774,15 @@ pin = "floating"
 model = "ibm-granite/granite-4.2-8b"
 pin = "pinned"
 
+["grok-4-fast-reasoning"]
+model = "x-ai/grok-4-fast"
+pin = "pinned"
+
 ["grok-4.20"]
+model = "x-ai/grok-4.20"
+pin = "pinned"
+
+["grok-4.20-0309-reasoning"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
 
@@ -926,6 +906,10 @@ pin = "floating"
 model = "sao10k/l3-lunaris-8b"
 pin = "pinned"
 
+["lfm-2.5-2.6b"]
+model = "liquid/lfm-2.5-2.6b"
+pin = "pinned"
+
 ["lfm-2.5-24b-a2b"]
 model = "liquid/lfm-2.5-24b-a2b"
 pin = "pinned"
@@ -936,10 +920,6 @@ pin = "pinned"
 
 ["lfm3-1.7b"]
 model = "liquid/lfm-3-1.7b"
-pin = "pinned"
-
-["lightricks-ltx-2-fast"]
-model = "lightricks/ltx-2-fast"
 pin = "pinned"
 
 ["ling-3.0-flash"]
@@ -1006,10 +986,6 @@ pin = "pinned"
 model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
-["llama-4-scout"]
-model = "meta-llama/llama-4-scout"
-pin = "pinned"
-
 ["llama-4-scout-17b-16e-instruct"]
 model = "meta-llama/llama-4-scout"
 pin = "pinned"
@@ -1058,6 +1034,10 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash-uncensored"
 pin = "pinned"
 
+["mimo-v2.6-flash-mopd"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
+pin = "pinned"
+
 ["mimo-v2.6-flash-rl"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -1096,10 +1076,6 @@ pin = "pinned"
 
 ["ministral-8b-2512"]
 model = "mistralai/ministral-8b-2512"
-pin = "pinned"
-
-["mistral-large"]
-model = "mistralai/mistral-large"
 pin = "pinned"
 
 ["mistral-large-4"]
@@ -1282,10 +1258,6 @@ pin = "pinned"
 model = "openai/o3"
 pin = "pinned"
 
-["o3-2025-04-16"]
-model = "openai/o3"
-pin = "pinned"
-
 ["orcacyber-flash-1.0"]
 model = "orcacyber/orcacyber-flash-1.0"
 pin = "pinned"
@@ -1320,6 +1292,10 @@ pin = "pinned"
 
 ["orcacyber-zero-1.5"]
 model = "orcacyber/orcacyber-zero-1.5"
+pin = "pinned"
+
+["parakeet-tdt-0.6b-v3"]
+model = "nvidia/parakeet-tdt-0.6b-v3"
 pin = "pinned"
 
 ["perceptron-mk1"]
@@ -1722,6 +1698,10 @@ pin = "pinned"
 model = "upstage/solar-pro4"
 pin = "pinned"
 
+["sonar-pro"]
+model = "perplexity/sonar-pro"
+pin = "pinned"
+
 ["stable-diffusion-3.5-large"]
 model = "stabilityai/stable-diffusion-3.5-large"
 pin = "pinned"
@@ -1764,6 +1744,10 @@ pin = "pinned"
 
 ["venice-uncensored"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+pin = "pinned"
+
+["veo3.1"]
+model = "google/veo-3.1"
 pin = "pinned"
 
 ["wan-2-6"]

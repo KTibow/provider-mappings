@@ -443,10 +443,6 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
-["hy4-preview"]
-model = "tencent/hy4-preview"
-pin = "pinned"
-
 ["inkling"]
 model = "thinkingmachines/inkling"
 pin = "pinned"
@@ -976,6 +972,10 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["qwen3.8-flash-next"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 

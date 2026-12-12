@@ -3,7 +3,7 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["thinkingmachines/inkling-2-mini"]
-model = "thinkingmachines/inkling-2-mini"
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 quant = "fp4"

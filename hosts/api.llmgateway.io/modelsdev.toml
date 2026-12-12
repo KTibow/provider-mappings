@@ -558,6 +558,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["baidu/ernie-5.5-flash-preview"]
+model = "baidu/ernie-5.5-flash-preview"
+pin = "pinned"
+
 ["baidu/glm-5.1"]
 model = "z-ai/glm-5.1"
 pin = "pinned"
@@ -722,6 +726,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
+["cloudflare/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["codestral-2508"]
 model = "mistralai/codestral-2508"
 pin = "pinned"
@@ -760,6 +768,10 @@ pin = "pinned"
 
 ["consensusprotocol/qwen4-35b-a3b"]
 model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["corvex-ai/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["deepinfra/deepseek-v3.2"]
@@ -814,12 +826,20 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
+["deepinfra/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["deepinfra/ling-3.0-flash"]
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
 
 ["deepinfra/ling-3.0-flash-vl"]
 model = "inclusionai/ling-3.0-flash-vl"
+pin = "pinned"
+
+["deepinfra/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["deepinfra/mimo-v2.6-flash"]
@@ -836,6 +856,10 @@ pin = "pinned"
 
 ["deepinfra/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
+pin = "pinned"
+
+["deepinfra/nemotron-3.5-super-vl"]
+model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
 ["deepinfra/qwen3-vl-235b-a22b-instruct"]
@@ -922,6 +946,10 @@ pin = "pinned"
 model = "amazon/ergo-1.0-uncensored"
 pin = "pinned"
 
+["ernie-5.5-flash-preview"]
+model = "baidu/ernie-5.5-flash-preview"
+pin = "pinned"
+
 ["fireworks/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -940,6 +968,10 @@ pin = "pinned"
 
 ["fireworks/hy4-flash"]
 model = "tencent/hy4-flash"
+pin = "pinned"
+
+["fireworks/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
 ["fireworks/kimi-k3"]
@@ -1378,6 +1410,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["gpt-live-transcribe"]
 model = "openai/gpt-live-transcribe"
 pin = "pinned"
@@ -1518,6 +1554,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
+["inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["kimi-k2"]
 model = "moonshotai/kimi-k2"
 pin = "pinned"
@@ -1572,6 +1612,10 @@ pin = "pinned"
 
 ["ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
+pin = "pinned"
+
+["ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
 pin = "pinned"
 
 ["luminal/deepseek-v4.1-flash"]
@@ -1890,6 +1934,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
+["nemotron-3.5-super-vl"]
+model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
 ["novita/deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -2082,6 +2130,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["openai/gpt-live-transcribe"]
 model = "openai/gpt-live-transcribe"
 pin = "pinned"
@@ -2236,6 +2288,10 @@ pin = "pinned"
 
 ["reka-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["reka-ai/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
 ["reka-ai/kimi-k3.1-pro"]
@@ -2530,6 +2586,10 @@ pin = "pinned"
 model = "tencent/hy4"
 pin = "pinned"
 
+["together-ai/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["together-ai/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
@@ -2548,6 +2608,10 @@ pin = "pinned"
 
 ["together-ai/muse-spark-open"]
 model = "meta/muse-spark-open"
+pin = "pinned"
+
+["together-ai/nemotron-3.5-super-vl"]
+model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
 ["together-ai/step-5"]

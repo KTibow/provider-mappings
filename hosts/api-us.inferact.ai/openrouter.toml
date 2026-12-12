@@ -7,6 +7,11 @@ model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 quant = "nvfp4"
 
+["google/gemma-4-31B-it"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+quant = "nvfp4"
+
 ["moonshotai/Kimi-K3.1-Pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"

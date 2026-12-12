@@ -43,6 +43,10 @@ pin = "pinned"
 model = "aion-labs/aion-rp-llama-3.1-8b"
 pin = "pinned"
 
+["amazon/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["amazon/nova-2-lite-v1"]
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
@@ -185,6 +189,10 @@ pin = "pinned"
 
 ["cloudflare/clef"]
 model = "cloudflare/clef"
+pin = "pinned"
+
+["cloudflare/clef-2"]
+model = "cloudflare/clef-2"
 pin = "pinned"
 
 ["cloudflare/clef-flash"]
@@ -367,10 +375,6 @@ pin = "pinned"
 model = "google/gemini-omni-1.1-flash"
 pin = "pinned"
 
-["google/gemini-omni-1.2-flash"]
-model = "google/gemini-omni-1.2-flash"
-pin = "pinned"
-
 ["google/gemma-2-27b-it"]
 model = "google/gemma-2-27b-it"
 pin = "pinned"
@@ -461,10 +465,6 @@ pin = "pinned"
 
 ["liquid/d1.2"]
 model = "liquid/d1.2"
-pin = "pinned"
-
-["liquid/d1.2-ultra"]
-model = "liquid/d1.2-ultra"
 pin = "pinned"
 
 ["liquid/d1.3-ultra"]
@@ -877,6 +877,10 @@ model = "openai/gpt-6.2-sol"
 pin = "pinned"
 mode = "pro"
 
+["openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["openai/gpt-terra-latest"]
 model = "~openai/gpt-terra-latest"
 pin = "floating"
@@ -1239,10 +1243,6 @@ pin = "pinned"
 
 ["tee/qwen3.8-27b-uncensored:thinking"]
 model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-
-["tencent/hy-mt2-1.8b"]
-model = "tencent/hy-mt2-1.8b"
 pin = "pinned"
 
 ["tencent/hy3"]

@@ -6,6 +6,10 @@
 model = "aisingapore/gemma-sea-lion-v4-27b-it"
 pin = "pinned"
 
+["@cf/cloudflare/clef-2"]
+model = "cloudflare/clef-2"
+pin = "pinned"
+
 ["@cf/daily-co/phonellm-mini-alpha-2"]
 model = "pipecat-ai/phonellm-mini-alpha-2"
 pin = "pinned"

@@ -139,10 +139,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
-["Qwen/Qwen3.8-Flash-Next"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
 ["Qwen/Qwen4-35B-A3B"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
@@ -157,6 +153,10 @@ pin = "pinned"
 
 ["Sao10K/L3-8B-Lunaris-v1"]
 model = "sao10k/l3-lunaris-8b"
+pin = "pinned"
+
+["XiaomiMiMo/MiMo-V2.6-Flash-MOPD"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["XiaomiMiMo/MiMo-V2.6-Flash-RL"]

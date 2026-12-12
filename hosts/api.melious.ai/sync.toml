@@ -63,6 +63,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
+["kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["llama-3.3-70b-instruct"]
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
@@ -113,4 +117,8 @@ pin = "floating"
 
 ["whisper-large-v3"]
 model = "openai/whisper-large-v3"
+pin = "pinned"
+
+["whisper-large-v3-turbo"]
+model = "openai/whisper-large-v3-turbo"
 pin = "pinned"

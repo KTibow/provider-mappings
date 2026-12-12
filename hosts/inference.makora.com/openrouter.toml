@@ -31,11 +31,6 @@ model = "google/gemma-4-31b-it"
 pin = "pinned"
 quant = "fp8"
 
-["inclusionAI/Ling-3.2-flash"]
-model = "inclusionai/ling-3.2-flash"
-pin = "pinned"
-quant = "fp8"
-
 ["moonshotai/Kimi-K3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

@@ -1015,6 +1015,14 @@
    "output": 0.2
   }
  },
+ "cloudflare/clef-2": {
+  "cheapest": {
+   "host": "api.cloudflare.com",
+   "id": "@cf/cloudflare/clef-2",
+   "input": 0.24,
+   "output": 0
+  }
+ },
  "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
   "cheapest": {
    "host": "ai-gateway.kilo.ai",
@@ -2482,8 +2490,8 @@
   "cheapest": {
    "host": "ai-gateway.kilo.ai",
    "id": "meta-llama/llama-guard-4-12b",
-   "input": 0.144,
-   "output": 0.144
+   "input": 0.18,
+   "output": 0.18
   }
  },
  "meta/llama-3.2-11b-vision-instruct": {
@@ -3773,15 +3781,6 @@
    "output": 8.5
   }
  },
- "openai/gpt-5-image": {
-  "cheapest": {
-   "cache_read": 1.25,
-   "host": "ai-gateway.kilo.ai",
-   "id": "openai/gpt-5-image",
-   "input": 10,
-   "output": 10
-  }
- },
  "openai/gpt-5-mini": {
   "cheapest": {
    "host": "api.qhaigc.net",
@@ -4294,6 +4293,24 @@
    "id": "gpt-6.2-sol-healthcare",
    "input": 2,
    "output": 10
+  }
+ },
+ "openai/gpt-6.3-astra": {
+  "cheapest": {
+   "cache_read": 0.4,
+   "cache_write": 10,
+   "host": "ai-gateway.kilo.ai",
+   "id": "openai/gpt-6.3-astra",
+   "input": 8,
+   "output": 40
+  },
+  "official": {
+   "cache_read": 0.4,
+   "cache_write": 10,
+   "host": "api.openai.com",
+   "id": "gpt-6.3-astra",
+   "input": 8,
+   "output": 40
   }
  },
  "openai/gpt-audio": {
@@ -5066,11 +5083,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.037,
+   "cache_read": 0.03825,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.041,
-   "output": 0.06
+   "input": 0.0425,
+   "output": 0.0625
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5253,11 +5270,11 @@
  },
  "qwen/qwen3.8-27b-uncensored": {
   "cheapest": {
-   "cache_read": 0.0039,
-   "host": "llm.chutes.ai",
-   "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
-   "input": 0.039,
-   "output": 1.25
+   "cache_read": 0.018,
+   "host": "cloud-api.near.ai",
+   "id": "Qwen/Qwen3.8-27B-abliterated",
+   "input": 0.04,
+   "output": 1.35
   }
  },
  "qwen/qwen3.8-flash": {
@@ -5815,7 +5832,7 @@
  },
  "thinkingmachines/inkling-2-mini": {
   "cheapest": {
-   "cache_read": 0.006989,
+   "cache_read": 0.011399,
    "host": "ai-gateway.kilo.ai",
    "id": "thinkingmachines/inkling-2-mini",
    "input": 0.0241,

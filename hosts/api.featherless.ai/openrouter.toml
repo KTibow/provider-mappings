@@ -42,11 +42,6 @@ model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 quant = "fp8"
 
-["deepseek-ai/DeepSeek-V4-Flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-quant = "fp8"
-
 ["deepseek-ai/DeepSeek-V4.1-Flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"

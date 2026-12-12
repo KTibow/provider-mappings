@@ -156,10 +156,6 @@ pin = "pinned"
 model = "openai/gpt-oss-20b"
 pin = "pinned"
 
-["gpt-transcribe"]
-model = "openai/gpt-transcribe"
-pin = "pinned"
-
 ["grok-4-5"]
 model = "x-ai/grok-4.5"
 pin = "pinned"
@@ -309,10 +305,6 @@ free = true
 
 ["step-3-7-flash"]
 model = "stepfun/step-3.7-flash"
-pin = "pinned"
-
-["whisper-1"]
-model = "openai/whisper-1"
 pin = "pinned"
 
 ["whisper-large-v3-turbo"]

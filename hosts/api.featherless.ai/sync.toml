@@ -23,10 +23,6 @@ pin = "pinned"
 model = "radixark/daisyrose-27b"
 pin = "pinned"
 
-["dphn/Dolphin-Mistral-24B-Venice-Edition"]
-model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
-pin = "pinned"
-
 ["google/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
 pin = "pinned"
@@ -65,10 +61,6 @@ pin = "pinned"
 
 ["meta-llama/Llama-3.3-70B-Instruct"]
 model = "meta-llama/llama-3.3-70b-instruct"
-pin = "pinned"
-
-["meta-models/Muse-Glimmer-30B"]
-model = "meta/muse-glimmer-30b"
 pin = "pinned"
 
 ["moonshotai/Kimi-K3"]

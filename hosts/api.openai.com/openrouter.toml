@@ -38,14 +38,6 @@ pin = "pinned"
 model = "openai/gpt-4o-transcribe"
 pin = "pinned"
 
-["gpt-5-mini-2025-08-07"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
-["gpt-5-nano-2025-08-07"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
 ["gpt-5-pro-2025-10-06"]
 model = "openai/gpt-5-pro"
 pin = "pinned"
@@ -126,6 +118,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["gpt-audio-2025-08-28"]
 model = "openai/gpt-audio"
 pin = "pinned"
@@ -198,11 +194,6 @@ pin = "pinned"
 # ["chat-latest"]
 # model = "openai/gpt-chat-latest"
 # pin = "floating"
-
-# needs review: several OpenRouter models list this id (openai/gpt-5, openai/gpt-5-image)
-# ["gpt-5-2025-08-07"]
-# model = "openai/gpt-5"
-# pin = "pinned"
 
 # needs review: several OpenRouter models list this id (openai/gpt-5.4, openai/gpt-5.4-image-2)
 # ["gpt-5.4-2026-03-05"]
