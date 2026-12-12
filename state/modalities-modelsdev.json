@@ -681,7 +681,6 @@
   "api.minimax.io": "text>text",
   "api.qnaigc.com": "text>text",
   "bedrock-runtime.{region}.amazonaws.com": "text>text",
-  "nano-gpt.com": "text>text",
   "zenmux.ai": "text>text"
  },
  "minimax/minimax-m2.1": {
@@ -901,8 +900,16 @@
   "api.edenai.run": "file,image,text>text",
   "api.openai.com": "file,image,text>text"
  },
+ "openai/gpt-6-luna-healthcare": {
+  "api.edenai.run": "text>text",
+  "api.openai.com": "file,image,text>text"
+ },
  "openai/gpt-6.1-sol-healthcare": {
   "api.edenai.run": "file,image,text>text",
+  "api.openai.com": "file,image,text>text"
+ },
+ "openai/gpt-6.1-terra-healthcare": {
+  "api.edenai.run": "text>text",
   "api.openai.com": "file,image,text>text"
  },
  "openai/gpt-6.2-astra-healthcare": {
@@ -912,6 +919,10 @@
  "openai/gpt-6.2-sol-healthcare": {
   "api.edenai.run": "file,image,text>text",
   "api.openai.com": "file,image,text>text"
+ },
+ "openai/gpt-6.3-astra-healthcare": {
+  "api.edenai.run": "text>text",
+  "api.openai.com": "audio,file,image,text>text"
  },
  "openai/gpt-image-1.5": {
   "aihubmix.com": "image,text>image,text",
@@ -1125,6 +1136,9 @@
  },
  "tencent/hy-mt3-7b": {
   "tokenhub.tencentmaas.com": "text>text"
+ },
+ "thinkingmachines/inkling-2-mini-base": {
+  "tinker.thinkingmachines.dev": "text>text"
  },
  "trendyol/asure-12b": {
   "llmtr.com": "image,text>text"
@@ -1379,6 +1393,7 @@
   "api.abliteratedllm.dev": "image,text>text",
   "api.above.dev": "image,text>text",
   "api.aimlapi.com": "file,image,text,video>text",
+  "api.aixy-gateway.com": "file,image,text,video>text",
   "api.cheapest-token.com": "image,text,video>text",
   "api.cline.bot": "file,image,text,video>text",
   "api.commandcode.ai": "file,image,text,video>text",

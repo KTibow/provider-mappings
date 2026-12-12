@@ -1782,6 +1782,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["mistral/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["mistral/ministral-14b-2512"]
 model = "mistralai/ministral-14b-2512"
 pin = "pinned"

@@ -131,6 +131,10 @@ pin = "pinned"
 model = "baseten/mammoth-1"
 pin = "pinned"
 
+["cloudflare/clef-2"]
+model = "cloudflare/clef-2"
+pin = "pinned"
+
 ["deepseek/deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -245,6 +249,10 @@ pin = "pinned"
 
 ["google/gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+
+["google/gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
 pin = "pinned"
 
 ["google/gemini-omni-1.2-flash"]
@@ -588,6 +596,10 @@ pin = "pinned"
 
 ["openai/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["openai/gpt-image-2"]

@@ -92,16 +92,16 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["grok-4.7"]
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
 ["jev-1.14.0"]
 model = "typesafe/jev-1.14"
-pin = "pinned"
-
-["kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
 ["kimi-k3"]

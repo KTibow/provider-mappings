@@ -130,6 +130,14 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
+["thinkingmachines/Inkling-2-Mini-Base"]
+model = "thinkingmachines/inkling-2-mini-base"
+pin = "pinned"
+
+["thinkingmachines/Inkling-2-Mini-Base:peft:262144"]
+model = "thinkingmachines/inkling-2-mini-base"
+pin = "pinned"
+
 ["thinkingmachines/Inkling-2-Mini:peft:262144"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"

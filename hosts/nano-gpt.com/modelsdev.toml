@@ -742,10 +742,6 @@ pin = "pinned"
 model = "microsoft/wizardlm-2-8x22b"
 pin = "pinned"
 
-["minimax/minimax-m2"]
-model = "minimax/minimax-m2"
-pin = "pinned"
-
 ["minimax/minimax-m2.1"]
 model = "minimax/minimax-m2.1"
 pin = "pinned"
@@ -798,16 +794,8 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
-["mistralai/mistral-large"]
-model = "mistralai/mistral-large"
-pin = "pinned"
-
 ["mistralai/mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
-pin = "pinned"
-
-["mistralai/mistral-medium-3"]
-model = "mistralai/mistral-medium-3"
 pin = "pinned"
 
 ["mistralai/mistral-medium-3.5"]
@@ -820,10 +808,6 @@ pin = "pinned"
 
 ["mistralai/mistral-nemo-instruct-2407"]
 model = "mistralai/mistral-nemo"
-pin = "pinned"
-
-["mistralai/mistral-saba"]
-model = "mistralai/mistral-saba"
 pin = "pinned"
 
 ["mistralai/mistral-small-24b-instruct-2501"]
@@ -844,18 +828,6 @@ pin = "pinned"
 
 ["mistralai/mistral-small-4-119b-2603:thinking"]
 model = "mistralai/mistral-small-2603"
-pin = "pinned"
-
-["mistralai/mixtral-8x22b-instruct-v0.1"]
-model = "mistralai/mixtral-8x22b-instruct"
-pin = "pinned"
-
-["moondream/moondream3-preview"]
-model = "moondream/moondream3-preview"
-pin = "pinned"
-
-["moondream/moondream3.1-9b-a2b"]
-model = "moondream/moondream3.1-9b-a2b"
 pin = "pinned"
 
 ["moonshotai/Kimi-K2-Instruct-0905"]
@@ -896,10 +868,6 @@ pin = "pinned"
 
 ["moonshotai/kimi-k3.1-pro-highspeed"]
 model = "moonshotai/kimi-k3.1-pro-highspeed"
-pin = "pinned"
-
-["nex-agi/nex-n2.6"]
-model = "nex-agi/nex-n2.6"
 pin = "pinned"
 
 ["nvidia/Llama-3.1-Nemotron-70B-Instruct-HF"]
@@ -966,20 +934,8 @@ pin = "pinned"
 model = "openai/gpt-4o-mini"
 pin = "pinned"
 
-["openai/gpt-5"]
-model = "openai/gpt-5"
-pin = "pinned"
-
 ["openai/gpt-5-mini"]
 model = "openai/gpt-5-mini"
-pin = "pinned"
-
-["openai/gpt-5-nano"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
-["openai/gpt-5-pro"]
-model = "openai/gpt-5-pro"
 pin = "pinned"
 
 ["openai/gpt-5.1"]
@@ -1120,6 +1076,10 @@ model = "openai/gpt-6.2-sol"
 pin = "pinned"
 mode = "pro"
 
+["openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
@@ -1134,10 +1094,6 @@ pin = "pinned"
 
 ["openai/o1"]
 model = "openai/o1"
-pin = "pinned"
-
-["openai/o3"]
-model = "openai/o3"
 pin = "pinned"
 
 ["orca/orcacyber-flash-1.0"]
@@ -1246,10 +1202,6 @@ pin = "pinned"
 
 ["qwen/qwen3-235b-a22b-instruct-2507"]
 model = "qwen/qwen3-235b-a22b-2507"
-pin = "pinned"
-
-["qwen/qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
 pin = "pinned"
 
 ["qwen/qwen3-30b-a3b"]

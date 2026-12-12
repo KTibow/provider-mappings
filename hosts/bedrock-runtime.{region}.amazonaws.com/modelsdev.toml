@@ -346,6 +346,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["global.openai.gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["global.xai.grok-4.6"]
 model = "x-ai/grok-4.6"
 pin = "pinned"
@@ -748,6 +752,10 @@ pin = "pinned"
 
 ["us.openai.gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["us.openai.gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["us.writer.palmyra-x4-v1:0"]

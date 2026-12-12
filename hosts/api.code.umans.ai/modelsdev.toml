@@ -18,6 +18,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["umans-ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["umans-flash"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"

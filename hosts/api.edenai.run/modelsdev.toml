@@ -450,6 +450,10 @@ pin = "pinned"
 model = "openai/gpt-6-luna"
 pin = "pinned"
 
+["gpt-6-luna-healthcare"]
+model = "openai/gpt-6-luna-healthcare"
+pin = "pinned"
+
 ["gpt-6-sol"]
 model = "openai/gpt-6-sol"
 pin = "pinned"
@@ -464,6 +468,10 @@ pin = "pinned"
 
 ["gpt-6.1-terra"]
 model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
+["gpt-6.1-terra-healthcare"]
+model = "openai/gpt-6.1-terra-healthcare"
 pin = "pinned"
 
 ["gpt-6.2-astra"]
@@ -484,6 +492,10 @@ pin = "pinned"
 
 ["gpt-6.3-astra"]
 model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
+["gpt-6.3-astra-healthcare"]
+model = "openai/gpt-6.3-astra-healthcare"
 pin = "pinned"
 
 ["gpt-oss-120b"]
@@ -788,14 +800,6 @@ pin = "pinned"
 
 ["nova-pro"]
 model = "amazon/nova-pro-v1"
-pin = "pinned"
-
-["o3"]
-model = "openai/o3"
-pin = "pinned"
-
-["o3-pro"]
-model = "openai/o3-pro"
 pin = "pinned"
 
 ["palmyra-vision-7b"]

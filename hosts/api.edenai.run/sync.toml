@@ -415,15 +415,7 @@ pin = "pinned"
 model = "openai/gpt-5"
 pin = "pinned"
 
-["gpt-5-2025-08-07"]
-model = "openai/gpt-5"
-pin = "pinned"
-
 ["gpt-5-mini"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
-["gpt-5-mini-2025-08-07"]
 model = "openai/gpt-5-mini"
 pin = "pinned"
 
@@ -431,15 +423,7 @@ pin = "pinned"
 model = "openai/gpt-5-nano"
 pin = "pinned"
 
-["gpt-5-nano-2025-08-07"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
 ["gpt-5-pro"]
-model = "openai/gpt-5-pro"
-pin = "pinned"
-
-["gpt-5-pro-2025-10-06"]
 model = "openai/gpt-5-pro"
 pin = "pinned"
 
@@ -1025,22 +1009,6 @@ pin = "pinned"
 
 ["nova-micro"]
 model = "amazon/nova-micro-v1"
-pin = "pinned"
-
-["o3"]
-model = "openai/o3"
-pin = "pinned"
-
-["o3-2025-04-16"]
-model = "openai/o3"
-pin = "pinned"
-
-["o3-pro"]
-model = "openai/o3-pro"
-pin = "pinned"
-
-["o3-pro-2025-06-10"]
-model = "openai/o3-pro"
 pin = "pinned"
 
 ["open-mixtral-8x22b"]

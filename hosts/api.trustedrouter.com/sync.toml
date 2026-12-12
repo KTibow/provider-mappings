@@ -183,8 +183,20 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
+["cloudflare/clef"]
+model = "cloudflare/clef"
+pin = "pinned"
+
+["cloudflare/clef-2"]
+model = "cloudflare/clef-2"
+pin = "pinned"
+
 ["cloudflare/clef-flash"]
 model = "cloudflare/clef-flash"
+pin = "pinned"
+
+["cloudflare/clef-omni"]
+model = "cloudflare/clef-omni"
 pin = "pinned"
 
 ["coder3101/gemma-4-31b-it-heretic"]
@@ -237,6 +249,10 @@ pin = "pinned"
 
 ["cohere/rerank-5-pro"]
 model = "cohere/rerank-5-pro"
+pin = "pinned"
+
+["coralbricks/amazon-ergo-1.0"]
+model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["coralbricks/deepseek-v4.1-flash"]
@@ -391,6 +407,26 @@ pin = "pinned"
 model = "fireworks/ember-1"
 pin = "pinned"
 
+["fireworks/qwen3-reranker-8b"]
+model = "qwen/qwen3-reranker-8b"
+pin = "pinned"
+
+["fish-audio/drama-3"]
+model = "fish-audio/drama-3"
+pin = "pinned"
+
+["fish-audio/s2-pro"]
+model = "fish-audio/s2-pro"
+pin = "pinned"
+
+["fish-audio/s2.1-pro"]
+model = "fish-audio/s2.1-pro"
+pin = "pinned"
+
+["fish-audio/s3-pro"]
+model = "fish-audio/s3-pro"
+pin = "pinned"
+
 ["fish-audio/transcribe-1-pro"]
 model = "fish-audio/transcribe-1-pro"
 pin = "pinned"
@@ -419,12 +455,24 @@ pin = "pinned"
 model = "google/gemini-2.5-flash-lite"
 pin = "pinned"
 
+["google/gemini-2.5-flash-tts"]
+model = "google/gemini-2.5-flash-tts"
+pin = "pinned"
+
 ["google/gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
 pin = "pinned"
 
+["google/gemini-2.5-pro-tts"]
+model = "google/gemini-2.5-pro-tts"
+pin = "pinned"
+
 ["google/gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
+pin = "pinned"
+
+["google/gemini-3-pro-image"]
+model = "google/gemini-3-pro-image"
 pin = "pinned"
 
 ["google/gemini-3.1-flash-image"]
@@ -437,6 +485,14 @@ pin = "pinned"
 
 ["google/gemini-3.1-flash-lite"]
 model = "google/gemini-3.1-flash-lite"
+pin = "pinned"
+
+["google/gemini-3.1-flash-lite-image"]
+model = "google/gemini-3.1-flash-lite-image"
+pin = "pinned"
+
+["google/gemini-3.1-flash-tts-preview"]
+model = "google/gemini-3.1-flash-tts-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-pro-preview"]

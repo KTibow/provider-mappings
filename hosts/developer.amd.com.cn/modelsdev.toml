@@ -22,6 +22,10 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["Hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+
 ["MiMo-V2.6-Flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"

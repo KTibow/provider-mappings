@@ -23,6 +23,10 @@ pin = "pinned"
 model = "radixark/daisyrose-27b"
 pin = "pinned"
 
+["google/gemma-3-12b-it"]
+model = "google/gemma-3-12b-it"
+pin = "pinned"
+
 ["google/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
 pin = "pinned"

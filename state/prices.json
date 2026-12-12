@@ -1355,11 +1355,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1017": {
   "cheapest": {
-   "cache_read": 0.0013,
+   "cache_read": 0.006,
    "host": "router.huggingface.co",
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "input": 0.026,
-   "output": 0.26
+   "input": 0.08,
+   "output": 0.1
   },
   "official": {
    "cache_read": 0.003,
@@ -3032,11 +3032,11 @@
  },
  "mistralai/mistral-large": {
   "cheapest": {
-   "cache_read": 0.2,
-   "host": "nano-gpt.com",
+   "cache_read": 0.2116,
+   "host": "api.aimlapi.com",
    "id": "mistralai/mistral-large",
-   "input": 2.006,
-   "output": 6.001
+   "input": 2.116,
+   "output": 6.348
   }
  },
  "mistralai/mistral-large-2407": {
@@ -3122,15 +3122,6 @@
    "output": 0.03
   }
  },
- "mistralai/mistral-saba": {
-  "cheapest": {
-   "cache_read": 0.09945,
-   "host": "nano-gpt.com",
-   "id": "mistralai/mistral-saba",
-   "input": 0.1989,
-   "output": 0.595
-  }
- },
  "mistralai/mistral-small-24b-instruct-2501": {
   "cheapest": {
    "host": "ai-gateway.kilo.ai",
@@ -3169,15 +3160,6 @@
    "id": "mistralai/mistral-small-3.2-24b-instruct",
    "input": 0.06,
    "output": 0.16
-  }
- },
- "mistralai/mixtral-8x22b-instruct": {
-  "cheapest": {
-   "cache_read": 0.2,
-   "host": "nano-gpt.com",
-   "id": "mistralai/mixtral-8x22b-instruct-v0.1",
-   "input": 2,
-   "output": 6
   }
  },
  "mistralai/mixtral-8x7b-instruct-v0.1": {
@@ -3234,24 +3216,6 @@
    "id": "mixedbread/toast-1",
    "input": 0.3,
    "output": 0.72
-  }
- },
- "moondream/moondream3-preview": {
-  "cheapest": {
-   "cache_read": 0.15,
-   "host": "nano-gpt.com",
-   "id": "moondream/moondream3-preview",
-   "input": 0.3,
-   "output": 2.5
-  }
- },
- "moondream/moondream3.1-9b-a2b": {
-  "cheapest": {
-   "cache_read": 0.15,
-   "host": "nano-gpt.com",
-   "id": "moondream/moondream3.1-9b-a2b",
-   "input": 0.3,
-   "output": 2.5
   }
  },
  "moonshotai/kimi-k2": {
@@ -3458,15 +3422,6 @@
    "id": "nex-agi/Nex-N2-Pro",
    "input": 0.5,
    "output": 2.5
-  }
- },
- "nex-agi/nex-n2.6": {
-  "cheapest": {
-   "cache_read": 0.03,
-   "host": "nano-gpt.com",
-   "id": "nex-agi/nex-n2.6",
-   "input": 0.15,
-   "output": 0.5
   }
  },
  "nousresearch/hermes-2-pro-llama-3-8b": {
@@ -3763,13 +3718,6 @@
    "id": "openai/gpt-5",
    "input": 1.0625,
    "output": 8.5
-  },
-  "official": {
-   "cache_read": 0.125,
-   "host": "api.openai.com",
-   "id": "gpt-5",
-   "input": 1.25,
-   "output": 10
   }
  },
  "openai/gpt-5-codex": {
@@ -3787,13 +3735,6 @@
    "id": "gpt-5-mini",
    "input": 0.04,
    "output": 0.29
-  },
-  "official": {
-   "cache_read": 0.025,
-   "host": "api.openai.com",
-   "id": "gpt-5-mini",
-   "input": 0.25,
-   "output": 2
   }
  },
  "openai/gpt-5-nano": {
@@ -3803,13 +3744,6 @@
    "id": "openai/gpt-5-nano",
    "input": 0.0425,
    "output": 0.34
-  },
-  "official": {
-   "cache_read": 0.005,
-   "host": "api.openai.com",
-   "id": "gpt-5-nano",
-   "input": 0.05,
-   "output": 0.4
   }
  },
  "openai/gpt-5-pro": {
@@ -3818,12 +3752,6 @@
    "id": "openai/gpt-5-pro",
    "input": 13.6364,
    "output": 109.0909
-  },
-  "official": {
-   "host": "api.openai.com",
-   "id": "gpt-5-pro",
-   "input": 15,
-   "output": 120
   }
  },
  "openai/gpt-5-search-api": {
@@ -4157,6 +4085,24 @@
    "output": 0.5
   }
  },
+ "openai/gpt-6-luna-healthcare": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "cache_write": 0.125,
+   "host": "api.edenai.run",
+   "id": "gpt-6-luna-healthcare",
+   "input": 0.1,
+   "output": 0.5
+  },
+  "official": {
+   "cache_read": 0.01,
+   "cache_write": 0.125,
+   "host": "api.openai.com",
+   "id": "gpt-6-luna-healthcare",
+   "input": 0.1,
+   "output": 0.5
+  }
+ },
  "openai/gpt-6-sol": {
   "cheapest": {
    "cache_read": 0.01231,
@@ -4223,6 +4169,24 @@
    "cache_write": 1.25,
    "host": "api.openai.com",
    "id": "gpt-6.1-terra",
+   "input": 1,
+   "output": 5
+  }
+ },
+ "openai/gpt-6.1-terra-healthcare": {
+  "cheapest": {
+   "cache_read": 0.05,
+   "cache_write": 1.25,
+   "host": "api.edenai.run",
+   "id": "gpt-6.1-terra-healthcare",
+   "input": 1,
+   "output": 5
+  },
+  "official": {
+   "cache_read": 0.05,
+   "cache_write": 1.25,
+   "host": "api.openai.com",
+   "id": "gpt-6.1-terra-healthcare",
    "input": 1,
    "output": 5
   }
@@ -4297,10 +4261,28 @@
  },
  "openai/gpt-6.3-astra": {
   "cheapest": {
+   "cache_read": 0.3889,
+   "cache_write": 7.78,
+   "host": "kenari.id",
+   "id": "gpt-6-3-astra",
+   "input": 7.78,
+   "output": 38.89
+  },
+  "official": {
    "cache_read": 0.4,
    "cache_write": 10,
-   "host": "ai-gateway.kilo.ai",
-   "id": "openai/gpt-6.3-astra",
+   "host": "api.openai.com",
+   "id": "gpt-6.3-astra",
+   "input": 8,
+   "output": 40
+  }
+ },
+ "openai/gpt-6.3-astra-healthcare": {
+  "cheapest": {
+   "cache_read": 0.4,
+   "cache_write": 10,
+   "host": "api.edenai.run",
+   "id": "gpt-6.3-astra-healthcare",
    "input": 8,
    "output": 40
   },
@@ -4308,7 +4290,7 @@
    "cache_read": 0.4,
    "cache_write": 10,
    "host": "api.openai.com",
-   "id": "gpt-6.3-astra",
+   "id": "gpt-6.3-astra-healthcare",
    "input": 8,
    "output": 40
   }
@@ -4457,13 +4439,6 @@
    "id": "openai/o3",
    "input": 1.8182,
    "output": 7.2727
-  },
-  "official": {
-   "cache_read": 0.5,
-   "host": "api.openai.com",
-   "id": "o3",
-   "input": 2,
-   "output": 8
   }
  },
  "openai/o3-deep-research": {
@@ -4489,12 +4464,6 @@
    "id": "openai/o3-pro",
    "input": 18.1818,
    "output": 72.7273
-  },
-  "official": {
-   "host": "api.openai.com",
-   "id": "o3-pro",
-   "input": 20,
-   "output": 80
   }
  },
  "openai/o4-mini": {
@@ -5083,11 +5052,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.03825,
+   "cache_read": 0.035,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.0425,
-   "output": 0.0625
+   "input": 0.039,
+   "output": 0.058
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5482,14 +5451,6 @@
    "output": 0.05
   }
  },
- "sao10k/l3.1-euryale-70b": {
-  "cheapest": {
-   "host": "api.deepinfra.com",
-   "id": "Sao10K/L3.1-70B-Euryale-v2.2",
-   "input": 0.85,
-   "output": 0.85
-  }
- },
  "sao10k/l3.3-euryale-70b": {
   "cheapest": {
    "cache_read": 0.2465,
@@ -5842,6 +5803,22 @@
    "cache_read": 0.015,
    "host": "tinker.thinkingmachines.dev",
    "id": "thinkingmachines/Inkling-2-Mini",
+   "input": 0.15,
+   "output": 0.5
+  }
+ },
+ "thinkingmachines/inkling-2-mini-base": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "tinker.thinkingmachines.dev",
+   "id": "thinkingmachines/Inkling-2-Mini-Base",
+   "input": 0.15,
+   "output": 0.5
+  },
+  "official": {
+   "cache_read": 0.015,
+   "host": "tinker.thinkingmachines.dev",
+   "id": "thinkingmachines/Inkling-2-Mini-Base",
    "input": 0.15,
    "output": 0.5
   }

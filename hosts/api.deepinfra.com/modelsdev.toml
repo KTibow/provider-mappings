@@ -98,10 +98,6 @@ pin = "pinned"
 model = "radixark/daisyrose-27b"
 pin = "pinned"
 
-["Sao10K/L3.1-70B-Euryale-v2.2"]
-model = "sao10k/l3.1-euryale-70b"
-pin = "pinned"
-
 ["XiaomiMiMo/MiMo-V2.6-Flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -176,10 +172,6 @@ pin = "pinned"
 
 ["google/gemma-4-31B-it"]
 model = "google/gemma-4-31b-it"
-pin = "pinned"
-
-["ibm-granite/granite-4.2-8b"]
-model = "ibm-granite/granite-4.2-8b"
 pin = "pinned"
 
 ["inclusionAI/Ling-3.0-flash"]

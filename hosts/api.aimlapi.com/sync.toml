@@ -1171,10 +1171,6 @@ pin = "pinned"
 model = "openai/gpt-4o-transcribe"
 pin = "pinned"
 
-["openai/gpt-5"]
-model = "openai/gpt-5"
-pin = "pinned"
-
 ["openai/gpt-5-1"]
 model = "openai/gpt-5.1"
 pin = "pinned"
@@ -1185,10 +1181,6 @@ pin = "pinned"
 
 ["openai/gpt-5-2-pro"]
 model = "openai/gpt-5.2-pro"
-pin = "pinned"
-
-["openai/gpt-5-2025-08-07"]
-model = "openai/gpt-5"
 pin = "pinned"
 
 ["openai/gpt-5-3-codex"]
@@ -1217,26 +1209,6 @@ pin = "pinned"
 
 ["openai/gpt-5-image-mini"]
 model = "openai/gpt-5-image-mini"
-pin = "pinned"
-
-["openai/gpt-5-mini"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
-["openai/gpt-5-mini-2025-08-07"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
-["openai/gpt-5-nano"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
-["openai/gpt-5-nano-2025-08-07"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
-["openai/gpt-5-pro"]
-model = "openai/gpt-5-pro"
 pin = "pinned"
 
 ["openai/gpt-5.1-2025-11-13"]
@@ -1417,10 +1389,6 @@ pin = "pinned"
 
 ["openai/gpt-oss-safeguard-20b"]
 model = "openai/gpt-oss-safeguard-20b"
-pin = "pinned"
-
-["openai/o3-2025-04-16"]
-model = "openai/o3"
 pin = "pinned"
 
 ["openai/o3-pro"]

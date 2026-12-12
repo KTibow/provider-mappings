@@ -458,6 +458,10 @@ model = "openai/gpt-6.2-sol"
 pin = "pinned"
 mode = "pro"
 
+["openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["x-ai/grok-4.3"]
 model = "x-ai/grok-4.3"
 pin = "pinned"

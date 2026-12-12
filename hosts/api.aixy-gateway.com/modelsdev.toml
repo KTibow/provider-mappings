@@ -2,6 +2,22 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["alibaba/qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["alibaba/qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+
+["alibaba/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["alibaba/qwen4-max"]
+model = "qwen/qwen4-max"
+pin = "pinned"
+
 ["anthropic/claude-fable-5-1"]
 model = "anthropic/claude-fable-5.1"
 pin = "pinned"
@@ -16,6 +32,14 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["deepseek/deepseek-flash"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
 ["gemini/gemini-3.8-flash"]

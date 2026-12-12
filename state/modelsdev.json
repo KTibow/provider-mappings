@@ -269,7 +269,6 @@
     ],
     "api.deepinfra.com": [
       "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
-      "Sao10K/L3-8B-Lunaris-v1-Turbo",
       "google/gemma-4-31B-it-Ultra",
       "google/gemma-4-31B-it-turbo",
       "meta-llama/Llama-3.3-70B-Instruct-Turbo",
@@ -665,10 +664,6 @@
     "api.x.ai": [
       "grok-4.20-0309-non-reasoning"
     ],
-    "api.z.ai": [
-      "glm-5.2-highspeed",
-      "glm-5.3-highspeed"
-    ],
     "api.zeldoc.ai": [
       "zdev"
     ],
@@ -1009,7 +1004,6 @@
       "big-pickle",
       "cat-jam-free",
       "crouton-alpha-free",
-      "deepseek-v4.1-flash-fast",
       "deepseek-v4.1-flash-ultra-fast",
       "exo-free",
       "fledge-alpha-free",
@@ -1143,6 +1137,10 @@
     "{resource}.services.ai.azure.com": [
       "cohere-embed-v3-english",
       "cohere-embed-v3-multilingual"
+    ],
+    "{workspace}.cloud.databricks.com": [
+      "databricks-deepseek-v4-1-flash-1017-fast",
+      "databricks-kimi-k3-1-pro-fast"
     ]
   }
 }

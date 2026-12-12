@@ -114,7 +114,7 @@ quant = "fp8"
 ["Qwen/Qwen4-35B-A3B"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
-quant = "bf16"
+quant = "fp4"
 
 ["RadixArk/DaisyRose-27B"]
 model = "radixark/daisyrose-27b"

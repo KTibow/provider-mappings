@@ -259,22 +259,6 @@ pin = "pinned"
 model = "openai/gpt-4o-transcribe"
 pin = "pinned"
 
-["gpt-5"]
-model = "openai/gpt-5"
-pin = "pinned"
-
-["gpt-5-mini"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
-["gpt-5-nano"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
-["gpt-5-pro"]
-model = "openai/gpt-5-pro"
-pin = "pinned"
-
 ["gpt-5.1"]
 model = "openai/gpt-5.1"
 pin = "pinned"
@@ -405,14 +389,6 @@ pin = "pinned"
 
 ["lyria-3-pro-preview"]
 model = "google/lyria-3-pro-preview"
-pin = "pinned"
-
-["o3"]
-model = "openai/o3"
-pin = "pinned"
-
-["o3-pro"]
-model = "openai/o3-pro"
 pin = "pinned"
 
 ["openrouter/aion-labs/aion-2.0"]
@@ -1491,6 +1467,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
 pin = "pinned"
 
+["openrouter/nvidia/nemotron-3.5-embed-1b"]
+model = "nvidia/nemotron-3.5-embed-1b"
+pin = "pinned"
+
 ["openrouter/nvidia/nemotron-3.5-lightning"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
@@ -1555,20 +1535,12 @@ pin = "pinned"
 model = "openai/gpt-5"
 pin = "pinned"
 
-["openrouter/openai/gpt-5-image"]
-model = "openai/gpt-5-image"
-pin = "pinned"
-
 ["openrouter/openai/gpt-5-mini"]
 model = "openai/gpt-5-mini"
 pin = "pinned"
 
 ["openrouter/openai/gpt-5-nano"]
 model = "openai/gpt-5-nano"
-pin = "pinned"
-
-["openrouter/openai/gpt-5-pro"]
-model = "openai/gpt-5-pro"
 pin = "pinned"
 
 ["openrouter/openai/gpt-5.1"]
@@ -1721,6 +1693,10 @@ model = "openai/gpt-6.2-sol"
 pin = "pinned"
 mode = "pro"
 
+["openrouter/openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["openrouter/openai/gpt-audio"]
 model = "openai/gpt-audio"
 pin = "pinned"
@@ -1763,14 +1739,6 @@ pin = "pinned"
 
 ["openrouter/openai/gpt-transcribe"]
 model = "openai/gpt-transcribe"
-pin = "pinned"
-
-["openrouter/openai/o3"]
-model = "openai/o3"
-pin = "pinned"
-
-["openrouter/openai/o3-pro"]
-model = "openai/o3-pro"
 pin = "pinned"
 
 ["openrouter/openai/text-embedding-3-large"]
@@ -2299,10 +2267,6 @@ pin = "pinned"
 
 ["openrouter/tencent/hy-world-2.1-panorama"]
 model = "tencent/hy-world-2.1-panorama"
-pin = "pinned"
-
-["openrouter/tencent/hy3"]
-model = "tencent/hy3"
 pin = "pinned"
 
 ["openrouter/tencent/hy4"]
