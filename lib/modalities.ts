@@ -12,6 +12,7 @@
  * it is a vote and never fills in a model OpenRouter already describes.
  */
 import type { Listed } from './hostsync.ts'
+import { variantRoot, type Registry } from './models.ts'
 
 export interface Modalities {
   input: string[]
@@ -75,6 +76,49 @@ export function specModalities(m: Listed): Modalities | undefined {
     case 'embedding': return modalities(['text'], ['embeddings'])
     default: return undefined
   }
+}
+
+/**
+ * A list that says what an entry does as "<input>-to-<output>" (fal's
+ * `metadata.category`, WaveSpeed's `type`: "image-to-video", "text-to-speech"),
+ * or as a kind ("llm", "vision"). A prompt goes in with whatever else does.
+ * "text-to-speech" is audio out, like OpenRouter's word for it.
+ */
+export function categoryModalities(category: unknown): Modalities | undefined {
+  const c = String(category ?? '').trim().toLowerCase()
+  const m = /^([a-z]+)-to-([a-z]+)$/.exec(c)
+  if (m) {
+    const from = { reference: 'image', speech: 'audio' }[m[1]!] ?? m[1]!
+    return modalities([from, ...(from === 'text' ? [] : ['text'])], [{ speech: 'audio' }[m[2]!] ?? m[2]!])
+  }
+  if (c === 'llm') return modalities(['text'], ['text'])
+  if (c === 'vision') return modalities(['image', 'text'], ['text'])
+  return undefined
+}
+
+/**
+ * True when a list says an entry returns an image, a video or audio, and
+ * OpenRouter says the model returns none of them: the id is an endpoint of
+ * another kind than the model ("o3/pro" on a video host is not OpenRouter's
+ * o3-pro). A list that says "text" says nothing here: OpenAI-compatible lists
+ * call embeddings, rerank and speech "text" as well.
+ */
+export function disjointOutput(claim: Modalities | undefined, output: unknown): boolean {
+  const media = claim?.output.filter((o) => o !== 'text') ?? []
+  if (!media.length || !Array.isArray(output) || !output.length) return false
+  const own = output.map(outputWord)
+  return media.every((o) => !own.includes(o))
+}
+
+/**
+ * What a model returns, as this repo publishes it: OpenRouter's word for it
+ * (in the words used here), else what most hosts that serve it say (the vote
+ * over every claim, "model -> host -> claim"). Undefined when neither says.
+ */
+export function publishedOutput(reg: Registry, claims: Claims, model: string): string[] | undefined {
+  const root = variantRoot(model)
+  if (reg.describes(root)) return (reg.catalog[root]?.output ?? []).map(outputWord)
+  return vote(Object.values(claims[root] ?? {}).map(decode))?.output
 }
 
 /** state/modalities-<source>.json: model id -> host -> claim, as "image,text>video". */

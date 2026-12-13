@@ -1,0 +1,11 @@
+# Hand-maintained mappings for api.wavespeed.ai; highest precedence.
+# Checked against the website's list (https://wavespeed.ai/api/models).
+
+# WaveSpeed's "seedream-v4" is Seedream 4.0 ("Seedream 4.0 by is a
+# state-of-the-art image generation model ..."; 4.5 has its own ids beside it),
+# so its edit endpoint is 4.0's. The alias "seedream-v4-edit" is Venice's
+# "Seedream V4.5" edit (hosts/api.venice.ai/manual.toml), which the loose match
+# on "<model>/edit" would otherwise file it under.
+["bytedance/seedream-v4/edit"]
+model = "bytedance-seed/seedream-4.0:edit"
+pin = "pinned"

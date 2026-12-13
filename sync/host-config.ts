@@ -4,11 +4,11 @@
  * what that can't work out by itself:
  *   - `models`: the list URL, when it isn't <base>/models for a reported base URL
  *     (or the host isn't in models.dev or OpenRouter at all);
- *   - `hints`, `include`, `pin`, `quant`, `list`: quirks of a host's list
- *     (see lib/hostsync.ts).
+ *   - `next`, `hints`, `include`, `pin`, `quant`, `list`, `modalities`: quirks
+ *     of a host's list (see lib/hostsync.ts).
  */
-import { defaults, type HostConfig, type Listed } from '../lib/hostsync.ts'
-import { listedModalities, specModalities } from '../lib/modalities.ts'
+import { defaults, nextCursor, nextPage, type HostConfig, type Listed } from '../lib/hostsync.ts'
+import { categoryModalities, listedModalities, specModalities } from '../lib/modalities.ts'
 import { OPERATIONS, operationOf } from '../lib/models.ts'
 
 /**
@@ -142,6 +142,30 @@ const config: Record<string, HostConfig> = {
     models: 'https://api.sandbase.ai/api/models',
     list: (r) => defaults.list(r).map((m) => ({ ...m, id: m.name })),
     include: (m) => m.type === 'llm' || m.type === 'embedding',
+  },
+
+  // fal's queue API takes the path after fal.run/ as the model id. Its list is
+  // the model gallery's (https://fal.ai/models), which the site's API serves
+  // without a key: `endpoint_id` is that path, 100 entries a page, "limit=500"
+  // the most one page gives, the rest behind "cursor". "kind": "training"
+  // entries train a LoRA; they are not models to call.
+  'fal.run': {
+    models: 'https://api.fal.ai/v1/models?limit=500',
+    next: nextCursor,
+    list: (r) => ((r as { models?: Listed[] }).models ?? []).map((m) => ({ ...m, id: m.endpoint_id })),
+    include: (m) => (m.metadata as { kind?: unknown } | undefined)?.kind !== 'training',
+    modalities: (m) => categoryModalities((m.metadata as { category?: unknown } | undefined)?.category),
+  },
+
+  // The API's own /api/v3/models needs a key; the website publishes the same
+  // list (https://wavespeed.ai/models) without one, 200 entries a page at
+  // most. `model_name` is the path after /api/v3/ that the API is called with;
+  // `type` says what the model does ("text-to-video", "image-to-video", ...).
+  'api.wavespeed.ai': {
+    models: 'https://wavespeed.ai/api/models?page=1&page_size=200',
+    next: nextPage,
+    list: (r) => ((r as { items?: Listed[] }).items ?? []).map((m) => ({ ...m, id: m.model_name })),
+    modalities: (m) => categoryModalities(m.type),
   },
 }
 

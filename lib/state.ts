@@ -51,6 +51,13 @@ export const readPrices = (): Prices => (fs.existsSync(PRICES_FILE) ? (JSON.pars
  */
 export const claimsFile = (source: 'hosts' | 'modelsdev') => path.join(STATE_DIR, `modalities-${source}.json`)
 export const readClaims = (source: 'hosts' | 'modelsdev'): Claims => (fs.existsSync(claimsFile(source)) ? (JSON.parse(fs.readFileSync(claimsFile(source), 'utf8')) as Claims) : {})
+/** Every claim, as the build and the host sync read them: for one model and host, the host sync's word over models.dev's. */
+export function allClaims(): Claims {
+  const out: Claims = readClaims('modelsdev')
+  for (const [model, byHost] of Object.entries(readClaims('hosts'))) out[model] = { ...out[model], ...byHost }
+  return out
+}
+
 export function writeClaims(source: 'hosts' | 'modelsdev', claims: Claims) {
   const out: Claims = {}
   for (const model of Object.keys(claims).sort(byKey)) {

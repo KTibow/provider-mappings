@@ -25,37 +25,59 @@
  "alibaba/happyhorse-1.0:image-to-video": {
   "api.opper.ai": "image,text>video",
   "api.uncensored.com": "image,text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "alibaba/happyhorse-1.0:reference-to-video": {
   "api.opper.ai": "image,text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "alibaba/happyhorse-1.1:image-to-video": {
   "api.opper.ai": "image,text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "alibaba/happyhorse-1.1:reference-to-video": {
   "api.opper.ai": "image,text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "alibaba/happywan-prime:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "alibaba/happywan-prime:reference-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "alibaba/happywan:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "alibaba/happywan:reference-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "alibaba/wan-2.2-a14b": {
+  "fal.run": "text>video"
+ },
+ "alibaba/wan-2.2-a14b:image-to-video": {
+  "fal.run": "image,text>video"
  },
  "alibaba/wan-2.5-preview": {
-  "api.venice.ai": "audio,text>video"
+  "api.venice.ai": "audio,text>video",
+  "fal.run": "text>video"
  },
  "alibaba/wan-2.5-preview:image-to-video": {
-  "api.venice.ai": "audio,image,text>video"
+  "api.venice.ai": "audio,image,text>video",
+  "fal.run": "image,text>video"
  },
  "alibaba/wan-2.6-flash:image-to-video": {
   "api.uncensored.com": "image,text>video",
@@ -68,18 +90,21 @@
   "api.meganova.ai": "text>video",
   "api.opper.ai": "audio,image,text>video",
   "api.uncensored.com": "image,text>video",
-  "api.venice.ai": "audio,image,text>video"
+  "api.venice.ai": "audio,image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "alibaba/wan-2.6:reference-to-video": {
   "api.meganova.ai": "text>video",
-  "api.opper.ai": "image,text,video>video"
+  "api.opper.ai": "image,text,video>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "alibaba/wan-2.7-image": {
   "api.empiriolabs.ai": "image,text>image",
   "api.llmgateway.io": "image,text>image,text",
   "api.poe.com": "text>image",
   "api.uncensored.com": "text>image",
-  "api.venice.ai": "text>image"
+  "api.venice.ai": "text>image",
+  "api.wavespeed.ai": "text>image"
  },
  "alibaba/wan-2.7-pro-image": {
   "api.venice.ai": "text>image"
@@ -93,11 +118,15 @@
  "alibaba/wan-2.7:image-to-video": {
   "api.opper.ai": "audio,image,text,video>video",
   "api.uncensored.com": "image,text>video",
-  "api.venice.ai": "audio,image,text>video"
+  "api.venice.ai": "audio,image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "alibaba/wan-2.7:reference-to-video": {
   "api.opper.ai": "audio,image,text,video>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "alibaba/wan-3.0-prime-pro": {
   "api.venice.ai": "text>video"
@@ -109,10 +138,14 @@
   "api.venice.ai": "image,text>video"
  },
  "alibaba/wan-3.0-prime:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "alibaba/wan-3.0-prime:reference-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "text,video>video"
  },
  "alibaba/wan-3.0-pro": {
   "api.venice.ai": "text>video"
@@ -124,16 +157,22 @@
   "api.venice.ai": "image,text>video"
  },
  "alibaba/wan-3.0:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "alibaba/wan-3.0:reference-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "text,video>video"
  },
  "alibaba/z-image-turbo": {
   "api.llmgateway.io": "text>image",
   "api.meganova.ai": "text>image",
   "api.uncensored.com": "text>image",
   "api.venice.ai": "text>image",
+  "api.wavespeed.ai": "text>image",
+  "fal.run": "text>image",
   "go.fastrouter.ai": "text>image",
   "nokeep.ai": "text>image",
   "router-api.0g.ai": "text>image"
@@ -152,11 +191,34 @@
   "api.uncensored.com": "image,text>text",
   "api.venice.ai": "image,text>text"
  },
+ "black-forest-labs/flux-3-1-image:edit": {
+  "api.wavespeed.ai": "image,text>image"
+ },
+ "black-forest-labs/flux-3-1-video:image-to-video": {
+  "api.wavespeed.ai": "image,text>video"
+ },
+ "black-forest-labs/flux-3-1-video:reference-to-video": {
+  "api.wavespeed.ai": "image,text>video"
+ },
  "black-forest-labs/flux-3-image:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image"
+ },
+ "black-forest-labs/flux.2-flex:edit": {
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
+ },
+ "black-forest-labs/flux.2-klein-4b:edit": {
+  "api.wavespeed.ai": "image,text>image"
  },
  "black-forest-labs/flux.2-max:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
+ },
+ "black-forest-labs/flux.2-pro:edit": {
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "bytedance-seed/seed-2.0-code": {
   "api.empiriolabs.ai": "file,image,text,video>text",
@@ -176,60 +238,102 @@
   "api.llmgateway.io": "text>image,text",
   "api.opper.ai": "image,text>image",
   "api.poe.com": "text>image",
+  "api.wavespeed.ai": "text>image",
+  "fal.run": "text>image",
   "go.fastrouter.ai": "text>image"
  },
+ "bytedance-seed/seedream-4.0:edit": {
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
+ },
  "bytedance-seed/seedream-4.5:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
+ },
+ "bytedance-seed/seedream-5-0-flash:edit": {
+  "api.wavespeed.ai": "image,text>image"
  },
  "bytedance-seed/seedream-5-0-lite:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image"
  },
  "bytedance-seed/seedream-5-0-pro:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image"
  },
  "bytedance-seed/seedream-5-5:edit": {
   "api.uncensored.com": "image,text>image",
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "bytedance/seedance-1.5-pro": {
+  "api.wavespeed.ai": "text>video",
   "go.fastrouter.ai": "image,text>video"
+ },
+ "bytedance/seedance-1.5-pro:image-to-video": {
+  "api.wavespeed.ai": "image,text>video"
  },
  "bytedance/seedance-2.0-fast:image-to-video": {
   "api.uncensored.com": "image,text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "bytedance/seedance-2.0-fast:reference-to-video": {
-  "api.venice.ai": "audio,image,text>video"
+  "api.venice.ai": "audio,image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "bytedance/seedance-2.0-mini:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "bytedance/seedance-2.0-mini:reference-to-video": {
-  "api.venice.ai": "audio,image,text>video"
+  "api.venice.ai": "audio,image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "bytedance/seedance-2.0:image-to-video": {
   "api.uncensored.com": "image,text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "bytedance/seedance-2.0:reference-to-video": {
-  "api.venice.ai": "audio,image,text>video"
+  "api.venice.ai": "audio,image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "bytedance/seedance-2.5-flash:image-to-video": {
   "api.uncensored.com": "image,text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "bytedance/seedance-2.5-flash:reference-to-video": {
-  "api.venice.ai": "audio,image,text>video"
+  "api.venice.ai": "audio,image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "bytedance/seedance-2.5:image-to-video": {
   "api.uncensored.com": "image,text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "bytedance/seedance-2.5:reference-to-video": {
-  "api.venice.ai": "audio,image,text>video"
+  "api.venice.ai": "audio,image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "character-ai/ovi": {
+  "api.wavespeed.ai": "text>video"
  },
  "character-ai/ovi:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "deepseek/deepseek-r1": {
   "ai-gateway.kilo.ai": "text>text",
@@ -268,55 +372,91 @@
   "kenari.id": "file,image,text>text"
  },
  "elevenlabs/music": {
-  "api.venice.ai": "text>audio"
+  "api.venice.ai": "text>audio",
+  "fal.run": "text>audio"
  },
  "elevenlabs/music-v2": {
   "ai-gateway.vercel.sh": "text>audio",
   "api.opper.ai": "audio,text>audio",
   "api.poe.com": "text>audio",
-  "api.venice.ai": "text>audio"
+  "api.venice.ai": "text>audio",
+  "fal.run": "text>audio"
  },
  "elevenlabs/music-v2.5": {
   "ai-gateway.vercel.sh": "text>audio",
   "api.opper.ai": "audio,text,video>audio",
-  "api.venice.ai": "text>audio"
+  "api.venice.ai": "text>audio",
+  "fal.run": "text>audio"
  },
  "elevenlabs/sound-effects-v2": {
   "ai-gateway.vercel.sh": "text>audio",
-  "api.venice.ai": "text>audio"
+  "api.venice.ai": "text>audio",
+  "fal.run": "text>audio"
  },
  "elevenlabs/voice-changer": {
-  "api.venice.ai": "audio>audio"
+  "api.venice.ai": "audio>audio",
+  "api.wavespeed.ai": "audio,text>audio",
+  "fal.run": "audio,text>audio"
+ },
+ "google/gemini-2.5-flash-image:edit": {
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "google/gemini-3-pro-image-preview:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
+ },
+ "google/gemini-3-pro-image:edit": {
+  "api.wavespeed.ai": "image,text>image"
  },
  "google/gemini-3.1-flash-image-preview:edit": {
   "api.uncensored.com": "image,text>image",
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "google/gemini-3.1-flash-lite-image:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image"
  },
  "google/gemini-3.1-pro": {
   "api.lowrouter.ai": "image,text>text",
   "api.uberllm.dev": "image,text>text"
  },
  "google/gemini-nano-banana-2.1:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
+ },
+ "google/gemini-omni-1.1-flash:image-to-video": {
+  "api.wavespeed.ai": "image,text>video"
+ },
+ "google/gemini-omni-1.1-flash:reference-to-video": {
+  "api.wavespeed.ai": "image,text>video"
  },
  "google/gemini-omni-1.2-flash:image-to-video": {
-  "api.uncensored.com": "image,text>video"
+  "api.uncensored.com": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
+ },
+ "google/gemini-omni-1.2-flash:reference-to-video": {
+  "api.wavespeed.ai": "image,text>video"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "text>video",
+  "api.wavespeed.ai": "text>video",
+  "fal.run": "text>video",
   "kenari.id": "image,text,video>video"
  },
  "google/gemini-omni-flash:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "google/gemini-omni-flash:reference-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "google/gemma-4-26b-a4b-it-uncensored": {
   "inference.phala.com": "image,text>text"
@@ -331,29 +471,69 @@
   "api.uberllm.dev": "image,text>text"
  },
  "google/veo-3": {
+  "api.wavespeed.ai": "text>video",
+  "fal.run": "text>video",
   "go.fastrouter.ai": "image,text>video"
  },
  "google/veo-3-fast": {
+  "api.wavespeed.ai": "text>video",
+  "fal.run": "text>video",
   "go.fastrouter.ai": "image,text>video"
+ },
+ "google/veo-3-fast:image-to-video": {
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "google/veo-3.1-fast:image-to-video": {
   "api.meganova.ai": "text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "google/veo-3.1-fast:reference-to-video": {
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "google/veo-3.1-lite:image-to-video": {
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "google/veo-3.1:image-to-video": {
   "api.meganova.ai": "text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "google/veo-3.1:reference-to-video": {
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "google/veo-3:image-to-video": {
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "heygen/heygen-avatar-6-turbo:image-to-video": {
+  "fal.run": "image,text>video"
+ },
+ "heygen/heygen-avatar-6:image-to-video": {
+  "fal.run": "image,text>video"
  },
  "ideogram/ideogram-v4": {
-  "api.venice.ai": "text>image"
+  "api.venice.ai": "text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "text>image"
  },
  "ideogram/ideogram-v4.5": {
   "api.opper.ai": "image,text>image",
-  "api.venice.ai": "text>image"
+  "api.venice.ai": "text>image",
+  "api.wavespeed.ai": "text>image",
+  "fal.run": "text>image"
  },
  "ideogram/ideogram-v4.5:edit": {
   "api.opper.ai": "image,text>image",
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "inception/mercury-3": {
   "ai-gateway.vercel.sh": "text>text",
@@ -366,23 +546,29 @@
  },
  "krea/krea-2-turbo": {
   "api.venice.ai": "text>image",
+  "api.wavespeed.ai": "text>image",
+  "fal.run": "text>image",
   "nokeep.ai": "text>image"
  },
  "kwaivgi/kling-2.5-turbo-pro": {
   "api.opper.ai": "text>video",
   "api.poe.com": "text>video",
-  "api.venice.ai": "text>video"
+  "api.venice.ai": "text>video",
+  "api.wavespeed.ai": "text>video"
  },
  "kwaivgi/kling-2.5-turbo-pro:image-to-video": {
   "api.opper.ai": "image,text>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "kwaivgi/kling-2.6-pro": {
   "api.poe.com": "text>video",
-  "api.venice.ai": "text>video"
+  "api.venice.ai": "text>video",
+  "api.wavespeed.ai": "text>video"
  },
  "kwaivgi/kling-2.6-pro:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "kwaivgi/kling-o3-4k": {
   "api.opper.ai": "image,text,video>video",
@@ -414,29 +600,56 @@
   "api.venice.ai": "image,text>video"
  },
  "kwaivgi/kling-v3.0-4k": {
-  "api.venice.ai": "text>video"
+  "api.venice.ai": "text>video",
+  "api.wavespeed.ai": "text>video"
+ },
+ "kwaivgi/kling-v3.0-4k:image-to-video": {
+  "api.wavespeed.ai": "image,text>video"
  },
  "kwaivgi/kling-v3.0-4k:reference-to-video": {
   "api.venice.ai": "image,text>video"
  },
  "kwaivgi/kling-v3.0-pro:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "kwaivgi/kling-v3.0-std:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "kwaivgi/kling-v3.0-turbo-pro:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "kwaivgi/kling-v3.0-turbo-std:image-to-video": {
   "api.venice.ai": "image,text>video"
  },
+ "kwaivgi/kling-video-o1:image-to-video": {
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "kwaivgi/kling-video-o1:reference-to-video": {
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "lightricks/ltx-2-19b": {
+  "api.wavespeed.ai": "text>video"
+ },
+ "lightricks/ltx-2-19b:image-to-video": {
+  "api.wavespeed.ai": "image,text>video"
+ },
  "lightricks/ltx-2-fast": {
-  "api.poe.com": "image,text>video"
+  "api.poe.com": "image,text>video",
+  "api.wavespeed.ai": "text>video"
+ },
+ "lightricks/ltx-2-fast:image-to-video": {
+  "api.wavespeed.ai": "image,text>video"
  },
  "lightricks/ltx-2.3": {
   "api.trustedrouter.com": "image,text>video",
-  "api.venice.ai": "text>video"
+  "api.venice.ai": "text>video",
+  "api.wavespeed.ai": "text>video",
+  "fal.run": "text>video"
  },
  "lightricks/ltx-2.3-fast": {
   "api.trustedrouter.com": "image,text>video",
@@ -446,7 +659,9 @@
   "api.venice.ai": "image,text>video"
  },
  "lightricks/ltx-2.3:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "lodestones/chroma": {
   "api.venice.ai": "text>image",
@@ -477,7 +692,23 @@
   "api.venice.ai": "image,text>video"
  },
  "meta/muse-image:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
+ },
+ "microsoft/mai-image-2.5-pro:edit": {
+  "fal.run": "image,text>image"
+ },
+ "microsoft/mai-image-2.5:edit": {
+  "fal.run": "image,text>image"
+ },
+ "microsoft/mai-image-2.7-flash:edit": {
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
+ },
+ "microsoft/mai-image-2.7:edit": {
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "minimax/hailuo-3-max:image-to-video": {
   "api.venice.ai": "image,text>video"
@@ -493,6 +724,14 @@
  },
  "minimax/hailuo-3:reference-to-video": {
   "api.venice.ai": "audio,image,text>video"
+ },
+ "minimax/minimax-h3-image-highspeed:edit": {
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
+ },
+ "minimax/minimax-h3-image:edit": {
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "minimax/minimax-m2": {
   "api.cortecs.ai": "text>text",
@@ -531,16 +770,21 @@
   "zenmux.ai": "text>text"
  },
  "minimax/music-2.0": {
-  "api.venice.ai": "text>audio"
+  "api.venice.ai": "text>audio",
+  "fal.run": "text>audio"
  },
  "minimax/music-2.5": {
-  "api.venice.ai": "text>audio"
+  "api.venice.ai": "text>audio",
+  "fal.run": "text>audio"
  },
  "minimax/music-2.6": {
-  "api.venice.ai": "text>audio"
+  "api.venice.ai": "text>audio",
+  "fal.run": "text>audio"
  },
  "minimax/speech-02-hd": {
   "api.venice.ai": "text>audio",
+  "api.wavespeed.ai": "text>audio",
+  "fal.run": "text>audio",
   "router-api.0g.ai": "text>audio"
  },
  "mistralai/magistral-small-2509": {
@@ -599,25 +843,39 @@
  },
  "openai/gpt-image-1.5": {
   "api.ofox.ai": "image,text>image",
+  "api.wavespeed.ai": "text>image",
   "go.fastrouter.ai": "text>image",
   "router.hostinger.com": "text>image",
   "zenmux.ai": "image,text>image"
  },
+ "openai/gpt-image-1.5:edit": {
+  "api.wavespeed.ai": "image,text>image"
+ },
  "openai/gpt-image-2.5-flare:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "openai/gpt-image-2.5-sunburst:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "openai/gpt-image-2.6-flare:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "openai/gpt-image-2.6-sunburst:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "openai/gpt-image-2:edit": {
   "api.uncensored.com": "image,text>image",
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "openai/gpt-oss-safeguard-120b": {
   "ai-gateway.kilo.ai": "text>text",
@@ -630,41 +888,63 @@
  },
  "openai/sora-2": {
   "api.trustedrouter.com": "image,text>video",
+  "api.wavespeed.ai": "text>video",
   "go.fastrouter.ai": "text>video"
  },
  "openai/sora-2-pro": {
   "api.trustedrouter.com": "image,text>video",
+  "api.wavespeed.ai": "text>video",
   "go.fastrouter.ai": "text>video"
+ },
+ "openai/sora-2-pro:image-to-video": {
+  "api.wavespeed.ai": "image,text>video"
+ },
+ "openai/sora-2:image-to-video": {
+  "api.wavespeed.ai": "image,text>video"
  },
  "pixverse/pixverse-c1": {
   "api.empiriolabs.ai": "image,text>video",
   "api.trustedrouter.com": "image,text>video",
   "api.venice.ai": "text>video",
+  "api.wavespeed.ai": "text>video",
+  "fal.run": "text>video",
   "zenmux.ai": "image,text>video"
  },
  "pixverse/pixverse-c1:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "pixverse/pixverse-c1:reference-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "pixverse/pixverse-c1:transition": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "pixverse/pixverse-v5.6": {
   "api.empiriolabs.ai": "image,text>video",
   "api.poe.com": "text>video",
-  "api.venice.ai": "text>video"
+  "api.venice.ai": "text>video",
+  "api.wavespeed.ai": "text>video",
+  "fal.run": "text>video"
  },
  "pixverse/pixverse-v5.6:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "pixverse/pixverse-v5.6:transition": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "qwen/qwen-image": {
   "api.runcrate.ai": "text>image",
   "api.venice.ai": "text>image",
+  "api.wavespeed.ai": "text>image",
+  "fal.run": "text>image",
   "go.fastrouter.ai": "text>image"
  },
  "qwen/qwen-image-2": {
@@ -678,6 +958,12 @@
  },
  "qwen/qwen-image-2:edit": {
   "api.venice.ai": "image,text>image"
+ },
+ "qwen/qwen-image-3:edit": {
+  "fal.run": "image,text>image"
+ },
+ "qwen/qwen-image:edit": {
+  "api.wavespeed.ai": "image,text>image"
  },
  "qwen/qwen3-coder-turbo": {
   "api.uberllm.dev": "text>text"
@@ -697,6 +983,7 @@
  },
  "runway/gen-4-turbo": {
   "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
   "go.fastrouter.ai": "image,text>video"
  },
  "runway/gen-4.5:image-to-video": {
@@ -712,14 +999,19 @@
   "api.empiriolabs.ai": "text>audio",
   "api.opper.ai": "audio,text>audio",
   "api.poe.com": "audio,text>audio",
-  "api.venice.ai": "text>audio"
+  "api.venice.ai": "text>audio",
+  "fal.run": "text>audio"
  },
  "stabilityai/stable-diffusion-3.5-large": {
   "api.runcrate.ai": "text>image",
   "api.venice.ai": "text>image"
  },
+ "tbc/mischief-1:image-to-video": {
+  "fal.run": "image,text>video"
+ },
  "tencent/hunyuan-image-3.0": {
-  "api.venice.ai": "text>image"
+  "api.venice.ai": "text>image",
+  "fal.run": "text>image"
  },
  "tencent/hy4-uncensored": {
   "api.trustedrouter.com": "text>text"
@@ -783,7 +1075,9 @@
   "api.venice.ai": "text>image"
  },
  "venice/mmaudio-v2": {
-  "api.venice.ai": "text>audio"
+  "api.venice.ai": "text>audio",
+  "api.wavespeed.ai": "text,video>audio",
+  "fal.run": "text>audio"
  },
  "venice/qwen-image-edit-uncensored": {
   "api.venice.ai": "image,text>image"
@@ -804,10 +1098,12 @@
   "nokeep.ai": "text>image"
  },
  "vidu/vidu-q3-image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
  },
  "vidu/vidu-q3-text-to-video": {
-  "api.venice.ai": "text>video"
+  "api.venice.ai": "text>video",
+  "api.wavespeed.ai": "text>video"
  },
  "writer/palmyra-vision-7b": {
   "api.lowrouter.ai": "image,text>text",
@@ -829,31 +1125,51 @@
   "api.opper.ai": "image,text>image",
   "api.poe.com": "text>image",
   "api.venice.ai": "text>image",
+  "api.wavespeed.ai": "text>image",
+  "fal.run": "text>image",
   "go.fastrouter.ai": "text>image",
   "kenari.id": "text>image",
   "llmtr.com": "image,text>image",
   "routellm.abacus.ai": "image,text>image"
  },
  "x-ai/grok-imagine-image-2.0:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "x-ai/grok-imagine-image-quality": {
   "api.opper.ai": "image,text>image",
+  "api.wavespeed.ai": "text>image",
+  "fal.run": "text>image",
   "go.fastrouter.ai": "text>image",
   "kenari.id": "text>image",
   "routellm.abacus.ai": "image,text>image"
  },
+ "x-ai/grok-imagine-image-quality:edit": {
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
+ },
  "x-ai/grok-imagine-image:edit": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image"
  },
  "x-ai/grok-imagine-video-1.5:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "x-ai/grok-imagine-video-1.5:reference-to-video": {
+  "fal.run": "image,text>video"
  },
  "x-ai/grok-imagine-video:image-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "x-ai/grok-imagine-video:reference-to-video": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "xiaohongshu/firered-image-edit": {
   "api.venice.ai": "image,text>image"

@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { Matcher, Registry, isFree, operationOf, registryMatcher, settlePin, shortName, splitVariant, tierMismatch, toCatalog, toPrice, undecorate, variantRoot, withOperation } from '../lib/models.ts'
+import { Matcher, Registry, isFree, normalizedForms, operationOf, registryMatcher, settlePin, shortName, splitVariant, tierMismatch, toCatalog, toPrice, undecorate, variantRoot, withOperation } from '../lib/models.ts'
+import { nextCursor, nextPage } from '../lib/hostsync.ts'
+import { categoryModalities } from '../lib/modalities.ts'
 import { parseBaseUrl } from '../lib/host.ts'
 import { formatRows, guessPin, readRowsText, type Row, type RowsFile } from '../lib/rows.ts'
 import { formatServed, mainIds, merge, readServedText, undatedAlias, type HostFiles } from '../lib/store.ts'
@@ -372,4 +374,73 @@ test('a free tier is the model itself, on a row marked free', () => {
   const f = readRowsText('["x:free"]\nmodel = "a/x"\npin = "pinned"\nfree = true\n')
   assert.deepEqual(f.rows.get('x:free'), { model: 'a/x', pin: 'pinned', free: true })
   assert.equal(readRowsText(formatRows([], f)).rows.get('x:free')?.free, true)
+})
+
+test('paginated lists: a cursor, or a page number until "total" is covered', () => {
+  assert.equal(nextCursor({ has_more: true, next_cursor: 'Mg' }, 'https://api.fal.ai/v1/models?limit=500'), 'https://api.fal.ai/v1/models?limit=500&cursor=Mg')
+  assert.equal(nextCursor({ has_more: false, next_cursor: null }, 'https://api.fal.ai/v1/models?limit=500'), undefined)
+  assert.equal(nextCursor({ has_more: true }, 'https://api.fal.ai/v1/models?limit=500'), undefined)
+  assert.equal(nextPage({ page: 1, page_size: 200, total: 1221 }, 'https://wavespeed.ai/api/models?page=1&page_size=200'), 'https://wavespeed.ai/api/models?page=2&page_size=200')
+  assert.equal(nextPage({ page: 7, page_size: 200, total: 1221 }, 'https://wavespeed.ai/api/models?page=7&page_size=200'), undefined)
+  assert.equal(nextPage({ items: [] }, 'https://x/api/models'), undefined)
+  // No "total": an empty page is the last one.
+  assert.equal(nextPage({ page: 3, page_size: 200, items: [{ a: 1 }] }, 'https://x/api/models?page=3&page_size=200'), 'https://x/api/models?page=4&page_size=200')
+  assert.equal(nextPage({ page: 3, page_size: 200, items: [] }, 'https://x/api/models?page=3&page_size=200'), undefined)
+})
+
+test('a deeper id: the last two segments as one name, and no bare last segment without a digit', () => {
+  const forms = normalizedForms('fal-ai/flux-2-max/edit')
+  assert.ok(forms.includes('flux2maxedit') && !forms.includes('edit'), forms.join())
+  // "<model>/<endpoint>": what the endpoint does may be another model's name.
+  assert.ok(normalizedForms('black-forest-labs/flux-3/video-upscale').includes('flux3videoupscale'))
+  assert.ok(!normalizedForms('black-forest-labs/flux-3/video-upscale').includes('videoupscale'))
+  assert.ok(normalizedForms('google/lyria-3-pro/music').includes('lyria3promusic'))
+  // The "v" of a version is not part of the name: "wan/v2.7" is "wan-2.7".
+  assert.ok(normalizedForms('fal-ai/wan/v2.7').includes('wan27'))
+  // In "<prefix>/<model>" ids the last segment alone still names the model.
+  assert.deepEqual(normalizedForms('fal-ai/flux-2-pro'), ['flux2pro', 'falaiflux2pro'])
+  assert.deepEqual(normalizedForms('deepseek/deepseek-v3'), ['deepseekv3', 'deepseekdeepseekv3'])
+})
+
+test('a router prefix: the last two segments, as a vendor and model or an exact id', () => {
+  const reg = new Registry({ 'sakana/fugu-max': {}, 'deepseek/deepseek-v4.1-flash': {}, 'moonshotai/kimi-k3': {} })
+  assert.equal(reg.ofTail('sakana/fugu-max'), 'sakana/fugu-max')
+  // models.dev's vendor spelling in front of the model's short name.
+  assert.equal(reg.ofTail('deepseek/deepseek-v4.1-flash'), 'deepseek/deepseek-v4.1-flash')
+  assert.equal(reg.ofTail('moonshot/kimi-k3'), 'moonshotai/kimi-k3')
+  // "<model>/<endpoint>" and a bare name are not a router's prefix.
+  assert.equal(reg.ofTail('lyria-3-pro/music'), undefined)
+  assert.equal(reg.ofTail('kimi-k3'), undefined)
+})
+
+test('host sync: a video endpoint is not a text model, and an edit endpoint names the model in front', () => {
+  const reg = new Registry({
+    'openai/o3-pro': { input: ['text'], output: ['text'] },
+    'openai/gpt-image-2': { input: ['text'], output: ['image'] },
+    'alibaba/wan-2.7': { input: ['image', 'text'], output: ['video'] },
+    'alibaba/wan-2.7-image': { input: ['text'], output: ['image'] },
+  }, new Map([['qwen/qwen-image', { aliases: [], surplusLegacy: [] }], ['qwen/qwen-image:edit', { aliases: [], surplusLegacy: [] }], ['pixverse/pixverse-c1', { aliases: [], surplusLegacy: [] }], ['pixverse/pixverse-c1:transition', { aliases: [], surplusLegacy: [] }]]))
+  const matcher = registryMatcher(reg)
+  const fal = { modalities: (m: Record<string, unknown>) => categoryModalities(m.category) }
+  // fal's "kling-video/o3/pro" is a video endpoint: not OpenRouter's o3-pro, loose as the name is.
+  assert.equal(mapEntries({ reg, matcher }, undefined, [{ id: 'fal-ai/kling-video/o3/pro/text-to-video' }]).rows.get('fal-ai/kling-video/o3/pro/text-to-video')?.model, 'openai/o3-pro')
+  assert.deepEqual(mapEntries({ reg, matcher }, fal, [{ id: 'fal-ai/kling-video/o3/pro/text-to-video', category: 'text-to-video' }]).unmapped, ['fal-ai/kling-video/o3/pro/text-to-video'])
+  // "<model>/edit" and "<model>/text-to-image" name the model in front, when it returns that.
+  assert.equal(mapEntries({ reg, matcher }, undefined, [{ id: 'openai/gpt-image-2/edit' }]).rows.get('openai/gpt-image-2/edit')?.model, 'openai/gpt-image-2:edit')
+  assert.equal(mapEntries({ reg, matcher }, undefined, [{ id: 'fal-ai/openai/gpt-image-2/text-to-image' }]).rows.get('fal-ai/openai/gpt-image-2/text-to-image')?.model, 'openai/gpt-image-2')
+  // "<model>/transition" too; a model OpenRouter does not describe needs a host's word for it.
+  assert.deepEqual(mapEntries({ reg, matcher }, undefined, [{ id: 'fal-ai/pixverse/c1/transition' }]).unmapped, ['fal-ai/pixverse/c1/transition'])
+  assert.equal(mapEntries({ reg, matcher, outputOf: () => ['video'] }, undefined, [{ id: 'fal-ai/pixverse/c1/transition' }]).rows.get('fal-ai/pixverse/c1/transition')?.model, 'pixverse/pixverse-c1:transition')
+  // A host's text-to-image of a video model is another model (Wan 2.7's image model).
+  assert.deepEqual(mapEntries({ reg, matcher }, undefined, [{ id: 'wavespeed-ai/wan-2.7/text-to-image' }]).unmapped, ['wavespeed-ai/wan-2.7/text-to-image'])
+  assert.deepEqual(mapEntries({ reg, matcher }, fal, [{ id: 'fal-ai/wan/v2.7/text-to-image', category: 'text-to-image' }]).unmapped, ['fal-ai/wan/v2.7/text-to-image'])
+  // A model OpenRouter does not describe: what hosts say it returns decides.
+  assert.deepEqual(mapEntries({ reg, matcher }, undefined, [{ id: 'fal-ai/qwen-image/edit' }]).unmapped, ['fal-ai/qwen-image/edit'])
+  const image = { outputOf: (m: string) => (m.startsWith('qwen/') ? ['image'] : undefined) }
+  assert.equal(mapEntries({ reg, matcher, ...image }, undefined, [{ id: 'fal-ai/qwen-image/edit' }]).rows.get('fal-ai/qwen-image/edit')?.model, 'qwen/qwen-image:edit')
+  assert.deepEqual(mapEntries({ reg, matcher, outputOf: () => ['video'] }, undefined, [{ id: 'fal-ai/qwen-image/edit' }]).unmapped, ['fal-ai/qwen-image/edit'])
+  // A loose match the list's category contradicts: fal files MMAudio V2 under video-to-video.
+  const audio = new Registry({}, new Map([['venice/mmaudio-v2', { aliases: [], surplusLegacy: [] }]]))
+  const out = mapEntries({ reg: audio, matcher: registryMatcher(audio), outputOf: () => ['audio'] }, fal, [{ id: 'fal-ai/mmaudio-v2', category: 'video-to-video' }])
+  assert.deepEqual(out.unmapped, ['fal-ai/mmaudio-v2'])
 })

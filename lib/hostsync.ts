@@ -37,6 +37,12 @@ export interface HostDef {
   reportUnmapped?: boolean
   quant?: (m: Listed) => string | undefined
   /**
+   * The URL of the next page of a list that is paginated, or undefined after
+   * the last one. `res` is the page just fetched, at `url`; see `nextCursor`
+   * and `nextPage`.
+   */
+  next?: (res: unknown, url: string) => string | undefined
+  /**
    * Another id the host accepts for this entry that its list leaves out (aile's
    * "auto/<bare id>": any upstream that lists the id). It gets the entry's row
    * when every entry it stands for maps to the same model.
@@ -55,6 +61,39 @@ export type HostConfig = Partial<Omit<HostDef, 'host'>>
 
 /** Lists longer than this are mostly arbitrary checkpoints: their unmapped ids are not reported. */
 export const BIG_LIST = 2000
+
+const obj = (v: unknown): Record<string, unknown> => (v !== null && typeof v === 'object' && !Array.isArray(v) ? (v as Record<string, unknown>) : {})
+const withParam = (url: string, name: string, value: string) => {
+  const u = new URL(url)
+  u.searchParams.set(name, value)
+  return u.toString()
+}
+
+/**
+ * `next` for a cursor-paginated list (fal's): `{ has_more, next_cursor }`, and
+ * "?cursor=<next_cursor>" is the next page.
+ */
+export function nextCursor(res: unknown, url: string): string | undefined {
+  const r = obj(res)
+  if (r.has_more !== true || typeof r.next_cursor !== 'string' || !r.next_cursor) return undefined
+  return withParam(url, 'cursor', r.next_cursor)
+}
+
+/**
+ * `next` for a list paged by number (WaveSpeed's website's): `page` is 1-based,
+ * `page_size` entries a page, `total` in all; "?page=<n>" is the nth page. The
+ * last page is the one that covers "total", or an empty one (were the site to
+ * page by fewer entries than it reports).
+ */
+export function nextPage(res: unknown, url: string): string | undefined {
+  const r = obj(res)
+  const page = Number(r.page)
+  const size = Number(r.page_size)
+  const total = Number(r.total)
+  if (!(page >= 1 && size >= 1) || (Array.isArray(r.items) && !r.items.length)) return undefined
+  if (Number.isFinite(total) && page * size >= total) return undefined
+  return withParam(url, 'page', String(page + 1))
+}
 
 export const defaults = {
   list(response: unknown): Listed[] {

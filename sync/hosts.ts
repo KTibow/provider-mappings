@@ -38,8 +38,8 @@ import { getJson } from '../lib/http.ts'
 import { isFree, loadRegistry, registryMatcher, operationOf, settlePin, splitFree, splitVariant, withOperation, type MatchVia, type Matcher, type Registry } from '../lib/models.ts'
 import { HOSTS_DIR, STATE_DIR, hostFile, isMain, servedFile, type Source } from '../lib/paths.ts'
 import { byKey, formatRows, readRowsFile, sameRow, stableJson, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
-import { LISTS_FILE, readClaims, readLists, readState, writeClaims, writeReport, writeState, type Drop } from '../lib/state.ts'
-import { encode, listedModalities, type Claims } from '../lib/modalities.ts'
+import { LISTS_FILE, allClaims, readClaims, readLists, readState, writeClaims, writeReport, writeState, type Drop } from '../lib/state.ts'
+import { disjointOutput, encode, listedModalities, publishedOutput, type Claims } from '../lib/modalities.ts'
 import { addRowEvidence, formatServed, loadHostFiles } from '../lib/store.ts'
 import config from './host-config.ts'
 
@@ -63,10 +63,22 @@ function rewriteServed(host: string, ids: string[]) {
 /** The full definition for a host: its list URL plus any quirks from sync/host-config.ts. */
 export const hostDef = (host: string, url: string): HostDef => ({ host, ...config[host], models: config[host]?.models ?? url })
 
+/** At most this many pages of one list, so a `next` that never ends cannot run forever. */
+const MAX_PAGES = 50
+
 /** Entries the host sync maps (after `include`); `ids` is every id the list has, filtered or not. */
 export async function fetchList(def: HostDef, opts: { attempts?: number; timeoutMs?: number } = {}): Promise<Listed[] & { ids?: Set<string> }> {
-  const res = await getJson(def.models, { cacheTtlMs: 30 * 60_000, attempts: opts.attempts ?? 2, timeoutMs: opts.timeoutMs ?? 20_000 })
-  const all = (def.list ?? defaults.list)(res).filter((m) => typeof m?.id === 'string' && m.id.trim())
+  const o = { cacheTtlMs: 30 * 60_000, attempts: opts.attempts ?? 2, timeoutMs: opts.timeoutMs ?? 20_000 }
+  // A list of several pages: every page is fetched before any is read, so a
+  // page that fails is an outage (rows kept), never a list that lost entries.
+  const pages: unknown[] = [await getJson(def.models, o)]
+  const seen = new Set([def.models])
+  for (let url = def.next?.(pages[0], def.models); url && !seen.has(url) && seen.size < MAX_PAGES; url = def.next?.(pages.at(-1), url)) {
+    seen.add(url)
+    pages.push(await getJson(url, o))
+  }
+  const read = def.list ?? defaults.list
+  const all = pages.flatMap((p) => read(p)).filter((m) => typeof m?.id === 'string' && m.id.trim())
   return Object.assign(all.filter((m) => (def.include ?? (() => true))(m)), { ids: new Set(all.map((m) => String(m.id).trim())) })
 }
 
@@ -101,7 +113,15 @@ async function probe(host: string, known: string | undefined, guesses: string[])
 export interface MapContext {
   reg: Registry
   matcher: Matcher
+  /**
+   * What a model returns (see publishedOutput): OpenRouter's word, else what
+   * hosts say. Without it only OpenRouter's catalog is read.
+   */
+  outputOf?: (model: string) => string[] | undefined
 }
+
+/** The last segment of an id that says what the endpoint makes, and what: the model is in front of it. */
+const ENDPOINT_OPS = new Map([['edit', { input: [], output: ['image'] }], ['transition', { input: [], output: ['video'] }], ['text-to-image', { input: [], output: ['image'] }]])
 
 export interface Mapped {
   rows: Map<string, Row>
@@ -116,8 +136,9 @@ export interface Mapped {
  * of (see upstreamRows). The importer calls this too, so it can tell which
  * of a marketplace's pairs the sync derives by itself.
  */
-export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' | 'operation' | 'pin' | 'quant' | 'also'> | undefined, entries: Listed[], prev: Map<string, Row> = new Map(), others?: Map<Source, RowsFile>, upstream?: Map<string, Row>): Mapped {
+export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' | 'operation' | 'pin' | 'quant' | 'also' | 'modalities'> | undefined, entries: Listed[], prev: Map<string, Row> = new Map(), others?: Map<Source, RowsFile>, upstream?: Map<string, Row>): Mapped {
   const { reg, matcher } = ctx
+  const outputOf = ctx.outputOf ?? ((model: string) => publishedOutput(reg, {}, model))
   const rows = new Map<string, Row>()
   const unmapped: string[] = []
   const via: Mapped['via'] = { explicit: 0, exact: 0, normalized: 0, mirror: 0 }
@@ -157,7 +178,7 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     const explicit = hints.map((h) => reg.explicit(h)).find(Boolean)
     // A router's prefix in front of a model id ("vercel-ai-gateway/sakana/fugu-max"):
     // the last two segments, but only as an exact model name, never a loose match.
-    const routed = !explicit && id.split('/').length > 2 ? reg.resolve(id.split('/').slice(-2).join('/')) : undefined
+    const routed = !explicit && id.split('/').length > 2 ? reg.ofTail(id.split('/').slice(-2).join('/')) : undefined
     if (explicit) [model, how] = [explicit, 'explicit']
     else if (routed) [model, how] = [routed, 'exact']
     else {
@@ -167,8 +188,20 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
       else {
         const f = reg.floatingNamed(id)
         if (f) [model, how] = [f, 'exact']
+        // "<model>/edit", "<model>/transition", "<model>/text-to-image" name the model in
+        // front of them, but only a model known to return what the endpoint makes: a
+        // host's "wan-2.7/text-to-image" is not the Wan 2.7 video model.
+        else if (ENDPOINT_OPS.has(id.slice(id.lastIndexOf('/') + 1))) {
+          const made = ENDPOINT_OPS.get(id.slice(id.lastIndexOf('/') + 1))!
+          const hit2 = matcher.match([id.slice(0, id.lastIndexOf('/'))])
+          const returns = hit2 ? outputOf(hit2.model) : undefined
+          if (hit2 && returns && !disjointOutput(made, returns)) [model, how] = [hit2.model, hit2.via]
+        }
       }
     }
+    // A loose match must agree with what the list says the entry returns: fal's
+    // "kling-video/o3/pro" is a video endpoint, not OpenRouter's o3-pro.
+    if (model && how === 'normalized' && disjointOutput((def?.modalities ?? listedModalities)(m), outputOf(model))) model = undefined
     // Never let a heuristic fold a tier ("-fast", "e2ee-") into its base model.
     const name = def?.name?.(m)
     if (model && !(how === 'explicit' && reg.explicit(id)) && (reg.tierMismatch(id, model) || (name && reg.tierMismatch(name.replace(/\s+/g, '-'), model)))) model = undefined
@@ -213,6 +246,8 @@ async function main() {
   const lists = readLists()
   const health = readHealth()
   const state = readState('hosts')
+  // What a model returns when OpenRouter doesn't say: what hosts said last time.
+  const ctx: MapContext = { reg, matcher, outputOf: (model) => publishedOutput(reg, allClaims(), model) }
   /** What hosts synced this run say models take and return (see lib/modalities.ts). */
   const claims: Claims = {}
   const claimedHosts = new Set<string>()
@@ -363,7 +398,7 @@ async function main() {
     const entries = [...listed, ...servedIds.filter((id) => !live.has(id) && (!have || have.has(id))).map((id): Listed => ({ id }))]
     const others = allFiles.get(host)
     const mirrorOf = config[host]?.mirrors
-    const out = mapEntries({ reg, matcher }, def, entries, prev.rows, others, mirrorOf ? upstreamRows(mirrorOf) : undefined)
+    const out = mapEntries(ctx, def, entries, prev.rows, others, mirrorOf ? upstreamRows(mirrorOf) : undefined)
     syncedRows.set(host, out.rows)
     // What the list says each id takes and returns. A mirror's list is its
     // upstream's, so it doesn't get a second say.

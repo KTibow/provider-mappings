@@ -46,7 +46,8 @@ import { ALIASES_TOML, hostFile, servedFile, type Source } from '../lib/paths.ts
 import { MODEL_RE, byKey, guessPin, readRowsFile, tomlString, writeIfChanged, type ReviewRow, type Row } from '../lib/rows.ts'
 import { addRowEvidence, formatServed, loadHostFiles, merge, type HostFiles } from '../lib/store.ts'
 import { fetchList, hostDef, mapEntries } from '../sync/hosts.ts'
-import { readLists } from '../lib/state.ts'
+import { allClaims, readLists } from '../lib/state.ts'
+import { publishedOutput } from '../lib/modalities.ts'
 import type { HostDef } from '../lib/hostsync.ts'
 
 const args = process.argv.slice(2)
@@ -198,6 +199,8 @@ const servedOnly = new Map<string, string[]>()
 const syncReg = Registry.load(readCatalog())
 const matcher2 = registryMatcher(syncReg)
 addRowEvidence(matcher2, loaded)
+// What a model returns when OpenRouter doesn't say, as the host sync reads it.
+const claims = allClaims()
 for (const [host, rows] of accepted) {
   const listed = live.get(host)
   // A host with a keyless list: an id it doesn't list is a dead route.
@@ -210,7 +213,7 @@ for (const [host, rows] of accepted) {
   if (listed) servedOnly.set(host, [...rows.keys()].filter((id) => !ids.has(id)))
   const entries = [...(listed ?? []), ...[...rows.keys()].filter((id) => !ids.has(id)).map((id): Listed => ({ id }))]
   const others = loaded.get(host)
-  const out = mapEntries({ reg: syncReg, matcher: matcher2 }, defs.get(host), entries, readRowsFile(hostFile(host, 'sync')).rows, others)
+  const out = mapEntries({ reg: syncReg, matcher: matcher2, outputOf: (model) => publishedOutput(syncReg, claims, model) }, defs.get(host), entries, readRowsFile(hostFile(host, 'sync')).rows, others)
   for (const [id, want] of rows) {
     const top = (['manual', 'sync', 'openrouter', 'modelsdev'] as Source[]).map((s) => (s === 'sync' ? out.rows.get(id) : others?.get(s)?.rows.get(id))).find(Boolean)
     if (!same(top, want)) underived.push(`${host}  ${id}: export says ${want.model}; published data ${top ? `says ${top.model}` : 'has nothing'}`)

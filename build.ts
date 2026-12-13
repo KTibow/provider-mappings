@@ -18,7 +18,7 @@ import { Registry, readCatalogFile, splitVariant, variantRoot, type Catalog } fr
 import { loadAliases, resolveHost } from './lib/host.ts'
 import { DIST_DIR, ROOT, SOURCES, STATE_DIR, isMain } from './lib/paths.ts'
 import { byKey, readRowsFile, stableJson } from './lib/rows.ts'
-import { readClaims, readLists, readPrices, readReports, readState, type Conflict, type PriceRef } from './lib/state.ts'
+import { allClaims, readLists, readPrices, readReports, readState, type Conflict, type PriceRef } from './lib/state.ts'
 import { decode, modalities, operationModalities, vote, type Modalities } from './lib/modalities.ts'
 import hostConfig from './sync/host-config.ts'
 import { loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
@@ -153,8 +153,7 @@ export function build(files: HostFiles): BuildOutput {
   // serve it say (a host's own list over its models.dev entry). A media operation
   // takes at least what the operation needs and returns what it makes, whatever a
   // host's list says ("text>video" for an image-to-video id is a list's default).
-  const claims = readClaims('modelsdev')
-  for (const [model, byHost] of Object.entries(readClaims('hosts'))) claims[model] = { ...claims[model], ...byHost }
+  const claims = allClaims()
   const modalitiesOf = (id: string): Modalities | undefined => {
     const c = reg.catalog[id]
     if (reg.describes(id)) return modalities(c!.input, c!.output ?? []) ?? { input: c!.input!, output: [] }

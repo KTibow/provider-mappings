@@ -1,0 +1,10 @@
+# Hand-maintained mappings for fal.run; highest precedence.
+# Checked against the model gallery's list (https://api.fal.ai/v1/models).
+
+# fal files MMAudio V2 under "video-to-video"; the model returns audio
+# (Venice's list: text>audio), and fal's own "fal-ai/mmaudio-v2/text-to-audio"
+# says so too, so the sync's check of a loose match against the list's
+# category leaves this one out.
+["fal-ai/mmaudio-v2"]
+model = "venice/mmaudio-v2"
+pin = "pinned"

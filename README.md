@@ -121,7 +121,8 @@ these that says:
 - OpenRouter's catalog;
 - what most hosts that serve the model say about their id for it, each host
   once: its own list (`architecture.input_modalities`, `modalities.input`,
-  Venice's `type` and capabilities), else its models.dev entry. A host's list
+  Venice's `type` and capabilities, fal's and WaveSpeed's `image-to-video` /
+  `text-to-speech` category), else its models.dev entry. A host's list
   describes its endpoint, which may not pass everything through (one host's
   Kimi K3 takes no video), so this never overrides OpenRouter.
 
@@ -294,21 +295,41 @@ OpenRouter's naming but not always (`mistralai/mistral-medium-2604` is OpenRoute
    each of its chat models also gets an `auto/…` row (`also` in host-config),
    which is its main id there.
 
+   A list of several pages is followed with `next` in host-config: fal's
+   gallery API (100 entries a page behind a cursor) and WaveSpeed's website,
+   whose JSON list is the same 1,200 models the API's keyless `/models` refuses
+   to show. Neither host is in models.dev or OpenRouter's provider list, so
+   discovery never found them.
+
    A host declared in `sync/host-config.ts` as a `mirror` of another (agent-zero,
    mordiem and mor.org resell Venice under Venice's ids) maps every id the upstream
    also has the way the upstream does, including its `manual.toml` rows.
 
    Otherwise a native id is mapped using the first of these that applies:
    - an exact name (model id, permaslug, alias), also after a router's prefix
-     (`vercel-ai-gateway/sakana/fugu-max`) and for OpenRouter's floating ids
-     (`jev-latest` is `~typesafe/jev-latest`);
+     (`vercel-ai-gateway/sakana/fugu-max`: the last two segments, when the first
+     is a vendor the registry knows or the two are an exact model id; not
+     `lyria-3-pro/music`, whose last word is another model's short name) and for
+     OpenRouter's floating ids (`jev-latest` is `~typesafe/jev-latest`);
    - an exact match on a Hugging Face id, or the same id OpenRouter or a person
      mapped on another host. Not when that host resolved an undated name to a
      dated checkpoint (`deepseek-r1` → `deepseek-r1-0528`): another host may
      resolve it differently;
    - a normalized match, ignoring routing decorations (`@region`, `-maas`,
      `-v1:0`) and the operation a media host sells separately (`-text-to-video`,
-     `-i2v`).
+     `-i2v`). In a deeper id the last two segments count as one name too
+     (`veo3.1/fast` is `veo-3.1-fast`, `flux-2-max/edit` is `flux-2-max-edit`,
+     `wan/v2.7` is `wan-2.7`); the last segment alone has to carry a digit there,
+     since it is often what the endpoint does (`video-upscale`, `music`);
+   - `<model>/edit`, `<model>/transition` and `<model>/text-to-image` name the
+     model in front of them, when that model is known to return what the
+     endpoint makes (so a host's `text-to-image` of a video model is not the
+     video model).
+
+   A normalized match must also agree with what the list says the entry returns,
+   when it says image, video or audio: fal's `kling-video/o3/pro` is a video
+   endpoint, not OpenRouter's o3-pro. A list that says `text` says nothing
+   (OpenAI-compatible lists call embeddings and speech `text` too).
 
    These are never mapped automatically, from any source (an OpenRouter row that
    would do it is held for review; models.dev and host-list ids stay unmapped):
@@ -344,7 +365,9 @@ do: any host models.dev or OpenRouter knows is found within the hour. Add an ent
 to `sync/host-config.ts` only in these cases:
 - the list isn't at `<base>/models`;
 - neither upstream knows the host;
-- its list needs hints or filtering (see `lib/hostsync.ts`).
+- its list needs hints or filtering, is paginated (`next`), or says what each
+  entry does in some other way than `architecture` / `modalities` (see
+  `lib/hostsync.ts`).
 
 ```ts
 'api.example.com': { models: 'https://api.example.com/api/v1/models' },

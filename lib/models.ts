@@ -369,6 +369,19 @@ export class Registry {
     return this.explicit(name) ?? this.short.get(name.trim().toLowerCase()) ?? this.short.get(shortName(name)) ?? undefined
   }
 
+  /**
+   * The model a router's "<vendor>/<model>" tail names, when it is one: the
+   * exact model id, or a vendor the registry knows in front of the model's
+   * short name ("moonshot/kimi-k3" is not OpenRouter's spelling of it). Not
+   * "<model>/<endpoint>" ("lyria-3-pro/music"): its last word may be another
+   * model's short name.
+   */
+  ofTail(tail: string): string | undefined {
+    const i = tail.indexOf('/')
+    if (i < 1 || tail.indexOf('/', i + 1) >= 0) return undefined
+    return this.vendorSpelling().has(tail.slice(0, i).toLowerCase().replace(/[^a-z0-9]/g, '')) ? this.resolve(tail) : this.explicit(tail)
+  }
+
   /** Model id for an OpenRouter id (itself, unless model-aliases.toml merges it into another). */
   ofOpenRouter(id: string): string {
     return this.explicit(id) ?? id
@@ -484,14 +497,30 @@ export class Registry {
 const QUANT_SUFFIX = /[-_.](?:fp8|fp4|mxfp4|nvfp4|bf16|fp16|int4|int8|awq|gptq|w4a16|w8a8|tee)$/
 const alnum = (s: string) => s.replace(/[^a-z0-9]/g, '')
 
-/** Looser spellings of an id: last path segment / vendor-joined, punctuation removed, quant suffixes stripped. */
+/**
+ * Looser spellings of an id: last path segment / the last two as one /
+ * vendor-joined, punctuation removed, quant suffixes stripped.
+ *
+ * In "<router>/<vendor>/<model>" and "<vendor>/<model>/<endpoint>" ids the last
+ * two segments are a name of their own ("veo3.1/fast" is "veo-3.1-fast",
+ * "flux-2-max/edit" is "flux-2-max-edit"). The last segment alone stands for
+ * the model in "<prefix>/<model>" ids; at the end of a deeper id it is often
+ * what the endpoint does ("music", "video-upscale"), which may be another
+ * model's name, so there it has to carry a digit.
+ */
 export function normalizedForms(id: string): string[] {
   const s = id.trim().toLowerCase().replace(/^~/, '')
-  const last = s.slice(s.lastIndexOf('/') + 1)
+  const cut = s.lastIndexOf('/')
+  const last = s.slice(cut + 1)
   let bare = last
   while (QUANT_SUFFIX.test(bare)) bare = bare.replace(QUANT_SUFFIX, '')
+  const tail = cut > 0 ? s.slice(s.slice(0, cut).lastIndexOf('/') + 1) : s
+  const deep = s.slice(0, cut).includes('/')
+  // "wan/v2.7" is "wan-2.7": the "v" of a version is not part of the name.
+  const forms = deep ? [alnum(last), alnum(tail), alnum(tail).replace(/v(?=\d)/g, ''), alnum(s), alnum(bare)] : [alnum(last), alnum(tail), alnum(s), alnum(bare)]
   // Short digit-free words ("auto", "fusion") are too generic to match loosely.
-  return [...new Set([alnum(last), alnum(s), alnum(bare)].filter((f) => (/\d/.test(f) ? f.length >= 3 : f.length >= 8)))]
+  const ok = (f: string, own: boolean) => (/\d/.test(f) ? f.length >= 3 : f.length >= 8 && !(own && deep))
+  return [...new Set(forms.filter((f, i) => ok(f, i === 0 || i === forms.length - 1)))]
 }
 
 /**
