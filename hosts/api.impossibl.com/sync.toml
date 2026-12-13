@@ -51,10 +51,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
-["anthropic/claude-sonnet-4-5"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
 ["anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -461,6 +457,22 @@ pin = "pinned"
 
 ["openai/whisper-large-v3-turbo"]
 model = "openai/whisper-large-v3-turbo"
+pin = "pinned"
+
+["perplexity/pplx-decider-flash-v1.2"]
+model = "perplexity/pplx-decider-flash-v1.2"
+pin = "pinned"
+
+["perplexity/pplx-decider-flash-v1.3"]
+model = "perplexity/pplx-decider-flash-v1.3"
+pin = "pinned"
+
+["perplexity/pplx-decider-v1.2"]
+model = "perplexity/pplx-decider-v1.2"
+pin = "pinned"
+
+["perplexity/pplx-decider-v1.3"]
+model = "perplexity/pplx-decider-v1.3"
 pin = "pinned"
 
 ["qwen/qwen3-embedding-8b"]

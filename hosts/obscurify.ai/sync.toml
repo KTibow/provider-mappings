@@ -375,6 +375,10 @@ pin = "pinned"
 model = "google/gemini-omni-1.1-flash"
 pin = "pinned"
 
+["google/gemini-omni-1.2-flash"]
+model = "google/gemini-omni-1.2-flash"
+pin = "pinned"
+
 ["google/gemma-2-27b-it"]
 model = "google/gemma-2-27b-it"
 pin = "pinned"

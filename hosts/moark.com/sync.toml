@@ -55,6 +55,10 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
+["HappyWan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
 ["Hy-MT2-30B-A3B"]
 model = "tencent/hy-mt2-30b-a3b"
 pin = "pinned"

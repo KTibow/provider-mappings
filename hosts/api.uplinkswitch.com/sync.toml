@@ -83,6 +83,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["codestral-2508"]
+model = "mistralai/codestral-2508"
+pin = "pinned"
+
 ["cydonia-24b-v4.1"]
 model = "thedrummer/cydonia-24b-v4.1"
 pin = "pinned"
@@ -161,6 +165,10 @@ pin = "pinned"
 
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["ernie-5.5-flash-preview"]
+model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
 
 ["gemini-2.5-flash"]
@@ -584,6 +592,10 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
@@ -622,6 +634,10 @@ pin = "pinned"
 
 ["nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
+["nova-2-lite-v1"]
+model = "amazon/nova-2-lite-v1"
 pin = "pinned"
 
 ["orcacyber-minimax-m3.1-flash"]
