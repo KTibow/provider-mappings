@@ -18,6 +18,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"

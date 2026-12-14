@@ -555,6 +555,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
+["auto/nvidia/nemotron-3.5-lightning-30b-a3b"]
+model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+
 ["auto/nvidia/nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
@@ -1343,6 +1347,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
+["deepinfra/nvidia/nemotron-3.5-lightning-30b-a3b"]
+model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+
 ["deepinfra/nvidia/nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
@@ -1825,6 +1833,10 @@ pin = "pinned"
 
 ["nebius/nvidia/nemotron-3-ultra-550b-a55b"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+
+["nebius/nvidia/nemotron-3.5-lightning-30b-a3b"]
+model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 
 ["nebius/nvidia/nemotron-3.5-super-vl"]

@@ -259,10 +259,6 @@ pin = "pinned"
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
-["stable-diffusion-3.5-large"]
-model = "stabilityai/stable-diffusion-3.5-large"
-pin = "pinned"
-
 ["step-5"]
 model = "stepfun/step-5"
 pin = "pinned"

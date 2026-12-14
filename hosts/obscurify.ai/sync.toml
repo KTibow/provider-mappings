@@ -1157,10 +1157,6 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
-["tee/deepseek-v3.2"]
-model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-
 ["tee/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
@@ -1203,10 +1199,6 @@ pin = "pinned"
 
 ["tee/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["tee/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
 pin = "pinned"
 
 ["tee/kimi-k3"]

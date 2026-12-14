@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["Veo-3.1"]
+model = "google/veo-3.1"
+pin = "pinned"
+
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -200,12 +204,24 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["gpt-5.6-luna"]
+model = "openai/gpt-5.6-luna"
+pin = "pinned"
+
 ["gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
 
+["gpt-5.6-terra"]
+model = "openai/gpt-5.6-terra"
+pin = "pinned"
+
 ["gpt-6-astra"]
 model = "openai/gpt-6-astra"
+pin = "pinned"
+
+["gpt-6-luna"]
+model = "openai/gpt-6-luna"
 pin = "pinned"
 
 ["gpt-6-sol"]
@@ -248,6 +264,14 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
+["grok-imagine-video"]
+model = "x-ai/grok-imagine-video"
+pin = "pinned"
+
+["grok-imagine-video-1.5"]
+model = "x-ai/grok-imagine-video-1.5"
+pin = "pinned"
+
 ["kimi-k2-thinking"]
 model = "moonshotai/kimi-k2-thinking"
 pin = "pinned"
@@ -266,6 +290,14 @@ pin = "pinned"
 
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["minimax-h3"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+
+["minimax-h3-max"]
+model = "minimax/hailuo-3-max"
 pin = "pinned"
 
 ["minimax-m2"]
@@ -326,4 +358,12 @@ pin = "pinned"
 
 ["qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
+["seedance_2.0_fast"]
+model = "bytedance/seedance-2.0-fast"
+pin = "pinned"
+
+["veo-3.1-fast"]
+model = "google/veo-3.1-fast"
 pin = "pinned"

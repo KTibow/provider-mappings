@@ -655,10 +655,6 @@ pin = "pinned"
 model = "jaredpalmer/kev-4b"
 pin = "pinned"
 
-["kling/o3-pro"]
-model = "openai/o3-pro"
-pin = "pinned"
-
 ["krea/krea-2-large"]
 model = "krea/krea-2-large"
 pin = "pinned"
@@ -677,10 +673,6 @@ pin = "pinned"
 
 ["lightricks/ltx-2.3-fast"]
 model = "lightricks/ltx-2.3-fast"
-pin = "pinned"
-
-["lyber/deepseek-v4.1-flash-1017-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
 ["lyber/hy4-abliterated"]
@@ -848,6 +840,10 @@ model = "mistralai/mistral-large-2512"
 pin = "pinned"
 
 ["mistralai/mistral-large-4"]
+model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
+["mistralai/mistral-large-4-1t-a52b"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
@@ -1621,10 +1617,6 @@ pin = "pinned"
 
 ["thenlper/gte-large"]
 model = "thenlper/gte-large"
-pin = "pinned"
-
-["thinkingmachines/inkling"]
-model = "thinkingmachines/inkling"
 pin = "pinned"
 
 ["thinkingmachines/inkling-2-mini"]

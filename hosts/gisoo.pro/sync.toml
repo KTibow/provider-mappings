@@ -235,6 +235,10 @@ pin = "pinned"
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
+["gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
 ["gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"
@@ -339,12 +343,8 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["gpt-image-1-mini"]
-model = "openai/gpt-image-1-mini"
-pin = "pinned"
-
-["gpt-image-1.5"]
-model = "openai/gpt-image-1.5"
+["gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["gpt-image-2"]

@@ -535,6 +535,10 @@ pin = "pinned"
 model = "bytedance/seedance-2.5"
 pin = "pinned"
 
+["seedream-v4.5"]
+model = "bytedance-seed/seedream-4.5"
+pin = "pinned"
+
 ["seedream-v5.5"]
 model = "bytedance-seed/seedream-5-5"
 pin = "pinned"

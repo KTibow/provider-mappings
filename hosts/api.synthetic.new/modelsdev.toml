@@ -2,6 +2,10 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["hf:Amazon-FMR/Ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["hf:Qwen/Qwen3.8-27B"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"

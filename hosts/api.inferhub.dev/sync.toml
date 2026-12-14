@@ -11,6 +11,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["ag/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
@@ -327,24 +331,8 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["cb/claude-opus-4.6"]
-model = "anthropic/claude-opus-4.6"
-pin = "pinned"
-
 ["cb/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["cb/gemini-3.1-pro"]
-model = "google/gemini-3.1-pro"
-pin = "pinned"
-
-["cb/gemini-4-argon"]
-model = "google/gemini-4-argon"
-pin = "pinned"
-
-["cb/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
 pin = "pinned"
 
 ["cb/glm-5.2"]
@@ -365,54 +353,6 @@ pin = "pinned"
 
 ["cb/gpt-5.3-codex"]
 model = "openai/gpt-5.3-codex"
-pin = "pinned"
-
-["cb/gpt-5.4"]
-model = "openai/gpt-5.4"
-pin = "pinned"
-
-["cb/gpt-5.5"]
-model = "openai/gpt-5.5"
-pin = "pinned"
-
-["cb/gpt-5.6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
-["cb/gpt-5.6-terra"]
-model = "openai/gpt-5.6-terra"
-pin = "pinned"
-
-["cb/gpt-6-astra"]
-model = "openai/gpt-6-astra"
-pin = "pinned"
-
-["cb/gpt-6-luna"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-
-["cb/gpt-6-sol"]
-model = "openai/gpt-6-sol"
-pin = "pinned"
-
-["cb/gpt-6.1-terra"]
-model = "openai/gpt-6.1-terra"
-pin = "pinned"
-
-["cb/gpt-6.2-astra"]
-model = "openai/gpt-6.2-astra"
-pin = "pinned"
-
-["cb/gpt-6.2-sol"]
-model = "openai/gpt-6.2-sol"
-pin = "pinned"
-
-["cb/grok-4.6"]
-model = "x-ai/grok-4.6"
-pin = "pinned"
-
-["cb/grok-4.7"]
-model = "x-ai/grok-4.7"
 pin = "pinned"
 
 ["cb/hy3"]
@@ -784,6 +724,14 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
+["cp/cline-pass/deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["cp/zai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
 ["cx/gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
@@ -842,10 +790,6 @@ pin = "pinned"
 
 ["deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-
-["ds/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["ember-1"]
@@ -1088,6 +1032,26 @@ pin = "pinned"
 model = "x-ai/grok-imagine-image-quality"
 pin = "pinned"
 
+["grok/grok-4.5"]
+model = "x-ai/grok-4.5"
+pin = "pinned"
+
+["grok/grok-4.6"]
+model = "x-ai/grok-4.6"
+pin = "pinned"
+
+["grok/grok-4.7"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+
+["grok/grok-imagine-image"]
+model = "x-ai/grok-imagine-image"
+pin = "pinned"
+
+["grok/grok-imagine-image-quality"]
+model = "x-ai/grok-imagine-image-quality"
+pin = "pinned"
+
 ["hailuo-2_3"]
 model = "minimax/hailuo-2.3"
 pin = "pinned"
@@ -1144,14 +1108,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["kiro/claude-haiku-4.5"]
-model = "anthropic/claude-haiku-4.5"
-pin = "pinned"
-
-["kiro/claude-haiku-5.5"]
-model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-
 ["kiro/claude-opus-4.5"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
@@ -1188,10 +1144,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["kiro/glm-5"]
-model = "z-ai/glm-5"
-pin = "pinned"
-
 ["kiro/gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
@@ -1202,18 +1154,6 @@ pin = "pinned"
 
 ["kiro/kimi-k3"]
 model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["kiro/minimax-m2.1"]
-model = "minimax/minimax-m2.1"
-pin = "pinned"
-
-["kiro/minimax-m2.5"]
-model = "minimax/minimax-m2.5"
-pin = "pinned"
-
-["kiro/qwen3-coder-next"]
-model = "qwen/qwen3-coder-next"
 pin = "pinned"
 
 ["kling-video-o-1"]

@@ -447,6 +447,14 @@ pin = "pinned"
 model = "bytedance-seed/seedream-4.5:edit"
 pin = "pinned"
 
+["bytedance/seedream/v4/edit"]
+model = "bytedance-seed/seedream-4.0:edit"
+pin = "pinned"
+
+["bytedance/seedream/v4/text-to-image"]
+model = "bytedance-seed/seedream-4.0"
+pin = "pinned"
+
 ["cognitivecomputations/dolphin-mistral-24b-venice-edition"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"
@@ -551,8 +559,20 @@ pin = "pinned"
 model = "black-forest-labs/flux.2-max:edit"
 pin = "pinned"
 
+["flux-2-pro/edit"]
+model = "black-forest-labs/flux.2-pro:edit"
+pin = "pinned"
+
 ["gemini-25-flash-image"]
 model = "google/gemini-2.5-flash-image"
+pin = "pinned"
+
+["gemini-25-flash-image/edit"]
+model = "google/gemini-2.5-flash-image:edit"
+pin = "pinned"
+
+["gemini-3-pro-image-preview/edit"]
+model = "google/gemini-3-pro-image-preview:edit"
 pin = "pinned"
 
 ["google/gemini-2.5-flash"]
@@ -797,6 +817,10 @@ pin = "pinned"
 
 ["heygen/voice-1-turbo"]
 model = "heygen/heygen-voice-1-turbo"
+pin = "pinned"
+
+["hunyuan-image/v3/text-to-image"]
+model = "tencent/hunyuan-image-3.0"
 pin = "pinned"
 
 ["ibm-granite/granite-4.2-8b"]

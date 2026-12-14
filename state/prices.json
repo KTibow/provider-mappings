@@ -1015,14 +1015,6 @@
    "output": 0.2
   }
  },
- "cloudflare/clef-2": {
-  "cheapest": {
-   "host": "api.cloudflare.com",
-   "id": "@cf/cloudflare/clef-2",
-   "input": 0.24,
-   "output": 0
-  }
- },
  "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
   "cheapest": {
    "host": "ai-gateway.kilo.ai",
@@ -3896,11 +3888,11 @@
  },
  "openai/gpt-5.4-mini": {
   "cheapest": {
-   "cache_read": 0.0375,
-   "host": "www.xpersona.co",
+   "cache_read": 0.038625,
+   "host": "api.saygm.com",
    "id": "gpt-5.4-mini",
-   "input": 0.375,
-   "output": 4
+   "input": 0.38625,
+   "output": 2.3175
   },
   "official": {
    "cache_read": 0.075,
@@ -3912,11 +3904,11 @@
  },
  "openai/gpt-5.4-nano": {
   "cheapest": {
-   "cache_read": 0.017,
-   "host": "api.ofox.ai",
-   "id": "openai/gpt-5.4-nano",
-   "input": 0.17,
-   "output": 1.0625
+   "cache_read": 0.0103,
+   "host": "api.saygm.com",
+   "id": "gpt-5.4-nano",
+   "input": 0.103,
+   "output": 0.64375
   },
   "official": {
    "cache_read": 0.02,
@@ -3957,10 +3949,10 @@
  },
  "openai/gpt-5.5-pro": {
   "cheapest": {
-   "host": "api.poe.com",
-   "id": "openai/gpt-5.5-pro",
-   "input": 27.2727,
-   "output": 163.6364
+   "host": "api.saygm.com",
+   "id": "gpt-5.5-pro",
+   "input": 25.956,
+   "output": 155.736
   },
   "official": {
    "host": "api.openai.com",
@@ -4261,12 +4253,12 @@
  },
  "openai/gpt-6.3-astra": {
   "cheapest": {
-   "cache_read": 0.3889,
-   "cache_write": 7.78,
-   "host": "kenari.id",
-   "id": "gpt-6-3-astra",
-   "input": 7.78,
-   "output": 38.89
+   "cache_read": 0.3296,
+   "cache_write": 8.24,
+   "host": "api.saygm.com",
+   "id": "gpt-6.3-astra",
+   "input": 6.592,
+   "output": 32.96
   },
   "official": {
    "cache_read": 0.4,
@@ -5052,11 +5044,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.037,
+   "cache_read": 0.03825,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.042,
-   "output": 0.061
+   "input": 0.0425,
+   "output": 0.0625
   }
  },
  "qwen/qwen3.5-flash-02-23": {

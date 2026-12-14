@@ -994,10 +994,6 @@ pin = "pinned"
 model = "tencent/hy4"
 pin = "pinned"
 
-["tencent/Hy4-flash"]
-model = "tencent/hy4-flash"
-pin = "pinned"
-
 ["text-embedding-bge-m3"]
 model = "baai/bge-m3"
 pin = "pinned"

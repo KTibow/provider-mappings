@@ -105,6 +105,14 @@ pin = "pinned"
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
+["gemini-3.8-flash-lite-tts"]
+model = "google/gemini-3.8-flash-lite-tts"
+pin = "pinned"
+
+["gemini-3.8-flash-tts"]
+model = "google/gemini-3.8-flash-tts"
+pin = "pinned"
+
 ["gemini-4-argon"]
 model = "google/gemini-4-argon"
 pin = "pinned"
@@ -319,6 +327,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["kokoro-82m"]
+model = "hexgrad/kokoro-82m"
+pin = "pinned"
+
 ["mimo-v2.6-flash-free"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -429,4 +441,12 @@ pin = "pinned"
 
 ["voyage-code-4"]
 model = "mongodb/voyage-code-4"
+pin = "pinned"
+
+["whisper-large-v3"]
+model = "openai/whisper-large-v3"
+pin = "pinned"
+
+["whisper-large-v3-turbo"]
+model = "openai/whisper-large-v3-turbo"
 pin = "pinned"

@@ -375,10 +375,6 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["wan27"]
-model = "alibaba/wan-2.7"
-pin = "pinned"
-
 ["zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
