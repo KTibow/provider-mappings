@@ -3,28 +3,64 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["ag/claude-opus-5-5"]
-model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["ag/claude-sonnet-5-5"]
-model = "anthropic/claude-sonnet-5.5"
-pin = "pinned"
-
-["ag/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
-["ag/gemini-4-neon"]
-model = "google/gemini-4-neon"
+["ali/deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
+pin = "pinned"
+
+["ali/deepseek-v4-pro-0813"]
+model = "deepseek/deepseek-v4-pro-0813"
+pin = "pinned"
+
+["ali/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["ali/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["ali/glm-5.3"]
+model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["ali/glm-5.4"]
 model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["ali/kimi-k2.7-code"]
+model = "moonshotai/kimi-k2.7-code"
+pin = "pinned"
+
+["ali/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["ali/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["ali/qwen3.8-2.4t-a95b"]
+model = "qwen/qwen3.8-2.4t-a95b"
+pin = "pinned"
+
+["ali/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["ali/qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+
+["ali/qwen3.8-max-0902"]
+model = "qwen/qwen3.8-max-0902"
+pin = "pinned"
+
+["ali/qwen4-max"]
+model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["alicn/deepseek-v4-flash-0731"]
@@ -373,10 +409,6 @@ pin = "pinned"
 
 ["cb/kimi-k3"]
 model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["cb/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["cb/minimax-m3"]
@@ -728,10 +760,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["cp/zai/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
 ["cx/gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
@@ -790,6 +818,10 @@ pin = "pinned"
 
 ["deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["ds/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["ember-1"]
@@ -1032,26 +1064,6 @@ pin = "pinned"
 model = "x-ai/grok-imagine-image-quality"
 pin = "pinned"
 
-["grok/grok-4.5"]
-model = "x-ai/grok-4.5"
-pin = "pinned"
-
-["grok/grok-4.6"]
-model = "x-ai/grok-4.6"
-pin = "pinned"
-
-["grok/grok-4.7"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-
-["grok/grok-imagine-image"]
-model = "x-ai/grok-imagine-image"
-pin = "pinned"
-
-["grok/grok-imagine-image-quality"]
-model = "x-ai/grok-imagine-image-quality"
-pin = "pinned"
-
 ["hailuo-2_3"]
 model = "minimax/hailuo-2.3"
 pin = "pinned"
@@ -1142,6 +1154,10 @@ pin = "pinned"
 
 ["kiro/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["kiro/glm-5"]
+model = "z-ai/glm-5"
 pin = "pinned"
 
 ["kiro/gpt-5.6-sol"]
@@ -1488,16 +1504,16 @@ pin = "pinned"
 model = "openai/gpt-image-2.6-sunburst"
 pin = "pinned"
 
-["ocg/deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
-["ocg/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
+["ocg/claude-haiku-5-5"]
+model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
 ["ocg/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["ocg/gemini-4-argon"]
+model = "google/gemini-4-argon"
 pin = "pinned"
 
 ["ocg/glm-5.3"]
@@ -1508,52 +1524,20 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
-["ocg/gpt-5.6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
-["ocg/gpt-6-luna"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-
-["ocg/grok-4.6"]
-model = "x-ai/grok-4.6"
-pin = "pinned"
-
-["ocg/grok-4.7"]
-model = "x-ai/grok-4.7"
+["ocg/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["ocg/hy4"]
 model = "tencent/hy4"
 pin = "pinned"
 
-["ocg/hy4-preview"]
-model = "tencent/hy4-preview"
-pin = "pinned"
-
-["ocg/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["ocg/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["ocg/kimi-k3"]
-model = "moonshotai/kimi-k3"
+["ocg/hy4-flash"]
+model = "tencent/hy4-flash"
 pin = "pinned"
 
 ["ocg/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["ocg/longcat-2.0"]
-model = "meituan/longcat-2.0"
-pin = "pinned"
-
-["ocg/mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
 pin = "pinned"
 
 ["ocg/mimo-v2.6-flash"]
@@ -1572,8 +1556,8 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["ocg/qwen3.7-max"]
-model = "qwen/qwen3.7-max"
+["ocg/minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["ocg/qwen3.7-plus"]
@@ -1584,12 +1568,8 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
-["ocg/qwen3.8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
-
-["ocg/step-5-preview"]
-model = "stepfun/step-5-preview"
+["ocg/step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["qwen-image-3.0-pro"]

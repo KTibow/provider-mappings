@@ -183,10 +183,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["black-forest-labs/FLUX-2-klein-4b"]
-model = "black-forest-labs/flux.2-klein-4b"
-pin = "pinned"
-
 ["black-forest-labs/FLUX-2-max"]
 model = "black-forest-labs/flux.2-max"
 pin = "pinned"

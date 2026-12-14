@@ -167,6 +167,50 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["elevenlabs/eleven-flash-v2"]
+model = "elevenlabs/eleven-flash-v2"
+pin = "pinned"
+
+["elevenlabs/eleven-flash-v2-5"]
+model = "elevenlabs/eleven-flash-v2.5"
+pin = "pinned"
+
+["elevenlabs/eleven-multilingual-v2"]
+model = "elevenlabs/eleven-multilingual-v2"
+pin = "pinned"
+
+["elevenlabs/eleven-turbo-v2"]
+model = "elevenlabs/eleven-turbo-v2"
+pin = "pinned"
+
+["elevenlabs/eleven-turbo-v2-5"]
+model = "elevenlabs/eleven-turbo-v2.5"
+pin = "pinned"
+
+["elevenlabs/eleven-v3"]
+model = "elevenlabs/eleven-v3"
+pin = "pinned"
+
+["elevenlabs/eleven-v3-conversational"]
+model = "elevenlabs/eleven-v3-conversational"
+pin = "pinned"
+
+["elevenlabs/eleven-v4"]
+model = "elevenlabs/eleven-v4"
+pin = "pinned"
+
+["elevenlabs/eleven-v4-turbo"]
+model = "elevenlabs/eleven-v4-turbo"
+pin = "pinned"
+
+["elevenlabs/music-v2"]
+model = "elevenlabs/music-v2"
+pin = "pinned"
+
+["elevenlabs/music-v2-5"]
+model = "elevenlabs/music-v2.5"
+pin = "pinned"
+
 ["elevenlabs/scribe-v2"]
 model = "elevenlabs/scribe-v2"
 pin = "pinned"
@@ -557,6 +601,10 @@ pin = "pinned"
 
 ["openai/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["openai/gpt-image-1"]

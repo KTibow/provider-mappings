@@ -675,6 +675,10 @@ pin = "pinned"
 model = "lightricks/ltx-2.3-fast"
 pin = "pinned"
 
+["lyber/deepseek-v4.1-flash-1017-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
 ["lyber/hy4-abliterated"]
 model = "tencent/hy4-uncensored"
 pin = "pinned"
@@ -1432,6 +1436,10 @@ model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
 ["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["qwen/qwen4-35b-a3b-fp8"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 

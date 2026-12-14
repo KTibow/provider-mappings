@@ -1510,6 +1510,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["doubleword/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
@@ -1649,11 +1653,6 @@ pin = "pinned"
 ["groq/openai/gpt-oss-20b"]
 model = "openai/gpt-oss-20b"
 pin = "pinned"
-
-["inceptron/deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
-pin = "pinned"
-quant = "fp4"
 
 ["inceptron/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
@@ -1907,22 +1906,6 @@ pin = "pinned"
 model = "openai/gpt-4o-mini"
 pin = "pinned"
 
-["openai/gpt-5"]
-model = "openai/gpt-5"
-pin = "pinned"
-
-["openai/gpt-5-mini"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
-["openai/gpt-5-nano"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
-["openai/gpt-5-pro"]
-model = "openai/gpt-5-pro"
-pin = "pinned"
-
 ["openai/gpt-5.1"]
 model = "openai/gpt-5.1"
 pin = "pinned"
@@ -2001,14 +1984,6 @@ pin = "pinned"
 
 ["openai/gpt-6.3-astra"]
 model = "openai/gpt-6.3-astra"
-pin = "pinned"
-
-["openai/o3"]
-model = "openai/o3"
-pin = "pinned"
-
-["openai/o3-pro"]
-model = "openai/o3-pro"
 pin = "pinned"
 
 ["parasail/deepseek-v4.1-flash"]
@@ -2415,14 +2390,6 @@ pin = "pinned"
 
 ["vertex/claude-opus-5@us"]
 model = "anthropic/claude-opus-5"
-pin = "pinned"
-
-["vertex/claude-sonnet-4-5"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
-["vertex/claude-sonnet-4-5@us-east5"]
-model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
 ["vertex/claude-sonnet-4-6"]

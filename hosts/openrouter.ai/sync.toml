@@ -500,6 +500,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["elevenlabs/eleven-flash-v2"]
 model = "elevenlabs/eleven-flash-v2"
 pin = "pinned"
@@ -2446,6 +2450,11 @@ pin = "pinned"
 model = "z-ai/glm-5.3-prime"
 pin = "pinned"
 
+["z-ai/glm-5.3:free"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+free = true
+
 ["z-ai/glm-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
@@ -2580,3 +2589,8 @@ pin = "floating"
 ["~z-ai/glm-latest"]
 model = "~z-ai/glm-latest"
 pin = "floating"
+
+["~z-ai/glm-latest:free"]
+model = "~z-ai/glm-latest"
+pin = "floating"
+free = true

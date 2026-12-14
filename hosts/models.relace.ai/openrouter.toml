@@ -7,11 +7,6 @@ model = "amazon/ergo-1.0"
 pin = "pinned"
 quant = "mxfp4"
 
-["deepseek-ai/DeepSeek-V4-Flash-0423"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-quant = "fp4"
-
 ["deepseek-ai/DeepSeek-V4-Flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -34,6 +29,11 @@ quant = "fp4"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+quant = "fp4"
+
+["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 quant = "fp4"
 

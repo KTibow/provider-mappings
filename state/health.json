@@ -1,6 +1,6 @@
 {
  "api.aile.sh": {
-  "error": "list shrank to 291 entries (had 850 mapped rows)",
+  "error": "list shrank to 297 entries (had 850 mapped rows)",
   "failing_since": "2026-12-06"
  },
  "api.blazeapi.org": {
@@ -15,16 +15,16 @@
   "error": "GET https://api.tryaiflow.io/v1/models -> HTTP 403: Forbidden",
   "failing_since": "2026-12-09"
  },
- "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261214005842165230193jS29DBXm)\",\"type\":\"AgnesAI_error\"}}",
-  "failing_since": "2026-12-12"
- },
- "gateway.dothoosh.com": {
+ "llm.agent-zero.ai": {
   "error": "fetch failed",
-  "failing_since": "2026-12-12"
+  "failing_since": "2026-12-14"
  },
  "llms.krea.ai": {
   "error": "no list at https://llms.krea.ai/v1/models, https://llms.krea.ai/v1/models",
   "failing_since": "2026-12-11"
+ },
+ "router.inference.ai.exchange": {
+  "error": "list shrank to 185 entries (had 430 mapped rows)",
+  "failing_since": "2026-12-14"
  }
 }

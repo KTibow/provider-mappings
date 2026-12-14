@@ -167,6 +167,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["dots-3-note-preview-free"]
 model = "dots-studio/dots-3-note-preview"
 pin = "pinned"
@@ -365,6 +369,11 @@ pin = "pinned"
 ["glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"
 pin = "pinned"
+
+["glm-5.3-free"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+free = true
 
 ["glm-5.3-prime"]
 model = "z-ai/glm-5.3-prime"

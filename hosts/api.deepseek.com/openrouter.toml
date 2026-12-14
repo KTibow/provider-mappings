@@ -3,7 +3,7 @@
 # manual.toml next to it, which takes precedence.
 
 ["deepseek-flash"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["deepseek-v4-pro"]

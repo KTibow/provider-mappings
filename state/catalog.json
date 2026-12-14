@@ -1864,8 +1864,8 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.89,
-   "output": 1.5069
+   "input": 0.774044,
+   "output": 1.5863
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1896,9 +1896,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20260910",
   "price": {
-   "cache_read": 0.000996,
-   "input": 0.0498,
-   "output": 0.1992
+   "cache_read": 0.018,
+   "input": 0.05,
+   "output": 0.48
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -1912,6 +1912,23 @@
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
+  "price": {
+   "cache_read": 0.0013,
+   "input": 0.026,
+   "output": 0.26
+  }
+ },
+ "deepseek/deepseek-v4.1-flash-1214": {
+  "hf": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "input": [
+   "image",
+   "text"
+  ],
+  "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+  "output": [
+   "text"
+  ],
+  "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
    "cache_read": 0.003,
    "input": 0.15,
@@ -3015,9 +3032,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.03375,
-   "input": 0.0675,
-   "output": 0.2025
+   "cache_read": 0.045,
+   "input": 0.09,
+   "output": 0.27
   }
  },
  "google/gemma-4-31b-it": {
@@ -5280,7 +5297,7 @@
   "permaslug": "moonshotai/kimi-k3.1-pro-20261023",
   "price": {
    "cache_read": 0.18,
-   "input": 0.253,
+   "input": 0.21,
    "output": 8.1
   }
  },
@@ -6417,10 +6434,10 @@
   ],
   "permaslug": "openai/gpt-5.6-sol-20260709",
   "price": {
-   "cache_read": 0.55,
-   "cache_write": 6.875,
-   "input": 5.5,
-   "output": 33
+   "cache_read": 0.5,
+   "cache_write": 6.25,
+   "input": 5,
+   "output": 30
   }
  },
  "openai/gpt-5.6-sol-pro": {
@@ -8145,9 +8162,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.105,
-   "input": 0.117,
-   "output": 0.878
+   "cache_read": 0.108,
+   "input": 0.12,
+   "output": 0.9
   }
  },
  "qwen/qwen3.6-flash": {
@@ -8229,10 +8246,10 @@
   ],
   "permaslug": "qwen/qwen3.7-plus-20260602",
   "price": {
-   "cache_read": 0.0448,
-   "cache_write": 0.2752,
-   "input": 0.2208,
-   "output": 0.8808
+   "cache_read": 0.064,
+   "cache_write": 0.4,
+   "input": 0.32,
+   "output": 1.28
   }
  },
  "qwen/qwen3.8-2.4t-a95b": {
@@ -10166,9 +10183,9 @@
   ],
   "permaslug": "z-ai/glm-5.1-20260406",
   "price": {
-   "cache_read": 0.17446,
-   "input": 0.9394,
-   "output": 2.9524
+   "cache_read": 0.26,
+   "input": 1.4,
+   "output": 4.4
   }
  },
  "z-ai/glm-5.2": {

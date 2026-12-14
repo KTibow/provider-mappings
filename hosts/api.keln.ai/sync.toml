@@ -71,6 +71,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["typesafe/jev-1.14"]
 model = "typesafe/jev-1.14"
 pin = "pinned"

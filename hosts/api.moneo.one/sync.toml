@@ -19,6 +19,10 @@ pin = "pinned"
 model = "qwen/qwen3-coder"
 pin = "pinned"
 
+["seed-2-0-code"]
+model = "bytedance-seed/seed-2.0-code"
+pin = "pinned"
+
 ["venice-uncensored"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"

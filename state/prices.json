@@ -1352,13 +1352,6 @@
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
    "input": 0.08,
    "output": 0.1
-  },
-  "official": {
-   "cache_read": 0.003,
-   "host": "api.deepseek.com",
-   "id": "deepseek-flash",
-   "input": 0.15,
-   "output": 0.6
   }
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
@@ -1369,6 +1362,22 @@
    "id": "pqhaz/DeepSeek-V4.1-Flash-1017-heretic",
    "input": 0.198,
    "output": 0.792
+  }
+ },
+ "deepseek/deepseek-v4.1-flash-1214": {
+  "cheapest": {
+   "cache_read": 0.003,
+   "host": "api.deepseek.com",
+   "id": "deepseek-flash",
+   "input": 0.15,
+   "output": 0.6
+  },
+  "official": {
+   "cache_read": 0.003,
+   "host": "api.deepseek.com",
+   "id": "deepseek-flash",
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "deepseek/deepseek-v4.1-flash-uncensored": {
@@ -3303,11 +3312,11 @@
  },
  "moonshotai/kimi-k3": {
   "cheapest": {
-   "cache_read": 0.3,
-   "host": "router.huggingface.co",
-   "id": "moonshotai/Kimi-K3",
-   "input": 0.45,
-   "output": 3.5
+   "cache_read": 0.12,
+   "host": "api.uplinkswitch.com",
+   "id": "kimi-k3",
+   "input": 0.9,
+   "output": 4.5
   },
   "official": {
    "cache_read": 0.3,
@@ -3500,11 +3509,11 @@
  },
  "nvidia/nemotron-3.5-lightning": {
   "cheapest": {
-   "cache_read": 0.01,
+   "cache_read": 0.005,
    "host": "ai-gateway.kilo.ai",
    "id": "nvidia/nemotron-3.5-lightning",
    "input": 0.02,
-   "output": 0.096
+   "output": 0.09
   }
  },
  "nvidia/nemotron-3.5-super-120b-a12b": {
@@ -5608,8 +5617,8 @@
  "subquadratic/subq-savant-1.4": {
   "cheapest": {
    "cache_read": 0.01,
-   "host": "api.subq.ai",
-   "id": "subq-savant-1.4",
+   "host": "ai-gateway.kilo.ai",
+   "id": "subquadratic/subq-savant-1.4",
    "input": 0.1,
    "output": 0.5
   }

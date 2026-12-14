@@ -79,8 +79,8 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["arkane/deepseek/deepseek-v3.2"]
-model = "deepseek/deepseek-v3.2"
+["arkane/amazon-fmr/ergo"]
+model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["arkane/deepseek/deepseek-v4-pro"]
@@ -103,16 +103,16 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["arkane/qwen/qwen3-235b-a22b-instruct-2507"]
-model = "qwen/qwen3-235b-a22b-2507"
-pin = "pinned"
-
 ["arkane/qwen/qwen4-35b-a3b"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
-["arkane/z-ai/glm-5.2"]
-model = "z-ai/glm-5.2"
+["arkane/thinkingmachines/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
+["auto/amazon-fmr/ergo"]
+model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["auto/amazon/nova-2-lite"]
@@ -1657,6 +1657,10 @@ pin = "pinned"
 
 ["hetzner/baai/bge-m3"]
 model = "baai/bge-m3"
+pin = "pinned"
+
+["hetzner/qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["hetzner/z-ai/glm-5.3"]

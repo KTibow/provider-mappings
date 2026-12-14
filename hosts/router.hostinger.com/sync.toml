@@ -199,6 +199,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["gpt-image-1-mini"]
 model = "openai/gpt-image-1-mini"
 pin = "pinned"
@@ -305,6 +309,10 @@ pin = "pinned"
 
 ["muse-ember-1.0"]
 model = "meta/muse-ember"
+pin = "pinned"
+
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
 pin = "pinned"
 
 ["muse-spark-1.3"]

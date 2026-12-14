@@ -74,7 +74,8 @@
       "z-ai/glm-5.2-fast",
       "z-ai/glm-5.3-fast",
       "~deepseek/deepseek-flash-latest:tee",
-      "~z-ai/glm-flash-latest:tee"
+      "~z-ai/glm-flash-latest:tee",
+      "~z-ai/glm-latest:free"
     ],
     "ai-gateway.vercel.sh": [
       "alibaba/qwen3-vl-instruct",
@@ -920,8 +921,8 @@
       "meganova-ai/manta-mini-1.0",
       "meganova-ai/manta-pro-1.0",
       "mercury-coder-small",
-      "minimax/minimax-01",
       "minimax/minimax-latest",
+      "minimax/minimax-m4-highspeed",
       "mistral-code-agent-latest",
       "mistral-code-latest",
       "mistralai/devstral-small-2505",
@@ -950,9 +951,6 @@
       "orca/orcacyber-ling-3.2-flash",
       "orca/orcacyber-qwen4-35b-a3b",
       "orca/orcacyber-step-5-preview",
-      "ornith-ai/ornith-1.5-122b",
-      "ornith-ai/ornith-1.5-35b-a3b",
-      "ornith-ai/ornith-1.5-35b-a3b:thinking",
       "pokee-isaac",
       "qwen/qwen3.8-27b-antislop",
       "qwen/qwen3.8-27b-cybersecurity",

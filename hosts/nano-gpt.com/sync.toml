@@ -19,6 +19,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
+["TEE/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["TEE/gemma-4-26b-a4b-uncensored"]
 model = "google/gemma-4-26b-a4b-it-uncensored"
 pin = "pinned"
@@ -33,6 +37,14 @@ pin = "pinned"
 
 ["TEE/gemma4-31b:thinking"]
 model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["TEE/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["TEE/glm-5.2:thinking"]
+model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["TEE/glm-5.3"]
@@ -55,6 +67,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
+["TEE/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
 ["TEE/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -65,10 +81,6 @@ pin = "pinned"
 
 ["TEE/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["TEE/qwen3.8-27b-uncensored-fp8"]
-model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["abliteration-ai/abliterated-model"]
@@ -162,10 +174,6 @@ pin = "pinned"
 ["anthropic/claude-haiku-latest"]
 model = "~anthropic/claude-haiku-latest"
 pin = "floating"
-
-["anthropic/claude-opus-4.1"]
-model = "anthropic/claude-opus-4.1"
-pin = "pinned"
 
 ["anthropic/claude-opus-4.5"]
 model = "anthropic/claude-opus-4.5"
@@ -1440,14 +1448,6 @@ pin = "pinned"
 ["x-ai/grok-latest"]
 model = "~x-ai/grok-latest"
 pin = "floating"
-
-["xiaomi/mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-
-["xiaomi/mimo-v2.5:thinking"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"

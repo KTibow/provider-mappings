@@ -71,10 +71,6 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["flux.2-klein-4b"]
-model = "black-forest-labs/flux.2-klein-4b"
-pin = "pinned"
-
 ["gemini-3-pro-image"]
 model = "google/gemini-3-pro-image"
 pin = "pinned"
@@ -153,6 +149,10 @@ pin = "pinned"
 
 ["glm-5.3-flash-tee"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["google/veo-3.1-fast"]
