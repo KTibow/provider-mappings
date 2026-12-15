@@ -2,6 +2,11 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
+["prism-text"]
+model = "morph/prism"
+pin = "pinned"
+quant = "bf16"
+
 ["reflex"]
 model = "morph/reflex"
 pin = "pinned"

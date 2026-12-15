@@ -1239,6 +1239,10 @@ pin = "pinned"
 model = "morph/morph-v3-large"
 pin = "pinned"
 
+["morph/prism"]
+model = "morph/prism"
+pin = "pinned"
+
 ["morph/reflex"]
 model = "morph/reflex"
 pin = "pinned"
@@ -1253,6 +1257,10 @@ pin = "pinned"
 
 ["nace-ai/drex-max-finance"]
 model = "nace-ai/drex-max-finance"
+pin = "pinned"
+
+["nace-ai/drex-max-v2"]
+model = "nace-ai/drex-max-v2"
 pin = "pinned"
 
 ["nace-ai/drex-v1.5"]

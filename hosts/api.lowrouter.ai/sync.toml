@@ -251,6 +251,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["auto/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["auto/google/gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
@@ -357,14 +361,6 @@ pin = "pinned"
 
 ["auto/google/gemma4-31b"]
 model = "google/gemma-4-31b-it"
-pin = "pinned"
-
-["auto/inclusionai/ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
-["auto/inclusionai/ling-3.0-flash-vl"]
-model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
 ["auto/inclusionai/ling-3.2-flash"]
@@ -1219,6 +1215,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepinfra/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepinfra/google/gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
@@ -1261,14 +1261,6 @@ pin = "pinned"
 
 ["deepinfra/google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
-pin = "pinned"
-
-["deepinfra/inclusionai/ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
-["deepinfra/inclusionai/ling-3.0-flash-vl"]
-model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
 ["deepinfra/inclusionai/ling-3.2-flash"]
@@ -1587,10 +1579,6 @@ pin = "pinned"
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
-["google/google/gemini-4-argon"]
-model = "google/gemini-4-argon"
-pin = "pinned"
-
 ["google/google/gemini-4-carbon"]
 model = "google/gemini-4-carbon"
 pin = "pinned"
@@ -1613,6 +1601,10 @@ pin = "pinned"
 
 ["green-pt/deepseek/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["green-pt/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["green-pt/minimax/minimax-m3"]

@@ -11,8 +11,20 @@ pin = "pinned"
 model = "amazon/ergo-1.0-uncensored"
 pin = "pinned"
 
+["aimlapi/glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
+["aimlapi/glm-5.3-uncensored"]
+model = "z-ai/glm-5.3-uncensored"
+pin = "pinned"
+
 ["aimlapi/inkling-2-mini-uncensored"]
 model = "thinkingmachines/inkling-2-mini-uncensored"
+pin = "pinned"
+
+["aimlapi/kimi-k3.1-pro-uncensored"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["aion-labs/aion-2.0"]
@@ -521,6 +533,10 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["elevenlabs/eleven_multilingual_v2"]

@@ -19,6 +19,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["FLUX.2-klein-4B"]
 model = "black-forest-labs/flux.2-klein-4b"
 pin = "pinned"

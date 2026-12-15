@@ -107,8 +107,24 @@ pin = "pinned"
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"
 
+["cohere/command-a"]
+model = "cohere/command-a"
+pin = "pinned"
+
 ["cohere/command-a-plus"]
 model = "cohere/command-a-plus"
+pin = "pinned"
+
+["cohere/command-r-08-2024"]
+model = "cohere/command-r-08-2024"
+pin = "pinned"
+
+["cohere/command-r-plus-08-2024"]
+model = "cohere/command-r-plus-08-2024"
+pin = "pinned"
+
+["cohere/command-r7b-12-2024"]
+model = "cohere/command-r7b-12-2024"
 pin = "pinned"
 
 ["deepseek/deepseek-chat"]

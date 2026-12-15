@@ -20,6 +20,11 @@ pin = "pinned"
 model = "nace-ai/drex-max-finance"
 pin = "pinned"
 
+["nace-ai/drex-max-v2"]
+model = "nace-ai/drex-max-v2"
+pin = "pinned"
+quant = "fp4"
+
 ["nace-ai/drex-v1.5"]
 model = "nace-ai/drex-v1.5"
 pin = "pinned"

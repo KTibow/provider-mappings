@@ -54,6 +54,42 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["auto/google/gemini-2.5-flash-lite"]
+model = "google/gemini-2.5-flash-lite"
+pin = "pinned"
+
+["auto/google/gemini-3-flash-preview"]
+model = "google/gemini-3-flash-preview"
+pin = "pinned"
+
+["auto/google/gemini-3.1-pro-preview"]
+model = "google/gemini-3.1-pro-preview"
+pin = "pinned"
+
+["auto/google/gemini-3.5-flash-lite"]
+model = "google/gemini-3.5-flash-lite"
+pin = "pinned"
+
+["auto/google/gemini-3.6-flash"]
+model = "google/gemini-3.6-flash"
+pin = "pinned"
+
+["auto/google/gemini-3.8-flash"]
+model = "google/gemini-3.8-flash"
+pin = "pinned"
+
+["auto/google/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
+["auto/google/gemini-4-hydrogen"]
+model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["auto/google/gemini-4-neon"]
+model = "google/gemini-4-neon"
+pin = "pinned"
+
 ["auto/mistralai/codestral-2508"]
 model = "mistralai/codestral-2508"
 pin = "pinned"

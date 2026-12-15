@@ -1035,6 +1035,10 @@ pin = "pinned"
 model = "cloudflare/clef-omni"
 pin = "pinned"
 
+["cloudflare:global/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["codestral-2508"]
 model = "mistralai/codestral-2508"
 pin = "pinned"
@@ -1522,6 +1526,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek-v4.1-flash-abliterated"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -1530,8 +1538,8 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
-["deepseek/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+["deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["digitalocean/deepseek-v4-flash-0731"]
@@ -3535,6 +3543,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
 
+["munito/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "fp8"
+
 ["munito/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
@@ -3557,6 +3570,11 @@ quant = "fp8"
 
 ["munito:global/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+quant = "fp8"
+
+["munito:global/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 quant = "fp8"
 
@@ -3832,6 +3850,10 @@ quant = "fp8"
 
 ["novita/deepseek/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["novita/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["novita/glm-4.7"]
@@ -4931,6 +4953,10 @@ quant = "fp8"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
+
+["tensorx/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
 
 ["tensorx/minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"

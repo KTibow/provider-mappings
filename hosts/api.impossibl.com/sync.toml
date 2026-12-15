@@ -91,6 +91,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["elevenlabs/scribe-v2"]
 model = "elevenlabs/scribe-v2"
 pin = "pinned"

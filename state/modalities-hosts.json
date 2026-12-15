@@ -169,6 +169,7 @@
  "alibaba/z-image-turbo": {
   "api.llmgateway.io": "text>image",
   "api.meganova.ai": "text>image",
+  "api.trustedrouter.com": "text>image",
   "api.uncensored.com": "text>image",
   "api.venice.ai": "text>image",
   "api.wavespeed.ai": "text>image",
@@ -812,7 +813,8 @@
   "api.impossibl.com": "image,text>text",
   "api.llmgateway.io": "text>text",
   "api.logits.com": "image,text,video>text",
-  "api.uberllm.dev": "text>text"
+  "api.uberllm.dev": "text>text",
+  "api.venice.ai": "image,text>text"
  },
  "nousresearch/hermes-3-llama-3.1-405b": {
   "api.opper.ai": "text>text"
@@ -945,6 +947,7 @@
  },
  "qwen/qwen-image": {
   "api.runcrate.ai": "text>image",
+  "api.trustedrouter.com": "text>image",
   "api.venice.ai": "text>image",
   "api.wavespeed.ai": "text>image",
   "fal.run": "text>image",
@@ -1063,6 +1066,9 @@
  "venice/e2ee-qwen3.6-35b-a3b": {
   "api.uberllm.dev": "text>text",
   "api.venice.ai": "text>text"
+ },
+ "venice/e2ee-qwen3.6-35b-a3b-uncensored": {
+  "api.uberllm.dev": "text>text"
  },
  "venice/lustify-sdxl": {
   "api.venice.ai": "text>image"
@@ -1403,7 +1409,7 @@
  },
  "~z-ai/glm-latest": {
   "ai-gateway.kilo.ai": "text>text",
-  "api.hubris.pw": "image,text,video>text",
+  "api.hubris.pw": "text>text",
   "api.orbio.so": "image,text,video>text",
   "api.thegrid.ai": "text>text",
   "openrouter.ai": "text>text"

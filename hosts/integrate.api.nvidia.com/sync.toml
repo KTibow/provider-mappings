@@ -55,6 +55,10 @@ pin = "pinned"
 model = "perplexity/pplx-decider-v1.3"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["stepfun-ai/step-5-preview"]
 model = "stepfun/step-5-preview"
 pin = "pinned"

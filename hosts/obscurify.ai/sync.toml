@@ -7,10 +7,6 @@
 model = "abliteration-ai/abliterated-model"
 pin = "pinned"
 
-["abliteration-ai/abliterated-model-large"]
-model = "abliteration-ai/abliterated-model-large"
-pin = "pinned"
-
 ["abliteration-ai/abliterated-model-large-flash"]
 model = "abliteration-ai/abliterated-model-large-flash"
 pin = "pinned"
@@ -307,6 +303,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek/deepseek-v4.1-flash-1214:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek/deepseek-v4.1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -567,6 +567,10 @@ pin = "pinned"
 model = "minimax/minimax-m2.7"
 pin = "pinned"
 
+["minimax/minimax-m3"]
+model = "minimax/minimax-m3"
+pin = "pinned"
+
 ["minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -657,6 +661,10 @@ pin = "pinned"
 
 ["nace-ai/drex-max-finance"]
 model = "nace-ai/drex-max-finance"
+pin = "pinned"
+
+["nace-ai/drex-max-v2"]
+model = "nace-ai/drex-max-v2"
 pin = "pinned"
 
 ["nace-ai/drex-v1.5"]
@@ -1039,6 +1047,10 @@ pin = "pinned"
 
 ["qwen/qwen3.7-max"]
 model = "qwen/qwen3.7-max"
+pin = "pinned"
+
+["qwen/qwen3.7-plus"]
+model = "qwen/qwen3.7-plus"
 pin = "pinned"
 
 ["qwen/qwen3.8-2.4t-a95b"]

@@ -50,10 +50,6 @@ pin = "pinned"
 model = "x-ai/grok-voice-tts-1.0"
 pin = "pinned"
 
-["x-ai/grok-stt-1.0"]
-model = "x-ai/grok-stt-1.0"
-pin = "pinned"
-
 # ---------------------------------------------------------------------------
 # Rows below need a person to check them, so they are commented out.
 # Once verified, copy the row (uncommented) into manual.toml.

@@ -50,6 +50,10 @@ pin = "pinned"
 model = "meta/muse-spark-open"
 pin = "pinned"
 
+["prism"]
+model = "morph/prism"
+pin = "pinned"
+
 ["qwen3.8-2.4t-a95b"]
 model = "qwen/qwen3.8-2.4t-a95b"
 pin = "pinned"

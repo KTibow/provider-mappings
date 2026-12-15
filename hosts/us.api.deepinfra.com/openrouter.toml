@@ -195,6 +195,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
 
+["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "fp8"
+
 ["google/gemma-3-12b-it"]
 model = "google/gemma-3-12b-it"
 pin = "pinned"
@@ -340,6 +345,11 @@ quant = "bf16"
 ["nvidia/Nemotron-3.5-ASR-Streaming-Multilingual-0.6b"]
 model = "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
 pin = "pinned"
+
+["nvidia/Nemotron-3.5-Embed-1B-BF16"]
+model = "nvidia/nemotron-3.5-embed-1b"
+pin = "pinned"
+quant = "fp16"
 
 ["nvidia/Nemotron-3.5-Rerank-8B-BF16"]
 model = "nvidia/nemotron-3.5-rerank-8b"

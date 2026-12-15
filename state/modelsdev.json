@@ -1,5 +1,22 @@
 {
-  "conflicts": [],
+  "conflicts": [
+    {
+      "chosen": {
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "note": "opencode",
+        "source": "modelsdev"
+      },
+      "host": "opencode.ai",
+      "id": "deepseek-v4.1-flash",
+      "others": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "note": "opencode-go",
+          "source": "modelsdev"
+        }
+      ]
+    }
+  ],
   "unmapped": {
     "ai-gateway.helicone.ai": [
       "chatgpt-4o-latest",
@@ -409,7 +426,6 @@
       "inference.net/deepseek-v4.1-flash-latest",
       "inference.net/kimi-k3.1-pro-cyber",
       "kimi-k3.1-pro-cyber",
-      "kimi-k3.1-pro-highspeed",
       "kimi-k3.1-pro-prime",
       "minimax-m2.1-lightning",
       "minimax/minimax-m2.1-lightning",
@@ -658,6 +674,7 @@
     "api.venice.ai": [
       "claude-opus-5-5-fast",
       "deepseek-v4-1-flash-1017-ultrafast",
+      "obliteratus-kimi-k3-1-pro",
       "openai-gpt-61-sol-ultrafast",
       "qwen3-coder-480b-a35b-instruct-turbo",
       "qwen3-vl-235b-a22b"
@@ -735,7 +752,6 @@
       "deepseek-v4.1-flash-1017-economy",
       "glm-5.3-flash-economy",
       "kimi-k3.1-pro-economy",
-      "prism",
       "prism-core",
       "prism-flash"
     ],
@@ -1001,6 +1017,7 @@
       "big-pickle",
       "cat-jam-free",
       "crouton-alpha-free",
+      "deepseek-v4.1-flash-fast",
       "deepseek-v4.1-flash-ultra-fast",
       "exo-free",
       "fledge-alpha-free",

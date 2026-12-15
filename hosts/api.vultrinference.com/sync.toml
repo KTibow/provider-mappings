@@ -33,6 +33,17 @@ pin = "pinned"
 quant = "mxfp4"
 free = true
 
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "nvfp4"
+
+["deepseek-v4.1-flash-1214:free"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "mxfp4"
+free = true
+
 ["glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"

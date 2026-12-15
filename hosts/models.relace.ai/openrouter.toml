@@ -82,6 +82,12 @@ quant = "fp4"
 # pin = "pinned"
 # quant = "fp4"
 
+# needs review: native id has "prime", which deepseek/deepseek-v4.1-flash-1214 lacks: a tier or variant, not the model itself
+# ["deepseek-ai/DeepSeek-V4.1-Flash-1214-prime"]
+# model = "deepseek/deepseek-v4.1-flash-1214"
+# pin = "pinned"
+# quant = "fp4"
+
 # needs review: native id has "prime", which deepseek/deepseek-v4.1-flash lacks: a tier or variant, not the model itself
 # ["deepseek-ai/DeepSeek-V4.1-Flash-prime"]
 # model = "deepseek/deepseek-v4.1-flash"

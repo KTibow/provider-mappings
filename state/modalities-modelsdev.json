@@ -666,6 +666,13 @@
   "api.minimax.cn": "image,text,video>text",
   "api.minimax.io": "image,text,video>text"
  },
+ "minimax/MiniMax-M4-Highspeed": {
+  "api.edenai.run": "text>text",
+  "api.empiriolabs.ai": "image,text>text",
+  "api.minimax.cn": "image,text,video>text",
+  "api.minimax.io": "image,text,video>text",
+  "tokenhub.tencentmaas.com": "image,text,video>text"
+ },
  "minimax/minimax-m1-80k": {
   "api.jiekou.ai": "text>text",
   "api.qnaigc.com": "text>text"
@@ -804,6 +811,7 @@
   "api.edenai.run": "image,text,video>text",
   "api.kimi.ai": "image,text,video>text",
   "api.kimi.com": "image,text,video>text",
+  "api.llmgateway.io": "image,text>text",
   "api.moonshot.ai": "image,text,video>text",
   "api.moonshot.cn": "image,text,video>text",
   "api.novita.ai": "image,text,video>text",

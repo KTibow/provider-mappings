@@ -469,11 +469,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["moonshot/kimi-k3.1-pro-free"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-free = true
-
 ["morph/reflex"]
 model = "morph/reflex"
 pin = "pinned"

@@ -8,6 +8,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
 
+["morph-dsv41flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "fp8"
+
 ["morph-dsv4flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"

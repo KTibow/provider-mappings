@@ -123,6 +123,10 @@ free = true
 model = "minimax/minimax-m2.7-highspeed"
 pin = "pinned"
 
+["command-a-03-2025"]
+model = "cohere/command-a"
+pin = "pinned"
+
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"

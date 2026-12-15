@@ -54,10 +54,6 @@ pin = "pinned"
 model = "mistralai/codestral-2508"
 pin = "pinned"
 
-["deepseek-v3.2"]
-model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"

@@ -11,12 +11,12 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["OBLITERATUS/Qwen3.8-27B-OBLITERATED"]
-model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-
 ["Qwen/Qwen3-Coder-30B-A3B-Instruct"]
 model = "qwen/qwen3-coder-30b-a3b-instruct"
+pin = "pinned"
+
+["Qwen/Qwen3-Embedding-8B"]
+model = "qwen/qwen3-embedding-8b"
 pin = "pinned"
 
 ["Qwen/Qwen3.5-9B"]
@@ -29,6 +29,18 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4-Flash"]
 model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
+["deepseek-ai/DeepSeek-V4.1-Flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["deepseek-ai/DeepSeek-V4.1-Flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["dphn/Dolphin-Mistral-24B-Venice-Edition"]
+model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"
 
 ["google/gemma-3-12b-it"]

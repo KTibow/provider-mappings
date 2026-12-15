@@ -2,6 +2,10 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["DeepSeek-Flash"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["MiniMax-M2"]
 model = "minimax/minimax-m2"
 pin = "pinned"
@@ -40,4 +44,8 @@ pin = "pinned"
 
 ["MiniMax-M4"]
 model = "minimax/minimax-m4"
+pin = "pinned"
+
+["MiniMax-M4-Highspeed"]
+model = "minimax/MiniMax-M4-Highspeed"
 pin = "pinned"
