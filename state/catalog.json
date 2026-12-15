@@ -1863,9 +1863,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.3,
-   "input": 0.68797,
-   "output": 1.5154
+   "cache_read": 0.2,
+   "input": 0.888188,
+   "output": 1.5075
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1930,9 +1930,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.002,
-   "input": 0.1,
-   "output": 0.4
+   "cache_read": 0.003,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3032,9 +3032,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.03825,
-   "input": 0.0765,
-   "output": 0.2295
+   "cache_read": 0.045,
+   "input": 0.09,
+   "output": 0.27
   }
  },
  "google/gemma-4-31b-it": {
@@ -3353,9 +3353,9 @@
   ],
   "permaslug": "inclusionai/ling-3.1-flash-20261002",
   "price": {
-   "cache_read": 0.06,
-   "input": 0.3,
-   "output": 0.9
+   "cache_read": 0.015,
+   "input": 0.075,
+   "output": 0.225
   }
  },
  "inclusionai/ling-3.2-air": {
@@ -5278,9 +5278,9 @@
   ],
   "permaslug": "moonshotai/kimi-k3-20260715",
   "price": {
-   "cache_read": 0.15,
-   "input": 1.5,
-   "output": 7.5
+   "cache_read": 0.182,
+   "input": 0.192,
+   "output": 15.9
   }
  },
  "moonshotai/kimi-k3.1-pro": {
@@ -5626,9 +5626,9 @@
   ],
   "permaslug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
   "price": {
-   "cache_read": 0.06,
-   "input": 0.3,
-   "output": 1.2
+   "cache_read": 0.1,
+   "input": 0.5,
+   "output": 2.2
   }
  },
  "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b": {
@@ -8636,6 +8636,16 @@
   ],
   "permaslug": "recraft/recraft-v4.1-vector-20260514"
  },
+ "recraft/remove-background": {
+  "input": [
+   "image"
+  ],
+  "name": "Recraft: Remove Background",
+  "output": [
+   "image"
+  ],
+  "permaslug": "recraft/remove-background-20261203"
+ },
  "recursive/flint-v1.0": {
   "delisted": "2026-12-05",
   "formerly": [
@@ -9216,6 +9226,34 @@
    "cache_read": 0.1,
    "input": 1,
    "output": 2.7
+  }
+ },
+ "stepfun/stepaudio-3-asr-max": {
+  "input": [
+   "audio"
+  ],
+  "name": "StepFun: StepAudio 3 ASR Max",
+  "output": [
+   "transcription"
+  ],
+  "permaslug": "stepfun/stepaudio-3-asr-max-20261208",
+  "price": {
+   "input": 166.7,
+   "output": 0
+  }
+ },
+ "stepfun/stepaudio-3-tts": {
+  "input": [
+   "text"
+  ],
+  "name": "StepFun: StepAudio 3 TTS",
+  "output": [
+   "speech"
+  ],
+  "permaslug": "stepfun/stepaudio-3-tts-20261208",
+  "price": {
+   "input": 14,
+   "output": 0
   }
  },
  "tbc/mischief-1": {
@@ -10151,9 +10189,9 @@
   ],
   "permaslug": "z-ai/glm-4.7-20251222",
   "price": {
-   "cache_read": 0.11,
-   "input": 0.6,
-   "output": 2.2
+   "cache_read": 0.08,
+   "input": 0.4,
+   "output": 1.75
   }
  },
  "z-ai/glm-4.7-flash": {

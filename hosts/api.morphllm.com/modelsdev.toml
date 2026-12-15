@@ -10,6 +10,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["morph-dsv41flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["morph-dsv4flash"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"

@@ -32,6 +32,11 @@ model = "qwen/qwen3-14b"
 pin = "pinned"
 quant = "int4"
 
+["qwen:4-35b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+quant = "fp4"
+
 # ---------------------------------------------------------------------------
 # Rows below need a person to check them, so they are commented out.
 # Once verified, copy the row (uncommented) into manual.toml.

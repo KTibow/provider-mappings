@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["Bria/remove_background"]
+model = "recraft/remove-background"
+pin = "pinned"
+
 ["ByteDance/Seed-2.0-code"]
 model = "bytedance-seed/seed-2.0-code"
 pin = "pinned"

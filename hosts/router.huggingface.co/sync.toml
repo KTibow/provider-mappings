@@ -15,6 +15,10 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
+["CohereLabs/c4ai-command-r-08-2024"]
+model = "cohere/command-r-08-2024"
+pin = "pinned"
+
 ["CohereLabs/c4ai-command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -265,14 +269,6 @@ pin = "pinned"
 
 ["ibm-granite/granite-4.2-8b"]
 model = "ibm-granite/granite-4.2-8b"
-pin = "pinned"
-
-["inclusionAI/Ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
-["inclusionAI/Ling-3.0-flash-VL"]
-model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
 ["inclusionAI/LingSante-3.1-air-VL"]

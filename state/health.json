@@ -1,6 +1,6 @@
 {
  "api.aile.sh": {
-  "error": "list shrank to 290 entries (had 850 mapped rows)",
+  "error": "list shrank to 280 entries (had 850 mapped rows)",
   "failing_since": "2026-12-06"
  },
  "api.blazeapi.org": {
@@ -16,16 +16,8 @@
   "failing_since": "2026-12-09"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261215024917131759143ujvGey8c)\",\"type\":\"AgnesAI_error\"}}",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261215124716511109637Fk49Y7HQ)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-15"
- },
- "gateway.dothoosh.com": {
-  "error": "fetch failed",
-  "failing_since": "2026-12-15"
- },
- "llm.agent-zero.ai": {
-  "error": "fetch failed",
-  "failing_since": "2026-12-14"
  },
  "llms.krea.ai": {
   "error": "no list at https://llms.krea.ai/v1/models, https://llms.krea.ai/v1/models",

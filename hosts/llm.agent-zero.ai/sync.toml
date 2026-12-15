@@ -103,6 +103,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
+["deepseek-v4-1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek-v4-1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -297,6 +301,10 @@ pin = "pinned"
 
 ["nvidia-nemotron-3-ultra-550b-a55b"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+
+["obliteratus-kimi-k3-1-pro"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["olafangensan-glm-4.7-flash-heretic"]

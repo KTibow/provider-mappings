@@ -11,6 +11,10 @@ pin = "pinned"
 model = "baai/bge-large-en-v1.5"
 pin = "pinned"
 
+["Bria/remove_background"]
+model = "recraft/remove-background"
+pin = "pinned"
+
 ["ByteDance/Seed-2.0-code"]
 model = "bytedance-seed/seed-2.0-code"
 pin = "pinned"

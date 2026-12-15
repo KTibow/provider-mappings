@@ -1003,6 +1003,10 @@ pin = "pinned"
 model = "relace/relace-search"
 pin = "pinned"
 
+["remove-background"]
+model = "recraft/remove-background"
+pin = "pinned"
+
 ["ripple-65b-preview"]
 model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"

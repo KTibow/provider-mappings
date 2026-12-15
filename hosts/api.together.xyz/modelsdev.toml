@@ -10,26 +10,6 @@ pin = "pinned"
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
-["Qwen/Qwen3.6-Plus"]
-model = "qwen/qwen3.6-plus"
-pin = "pinned"
-
-["Qwen/Qwen3.7-Max"]
-model = "qwen/qwen3.7-max"
-pin = "pinned"
-
-["Qwen/Qwen3.7-Plus"]
-model = "qwen/qwen3.7-plus"
-pin = "pinned"
-
-["Qwen/Qwen3.8-Flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
-["Qwen/Qwen4-Max"]
-model = "qwen/qwen4-max"
-pin = "pinned"
-
 ["deepseek-ai/DeepSeek-V4.1-Flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"

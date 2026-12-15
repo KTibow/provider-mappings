@@ -163,6 +163,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek/deepseek-v4.1-flash-abliterated"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -827,6 +831,10 @@ pin = "pinned"
 
 ["sao10k/l3.1-70b-euryale-v2.2"]
 model = "sao10k/l3.1-euryale-70b"
+pin = "pinned"
+
+["sentence-transformers/all-minilm-l6-v2"]
+model = "sentence-transformers/all-minilm-l6-v2"
 pin = "pinned"
 
 ["tencent/hy4"]

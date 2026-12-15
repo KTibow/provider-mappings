@@ -595,6 +595,10 @@ pin = "pinned"
 model = "openai/gpt-image-2:edit"
 pin = "pinned"
 
+["recraft/remove-background"]
+model = "recraft/remove-background"
+pin = "pinned"
+
 ["recraft/v4.1/flash/text-to-image"]
 model = "recraft/recraft-v4.1-flash"
 pin = "pinned"

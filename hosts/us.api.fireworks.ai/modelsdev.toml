@@ -6,6 +6,10 @@
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["accounts/fireworks/routers/deepseek-v4p1-flash-1214-us"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["accounts/fireworks/routers/deepseek-v4p1-flash-us"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"

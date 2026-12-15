@@ -12,6 +12,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "mxfp4"
 
+["DeepSeek-V4.1-Flash-1214-US"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "mxfp4"
+
 ["DeepSeek-V4.1-Flash-US"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"

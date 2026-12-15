@@ -55,6 +55,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["ember-1"]
 model = "fireworks/ember-1"
 pin = "pinned"
@@ -255,6 +263,14 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
+["hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+
+["hy4-flash"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
 pin = "pinned"
@@ -279,12 +295,20 @@ pin = "pinned"
 model = "moonshotai/kimi-k3-fast"
 pin = "pinned"
 
+["kimi-k3-us"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["microsoft-decision-1"]
 model = "microsoft/microsoft-decision-1"
+pin = "pinned"
+
+["microsoft-decision-1.1"]
+model = "microsoft/microsoft-decision-1.1"
 pin = "pinned"
 
 ["mimo-v2.6-flash"]

@@ -182,12 +182,10 @@
   "api.llmgateway.io": "text>text"
  },
  "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text",
   "api.uberllm.dev": "image,text>text"
  },
  "anthropic/claude-opus-5-fast": {
-  "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text",
   "api.uberllm.dev": "file,image,text>text",
   "api.uncensored.com": "image,text>text",
@@ -537,6 +535,12 @@
   "api.venice.ai": "image,text>image",
   "api.wavespeed.ai": "image,text>image",
   "fal.run": "image,text>image"
+ },
+ "inception/mercury-2": {
+  "api.inceptionlabs.ai": "text>text"
+ },
+ "inception/mercury-2.5": {
+  "api.inceptionlabs.ai": "text>text"
  },
  "inception/mercury-3": {
   "ai-gateway.vercel.sh": "text>text",
@@ -1067,9 +1071,6 @@
   "api.uberllm.dev": "text>text",
   "api.venice.ai": "text>text"
  },
- "venice/e2ee-qwen3.6-35b-a3b-uncensored": {
-  "api.uberllm.dev": "text>text"
- },
  "venice/lustify-sdxl": {
   "api.venice.ai": "text>image"
  },
@@ -1409,7 +1410,7 @@
  },
  "~z-ai/glm-latest": {
   "ai-gateway.kilo.ai": "text>text",
-  "api.hubris.pw": "text>text",
+  "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
   "api.thegrid.ai": "text>text",
   "openrouter.ai": "text>text"

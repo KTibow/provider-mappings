@@ -383,6 +383,10 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["remove-background"]
+model = "recraft/remove-background"
+pin = "pinned"
+
 ["runway-gen-4.5"]
 model = "runway/gen-4.5"
 pin = "pinned"

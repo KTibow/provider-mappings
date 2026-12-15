@@ -7,6 +7,10 @@
 model = "deepseek/deepseek-v4-flash-0731-fast"
 pin = "pinned"
 
+["DeepSeek-V4-Pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
 ["DeepSeek-V4.1-Flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -33,4 +37,8 @@ pin = "pinned"
 
 ["Kimi-K3.1-Pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["Qwen3.8-27B"]
+model = "qwen/qwen3.8-27b"
 pin = "pinned"

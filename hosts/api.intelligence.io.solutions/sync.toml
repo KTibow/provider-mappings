@@ -35,10 +35,6 @@ pin = "pinned"
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
-["XiaomiMiMo/MiMo-V2.5"]
-model = "xiaomi/mimo-v2.5"
-pin = "pinned"
-
 ["XiaomiMiMo/MiMo-V2.6-Flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -91,14 +87,6 @@ pin = "pinned"
 model = "mistralai/mistral-nemo"
 pin = "pinned"
 
-["moonshotai/Kimi-K2-Instruct-0905"]
-model = "moonshotai/kimi-k2-0905"
-pin = "pinned"
-
-["moonshotai/Kimi-K2-Thinking"]
-model = "moonshotai/kimi-k2-thinking"
-pin = "pinned"
-
 ["moonshotai/Kimi-K2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -137,10 +125,6 @@ pin = "pinned"
 
 ["reflection/Beam-1.0-501B-A23B"]
 model = "reflection/beam-1.0-501b-a23b"
-pin = "pinned"
-
-["tencent/Hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["thinkingmachines/inkling-2-mini"]

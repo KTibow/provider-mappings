@@ -15,6 +15,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-ai/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"

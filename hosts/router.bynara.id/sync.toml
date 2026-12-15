@@ -84,6 +84,11 @@ pin = "pinned"
 model = "openai/gpt-6-luna"
 pin = "pinned"
 
+["gpt-6-luna-free"]
+model = "openai/gpt-6-luna"
+pin = "pinned"
+free = true
+
 ["gpt-6.1-terra"]
 model = "openai/gpt-6.1-terra"
 pin = "pinned"

@@ -17,6 +17,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp4"
 
+["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "fp4"
+
 ["tencent/Hy4-flash"]
 model = "tencent/hy4-flash"
 pin = "pinned"

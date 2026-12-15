@@ -38,12 +38,12 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["deepseek-v4-1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
+["deepseek-v4-1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
+["deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
 ["deepseek-v4-pro"]
@@ -306,10 +306,6 @@ pin = "floating"
 model = "upstage/solar-mini-4-5"
 pin = "pinned"
 free = true
-
-["step-3-7-flash"]
-model = "stepfun/step-3.7-flash"
-pin = "pinned"
 
 ["whisper-large-v3-turbo"]
 model = "openai/whisper-large-v3-turbo"

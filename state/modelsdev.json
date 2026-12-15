@@ -1,22 +1,5 @@
 {
-  "conflicts": [
-    {
-      "chosen": {
-        "model": "deepseek/deepseek-v4.1-flash-1017",
-        "note": "opencode",
-        "source": "modelsdev"
-      },
-      "host": "opencode.ai",
-      "id": "deepseek-v4.1-flash",
-      "others": [
-        {
-          "model": "deepseek/deepseek-v4.1-flash-1214",
-          "note": "opencode-go",
-          "source": "modelsdev"
-        }
-      ]
-    }
-  ],
+  "conflicts": [],
   "unmapped": {
     "ai-gateway.helicone.ai": [
       "chatgpt-4o-latest",
@@ -35,8 +18,6 @@
       "sonar-reasoning"
     ],
     "ai-gateway.kilo.ai": [
-      "anthropic/claude-fable-5.2-fast",
-      "anthropic/claude-opus-5.5-fast",
       "callstack/apex",
       "deepseek/deepseek-v4.1-flash-1017-fast",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
@@ -80,7 +61,6 @@
       "openrouter/pareto-code",
       "quiverai/arrow-2",
       "quiverai/arrow-2-telos",
-      "reflection/beam-contributor",
       "scaledown/scaledown-extract-1",
       "scaledown/scaledown-summarize-1",
       "stealth/glyph-cluster",
@@ -321,6 +301,7 @@
       "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
       "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
       "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
       "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
       "accounts/fireworks/routers/ember-1-spot",
       "accounts/fireworks/routers/glm-5p3-fast",
@@ -408,7 +389,6 @@
       "deepseek-v4.1-flash-1017-ultrafast",
       "deepseek-v4.1-flash-cyber",
       "deepseek-v4.1-flash-latest",
-      "deepseek/deepseek-v4.1-flash-latest",
       "entrim/deepseek-v4.1-flash-latest",
       "fireworks/deepseek-v4.1-flash-1017-ultrafast",
       "fireworks/deepseek-v4.1-flash-latest",
@@ -828,7 +808,6 @@
     ],
     "nano-gpt.com": [
       "Doctor-Shotgun/MS3.2-24B-Magnum-Diamond",
-      "EVA-UNIT-01/EVA-LLaMA-3.33-70B-v0.0",
       "EVA-UNIT-01/EVA-LLaMA-3.33-70B-v0.1",
       "EVA-UNIT-01/EVA-Qwen2.5-32B-v0.2",
       "EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2",
@@ -856,16 +835,10 @@
       "Gemma-4-31B-SDFT-Heretic-RP",
       "Gemma-4-31B-StyleTune",
       "LatitudeGames/Wayfarer-Large-70B-Llama-3.3",
-      "Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted",
-      "Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite",
       "ReadyArt/MS3.2-The-Omega-Directive-24B-Unslop-v2.0",
-      "Steelskull/L3.3-Cu-Mai-R1-70b",
-      "Steelskull/L3.3-Electra-R1-70b",
-      "Steelskull/L3.3-MS-Nevoria-70b",
       "Steelskull/L3.3-Nevoria-R1-70b",
       "TEE/qwen4-35b-a3b-uncensored",
       "TheDrummer/artemis-31b-v1.2",
-      "abacusai/Dracarys-72B-Instruct",
       "aisingapore/qwen-sea-lion-v4-32b-it",
       "alibaba/qwen-audio-3.1-understanding",
       "anthracite-org/magnum-v2-72b",
@@ -888,9 +861,11 @@
       "deepseek/deepseek-latest",
       "deepseek/deepseek-v4.1-flash-0910-uncensored",
       "deepseek/deepseek-v4.1-flash-0910-uncensored:thinking",
+      "deepseek/deepseek-v4.1-flash-1214-abliterated",
+      "deepseek/deepseek-v4.1-flash-1214-uncensored",
+      "deepseek/deepseek-v4.1-flash-1214-uncensored:thinking",
       "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
       "fastgpt",
-      "featherless-ai/Qwerky-72B",
       "gemma-4-12b-it-semancer",
       "gemma-4-12b-it-starry-ocean",
       "gemma-4-12b-it-station-keeper",
@@ -916,6 +891,7 @@
       "google/gemma4-31b-splituntied",
       "heabsy/cyberheabsy",
       "heabsy/qwen3.8-27b-uncensored-fast",
+      "heabsy/qwen4-35b-a3b-unc-fast",
       "hemmingway/hemmingway-1",
       "hemmingway/hemmingway-1.5",
       "hermes-high",
@@ -929,8 +905,8 @@
       "hyperresearch/ousia-1",
       "inflatebot/MN-12B-Mag-Mell-R1",
       "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
-      "kitani/clover-2",
-      "kitani/clover-2:thinking",
+      "lyber/deepseek-v4.1-flash-1214-abliterated",
+      "lyber/deepseek-v4.1-flash-1214-abliterated:thinking",
       "lyber/ergo-abliterated",
       "lyber/ling-3.2-flash-abliterated",
       "meganova-ai/manta-flash-1.0",
@@ -938,7 +914,6 @@
       "meganova-ai/manta-pro-1.0",
       "mercury-coder-small",
       "minimax/minimax-latest",
-      "minimax/minimax-m4-highspeed",
       "mistral-code-agent-latest",
       "mistral-code-latest",
       "mistralai/devstral-small-2505",
@@ -958,6 +933,8 @@
       "openai/gpt-luna-latest",
       "openai/gpt-sol-latest",
       "openai/gpt-terra-latest",
+      "openuncensored/deepseek-v4.1-flash-1214-uncensored",
+      "openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking",
       "orca/orcacyber-ergo-1.0",
       "orca/orcacyber-glm-5.3",
       "orca/orcacyber-hy4",
@@ -989,7 +966,6 @@
       "shisa-ai/shisa-v2-llama3.3-70b",
       "shisa-ai/shisa-v2.1-llama3.3-70b",
       "sicariussicariistuff/assistant-pepe-32b",
-      "soob3123/GrayLine-Qwen3-8B",
       "soob3123/Veiled-Calla-12B",
       "synth-2.5-flash",
       "synth-2.5-pro",

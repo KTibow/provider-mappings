@@ -722,6 +722,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["cloudflare/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["cloudflare/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -744,6 +748,10 @@ pin = "pinned"
 
 ["consensusprotocol/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["consensusprotocol/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["consensusprotocol/deepseek-v4.1-flash-uncensored"]
@@ -914,10 +922,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
-["deepseek/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-
 ["deepseek/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
@@ -1008,6 +1012,10 @@ pin = "pinned"
 
 ["flexai/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["flexai/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["flexai/ergo-1.0"]
@@ -1208,10 +1216,6 @@ pin = "pinned"
 
 ["google-ai-studio/gemini-3.8-flash"]
 model = "google/gemini-3.8-flash"
-pin = "pinned"
-
-["google-ai-studio/gemini-4-argon"]
-model = "google/gemini-4-argon"
 pin = "pinned"
 
 ["google-ai-studio/gemini-4-carbon"]
@@ -1528,6 +1532,10 @@ pin = "pinned"
 
 ["inference.net/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["inference.net/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["inference.net/ergo-1.0"]

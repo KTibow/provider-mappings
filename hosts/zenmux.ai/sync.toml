@@ -507,6 +507,10 @@ pin = "pinned"
 model = "qwen/qwen-audio-3.1-tts-next"
 pin = "pinned"
 
+["qwen/qwen-audio-3.1-tts-plus"]
+model = "qwen/qwen-audio-3.1-tts-plus"
+pin = "pinned"
+
 ["qwen/qwen3.5-flash"]
 model = "qwen/qwen3.5-flash-02-23"
 pin = "pinned"

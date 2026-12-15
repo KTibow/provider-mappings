@@ -11,6 +11,10 @@ pin = "pinned"
 model = "google/gemini-3.5-flash-lite"
 pin = "pinned"
 
+["gemini-3.8-flash"]
+model = "google/gemini-3.8-flash"
+pin = "pinned"
+
 ["gpt-6-astra"]
 model = "openai/gpt-6-astra"
 pin = "pinned"

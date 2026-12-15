@@ -479,10 +479,6 @@ pin = "pinned"
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
-["lyber/deepseek-v4.1-flash-1017-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
-pin = "pinned"
-
 ["lyber/kimi-k3.1-pro-abliterated"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
@@ -701,6 +697,10 @@ pin = "pinned"
 
 ["nvidia/nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
+["obliteratus/kimi-k3.1-pro-obliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["openai/gpt-4.1"]
@@ -947,14 +947,6 @@ pin = "pinned"
 
 ["perplexity/sonar-reasoning-pro"]
 model = "perplexity/sonar-reasoning-pro"
-pin = "pinned"
-
-["pqhaz/deepseek-v4.1-flash-1017-heretic"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
-pin = "pinned"
-
-["pqhaz/deepseek-v4.1-flash-1017-heretic:thinking"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
 ["prism-ml/ternary-bonsai-2-27b"]

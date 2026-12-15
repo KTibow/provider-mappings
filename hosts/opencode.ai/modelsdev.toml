@@ -101,11 +101,11 @@ model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["deepseek-v4.1-flash-free"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 free = true
 

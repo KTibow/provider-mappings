@@ -62,8 +62,7 @@
   "dashscope.aliyuncs.com": "text>text"
  },
  "alibaba/qwen-turbo": {
-  "api.qnaigc.com": "text>text",
-  "nano-gpt.com": "text>text"
+  "api.qnaigc.com": "text>text"
  },
  "alibaba/qwen2.5-7b-instruct": {
   "api.edenai.run": "text>text",
@@ -200,11 +199,9 @@
   "aiplatform.googleapis.com": "file,image,text>text"
  },
  "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text"
  },
  "anthropic/claude-opus-5-fast": {
-  "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text",
   "api.venice.ai": "image,text>text",
   "tokenharbor.ai": "file,image,text>text"
@@ -671,6 +668,7 @@
   "api.empiriolabs.ai": "image,text>text",
   "api.minimax.cn": "image,text,video>text",
   "api.minimax.io": "image,text,video>text",
+  "nano-gpt.com": "image,text>text",
   "tokenhub.tencentmaas.com": "image,text,video>text"
  },
  "minimax/minimax-m1-80k": {

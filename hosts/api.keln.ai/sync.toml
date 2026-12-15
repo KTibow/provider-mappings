@@ -15,12 +15,12 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
-["deepseek-ai/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
 ["deepseek-ai/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek-ai/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["google/gemini-3.8-flash-lite-tts"]
@@ -67,24 +67,12 @@ pin = "pinned"
 model = "qwen/qwen3-reranker-8b"
 pin = "pinned"
 
-["qwen/qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
 ["qwen/qwen4-35b-a3b"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["typesafe/jev-1.14"]
 model = "typesafe/jev-1.14"
-pin = "pinned"
-
-["zai-org/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["zai-org/glm-5.3"]
-model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["zai-org/glm-5.3-flash"]

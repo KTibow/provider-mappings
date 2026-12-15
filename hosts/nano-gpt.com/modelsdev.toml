@@ -18,12 +18,16 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["TEE/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-
 ["TEE/deepseek-v4.1-flash-1017-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["TEE/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["TEE/deepseek-v4.1-flash-1214:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["TEE/ergo-1.0"]
@@ -196,10 +200,6 @@ pin = "pinned"
 
 ["anthropic/claude-haiku-5.5"]
 model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-
-["anthropic/claude-opus-4.1"]
-model = "anthropic/claude-opus-4.1"
 pin = "pinned"
 
 ["anthropic/claude-opus-4.5"]
@@ -438,6 +438,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1214:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek/deepseek-v4.1-flash-abliterated"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -658,10 +666,6 @@ pin = "pinned"
 model = "meituan/longcat-2.0"
 pin = "pinned"
 
-["lyber/deepseek-v4.1-flash-1017-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
-pin = "pinned"
-
 ["lyber/kimi-k3.1-pro-abliterated"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
@@ -768,6 +772,10 @@ pin = "pinned"
 
 ["minimax/minimax-m4"]
 model = "minimax/minimax-m4"
+pin = "pinned"
+
+["minimax/minimax-m4-highspeed"]
+model = "minimax/MiniMax-M4-Highspeed"
 pin = "pinned"
 
 ["mistralai/codestral-2508"]
@@ -908,6 +916,10 @@ pin = "pinned"
 
 ["nvidia/nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
+["obliteratus/kimi-k3.1-pro-obliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["openai/gpt-4.1"]
@@ -1104,6 +1116,10 @@ pin = "pinned"
 model = "orcacyber/orcacyber-flash-1.0"
 pin = "pinned"
 
+["orca/orcacyber-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["orca/orcacyber-glm-5.3-flash"]
 model = "orcacyber/orcacyber-glm-5.3-flash"
 pin = "pinned"
@@ -1156,14 +1172,6 @@ pin = "pinned"
 model = "microsoft/phi-4-multimodal-instruct"
 pin = "pinned"
 
-["pqhaz/DeepSeek-V4.1-Flash-1017-heretic"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
-pin = "pinned"
-
-["pqhaz/DeepSeek-V4.1-Flash-1017-heretic:thinking"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
-pin = "pinned"
-
 ["prism-ml/ternary-bonsai-2-27b"]
 model = "prism-ml/ternary-bonsai-2-27b"
 pin = "pinned"
@@ -1182,10 +1190,6 @@ pin = "pinned"
 
 ["qwen/qwen-plus"]
 model = "qwen/qwen-plus"
-pin = "pinned"
-
-["qwen/qwen-turbo"]
-model = "alibaba/qwen-turbo"
 pin = "pinned"
 
 ["qwen/qwen2.5-coder-32b-instruct"]

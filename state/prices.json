@@ -683,7 +683,7 @@
   "cheapest": {
    "cache_read": 1,
    "cache_write": 12.5,
-   "host": "ai-gateway.kilo.ai",
+   "host": "ai-gateway.vercel.sh",
    "id": "anthropic/claude-opus-4.8-fast",
    "input": 10,
    "output": 50
@@ -711,7 +711,7 @@
   "cheapest": {
    "cache_read": 1,
    "cache_write": 12.5,
-   "host": "ai-gateway.kilo.ai",
+   "host": "ai-gateway.vercel.sh",
    "id": "anthropic/claude-opus-5-fast",
    "input": 10,
    "output": 50
@@ -1356,21 +1356,20 @@
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
   "cheapest": {
-   "cache_read": 0.0132,
-   "cache_write": 0.198,
-   "host": "nano-gpt.com",
-   "id": "pqhaz/DeepSeek-V4.1-Flash-1017-heretic",
-   "input": 0.198,
-   "output": 0.792
+   "cache_read": 0.03,
+   "host": "api.withhopper.com",
+   "id": "deepseek-v4.1-flash-1017-abliterated",
+   "input": 0.3,
+   "output": 1.2
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.002,
+   "cache_read": 0.006,
    "host": "router.huggingface.co",
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "input": 0.1,
-   "output": 0.39
+   "input": 0.08,
+   "output": 0.1
   },
   "official": {
    "cache_read": 0.003,
@@ -2249,11 +2248,11 @@
  },
  "inclusionai/ling-3.1-flash": {
   "cheapest": {
-   "cache_read": 0.015006,
-   "host": "dashscope.aliyuncs.com",
-   "id": "antdigital/Ling-3.1-flash",
-   "input": 0.075031,
-   "output": 0.225093
+   "cache_read": 0.015,
+   "host": "openrouter.ai",
+   "id": "inclusionai/ling-3.1-flash",
+   "input": 0.075,
+   "output": 0.225
   },
   "official": {
    "cache_read": 0.06,
@@ -3328,11 +3327,11 @@
  },
  "moonshotai/kimi-k3": {
   "cheapest": {
-   "cache_read": 0.12,
-   "host": "api.uplinkswitch.com",
-   "id": "kimi-k3",
-   "input": 0.9,
-   "output": 4.5
+   "cache_read": 0.3,
+   "host": "router.huggingface.co",
+   "id": "moonshotai/Kimi-K3",
+   "input": 0.45,
+   "output": 3.5
   },
   "official": {
    "cache_read": 0.3,
@@ -3985,8 +3984,8 @@
   "cheapest": {
    "host": "api.saygm.com",
    "id": "gpt-5.5-pro",
-   "input": 15.45,
-   "output": 92.7
+   "input": 25.956,
+   "output": 155.736
   },
   "official": {
    "host": "api.openai.com",
@@ -6593,11 +6592,11 @@
  },
  "z-ai/glm-5.4": {
   "cheapest": {
-   "cache_read": 0.0429,
+   "cache_read": 0.0417,
    "host": "kenari.id",
    "id": "glm-5-4",
-   "input": 0.2857,
-   "output": 3.43
+   "input": 0.2778,
+   "output": 3.33
   },
   "official": {
    "cache_read": 0.26,

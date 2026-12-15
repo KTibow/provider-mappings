@@ -73,3 +73,7 @@ pin = "pinned"
 ["recraftv4_vector"]
 model = "recraft/recraft-v4-vector"
 pin = "pinned"
+
+["remove_background"]
+model = "recraft/remove-background"
+pin = "pinned"

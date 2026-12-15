@@ -375,6 +375,14 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
+["stepaudio-3-asr-max"]
+model = "stepfun/stepaudio-3-asr-max"
+pin = "pinned"
+
+["stepaudio-3-tts"]
+model = "stepfun/stepaudio-3-tts"
+pin = "pinned"
+
 ["wan-2-6"]
 model = "alibaba/wan-2.6"
 pin = "pinned"

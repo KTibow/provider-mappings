@@ -19,10 +19,6 @@ pin = "pinned"
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
-["ag/gemini-4-neon"]
-model = "google/gemini-4-neon"
-pin = "pinned"
-
 ["ali/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
@@ -800,6 +796,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["ds/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
 ["ember-1"]
 model = "fireworks/ember-1"
 pin = "pinned"
@@ -1037,6 +1037,26 @@ model = "x-ai/grok-imagine-image"
 pin = "pinned"
 
 ["grok-imagine-image-quality"]
+model = "x-ai/grok-imagine-image-quality"
+pin = "pinned"
+
+["grok/grok-4.5"]
+model = "x-ai/grok-4.5"
+pin = "pinned"
+
+["grok/grok-4.6"]
+model = "x-ai/grok-4.6"
+pin = "pinned"
+
+["grok/grok-4.7"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+
+["grok/grok-imagine-image"]
+model = "x-ai/grok-imagine-image"
+pin = "pinned"
+
+["grok/grok-imagine-image-quality"]
 model = "x-ai/grok-imagine-image-quality"
 pin = "pinned"
 
@@ -1512,12 +1532,12 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
-["ocg/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
+["ocg/qwen3.7-plus"]
+model = "qwen/qwen3.7-plus"
 pin = "pinned"
 
-["ocg/minimax-m4"]
-model = "minimax/minimax-m4"
+["ocg/qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
 ["ocg/step-5"]

@@ -363,6 +363,10 @@ pin = "floating"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["remove_background"]
+model = "recraft/remove-background"
+pin = "pinned"
+
 ["seedream55"]
 model = "bytedance-seed/seedream-5-5"
 pin = "pinned"

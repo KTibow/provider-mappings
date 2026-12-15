@@ -749,6 +749,10 @@ pin = "pinned"
 model = "mistralai/mistral-nemo"
 pin = "pinned"
 
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["muse-ember-1.1-free"]
 model = "meta/muse-ember-1.1"
 pin = "pinned"

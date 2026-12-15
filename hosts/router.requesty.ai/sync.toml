@@ -1394,6 +1394,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
 
+["deepinfra/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "fp8"
+
 ["deepinfra/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -1518,6 +1523,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["doubleword/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["doubleword/ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -1540,6 +1549,10 @@ pin = "pinned"
 
 ["fireworks/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["fireworks/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["fireworks/glm-5.3"]
@@ -1684,6 +1697,10 @@ model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 quant = "int4"
 
+["lyceum/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["lyceum/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -1710,6 +1727,10 @@ pin = "pinned"
 
 ["melious/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["melious/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["melious/glm-5.3"]
@@ -1993,6 +2014,11 @@ quant = "fp8"
 
 ["parasail/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+quant = "fp8"
+
+["parasail/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 quant = "fp8"
 

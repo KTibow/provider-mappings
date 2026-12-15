@@ -12,6 +12,11 @@ model = "cloudflare/clef"
 pin = "pinned"
 quant = "fp8"
 
+["clef-2"]
+model = "cloudflare/clef-2"
+pin = "pinned"
+quant = "fp8"
+
 ["clef-flash"]
 model = "cloudflare/clef-flash"
 pin = "pinned"
