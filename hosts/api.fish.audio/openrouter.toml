@@ -18,6 +18,10 @@ pin = "pinned"
 model = "fish-audio/s2.1-pro"
 pin = "pinned"
 
+["s3-pro"]
+model = "fish-audio/s3-pro"
+pin = "pinned"
+
 ["transcribe-1"]
 model = "fish-audio/transcribe-1"
 pin = "pinned"

@@ -6,6 +6,14 @@
 model = "sakana/fugu"
 pin = "pinned"
 
+["fugu-max"]
+model = "sakana/fugu-max-v2"
+pin = "pinned"
+
+["fugu-max-v2.0"]
+model = "sakana/fugu-max-v2"
+pin = "pinned"
+
 ["fugu-ultra"]
 model = "sakana/fugu-ultra"
 pin = "pinned"

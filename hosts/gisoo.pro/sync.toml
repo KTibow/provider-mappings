@@ -879,6 +879,10 @@ pin = "pinned"
 model = "fish-audio/s2.1-pro"
 pin = "pinned"
 
+["openrouter/fish-audio/s3-pro"]
+model = "fish-audio/s3-pro"
+pin = "pinned"
+
 ["openrouter/fish-audio/transcribe-1"]
 model = "fish-audio/transcribe-1"
 pin = "pinned"
@@ -1111,10 +1115,6 @@ pin = "pinned"
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
 
-["openrouter/inclusionai/ling-3.0-flash-vl"]
-model = "inclusionai/ling-3.0-flash-vl"
-pin = "pinned"
-
 ["openrouter/inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
 pin = "pinned"
@@ -1145,6 +1145,10 @@ pin = "pinned"
 
 ["openrouter/intfloat/multilingual-e5-large"]
 model = "intfloat/multilingual-e5-large"
+pin = "pinned"
+
+["openrouter/juice/juice-1"]
+model = "juice/juice-1"
 pin = "pinned"
 
 ["openrouter/kt/midm-k-3.0-pro"]
@@ -2041,6 +2045,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
+["openrouter/qwen/qwen3.8-flash-next"]
+model = "qwen/qwen3.8-flash-next"
+pin = "pinned"
+
 ["openrouter/qwen/qwen3.8-max-0902"]
 model = "qwen/qwen3.8-max-0902"
 pin = "pinned"
@@ -2139,6 +2147,10 @@ pin = "pinned"
 
 ["openrouter/recraft/recraft-v4.1-vector"]
 model = "recraft/recraft-v4.1-vector"
+pin = "pinned"
+
+["openrouter/recraft/remove-background"]
+model = "recraft/remove-background"
 pin = "pinned"
 
 ["openrouter/reflection/beam-1.0-501b-a23b"]

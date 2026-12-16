@@ -422,6 +422,10 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
+["minimax-m4-highspeed"]
+model = "minimax/MiniMax-M4-Highspeed"
+pin = "pinned"
+
 ["ministral-3-3b"]
 model = "mistralai/ministral-3b-2512"
 pin = "pinned"

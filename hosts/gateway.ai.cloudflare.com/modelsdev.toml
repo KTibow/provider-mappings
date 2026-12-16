@@ -2,10 +2,6 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["alibaba/qwen3-max"]
-model = "alibaba/qwen3-max"
-pin = "pinned"
-
 ["alibaba/qwen3.5-397b-a17b"]
 model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"
@@ -64,10 +60,6 @@ pin = "pinned"
 
 ["anthropic/claude-opus-5.5"]
 model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["anthropic/claude-sonnet-4.5"]
-model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
 ["anthropic/claude-sonnet-4.6"]
@@ -210,10 +202,6 @@ pin = "pinned"
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
-["openai/gpt-4.1-nano"]
-model = "openai/gpt-4.1-nano"
-pin = "pinned"
-
 ["openai/gpt-4o"]
 model = "openai/gpt-4o"
 pin = "pinned"
@@ -292,14 +280,6 @@ pin = "pinned"
 
 ["openai/gpt-6.3-astra"]
 model = "openai/gpt-6.3-astra"
-pin = "pinned"
-
-["openai/o3-mini"]
-model = "openai/o3-mini"
-pin = "pinned"
-
-["openai/o4-mini"]
-model = "openai/o4-mini"
 pin = "pinned"
 
 ["particle/particle-1"]

@@ -158,6 +158,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["gemini-decision-2"]
+model = "google/gemini-decision-2"
+pin = "pinned"
+
 ["gemini-embedding-001"]
 model = "google/gemini-embedding-001"
 pin = "pinned"

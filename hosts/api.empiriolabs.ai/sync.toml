@@ -27,6 +27,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
+["ernie-5-5-flash-preview"]
+model = "baidu/ernie-5.5-flash-preview"
+pin = "pinned"
+
 ["flux-2-klein-4b"]
 model = "black-forest-labs/flux.2-klein-4b"
 pin = "pinned"

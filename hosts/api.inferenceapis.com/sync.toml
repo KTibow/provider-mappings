@@ -59,8 +59,20 @@ pin = "pinned"
 model = "qwen/qwen3-vl-8b-instruct"
 pin = "pinned"
 
+["Qwen/Qwen3.7-Max"]
+model = "qwen/qwen3.7-max"
+pin = "pinned"
+
 ["Qwen/Qwen3.8-Flash"]
 model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["Qwen/Qwen3.8-Max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+
+["Qwen/Qwen4-Max"]
+model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["bge-m3"]
@@ -407,8 +419,20 @@ pin = "pinned"
 model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
+["qwen/qwen3.7-max"]
+model = "qwen/qwen3.7-max"
+pin = "pinned"
+
 ["qwen/qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["qwen/qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+
+["qwen/qwen4-max"]
+model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["qwen3-32b"]
@@ -431,8 +455,20 @@ pin = "pinned"
 model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
+["qwen3.7-max"]
+model = "qwen/qwen3.7-max"
+pin = "pinned"
+
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+
+["qwen4-max"]
+model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["thinkingmachines/Inkling"]
@@ -445,6 +481,14 @@ pin = "pinned"
 
 ["thinkingmachines/Inkling-Small"]
 model = "thinkingmachines/inkling-small"
+pin = "pinned"
+
+["together_ai/Qwen/Qwen3.7-Max"]
+model = "qwen/qwen3.7-max"
+pin = "pinned"
+
+["together_ai/Qwen/Qwen4-Max"]
+model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["whisper-1"]

@@ -27,14 +27,6 @@ pin = "pinned"
 model = "liquid/d1.3-ultra"
 pin = "pinned"
 
-["deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
-["deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
 ["deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -76,10 +68,6 @@ free = true
 model = "z-ai/glm-5.4"
 pin = "pinned"
 
-["gpt-6-astra"]
-model = "openai/gpt-6-astra"
-pin = "pinned"
-
 ["gpt-6-luna"]
 model = "openai/gpt-6-luna"
 pin = "pinned"
@@ -91,10 +79,6 @@ free = true
 
 ["gpt-6.1-terra"]
 model = "openai/gpt-6.1-terra"
-pin = "pinned"
-
-["gpt-6.2-astra"]
-model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
 ["gpt-6.2-sol"]
@@ -129,10 +113,6 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
-["minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
 ["muse-ember-1.1-free"]
 model = "meta/muse-ember-1.1"
 pin = "pinned"
@@ -150,14 +130,6 @@ pin = "pinned"
 model = "meta/muse-wonder"
 pin = "pinned"
 
-["qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
-
-["qwen3.8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"

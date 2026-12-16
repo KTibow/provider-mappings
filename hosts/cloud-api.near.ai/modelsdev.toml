@@ -146,10 +146,6 @@ pin = "pinned"
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
-["openai/gpt-5-nano"]
-model = "openai/gpt-5-nano"
-pin = "pinned"
-
 ["openai/gpt-5.1"]
 model = "openai/gpt-5.1"
 pin = "pinned"

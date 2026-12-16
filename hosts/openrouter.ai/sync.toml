@@ -577,6 +577,10 @@ model = "fish-audio/s2.1-pro-free"
 pin = "pinned"
 free = true
 
+["fish-audio/s3-pro"]
+model = "fish-audio/s3-pro"
+pin = "pinned"
+
 ["fish-audio/s3-pro:free"]
 model = "fish-audio/s3-pro"
 pin = "pinned"
@@ -715,6 +719,10 @@ pin = "pinned"
 model = "google/gemini-decision-1"
 pin = "pinned"
 
+["google/gemini-decision-2"]
+model = "google/gemini-decision-2"
+pin = "pinned"
+
 ["google/gemini-embedding-001"]
 model = "google/gemini-embedding-001"
 pin = "pinned"
@@ -785,6 +793,10 @@ pin = "pinned"
 model = "google/lyria-3-pro-preview"
 pin = "pinned"
 
+["google/lyria-4"]
+model = "google/lyria-4"
+pin = "pinned"
+
 ["google/veo-3.1"]
 model = "google/veo-3.1"
 pin = "pinned"
@@ -850,10 +862,6 @@ pin = "pinned"
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
 
-["inclusionai/ling-3.0-flash-vl"]
-model = "inclusionai/ling-3.0-flash-vl"
-pin = "pinned"
-
 ["inclusionai/ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
@@ -894,6 +902,10 @@ pin = "pinned"
 model = "jaredpalmer/kev-4b"
 pin = "pinned"
 
+["juice/juice-1"]
+model = "juice/juice-1"
+pin = "pinned"
+
 ["krea/k3-edit"]
 model = "krea/k3-edit"
 pin = "pinned"
@@ -920,6 +932,10 @@ pin = "pinned"
 
 ["liquid/d1.2"]
 model = "liquid/d1.2"
+pin = "pinned"
+
+["liquid/d1.3"]
+model = "liquid/d1.3"
 pin = "pinned"
 
 ["liquid/d1.3-ultra"]
@@ -1308,14 +1324,6 @@ pin = "pinned"
 model = "nace-ai/drex-max-v2"
 pin = "pinned"
 
-["nace-ai/drex-v1.5"]
-model = "nace-ai/drex-v1.5"
-pin = "pinned"
-
-["nace-ai/drex-v2.0"]
-model = "nace-ai/drex-v2.0"
-pin = "pinned"
-
 ["nousresearch/hermes-4-405b"]
 model = "nousresearch/hermes-4-405b"
 pin = "pinned"
@@ -1345,6 +1353,15 @@ free = true
 ["nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"]
 model = "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
 pin = "pinned"
+
+["nvidia/nemotron-3.5-decision-8b"]
+model = "nvidia/nemotron-3.5-decision-8b"
+pin = "pinned"
+
+["nvidia/nemotron-3.5-decision-8b:free"]
+model = "nvidia/nemotron-3.5-decision-8b"
+pin = "pinned"
+free = true
 
 ["nvidia/nemotron-3.5-embed-1b"]
 model = "nvidia/nemotron-3.5-embed-1b"
@@ -1979,6 +1996,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
+["qwen/qwen3.8-flash-next"]
+model = "qwen/qwen3.8-flash-next"
+pin = "pinned"
+
 ["qwen/qwen3.8-max-0902"]
 model = "qwen/qwen3.8-max-0902"
 pin = "pinned"
@@ -2164,6 +2185,11 @@ pin = "pinned"
 ["scaledown/summarize"]
 model = "scaledown/summarize"
 pin = "pinned"
+
+["scaledown/toolcall-fast:free"]
+model = "scaledown/toolcall-fast"
+pin = "pinned"
+free = true
 
 ["scaledown/toolcall:free"]
 model = "scaledown/toolcall"
@@ -2513,6 +2539,10 @@ pin = "floating"
 
 ["~google/gemini-carbon-latest"]
 model = "~google/gemini-carbon-latest"
+pin = "floating"
+
+["~google/gemini-decision-latest"]
+model = "~google/gemini-decision-latest"
 pin = "floating"
 
 ["~google/gemini-flash-latest"]

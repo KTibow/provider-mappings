@@ -42,6 +42,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4-1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -216,6 +220,10 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["mimo-v2-6-pro"]
+model = "xiaomi/mimo-v2.6-pro"
+pin = "pinned"
+
 ["minimax-m2-7"]
 model = "minimax/minimax-m2.7"
 pin = "pinned"
@@ -281,6 +289,16 @@ pin = "pinned"
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
 
+["nemotron-3-5-lightning:free"]
+model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+free = true
+
+["nemotron-3-nano-omni-30b-a3b-reasoning:free"]
+model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+pin = "pinned"
+free = true
+
 ["nemotron-3-super-120b-a12b"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
@@ -296,6 +314,10 @@ free = true
 
 ["qwen3-7-plus"]
 model = "qwen/qwen3.7-plus"
+pin = "pinned"
+
+["qwen3-8-flash"]
+model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
 ["qwen3-8-max"]

@@ -990,8 +990,20 @@ pin = "floating"
 model = "~deepseek/deepseek-v4-flash-latest"
 pin = "floating"
 
+["~gemini-carbon-latest"]
+model = "~google/gemini-carbon-latest"
+pin = "floating"
+
 ["~gemini-flash-latest"]
 model = "~google/gemini-flash-latest"
+pin = "floating"
+
+["~gemini-hydrogen-latest"]
+model = "~google/gemini-hydrogen-latest"
+pin = "floating"
+
+["~gemini-neon-latest"]
+model = "~google/gemini-neon-latest"
 pin = "floating"
 
 ["~glm-flash-latest"]
@@ -1028,4 +1040,8 @@ pin = "floating"
 
 ["~kimi-latest"]
 model = "~moonshotai/kimi-latest"
+pin = "floating"
+
+["~kimi-pro-latest"]
+model = "~moonshotai/kimi-pro-latest"
 pin = "floating"

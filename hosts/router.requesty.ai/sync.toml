@@ -2277,17 +2277,13 @@ model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["tensorx/qwen3.8-flash-next"]
-model = "qwen/qwen3.8-flash"
+model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
 
 ["tensorx/qwen4-35b-a3b"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 quant = "bf16"
-
-["thinkingmachines/inkling"]
-model = "thinkingmachines/inkling"
-pin = "pinned"
 
 ["together/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
@@ -2328,6 +2324,10 @@ pin = "pinned"
 
 ["vertex/claude-fable-5.1@eu"]
 model = "anthropic/claude-fable-5.1"
+pin = "pinned"
+
+["vertex/claude-fable-5.2"]
+model = "anthropic/claude-fable-5.2"
 pin = "pinned"
 
 ["vertex/claude-fable-5@eu"]

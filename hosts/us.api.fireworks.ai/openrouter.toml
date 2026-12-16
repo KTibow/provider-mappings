@@ -35,6 +35,11 @@ pin = "pinned"
 # model = "deepseek/deepseek-v4.1-flash-1017"
 # pin = "pinned"
 
+# needs review: native id has "spot", which deepseek/deepseek-v4.1-flash-1214 lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot"]
+# model = "deepseek/deepseek-v4.1-flash-1214"
+# pin = "pinned"
+
 # needs review: native id has "spot", which deepseek/deepseek-v4.1-flash lacks: a tier or variant, not the model itself
 # ["accounts/fireworks/routers/deepseek-v4p1-flash-us-spot"]
 # model = "deepseek/deepseek-v4.1-flash"

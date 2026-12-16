@@ -229,11 +229,6 @@ quant = "fp8"
 model = "hexgrad/kokoro-82m"
 pin = "pinned"
 
-["inclusionAI/Ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-quant = "fp4"
-
 ["inclusionAI/Ling-3.0-flash-VL"]
 model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
@@ -326,6 +321,11 @@ quant = "bf16"
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 quant = "fp4"
+
+["nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"]
+model = "nvidia/nemotron-3.5-decision-8b"
+pin = "pinned"
+quant = "bf16"
 
 ["nvidia/NVIDIA-Nemotron-3.5-Lightning"]
 model = "nvidia/nemotron-3.5-lightning"

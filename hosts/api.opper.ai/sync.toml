@@ -2215,6 +2215,10 @@ pin = "pinned"
 model = "google/lyria-3-pro-preview"
 pin = "pinned"
 
+["gemini/lyria-4"]
+model = "google/lyria-4"
+pin = "pinned"
+
 ["gemma-3-12b-it"]
 model = "google/gemma-3-12b-it"
 pin = "pinned"
@@ -3070,6 +3074,10 @@ pin = "pinned"
 model = "google/lyria-3-pro-preview"
 pin = "pinned"
 
+["lyria-4"]
+model = "google/lyria-4"
+pin = "pinned"
+
 ["melious/clef"]
 model = "cloudflare/clef"
 pin = "pinned"
@@ -3546,10 +3554,6 @@ pin = "pinned"
 
 ["multiverse:us-west/glm-5.4"]
 model = "z-ai/glm-5.4"
-pin = "pinned"
-
-["multiverse:us/glm-5.2"]
-model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["multiverse:us/qwen3.8-27b"]

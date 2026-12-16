@@ -23,7 +23,11 @@ model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["minimax/minimax-m2.5"]
@@ -71,7 +75,7 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["qwen/qwen3.8-flash-next"]
-model = "qwen/qwen3.8-flash"
+model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
 
 ["qwen/qwen4-35b-a3b"]

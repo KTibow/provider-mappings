@@ -403,6 +403,10 @@ pin = "pinned"
 model = "google/lyria-3-pro-preview"
 pin = "pinned"
 
+["google/lyria-4"]
+model = "google/lyria-4"
+pin = "pinned"
+
 ["gryphe/mythomax-l2-13b"]
 model = "gryphe/mythomax-l2-13b"
 pin = "pinned"
@@ -449,6 +453,10 @@ pin = "pinned"
 
 ["inference-net/schematron-v2-turbo"]
 model = "inference-net/schematron-v2-turbo"
+pin = "pinned"
+
+["juice/juice-1"]
+model = "juice/juice-1"
 pin = "pinned"
 
 ["kt/midm-k-3.0-pro"]
@@ -1142,6 +1150,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
+["qwen/qwen3.8-flash-next"]
+model = "qwen/qwen3.8-flash-next"
+pin = "pinned"
+
 ["qwen/qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
@@ -1234,6 +1246,11 @@ pin = "pinned"
 ["scaledown/toolcall"]
 model = "scaledown/toolcall"
 pin = "pinned"
+
+["scaledown/toolcall-fast:free"]
+model = "scaledown/toolcall-fast"
+pin = "pinned"
+free = true
 
 ["scaledown/toolcall:free"]
 model = "scaledown/toolcall"

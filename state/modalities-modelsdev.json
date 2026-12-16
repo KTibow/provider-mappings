@@ -79,8 +79,7 @@
  "alibaba/qwen3-8b": {
   "api.siliconflow.cn": "text>text",
   "api.siliconflow.com": "text>text",
-  "nano-gpt.com": "text>text",
-  "tinker.thinkingmachines.dev": "text>text"
+  "nano-gpt.com": "text>text"
  },
  "alibaba/qwen3-coder-plus": {
   "api-gateway.merge.dev": "text>text"
@@ -95,8 +94,7 @@
   "api.concentrate.ai": "file,text>text",
   "api.edenai.run": "text>text",
   "api.orcarouter.ai": "text>text",
-  "api.qnaigc.com": "text>text",
-  "gateway.ai.cloudflare.com": "text>text"
+  "api.qnaigc.com": "text>text"
  },
  "alibaba/qwen3-max-preview": {
   "api-gateway.merge.dev": "text>text",
@@ -128,16 +126,10 @@
  "alibaba/qwen3.5-2b": {
   "router.requesty.ai": "image,text,video>text"
  },
- "alibaba/qwen3.5-35b-a3b-base": {
-  "tinker.thinkingmachines.dev": "text>text"
- },
  "alibaba/qwen3.5-4b": {
   "api-gateway.merge.dev": "image,text>text",
   "api.empiriolabs.ai": "image,text,video>text",
   "api.siliconflow.cn": "image,text,video>text",
-  "tinker.thinkingmachines.dev": "text>text"
- },
- "alibaba/qwen3.5-9b-base": {
   "tinker.thinkingmachines.dev": "text>text"
  },
  "alibaba/qwen3.5-omni-flash": {
@@ -281,6 +273,9 @@
   "api.ofox.ai": "image,text,video>text",
   "ark.cn-beijing.volces.com": "image,text,video>text"
  },
+ "bytedance-seed/seed-2.2-turbo": {
+  "ark.cn-beijing.volces.com": "audio,file,image,text,video>text"
+ },
  "bytedance-seed/seed-character": {
   "api.ofox.ai": "image,text,video>text",
   "ark.cn-beijing.volces.com": "file,image,text,video>text",
@@ -288,7 +283,7 @@
  },
  "bytedance-seed/seed-evolving": {
   "api.ofox.ai": "image,text,video>text",
-  "ark.cn-beijing.volces.com": "file,image,text,video>text"
+  "ark.cn-beijing.volces.com": "audio,file,image,text,video>text"
  },
  "bytedance-seed/seed-translation": {
   "ark.cn-beijing.volces.com": "text>text"
@@ -664,6 +659,7 @@
   "api.minimax.io": "image,text,video>text"
  },
  "minimax/MiniMax-M4-Highspeed": {
+  "api.concentrate.ai": "file,image,text>text",
   "api.edenai.run": "text>text",
   "api.empiriolabs.ai": "image,text>text",
   "api.minimax.cn": "image,text,video>text",
@@ -1085,6 +1081,9 @@
  "sakana/fugu": {
   "api.sakana.ai": "image,text>text"
  },
+ "sakana/fugu-max-v2": {
+  "api.sakana.ai": "file,image,text>text"
+ },
  "sao10k/l3.3-euryale-70b": {
   "nano-gpt.com": "text>text"
  },
@@ -1317,6 +1316,7 @@
  },
  "~google/gemini-carbon-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "api.edenai.run": "audio,file,image,text,video>text",
   "openrouter.ai": "audio,file,image,text,video>text"
  },
  "~google/gemini-flash-latest": {
@@ -1330,10 +1330,12 @@
  },
  "~google/gemini-hydrogen-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "api.edenai.run": "audio,file,image,text,video>text",
   "openrouter.ai": "audio,file,image,text,video>text"
  },
  "~google/gemini-neon-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "api.edenai.run": "audio,file,image,text,video>text",
   "openrouter.ai": "audio,file,image,text,video>text"
  },
  "~google/gemini-pro-latest": {
@@ -1361,11 +1363,12 @@
  },
  "~moonshotai/kimi-pro-latest": {
   "ai-gateway.kilo.ai": "image,text,video>text",
+  "api.edenai.run": "image,text,video>text",
   "openrouter.ai": "image,text,video>text"
  },
  "~openai/gpt-astra-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text>text",
-  "api.edenai.run": "file,image,text>text",
+  "api.edenai.run": "audio,file,image,text>text",
   "openrouter.ai": "audio,file,image,text>text"
  },
  "~openai/gpt-luna-latest": {
@@ -1450,7 +1453,7 @@
  },
  "~z-ai/glm-latest": {
   "ai-gateway.kilo.ai": "image,text,video>text",
-  "api.edenai.run": "text>text",
+  "api.edenai.run": "image,text,video>text",
   "api.fireworks.ai": "text>text",
   "openrouter.ai": "image,text,video>text"
  }

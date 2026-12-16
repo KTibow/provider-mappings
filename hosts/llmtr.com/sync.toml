@@ -160,7 +160,7 @@ model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["evren/qwen3.8-flash-next"]
-model = "qwen/qwen3.8-flash"
+model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
 
 ["gemma/gemma-4-26b-a4b-it"]

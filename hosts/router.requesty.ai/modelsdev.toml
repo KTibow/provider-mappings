@@ -218,6 +218,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["deepseek-v4.1-flash-1214@eu"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek-v4.1-flash@eu"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -626,14 +634,6 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
-["inkling"]
-model = "thinkingmachines/inkling"
-pin = "pinned"
-
-["inkling-256k"]
-model = "thinkingmachines/inkling"
-pin = "pinned"
-
 ["kimi-k2.5@eu"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -807,11 +807,11 @@ model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
 ["qwen3.8-flash-next"]
-model = "qwen/qwen3.8-flash"
+model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
 
 ["qwen3.8-flash-next@eu"]
-model = "qwen/qwen3.8-flash"
+model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
 
 ["qwen3.8-max"]

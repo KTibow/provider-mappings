@@ -7,10 +7,6 @@
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["deepseek/deepseek-v4.1-flash-1214"]
-model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-
 ["logits/deepseek-v4.1-flash-abliterated"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"

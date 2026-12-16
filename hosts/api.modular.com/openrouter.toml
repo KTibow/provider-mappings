@@ -7,8 +7,8 @@ model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 quant = "fp4"
 
-["deepseek/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+["deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 quant = "fp4"
 

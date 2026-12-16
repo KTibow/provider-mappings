@@ -1706,8 +1706,8 @@
   ],
   "permaslug": "deepseek/deepseek-chat-v3",
   "price": {
-   "input": 0.32,
-   "output": 0.89
+   "input": 0.2574,
+   "output": 1.0287
   }
  },
  "deepseek/deepseek-chat-v3-0324": {
@@ -1863,9 +1863,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.2,
-   "input": 0.888188,
-   "output": 1.5075
+   "cache_read": 0.23,
+   "input": 0.49024,
+   "output": 1.5027
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1879,9 +1879,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.3,
-   "input": 0.55,
-   "output": 2
+   "cache_read": 0.044,
+   "input": 1.32,
+   "output": 3.96
   }
  },
  "deepseek/deepseek-v4.1-flash": {
@@ -1913,9 +1913,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.01,
-   "input": 0.036,
-   "output": 0.5
+   "cache_read": 0.0025,
+   "input": 0.045,
+   "output": 0.25
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {
@@ -1930,9 +1930,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.006,
+   "input": 0.3,
+   "output": 1.2
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -2218,7 +2218,11 @@
   "output": [
    "speech"
   ],
-  "permaslug": "fish-audio/s3-pro-20261202"
+  "permaslug": "fish-audio/s3-pro-20261202",
+  "price": {
+   "input": 15,
+   "output": 0
+  }
  },
  "fish-audio/transcribe-1": {
   "input": [
@@ -2840,6 +2844,24 @@
    "output": 0
   }
  },
+ "google/gemini-decision-2": {
+  "input": [
+   "audio",
+   "file",
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "Google: Gemini Decision 2",
+  "output": [
+   "decisions"
+  ],
+  "permaslug": "google/gemini-decision-2-20261215",
+  "price": {
+   "input": 0.1,
+   "output": 0
+  }
+ },
  "google/gemini-embedding-001": {
   "input": [
    "text"
@@ -3078,6 +3100,18 @@
   ],
   "permaslug": "google/lyria-3-pro-preview-20260330"
  },
+ "google/lyria-4": {
+  "input": [
+   "audio",
+   "text"
+  ],
+  "name": "Google: Lyria 4",
+  "output": [
+   "audio",
+   "text"
+  ],
+  "permaslug": "google/lyria-4-20261215"
+ },
  "google/veo-3.1": {
   "input": [
    "image",
@@ -3308,6 +3342,7 @@
   "permaslug": "inclusionai/ling-3.0-flash-sante-20260904"
  },
  "inclusionai/ling-3.0-flash-vl": {
+  "delisted": "2026-12-16",
   "hf": "inclusionAI/Ling-3.0-flash-VL",
   "input": [
    "image",
@@ -3504,6 +3539,21 @@
    "output": 0
   }
  },
+ "juice/juice-1": {
+  "input": [
+   "image",
+   "text"
+  ],
+  "name": "MagicPath: Juice 1",
+  "output": [
+   "text"
+  ],
+  "permaslug": "juice/juice-1-20261215",
+  "price": {
+   "input": 4,
+   "output": 22
+  }
+ },
  "krea/k3-edit": {
   "input": [
    "image",
@@ -3667,6 +3717,21 @@
   "permaslug": "liquid/d1.2-ultra-20261116",
   "price": {
    "input": 0.042,
+   "output": 0
+  }
+ },
+ "liquid/d1.3": {
+  "input": [
+   "image",
+   "text"
+  ],
+  "name": "LiquidAI: d1.3",
+  "output": [
+   "decisions"
+  ],
+  "permaslug": "liquid/d1.3-20261210",
+  "price": {
+   "input": 0.02,
    "output": 0
   }
  },
@@ -3910,7 +3975,6 @@
   "permaslug": "meta/muse-ember-20261109",
   "price": {
    "cache_read": 0.004,
-   "cache_write": 0.125,
    "input": 0.1,
    "output": 0.5
   }
@@ -5424,6 +5488,7 @@
   }
  },
  "nace-ai/drex-v1.5": {
+  "delisted": "2026-12-16",
   "hf": "nace-ai/drex-v1.5",
   "input": [
    "text"
@@ -5439,6 +5504,7 @@
   }
  },
  "nace-ai/drex-v2.0": {
+  "delisted": "2026-12-16",
   "input": [
    "text"
   ],
@@ -5661,6 +5727,21 @@
   "price": {
    "input": 0.2,
    "output": 0.2
+  }
+ },
+ "nvidia/nemotron-3.5-decision-8b": {
+  "hf": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+  "input": [
+   "text"
+  ],
+  "name": "NVIDIA: Nemotron 3.5 Decision 8B",
+  "output": [
+   "decisions"
+  ],
+  "permaslug": "nvidia/nemotron-3.5-decision-8b-20261208",
+  "price": {
+   "input": 0.042,
+   "output": 0
   }
  },
  "nvidia/nemotron-3.5-embed-1b": {
@@ -7320,6 +7401,7 @@
   "permaslug": "perplexity/pplx-decider-v1.3-20261112"
  },
  "perplexity/pplx-embed-v1-0.6b": {
+  "hf": "perplexity-ai/pplx-embed-v1-0.6b",
   "input": [
    "text"
   ],
@@ -7334,6 +7416,7 @@
   }
  },
  "perplexity/pplx-embed-v1-4b": {
+  "hf": "perplexity-ai/pplx-embed-v1-4b",
   "input": [
    "text"
   ],
@@ -8073,7 +8156,7 @@
   "permaslug": "qwen/qwen3.5-35b-a3b-20260224",
   "price": {
    "cache_read": 0.05,
-   "input": 0.14,
+   "input": 0.15,
    "output": 1
   }
  },
@@ -8192,9 +8275,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.105,
-   "input": 0.117,
-   "output": 0.878
+   "cache_read": 0.108,
+   "input": 0.12,
+   "output": 0.9
   }
  },
  "qwen/qwen3.6-flash": {
@@ -8317,7 +8400,6 @@
   }
  },
  "qwen/qwen3.8-flash": {
-  "hf": "Qwen/Qwen3.8-Flash-Next",
   "input": [
    "image",
    "text",
@@ -8333,6 +8415,24 @@
    "cache_write": 0.2,
    "input": 0.15,
    "output": 0.47
+  }
+ },
+ "qwen/qwen3.8-flash-next": {
+  "hf": "Qwen/Qwen3.8-Flash-Next",
+  "input": [
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "Qwen: Qwen3.8 Flash Next",
+  "output": [
+   "text"
+  ],
+  "permaslug": "qwen/qwen3.8-flash-next-20260826",
+  "price": {
+   "cache_read": 0.03,
+   "input": 0.15,
+   "output": 0.5
   }
  },
  "qwen/qwen3.8-max-0902": {
@@ -8988,6 +9088,19 @@
   ],
   "permaslug": "scaledown/toolcall-20261201"
  },
+ "scaledown/toolcall-fast": {
+  "formerly": [
+   "scaledown/toolcall-fast:free"
+  ],
+  "input": [
+   "text"
+  ],
+  "name": "ScaleDown: Toolcall Fast",
+  "output": [
+   "text"
+  ],
+  "permaslug": "scaledown/toolcall-fast-20261215"
+ },
  "sentence-transformers/all-minilm-l12-v2": {
   "hf": "sentence-transformers/all-MiniLM-L12-v2",
   "input": [
@@ -9553,8 +9666,8 @@
   "permaslug": "thinkingmachines/inkling-2-small-20261107",
   "price": {
    "cache_read": 0.03,
-   "input": 0.3,
-   "output": 1
+   "input": 0.15,
+   "output": 0.5
   }
  },
  "thinkingmachines/inkling-small": {
@@ -9729,9 +9842,9 @@
   ],
   "permaslug": "upstage/solar-mini-4-5-20261125",
   "price": {
-   "cache_read": 0.001,
-   "input": 0.01,
-   "output": 0.04
+   "cache_read": 0.003,
+   "input": 0.03,
+   "output": 0.12
   }
  },
  "upstage/solar-mini4": {
@@ -10251,9 +10364,9 @@
   ],
   "permaslug": "z-ai/glm-5.1-20260406",
   "price": {
-   "cache_read": 0.26,
-   "input": 1.4,
-   "output": 4.4
+   "cache_read": 0.17446,
+   "input": 0.9394,
+   "output": 2.9524
   }
  },
  "z-ai/glm-5.2": {
@@ -10301,9 +10414,9 @@
   ],
   "permaslug": "z-ai/glm-5.3-flash-20260826",
   "price": {
-   "cache_read": 0.041,
-   "input": 0.042,
-   "output": 0.184
+   "cache_read": 0.02,
+   "input": 0.074,
+   "output": 0.24
   }
  },
  "z-ai/glm-5.3-flashx": {
@@ -10421,6 +10534,10 @@
  "~google/gemini-carbon-latest": {
   "floating": true,
   "name": "Google: Gemini Carbon Latest"
+ },
+ "~google/gemini-decision-latest": {
+  "floating": true,
+  "name": "Google: Gemini Decision Latest"
  },
  "~google/gemini-flash-latest": {
   "floating": true,

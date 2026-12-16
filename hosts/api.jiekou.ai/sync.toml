@@ -287,6 +287,14 @@ pin = "pinned"
 model = "openai/gpt-image-2.5-sunburst"
 pin = "pinned"
 
+["gpt-image-2.6-flare"]
+model = "openai/gpt-image-2.6-flare"
+pin = "pinned"
+
+["gpt-image-2.6-sunburst"]
+model = "openai/gpt-image-2.6-sunburst"
+pin = "pinned"
+
 ["grok-4-1-fast-reasoning"]
 model = "x-ai/grok-4.1-fast"
 pin = "pinned"

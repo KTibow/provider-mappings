@@ -22,11 +22,6 @@ model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 quant = "int4"
 
-["glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-quant = "fp4"
-
 ["nvidia-nemotron-3.5-lightning"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"

@@ -7,10 +7,6 @@
 model = "openai/gpt-5.4-mini"
 pin = "pinned"
 
-["gpt-5-6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
 ["gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"

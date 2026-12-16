@@ -87,6 +87,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4-1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek-v4-1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -105,6 +109,10 @@ pin = "pinned"
 
 ["ergo-1-0"]
 model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["ergo-1-0-uncensored"]
+model = "amazon/ergo-1.0-uncensored"
 pin = "pinned"
 
 ["flux-2-pro"]

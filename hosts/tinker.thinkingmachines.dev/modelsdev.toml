@@ -2,14 +2,6 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["Qwen/Qwen3-8B"]
-model = "alibaba/qwen3-8b"
-pin = "pinned"
-
-["Qwen/Qwen3.5-35B-A3B-Base"]
-model = "alibaba/qwen3.5-35b-a3b-base"
-pin = "pinned"
-
 ["Qwen/Qwen3.5-397B-A17B"]
 model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"
@@ -28,10 +20,6 @@ pin = "pinned"
 
 ["Qwen/Qwen3.5-9B"]
 model = "qwen/qwen3.5-9b"
-pin = "pinned"
-
-["Qwen/Qwen3.5-9B-Base"]
-model = "alibaba/qwen3.5-9b-base"
 pin = "pinned"
 
 ["Qwen/Qwen3.6-35B-A3B"]
@@ -62,6 +50,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek-ai/DeepSeek-V4.1-Flash:peft:262144"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -86,14 +78,6 @@ pin = "pinned"
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
 
-["nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"]
-model = "nvidia/nemotron-3-ultra-550b-a55b"
-pin = "pinned"
-
-["nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16:peft:262144"]
-model = "nvidia/nemotron-3-ultra-550b-a55b"
-pin = "pinned"
-
 ["nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
@@ -116,14 +100,6 @@ pin = "pinned"
 
 ["openai/gpt-oss-120b:peft:131072"]
 model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["openai/gpt-oss-20b"]
-model = "openai/gpt-oss-20b"
-pin = "pinned"
-
-["thinkingmachines/Inkling"]
-model = "thinkingmachines/inkling"
 pin = "pinned"
 
 ["thinkingmachines/Inkling-2-Mini"]
@@ -156,18 +132,6 @@ pin = "pinned"
 
 ["thinkingmachines/Inkling-Small:peft:262144"]
 model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
-["thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4"]
-model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
-["thinkingmachines/Inkling:peft:262144"]
-model = "thinkingmachines/inkling"
-pin = "pinned"
-
-["thinkingmachines/Inkling:peft:262144:sampling-nvfp4"]
-model = "thinkingmachines/inkling"
 pin = "pinned"
 
 ["zai-org/GLM-5.3-Flash:peft:262144"]

@@ -7,6 +7,10 @@
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
@@ -17,22 +21,6 @@ pin = "pinned"
 
 ["gpt-6-astra"]
 model = "openai/gpt-6-astra"
-pin = "pinned"
-
-["gpt-6-luna"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-
-["gpt-6-sol"]
-model = "openai/gpt-6-sol"
-pin = "pinned"
-
-["gpt-6.1-sol"]
-model = "openai/gpt-6.1-sol"
-pin = "pinned"
-
-["gpt-6.3-astra"]
-model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["gpt-image-2"]

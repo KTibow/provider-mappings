@@ -99,6 +99,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
+["deepseek-v4-1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
 ["deepseek-v4-1-flash-1017-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
@@ -113,6 +117,10 @@ pin = "pinned"
 
 ["deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
+["deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
 ["deepseek-v4-flash-0731-fast"]
@@ -1357,8 +1365,16 @@ pin = "pinned"
 model = "alibaba/wan-3.0"
 pin = "pinned"
 
+["xiaomi-mimo-v2-6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
 ["z-ai-glm-5-3"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["z-ai-glm-5-3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["z-ai-glm-5v-turbo"]

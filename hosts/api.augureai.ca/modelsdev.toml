@@ -7,5 +7,5 @@ model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["open-qwen-3.8-flash-next"]
-model = "qwen/qwen3.8-flash"
+model = "qwen/qwen3.8-flash-next"
 pin = "pinned"

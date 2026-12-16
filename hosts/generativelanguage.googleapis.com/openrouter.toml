@@ -86,10 +86,6 @@ pin = "pinned"
 model = "google/gemini-3.8-flash-tts"
 pin = "pinned"
 
-["gemini-4-argon"]
-model = "google/gemini-4-argon"
-pin = "pinned"
-
 ["gemini-4-carbon"]
 model = "google/gemini-4-carbon"
 pin = "pinned"
@@ -104,6 +100,10 @@ pin = "pinned"
 
 ["gemini-decision-1"]
 model = "google/gemini-decision-1"
+pin = "pinned"
+
+["gemini-decision-2"]
+model = "google/gemini-decision-2"
 pin = "pinned"
 
 ["gemini-embedding-001"]
@@ -140,4 +140,8 @@ pin = "pinned"
 
 ["lyria-3-pro-preview"]
 model = "google/lyria-3-pro-preview"
+pin = "pinned"
+
+["lyria-4"]
+model = "google/lyria-4"
 pin = "pinned"

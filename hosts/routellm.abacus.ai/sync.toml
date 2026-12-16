@@ -16,7 +16,7 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["Qwen/Qwen3.8-Flash-Next"]
-model = "qwen/qwen3.8-flash"
+model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
 
 ["claude-fable-5"]
@@ -137,6 +137,10 @@ pin = "pinned"
 
 ["gemini-3.8-flash"]
 model = "google/gemini-3.8-flash"
+pin = "pinned"
+
+["gemini-3.8-flash-tts"]
+model = "google/gemini-3.8-flash-tts"
 pin = "pinned"
 
 ["gemini-4-argon"]

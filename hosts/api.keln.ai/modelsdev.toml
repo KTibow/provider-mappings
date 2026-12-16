@@ -10,12 +10,12 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
-["deepseek-ai/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
 ["deepseek-ai/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek-ai/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["google/gemma-4-31b-it"]
@@ -38,20 +38,8 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
-["qwen/qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
 ["qwen/qwen4-35b-a3b"]
 model = "qwen/qwen4-35b-a3b"
-pin = "pinned"
-
-["zai-org/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["zai-org/glm-5.3"]
-model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["zai-org/glm-5.3-flash"]

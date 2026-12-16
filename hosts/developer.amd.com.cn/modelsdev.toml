@@ -47,5 +47,5 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["Qwen3.8-Flash-Next"]
-model = "qwen/qwen3.8-flash"
+model = "qwen/qwen3.8-flash-next"
 pin = "pinned"

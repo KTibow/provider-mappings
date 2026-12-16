@@ -27,8 +27,8 @@ pin = "pinned"
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
-["nvidia/nemotron-3.5-content-safety"]
-model = "nvidia/nemotron-3.5-content-safety"
+["nvidia/nemotron-3.5-decision-8b"]
+model = "nvidia/nemotron-3.5-decision-8b"
 pin = "pinned"
 
 ["nvidia/nemotron-3.5-embed-1b"]
