@@ -335,10 +335,6 @@ pin = "pinned"
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
-["stabilityai/stable-diffusion-3-5-large"]
-model = "stabilityai/stable-diffusion-3.5-large"
-pin = "pinned"
-
 ["thinkingmachines/Inkling-Small"]
 model = "thinkingmachines/inkling-small"
 pin = "pinned"

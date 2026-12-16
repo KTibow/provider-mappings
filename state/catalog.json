@@ -1863,9 +1863,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.23,
-   "input": 0.49024,
-   "output": 1.5027
+   "cache_read": 0.2,
+   "input": 0.79613,
+   "output": 1.5594
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1879,9 +1879,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.044,
-   "input": 1.32,
-   "output": 3.96
+   "cache_read": 0.022,
+   "input": 0.66,
+   "output": 1.98
   }
  },
  "deepseek/deepseek-v4.1-flash": {
@@ -1930,9 +1930,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.006,
-   "input": 0.3,
-   "output": 1.2
+   "cache_read": 0.01,
+   "input": 0.036,
+   "output": 0.5
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3649,6 +3649,20 @@
   ],
   "permaslug": "kwaivgi/kling-video-o1-20260420"
  },
+ "langchain/raven-1": {
+  "input": [
+   "text"
+  ],
+  "name": "LangChain: Raven 1",
+  "output": [
+   "decisions"
+  ],
+  "permaslug": "langchain/raven-1-20261208",
+  "price": {
+   "input": 0.0025,
+   "output": 0
+  }
+ },
  "liquid/d1": {
   "delisted": "2026-11-20",
   "input": [
@@ -3994,7 +4008,12 @@
   "output": [
    "text"
   ],
-  "permaslug": "meta/muse-ember-1.1-20261208"
+  "permaslug": "meta/muse-ember-1.1-20261208",
+  "price": {
+   "cache_read": 0.002,
+   "input": 0.07,
+   "output": 0.35
+  }
  },
  "meta/muse-glimmer-30b": {
   "hf": "meta-models/Muse-Glimmer-30B",
@@ -4535,9 +4554,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -7997,7 +8016,8 @@
   ],
   "permaslug": "qwen/qwen3-next-80b-a3b-instruct-2509",
   "price": {
-   "input": 0.09,
+   "cache_read": 0.07,
+   "input": 0.1,
    "output": 1.1
   }
  },
@@ -8057,9 +8077,9 @@
   ],
   "permaslug": "qwen/qwen3-vl-235b-a22b-instruct",
   "price": {
-   "cache_read": 0.11,
-   "input": 0.2,
-   "output": 0.88
+   "cache_read": 0.1,
+   "input": 0.21,
+   "output": 1.9
   }
  },
  "qwen/qwen3-vl-30b-a3b-instruct": {
@@ -8155,9 +8175,9 @@
   ],
   "permaslug": "qwen/qwen3.5-35b-a3b-20260224",
   "price": {
-   "cache_read": 0.05,
-   "input": 0.15,
-   "output": 1
+   "cache_read": 0.0325,
+   "input": 0.065,
+   "output": 0.75
   }
  },
  "qwen/qwen3.5-397b-a17b": {

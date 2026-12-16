@@ -926,6 +926,10 @@ pin = "pinned"
 model = "kt/midm-k-3.0-pro"
 pin = "pinned"
 
+["langchain/raven-1"]
+model = "langchain/raven-1"
+pin = "pinned"
+
 ["liquid/d1-ultra"]
 model = "liquid/d1-ultra"
 pin = "pinned"
@@ -987,10 +991,9 @@ pin = "pinned"
 model = "meta/muse-ember"
 pin = "pinned"
 
-["meta/muse-ember-1.1:free"]
+["meta/muse-ember-1.1"]
 model = "meta/muse-ember-1.1"
 pin = "pinned"
-free = true
 
 ["meta/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"

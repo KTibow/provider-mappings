@@ -3,10 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["Cloudflare/clairic"]
-model = "cloudflare/clairic"
-pin = "pinned"
-
 ["MiniMaxAI/MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -17,10 +13,6 @@ pin = "pinned"
 
 ["Qwen/Qwen3-Coder-30B-A3B-Instruct"]
 model = "qwen/qwen3-coder-30b-a3b-instruct"
-pin = "pinned"
-
-["Qwen/Qwen3-Coder-Next"]
-model = "qwen/qwen3-coder-next"
 pin = "pinned"
 
 ["Qwen/Qwen3.5-9B"]
@@ -89,10 +81,6 @@ pin = "pinned"
 
 ["meta-llama/Llama-3.2-3B-Instruct"]
 model = "meta-llama/llama-3.2-3b-instruct"
-pin = "pinned"
-
-["meta-llama/Llama-3.3-70B-Instruct"]
-model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
 ["meta-models/Muse-Glimmer-30B"]

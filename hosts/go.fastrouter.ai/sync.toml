@@ -111,6 +111,10 @@ pin = "pinned"
 model = "bytedance-seed/seedream-4.5"
 pin = "pinned"
 
+["cloudflare/clef"]
+model = "cloudflare/clef"
+pin = "pinned"
+
 ["deepgram/nova-3"]
 model = "deepgram/nova-3"
 pin = "pinned"
@@ -455,6 +459,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["nace-ai/drex-max-v2"]
+model = "nace-ai/drex-max-v2"
+pin = "pinned"
+
 ["nvidia/nemotron-3-ultra-550b-a55b"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
@@ -715,6 +723,10 @@ pin = "pinned"
 
 ["perceptron/perceptron-mk1.5"]
 model = "perceptron/perceptron-mk1.5"
+pin = "pinned"
+
+["perplexity/pplx-decider-v1.2"]
+model = "perplexity/pplx-decider-v1.2"
 pin = "pinned"
 
 ["perplexity/sonar"]

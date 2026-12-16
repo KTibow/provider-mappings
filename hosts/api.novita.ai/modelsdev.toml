@@ -301,3 +301,7 @@ pin = "pinned"
 ["zai-org/glm-5.3-flashX"]
 model = "z-ai/glm-5.3-flashx"
 pin = "pinned"
+
+["zai-org/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"

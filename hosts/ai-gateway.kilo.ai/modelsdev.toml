@@ -426,6 +426,10 @@ pin = "pinned"
 model = "google/lyria-3-pro-preview"
 pin = "pinned"
 
+["google/lyria-4"]
+model = "google/lyria-4"
+pin = "pinned"
+
 ["gryphe/mythomax-l2-13b"]
 model = "gryphe/mythomax-l2-13b"
 pin = "pinned"
@@ -529,11 +533,6 @@ pin = "pinned"
 ["meta/muse-ember-1.1"]
 model = "meta/muse-ember-1.1"
 pin = "pinned"
-
-["meta/muse-ember-1.1:free"]
-model = "meta/muse-ember-1.1"
-pin = "pinned"
-free = true
 
 ["meta/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
@@ -1213,6 +1212,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
+["qwen/qwen3.8-flash-next"]
+model = "qwen/qwen3.8-flash-next"
+pin = "pinned"
+
 ["qwen/qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
@@ -1309,6 +1312,11 @@ pin = "pinned"
 ["scaledown/toolcall"]
 model = "scaledown/toolcall"
 pin = "pinned"
+
+["scaledown/toolcall-fast:free"]
+model = "scaledown/toolcall-fast"
+pin = "pinned"
+free = true
 
 ["scaledown/toolcall:free"]
 model = "scaledown/toolcall"

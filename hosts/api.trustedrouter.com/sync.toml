@@ -267,10 +267,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
-["dealignai/glm-5.3-flash-uncensored"]
-model = "z-ai/glm-5.3-flash-uncensored"
-pin = "pinned"
-
 ["deepseek/deepseek-r1"]
 model = "deepseek/deepseek-r1"
 pin = "pinned"
@@ -763,6 +759,10 @@ pin = "pinned"
 model = "meta/muse-ember"
 pin = "pinned"
 
+["meta/muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["meta/muse-spark-1.1"]
 model = "meta/muse-spark-1.1"
 pin = "pinned"
@@ -919,6 +919,10 @@ pin = "pinned"
 model = "mistralai/voxtral-mini-tts-2603"
 pin = "pinned"
 
+["mistralai/voxtral-small-24b-2507"]
+model = "mistralai/voxtral-small-24b-2507"
+pin = "pinned"
+
 ["moonshotai/kimi-k2-0905"]
 model = "moonshotai/kimi-k2-0905"
 pin = "pinned"
@@ -1019,6 +1023,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
 pin = "pinned"
 
+["nvidia/nemotron-3.5-decision-8b"]
+model = "nvidia/nemotron-3.5-decision-8b"
+pin = "pinned"
+
 ["nvidia/nemotron-3.5-embed-1b-bf16"]
 model = "nvidia/nemotron-3.5-embed-1b"
 pin = "pinned"
@@ -1065,6 +1073,10 @@ pin = "pinned"
 
 ["nvidia/parakeet-tdt-0.6b-v3"]
 model = "nvidia/parakeet-tdt-0.6b-v3"
+pin = "pinned"
+
+["obliteratus/kimi-k3.1-pro-obliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["openai/gpt-4.1"]
@@ -1711,6 +1723,22 @@ pin = "pinned"
 model = "undi95/remm-slerp-l2-13b"
 pin = "pinned"
 
+["upstage/solar-decide"]
+model = "upstage/solar-decide"
+pin = "pinned"
+
+["upstage/solar-decide-flash"]
+model = "upstage/solar-decide-flash"
+pin = "pinned"
+
+["upstage/solar-mini-4-5"]
+model = "upstage/solar-mini-4-5"
+pin = "pinned"
+
+["upstage/solar-pro4"]
+model = "upstage/solar-pro4"
+pin = "pinned"
+
 ["voyage/rerank-2.5"]
 model = "mongodb/rerank-2.5"
 pin = "pinned"
@@ -1870,6 +1898,10 @@ pin = "pinned"
 ["z-ai/glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
+
+["z-ai/glm-flash-latest"]
+model = "~z-ai/glm-flash-latest"
+pin = "floating"
 
 ["zai-org/glm-4.5-air"]
 model = "z-ai/glm-4.5-air"

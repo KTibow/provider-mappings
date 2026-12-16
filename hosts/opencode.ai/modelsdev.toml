@@ -553,6 +553,10 @@ pin = "pinned"
 model = "meta/muse-ember"
 pin = "pinned"
 
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["muse-ember-1.1-free"]
 model = "meta/muse-ember-1.1"
 pin = "pinned"

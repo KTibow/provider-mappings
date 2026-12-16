@@ -33,6 +33,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
+["alibaba:global/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["alibaba:global/glm-5.1"]
 model = "z-ai/glm-5.1"
 pin = "pinned"
@@ -798,6 +802,11 @@ model = "cloudflare/clef-flash"
 pin = "pinned"
 quant = "bf16"
 
+["berget/deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "mxfp4"
+
 ["berget/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -861,6 +870,10 @@ pin = "pinned"
 
 ["bytedance:ap/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["bytedance:ap/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["bytedance:ap/glm-5.2"]
@@ -1697,6 +1710,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
 
+["entrim/deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "fp8"
+
 ["entrim/zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -1910,15 +1928,35 @@ model = "mistralai/mistral-nemo"
 pin = "pinned"
 quant = "fp8"
 
+["flexai:eu/Muse-Glimmer-30B"]
+model = "meta/muse-glimmer-30b"
+pin = "pinned"
+quant = "bf16"
+
+["flexai:eu/Qwen3-Coder-30B-A3B-Instruct-FP8"]
+model = "qwen/qwen3-coder-30b-a3b-instruct"
+pin = "pinned"
+quant = "fp8"
+
 ["flexai:eu/Qwen3.5-9B"]
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
 quant = "bf16"
 
+["flexai:eu/Qwen3.6-27B-FP8"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+quant = "fp8"
+
 ["flexai:eu/Qwen3.6-35B-A3B-FP8"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 quant = "fp8"
+
+["flexai:eu/Qwen3.8-27B"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+quant = "bf16"
 
 ["flexai:eu/bge-m3"]
 model = "baai/bge-m3"
@@ -1934,6 +1972,116 @@ quant = "bf16"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 quant = "fp8"
+
+["flexai:global/DeepSeek-V4-Flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/DeepSeek-V4.1-Flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/Ergo"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+quant = "mxfp4"
+
+["flexai:global/GLM-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/GLM-5.3-Flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/Llama-3.3-70B-Instruct-FP8"]
+model = "meta-llama/llama-3.3-70b-instruct"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/Meta-Llama-3.1-8B-Instruct-FP8"]
+model = "meta-llama/llama-3.1-8b-instruct"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/MiniMax-M3.1-Flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+quant = "nvfp4"
+
+["flexai:global/Mistral-Nemo-Instruct-2407-FP8"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/Muse-Glimmer-30B"]
+model = "meta/muse-glimmer-30b"
+pin = "pinned"
+quant = "bf16"
+
+["flexai:global/NVIDIA-Nemotron-3.5-Lightning-30B-A3B"]
+model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+quant = "nvfp4"
+
+["flexai:global/Qwen3-Coder-30B-A3B-Instruct-FP8"]
+model = "qwen/qwen3-coder-30b-a3b-instruct"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/Qwen3.5-9B"]
+model = "qwen/qwen3.5-9b"
+pin = "pinned"
+quant = "bf16"
+
+["flexai:global/Qwen3.6-27B-FP8"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/Qwen3.6-35B-A3B-FP8"]
+model = "qwen/qwen3.6-35b-a3b"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/Qwen3.8-27B"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+quant = "bf16"
+
+["flexai:global/Qwen4-35B-A3B"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/bge-m3"]
+model = "baai/bge-m3"
+pin = "pinned"
+quant = "fp32"
+
+["flexai:global/gemma-4-26B-A4B-it"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+quant = "bf16"
+
+["flexai:global/gemma-4-31b-it"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+quant = "fp8"
+
+["flexai:global/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+quant = "mxfp4"
 
 ["flux-2-klein-4b"]
 model = "black-forest-labs/flux.2-klein-4b"
@@ -2071,6 +2219,10 @@ pin = "pinned"
 model = "google/gemini-decision-1"
 pin = "pinned"
 
+["gemini-decision-2"]
+model = "google/gemini-decision-2"
+pin = "pinned"
+
 ["gemini-embedding-001"]
 model = "google/gemini-embedding-001"
 pin = "pinned"
@@ -2169,6 +2321,10 @@ pin = "pinned"
 
 ["gemini/gemini-decision-1"]
 model = "google/gemini-decision-1"
+pin = "pinned"
+
+["gemini/gemini-decision-2"]
+model = "google/gemini-decision-2"
 pin = "pinned"
 
 ["gemini/gemini-embedding-001"]
@@ -2835,28 +2991,12 @@ model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "fp8"
 
-["infercom/MiniMax-M3"]
-model = "minimax/minimax-m3"
-pin = "pinned"
-
-["infercom/deepseek-v3.1"]
-model = "deepseek/deepseek-chat-v3.1"
-pin = "pinned"
-
-["infercom/deepseek-v3.2"]
-model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-
 ["infercom/gemma-4-31b-it-eu"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
 ["infercom/gpt-oss-120b-eu"]
 model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["infercom/llama-3.3-70b-instruct"]
-model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
 ["infercom/minimax-m3.1-flash"]
@@ -2877,6 +3017,11 @@ pin = "pinned"
 
 ["jarvislabs/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+quant = "fp8"
+
+["jarvislabs/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 quant = "fp8"
 
@@ -3033,6 +3178,10 @@ model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 quant = "fp8"
 
+["lyceum/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["lyceum/minimax/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
@@ -3076,6 +3225,10 @@ pin = "pinned"
 
 ["lyria-4"]
 model = "google/lyria-4"
+pin = "pinned"
+
+["melious/amazon-ergo"]
+model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["melious/clef"]
@@ -3128,10 +3281,6 @@ pin = "pinned"
 
 ["meta-llama-3.1-8b-instruct"]
 model = "meta-llama/llama-3.1-8b-instruct"
-pin = "pinned"
-
-["meta-llama-3.3-70b-instruct"]
-model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
 ["meta/muse-spark-1.2"]
@@ -3716,11 +3865,6 @@ model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 quant = "bf16"
 
-["nebius/qwen3-235b-a22b-instruct-2507"]
-model = "qwen/qwen3-235b-a22b-2507"
-pin = "pinned"
-quant = "fp8"
-
 ["nebius/qwen3-30b-a3b-instruct"]
 model = "qwen/qwen3-30b-a3b-instruct-2507"
 pin = "pinned"
@@ -3765,6 +3909,10 @@ pin = "pinned"
 
 ["nemotron-3-ultra-nvfp4"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+
+["nemotron-3.5-lightning-30b-a3b"]
+model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 
 ["nemotron-3.5-super-vl"]
@@ -4468,6 +4616,10 @@ pin = "pinned"
 model = "qwen/qwen3-32b"
 pin = "pinned"
 
+["qwen3-coder-30b-a3b-instruct"]
+model = "qwen/qwen3-coder-30b-a3b-instruct"
+pin = "pinned"
+
 ["qwen3-embedding-4b"]
 model = "qwen/qwen3-embedding-4b"
 pin = "pinned"
@@ -4787,8 +4939,8 @@ quant = "nvfp4"
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
-["sference/deepseek-ai/DeepSeek-V4.1-Flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+["sference/deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["sference/deepseek-v4-flash"]
@@ -4863,6 +5015,10 @@ pin = "pinned"
 
 ["tencent:sg/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["tencent:sg/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["tencent:sg/glm-5.2"]
@@ -5420,6 +5576,11 @@ pin = "pinned"
 ["wafer/DeepSeek-V4.1-Flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
+
+["wafer/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "fp8"
 
 ["wafer/GLM-5.3"]
 model = "z-ai/glm-5.3"

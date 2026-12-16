@@ -226,10 +226,6 @@ pin = "pinned"
 model = "inference-net/schematron-v2-turbo"
 pin = "pinned"
 
-["mancer/weaver"]
-model = "mancer/weaver"
-pin = "pinned"
-
 ["meta/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
@@ -250,10 +246,6 @@ pin = "pinned"
 model = "mistralai/codestral-2508"
 pin = "pinned"
 
-["mistralai/devstral-2512"]
-model = "mistralai/devstral-2512"
-pin = "pinned"
-
 ["mistralai/ministral-14b-2512"]
 model = "mistralai/ministral-14b-2512"
 pin = "pinned"
@@ -264,14 +256,6 @@ pin = "pinned"
 
 ["mistralai/ministral-8b-2512"]
 model = "mistralai/ministral-8b-2512"
-pin = "pinned"
-
-["mistralai/mistral-large"]
-model = "mistralai/mistral-large"
-pin = "pinned"
-
-["mistralai/mistral-large-2407"]
-model = "mistralai/mistral-large-2407"
 pin = "pinned"
 
 ["mistralai/mistral-medium-3-5"]
@@ -449,10 +433,6 @@ pin = "pinned"
 model = "openai/gpt-oss-safeguard-20b"
 pin = "pinned"
 
-["openai/o3-pro"]
-model = "openai/o3-pro"
-pin = "pinned"
-
 ["perceptron/perceptron-mk1.5"]
 model = "perceptron/perceptron-mk1.5"
 pin = "pinned"
@@ -505,10 +485,6 @@ pin = "pinned"
 model = "tencent/hy-mt2-7b"
 pin = "pinned"
 
-["tencent/hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
 ["thedrummer/cydonia-24b-v4.1"]
 model = "thedrummer/cydonia-24b-v4.1"
 pin = "pinned"
@@ -529,16 +505,8 @@ pin = "pinned"
 model = "thinkingmachines/inkling-small"
 pin = "pinned"
 
-["unbiased/pareto"]
-model = "unbiased/pareto"
-pin = "pinned"
-
 ["upstage/solar-pro4"]
 model = "upstage/solar-pro4"
-pin = "pinned"
-
-["xiaomi/mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
 pin = "pinned"
 
 ["z-ai/glm-4.5v"]

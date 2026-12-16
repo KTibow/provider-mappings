@@ -537,12 +537,6 @@
   "api.wavespeed.ai": "image,text>image",
   "fal.run": "image,text>image"
  },
- "inception/mercury-2": {
-  "api.inceptionlabs.ai": "text>text"
- },
- "inception/mercury-2.5": {
-  "api.inceptionlabs.ai": "text>text"
- },
  "inception/mercury-3": {
   "ai-gateway.vercel.sh": "text>text",
   "api.inceptionlabs.ai": "text>text",
@@ -705,12 +699,6 @@
   "api.wavespeed.ai": "image,text>image",
   "fal.run": "image,text>image"
  },
- "microsoft/mai-image-2.5-pro:edit": {
-  "fal.run": "image,text>image"
- },
- "microsoft/mai-image-2.5:edit": {
-  "fal.run": "image,text>image"
- },
  "microsoft/mai-image-2.7-flash:edit": {
   "api.wavespeed.ai": "image,text>image",
   "fal.run": "image,text>image"
@@ -818,8 +806,10 @@
   "api.impossibl.com": "image,text>text",
   "api.llmgateway.io": "text>text",
   "api.logits.com": "image,text,video>text",
+  "api.trustedrouter.com": "image,text>text",
   "api.uberllm.dev": "text>text",
-  "api.venice.ai": "image,text>text"
+  "api.venice.ai": "image,text>text",
+  "kenari.id": "file,text>text"
  },
  "nousresearch/hermes-3-llama-3.1-405b": {
   "api.opper.ai": "text>text"
@@ -1014,7 +1004,6 @@
   "fal.run": "text>audio"
  },
  "stabilityai/stable-diffusion-3.5-large": {
-  "api.runcrate.ai": "text>image",
   "api.venice.ai": "text>image"
  },
  "tbc/mischief-1:image-to-video": {
@@ -1190,7 +1179,7 @@
   "api.impossibl.com": "image,text>text",
   "api.koscompute.com": "text>text",
   "api.opper.ai": "image,text>text",
-  "api.trustedrouter.com": "text>text",
+  "api.trustedrouter.com": "image,text>text",
   "api.uberllm.dev": "text>text",
   "api.uncensored.com": "image,text>text",
   "api.venice.ai": "image,text>text",
@@ -1232,6 +1221,7 @@
   "api.hubris.pw": "image,text>text",
   "api.orbio.so": "image,text>text",
   "api.thegrid.ai": "text>text",
+  "inference.phala.com": "image,text>text",
   "openrouter.ai": "image,text>text"
  },
  "~deepseek/deepseek-pro-latest": {
@@ -1316,6 +1306,7 @@
   "ai-gateway.kilo.ai": "image,text,video>text",
   "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
+  "inference.phala.com": "image,text,video>text",
   "openrouter.ai": "image,text,video>text"
  },
  "~openai/gpt-astra-latest": {
@@ -1411,6 +1402,8 @@
   "ai-gateway.kilo.ai": "image,text,video>text",
   "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
+  "api.trustedrouter.com": "image,text>text",
+  "inference.phala.com": "image,text,video>text",
   "openrouter.ai": "image,text,video>text"
  },
  "~z-ai/glm-latest": {

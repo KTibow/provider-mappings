@@ -112,6 +112,11 @@ quant = "fp8"
 # model = "deepseek/deepseek-v4.1-flash-1017"
 # pin = "pinned"
 
+# needs review: native id has "fast", which deepseek/deepseek-v4.1-flash-1214 lacks: a tier or variant, not the model itself
+# ["deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast"]
+# model = "deepseek/deepseek-v4.1-flash-1214"
+# pin = "pinned"
+
 # needs review: native id has "fast", which z-ai/glm-5.2 lacks: a tier or variant, not the model itself
 # ["zai-org/GLM-5.2-Fast"]
 # model = "z-ai/glm-5.2"

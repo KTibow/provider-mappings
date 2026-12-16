@@ -8,6 +8,11 @@ model = "cloudflare/clef-flash"
 pin = "pinned"
 quant = "bf16"
 
+["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "mxfp4"
+
 ["google/gemma-4-31B-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"

@@ -103,6 +103,14 @@ pin = "pinned"
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
+["gemini-3.8-flash-lite-tts"]
+model = "google/gemini-3.8-flash-lite-tts"
+pin = "pinned"
+
+["gemini-3.8-flash-tts"]
+model = "google/gemini-3.8-flash-tts"
+pin = "pinned"
+
 ["gemini-4-carbon"]
 model = "google/gemini-4-carbon"
 pin = "pinned"
@@ -131,6 +139,10 @@ pin = "pinned"
 model = "z-ai/glm-5.2"
 pin = "pinned"
 
+["glm-5.2-tee"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
 ["glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -141,10 +153,6 @@ pin = "pinned"
 
 ["glm-5.3-flash-tee"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["glm-5.4"]
-model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["google/veo-3.1-fast"]

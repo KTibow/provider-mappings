@@ -158,6 +158,11 @@ model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 free = true
 
+["deepseek-v4-flash:free"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+free = true
+
 ["deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -174,19 +179,9 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["deepseek-v4.1-flash-1017:free"]
-model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-free = true
-
 ["deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
-
-["deepseek-v4.1-flash:free"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-free = true
 
 ["flux.2-flex"]
 model = "black-forest-labs/flux.2-flex"
@@ -218,6 +213,11 @@ pin = "pinned"
 
 ["gemini-3-flash:free"]
 model = "google/gemini-3-flash-preview"
+pin = "pinned"
+free = true
+
+["gemini-3.1-flash-lite:free"]
+model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 free = true
 
@@ -281,6 +281,11 @@ free = true
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
+["gemma-4-31b:free"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+free = true
+
 ["glm-4.6"]
 model = "z-ai/glm-4.6"
 pin = "pinned"
@@ -321,6 +326,11 @@ pin = "pinned"
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
+
+["glm-5.3-flash:free"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+free = true
 
 ["glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"
@@ -441,10 +451,6 @@ model = "tencent/hy3"
 pin = "pinned"
 free = true
 
-["hy4"]
-model = "tencent/hy4"
-pin = "pinned"
-
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
 pin = "pinned"
@@ -474,11 +480,6 @@ free = true
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
-["mimo-v2.6-flash:free"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-free = true
-
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
@@ -486,11 +487,6 @@ pin = "pinned"
 ["minimax-m2.7"]
 model = "minimax/minimax-m2.7"
 pin = "pinned"
-
-["minimax-m2.7:free"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-free = true
 
 ["minimax-m3"]
 model = "minimax/minimax-m3"

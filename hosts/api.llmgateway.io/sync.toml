@@ -259,6 +259,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["gemini-decision-2"]
+model = "google/gemini-decision-2"
+pin = "pinned"
+
 ["gemini-embedding-001"]
 model = "google/gemini-embedding-001"
 pin = "pinned"
@@ -695,6 +699,10 @@ pin = "pinned"
 model = "google/lyria-3-pro-preview"
 pin = "pinned"
 
+["lyria-4"]
+model = "google/lyria-4"
+pin = "pinned"
+
 ["microsoft-decision-1"]
 model = "microsoft/microsoft-decision-1"
 pin = "pinned"
@@ -815,16 +823,8 @@ pin = "pinned"
 model = "meta/muse-spark-1.2"
 pin = "pinned"
 
-["muse-spark-1.2-contributor"]
-model = "meta/muse-spark-1.2-contributor"
-pin = "pinned"
-
 ["muse-spark-1.3"]
 model = "meta/muse-spark-1.3"
-pin = "pinned"
-
-["muse-spark-1.3-contributor"]
-model = "meta/muse-spark-1.3-contributor"
 pin = "pinned"
 
 ["muse-spark-open"]

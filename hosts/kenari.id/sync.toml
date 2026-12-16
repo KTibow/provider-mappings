@@ -216,6 +216,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["kimi-k3-1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["lfm-3-1-7b:free"]
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
@@ -256,11 +260,6 @@ pin = "pinned"
 ["muse-ember-1-1"]
 model = "meta/muse-ember-1.1"
 pin = "pinned"
-
-["muse-ember-1-1:free"]
-model = "meta/muse-ember-1.1"
-pin = "pinned"
-free = true
 
 ["muse-image"]
 model = "meta/muse-image"

@@ -2,16 +2,16 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["deepseek-v4-1-flash-1214-261214"]
-model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-
 ["deepseek-v4-1-flash-260910"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
 ["deepseek-v4-1-flash-261017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek-v4-1-flash-261214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["deepseek-v4-flash"]

@@ -1,26 +1,26 @@
 {
  "api.aile.sh": {
-  "error": "list shrank to 311 entries (had 850 mapped rows)",
+  "error": "list shrank to 293 entries (had 850 mapped rows)",
   "failing_since": "2026-12-06"
  },
  "api.blazeapi.org": {
   "error": "list shrank to 98 entries (had 288 mapped rows)",
   "failing_since": "2026-12-10"
  },
+ "api.hubris.pw": {
+  "error": "fetch failed",
+  "failing_since": "2026-12-16"
+ },
  "api.tryaiflow.io": {
   "error": "GET https://api.tryaiflow.io/v1/models -> HTTP 403: Forbidden",
   "failing_since": "2026-12-09"
  },
- "llm.agent-zero.ai": {
-  "error": "fetch failed",
+ "apihub.agnes-ai.com": {
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261216180440536850689QYzHv4AR)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-16"
  },
- "llms.krea.ai": {
-  "error": "no list at https://llms.krea.ai/v1/models, https://llms.krea.ai/v1/models",
-  "failing_since": "2026-12-11"
- },
  "router.inference.ai.exchange": {
-  "error": "list shrank to 184 entries (had 430 mapped rows)",
+  "error": "list shrank to 185 entries (had 430 mapped rows)",
   "failing_since": "2026-12-14"
  }
 }

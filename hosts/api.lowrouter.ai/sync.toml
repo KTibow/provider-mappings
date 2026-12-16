@@ -11,6 +11,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["aki/google/gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
+["aki/mistralai/mistral-small-4-119b-2603"]
+model = "mistralai/mistral-small-2603"
+pin = "pinned"
+
 ["aki/openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
@@ -87,11 +95,11 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
-["arkane/deepseek/deepseek-v4.1-flash-1214"]
-model = "deepseek/deepseek-v4.1-flash-1214"
+["arkane/google/gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
-["arkane/google/gemma4-31b"]
+["arkane/google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
@@ -101,6 +109,10 @@ pin = "pinned"
 
 ["arkane/minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["arkane/mistralai/ministral-3-14b-instruct-2512"]
+model = "mistralai/ministral-14b-2512"
 pin = "pinned"
 
 ["arkane/moonshotai/kimi-k3.1-pro"]
@@ -227,10 +239,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
-["auto/deepseek/deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
 ["auto/deepseek/deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -351,19 +359,11 @@ pin = "pinned"
 model = "google/gemma-3-4b-it"
 pin = "pinned"
 
-["auto/google/gemma-4-26b-a4b"]
-model = "google/gemma-4-26b-a4b-it"
-pin = "pinned"
-
 ["auto/google/gemma-4-26b-a4b-it"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
 ["auto/google/gemma-4-31b-it"]
-model = "google/gemma-4-31b-it"
-pin = "pinned"
-
-["auto/google/gemma4-31b"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
@@ -525,10 +525,6 @@ pin = "pinned"
 
 ["auto/moonshotai/kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["auto/moonshotai/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["auto/moonshotai/kimi-k3.1-pro"]
@@ -1079,6 +1075,10 @@ pin = "pinned"
 model = "qwen/qwen3-coder-30b-a3b-instruct"
 pin = "pinned"
 
+["aws-bedrock/qwen/qwen3-coder-480b-a35b-instruct"]
+model = "qwen/qwen3-coder"
+pin = "pinned"
+
 ["aws-bedrock/qwen/qwen3-coder-next"]
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
@@ -1101,6 +1101,10 @@ pin = "pinned"
 
 ["aws-bedrock/z-ai/glm-5"]
 model = "z-ai/glm-5"
+pin = "pinned"
+
+["berget/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["berget/google/gemma-4-31b-it"]
@@ -1189,10 +1193,6 @@ pin = "pinned"
 
 ["deepinfra/deepseek/deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-
-["deepinfra/deepseek/deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
 ["deepinfra/deepseek/deepseek-v4-flash-0731"]
@@ -1321,10 +1321,6 @@ pin = "pinned"
 
 ["deepinfra/moonshotai/kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["deepinfra/moonshotai/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["deepinfra/moonshotai/kimi-k3.1-pro"]
@@ -1895,6 +1891,10 @@ pin = "pinned"
 model = "qwen/qwen3-14b"
 pin = "pinned"
 
+["nextbit/qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["openai/openai/gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"
@@ -1999,7 +1999,7 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["ovhcloud/google/gemma-4-26b-a4b"]
+["ovhcloud/google/gemma-4-26b-a4b-it"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
@@ -2009,6 +2009,10 @@ pin = "pinned"
 
 ["ovhcloud/mistralai/mistral-small-3.2-24b-instruct-2506"]
 model = "mistralai/mistral-small-3.2-24b-instruct"
+pin = "pinned"
+
+["ovhcloud/nvidia/nemotron-3-nano-30b-a3b"]
+model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["ovhcloud/openai/gpt-oss-120b"]
@@ -2051,7 +2055,7 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["regolo/google/gemma4-31b"]
+["regolo/google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
@@ -2149,6 +2153,10 @@ pin = "pinned"
 
 ["tensorx/deepseek/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["tensorx/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["tensorx/minimax/minimax-m3.1-flash"]

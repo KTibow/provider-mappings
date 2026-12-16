@@ -7,6 +7,10 @@
 model = "black-forest-labs/flux.2-klein-4b"
 pin = "pinned"
 
+["deepseek/deepseek-flash-latest"]
+model = "~deepseek/deepseek-flash-latest"
+pin = "floating"
+
 ["deepseek/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
@@ -38,6 +42,10 @@ pin = "pinned"
 ["moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
+
+["moonshotai/kimi-pro-latest"]
+model = "~moonshotai/kimi-pro-latest"
+pin = "floating"
 
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
@@ -111,4 +119,9 @@ pin = "pinned"
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
+quant = "nvfp4"
+
+["z-ai/glm-flash-latest"]
+model = "~z-ai/glm-flash-latest"
+pin = "floating"
 quant = "nvfp4"

@@ -507,22 +507,6 @@ pin = "pinned"
 model = "meta/muse-image"
 pin = "pinned"
 
-["microsoft/mai-image-2.5"]
-model = "microsoft/mai-image-2.5"
-pin = "pinned"
-
-["microsoft/mai-image-2.5-pro"]
-model = "microsoft/mai-image-2.5-pro"
-pin = "pinned"
-
-["microsoft/mai-image-2.5-pro/edit"]
-model = "microsoft/mai-image-2.5-pro:edit"
-pin = "pinned"
-
-["microsoft/mai-image-2.5/edit"]
-model = "microsoft/mai-image-2.5:edit"
-pin = "pinned"
-
 ["microsoft/mai-image-2.7/edit"]
 model = "microsoft/mai-image-2.7:edit"
 pin = "pinned"

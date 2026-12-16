@@ -18,6 +18,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["alibaba/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["alibaba/glm-5"]
 model = "z-ai/glm-5"
 pin = "pinned"
@@ -808,6 +812,10 @@ pin = "pinned"
 
 ["deepinfra/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepinfra/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["deepinfra/gemma-4-26b-a4b-it"]

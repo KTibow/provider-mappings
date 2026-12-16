@@ -375,7 +375,7 @@
   "ai-gateway.vercel.sh": "text>text",
   "api-gateway.merge.dev": "text>text",
   "api.concentrate.ai": "file,text>text",
-  "api.edenai.run": "text>text",
+  "api.edenai.run": "file,text>text",
   "bedrock-runtime.{region}.amazonaws.com": "text>text",
   "chat.d.run": "text>text",
   "{account}.snowflakecomputing.com": "text>text"
@@ -903,7 +903,7 @@
   "api.openai.com": "file,image,text>text"
  },
  "openai/gpt-6-luna-healthcare": {
-  "api.edenai.run": "text>text",
+  "api.edenai.run": "file,image,text>text",
   "api.openai.com": "file,image,text>text"
  },
  "openai/gpt-6.1-sol-healthcare": {
@@ -911,7 +911,7 @@
   "api.openai.com": "file,image,text>text"
  },
  "openai/gpt-6.1-terra-healthcare": {
-  "api.edenai.run": "text>text",
+  "api.edenai.run": "file,image,text>text",
   "api.openai.com": "file,image,text>text"
  },
  "openai/gpt-6.2-astra-healthcare": {
@@ -923,7 +923,7 @@
   "api.openai.com": "file,image,text>text"
  },
  "openai/gpt-6.3-astra-healthcare": {
-  "api.edenai.run": "text>text",
+  "api.edenai.run": "audio,file,image,text>text",
   "api.openai.com": "audio,file,image,text>text"
  },
  "openai/gpt-image-1.5": {
@@ -1147,9 +1147,6 @@
  },
  "trendyol/asure-12b": {
   "llmtr.com": "image,text>text"
- },
- "unbiased/pareto": {
-  "api.aimlapi.com": "image,text>text"
  },
  "venice/qwen3.6-plus-uncensored": {
   "api.venice.ai": "image,text,video>text"

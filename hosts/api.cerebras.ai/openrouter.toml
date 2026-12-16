@@ -7,6 +7,11 @@ model = "openai/gpt-oss-120b"
 pin = "pinned"
 quant = "fp16"
 
+["inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+quant = "fp16"
+
 ["qwen-3.8-27b"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
