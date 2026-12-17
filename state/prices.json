@@ -1327,11 +1327,11 @@
  },
  "deepseek/deepseek-v4.1-flash": {
   "cheapest": {
-   "cache_read": 0.0054,
+   "cache_read": 0.00315826,
    "host": "api.ezkielyna.store",
    "id": "deepseek-v4.1-flash",
-   "input": 0.04,
-   "output": 0.16
+   "input": 0.0233945,
+   "output": 0.20888
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -1853,10 +1853,11 @@
  },
  "google/gemini-4-carbon": {
   "cheapest": {
-   "host": "api.pinference.ai",
-   "id": "google/gemini-4-carbon",
-   "input": 2,
-   "output": 10
+   "cache_read": 0.03,
+   "host": "api.ezkielyna.store",
+   "id": "gemini-4-carbon",
+   "input": 0.6,
+   "output": 3
   },
   "official": {
    "cache_read": 0.2,
@@ -1868,12 +1869,11 @@
  },
  "google/gemini-4-hydrogen": {
   "cheapest": {
-   "cache_read": 0.0375,
-   "cache_write": 0.9375,
-   "host": "aigrow.gg",
+   "cache_read": 0.0225,
+   "host": "api.ezkielyna.store",
    "id": "gemini-4-hydrogen",
-   "input": 0.75,
-   "output": 3.75
+   "input": 0.45,
+   "output": 2.25
   },
   "official": {
    "cache_read": 0.075,
@@ -3003,6 +3003,24 @@
    "output": 0.15
   }
  },
+ "mistralai/mistral-5-flash": {
+  "cheapest": {
+   "cache_read": 0.0125,
+   "host": "openrouter.ai",
+   "id": "mistralai/mistral-5-flash",
+   "input": 0.105,
+   "output": 0.3
+  }
+ },
+ "mistralai/mistral-5-nano": {
+  "cheapest": {
+   "cache_read": 0.00625,
+   "host": "openrouter.ai",
+   "id": "mistralai/mistral-5-nano",
+   "input": 0.0525,
+   "output": 0.15
+  }
+ },
  "mistralai/mistral-large-2407": {
   "cheapest": {
    "cache_read": 0.2,
@@ -3869,11 +3887,11 @@
  },
  "openai/gpt-5.4-mini": {
   "cheapest": {
-   "cache_read": 0.054075,
-   "host": "api.saygm.com",
+   "cache_read": 0.0375,
+   "host": "www.xpersona.co",
    "id": "gpt-5.4-mini",
-   "input": 0.54075,
-   "output": 3.2445
+   "input": 0.375,
+   "output": 4
   },
   "official": {
    "cache_read": 0.075,
@@ -3885,11 +3903,11 @@
  },
  "openai/gpt-5.4-nano": {
   "cheapest": {
-   "cache_read": 0.01442,
-   "host": "api.saygm.com",
-   "id": "gpt-5.4-nano",
-   "input": 0.1442,
-   "output": 0.90125
+   "cache_read": 0.017,
+   "host": "api.ofox.ai",
+   "id": "openai/gpt-5.4-nano",
+   "input": 0.17,
+   "output": 1.0625
   },
   "official": {
    "cache_read": 0.02,
@@ -3932,8 +3950,8 @@
   "cheapest": {
    "host": "api.saygm.com",
    "id": "gpt-5.5-pro",
-   "input": 25.956,
-   "output": 155.736
+   "input": 27.192,
+   "output": 163.152
   },
   "official": {
    "host": "api.openai.com",
@@ -4234,12 +4252,12 @@
  },
  "openai/gpt-6.3-astra": {
   "cheapest": {
-   "cache_read": 0.3296,
-   "cache_write": 8.24,
+   "cache_read": 0.36256,
+   "cache_write": 9.064,
    "host": "api.saygm.com",
    "id": "gpt-6.3-astra",
-   "input": 6.592,
-   "output": 32.96
+   "input": 7.2512,
+   "output": 36.256
   },
   "official": {
    "cache_read": 0.4,
@@ -5317,8 +5335,8 @@
  "radixark/daisyrose-27b": {
   "cheapest": {
    "cache_read": 0.0375,
-   "host": "api.deepinfra.com",
-   "id": "RadixArk/DaisyRose-27B",
+   "host": "nano-gpt.com",
+   "id": "radixark/daisyrose-27b",
    "input": 0.15,
    "output": 1.875
   }
@@ -5589,11 +5607,11 @@
  },
  "stepfun/step-5-preview": {
   "cheapest": {
-   "cache_read": 0.04579,
+   "cache_read": 0.0457857,
    "host": "api.ezkielyna.store",
    "id": "step-5-preview",
-   "input": 0.4579,
-   "output": 1.236
+   "input": 0.457857,
+   "output": 1.23621
   },
   "official": {
    "cache_read": 0.1,
@@ -5648,10 +5666,10 @@
  },
  "swiss-ai/apertus-70b": {
   "cheapest": {
-   "host": "api.regolo.ai",
-   "id": "apertus-70b",
-   "input": 0.46,
-   "output": 2.42
+   "host": "llmtr.com",
+   "id": "publicai/apertus-70b-instruct",
+   "input": 0.82,
+   "output": 2.92
   }
  },
  "swiss-ai/apertus-8b": {
@@ -6450,10 +6468,11 @@
  },
  "z-ai/glm-5.2": {
   "cheapest": {
-   "host": "api.edenai.run",
+   "cache_read": 0.17,
+   "host": "api.inference.boundless.network",
    "id": "glm-5.2",
-   "input": 0.17,
-   "output": 0.54
+   "input": 0.34,
+   "output": 2.3
   },
   "official": {
    "cache_read": 0.26,

@@ -11,8 +11,16 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["ag/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["ag/gemini-4-neon"]
+model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["ali/deepseek-v4-pro-0813"]
@@ -381,10 +389,6 @@ pin = "pinned"
 
 ["cb/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["cb/glm-5.4"]
-model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["cb/hy3"]
@@ -1146,6 +1150,14 @@ pin = "pinned"
 
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["kiro/claude-haiku-4.5"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
+["kiro/claude-haiku-5.5"]
+model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
 ["kiro/claude-opus-4.5"]

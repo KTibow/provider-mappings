@@ -2,12 +2,6 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
-["prism-text"]
-model = "morph/prism"
+["deepseek-v4-1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
-quant = "bf16"
-
-["reflex"]
-model = "morph/reflex"
-pin = "pinned"
-quant = "bf16"

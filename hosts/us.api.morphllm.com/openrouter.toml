@@ -37,6 +37,16 @@ model = "morph/morph-v3-large"
 pin = "pinned"
 quant = "fp8"
 
+["prism-text"]
+model = "morph/prism"
+pin = "pinned"
+quant = "bf16"
+
+["reflex"]
+model = "morph/reflex"
+pin = "pinned"
+quant = "bf16"
+
 # ---------------------------------------------------------------------------
 # Rows below need a person to check them, so they are commented out.
 # Once verified, copy the row (uncommented) into manual.toml.
@@ -46,9 +56,3 @@ quant = "fp8"
 # model = "deepseek/deepseek-v4.1-flash-1214"
 # pin = "pinned"
 # quant = "fp8"
-
-# needs review: native id has "turbo", which z-ai/glm-5.3-flash lacks: a tier or variant, not the model itself
-# ["morph-glm53flash-turbo"]
-# model = "z-ai/glm-5.3-flash"
-# pin = "pinned"
-# quant = "nvfp4"

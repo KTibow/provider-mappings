@@ -74,11 +74,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
-["deepseek/deepseek-v4-flash-free"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-free = true
-
 ["deepseek/deepseek-v4-flash-vision-exp"]
 model = "deepseek/deepseek-v4-flash-vision-exp"
 pin = "pinned"
@@ -102,6 +97,11 @@ pin = "pinned"
 ["deepseek/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1214-free"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+free = true
 
 ["google/gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
@@ -478,11 +478,6 @@ pin = "pinned"
 ["tencent/hy3"]
 model = "tencent/hy3"
 pin = "pinned"
-
-["tencent/hy3-free"]
-model = "tencent/hy3"
-pin = "pinned"
-free = true
 
 ["tencent/hy4"]
 model = "tencent/hy4"

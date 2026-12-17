@@ -1727,6 +1727,10 @@ pin = "pinned"
 model = "sentence-transformers/all-minilm-l12-v2"
 pin = "pinned"
 
+["infomaniak/z-ai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
 ["ionos/meta-llama/llama-3.3-70b-instruct"]
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"

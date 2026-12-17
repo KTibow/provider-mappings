@@ -1,6 +1,10 @@
 {
   "conflicts": [],
   "unlisted": {
+    "ai-gateway.kilo.ai": [
+      "meta/muse-spark-1.2-contributor",
+      "meta/muse-spark-1.3-contributor"
+    ],
     "aihubmix.com": [
       "gemini-2.5-pro",
       "gpt-image-1.5",
@@ -13,19 +17,8 @@
       "qwen3.8-flash-free",
       "qwen3.8-max-free"
     ],
-    "api-inference.modelscope.cn": [
-      "Qwen/Qwen3-235B-A22B-Instruct-2507",
-      "Qwen/Qwen3-235B-A22B-Thinking-2507",
-      "Qwen/Qwen3-30B-A3B-Instruct-2507",
-      "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-      "ZhipuAI/GLM-4.5",
-      "ZhipuAI/GLM-4.6"
-    ],
     "api.above.dev": [
       "deepseek-v4-flash"
-    ],
-    "api.aiand.com": [
-      "motif-technologies/motif-3"
     ],
     "api.aipowergrid.io": [
       "qwen38-flash-next-nvfp4"
@@ -71,20 +64,12 @@
       "deepseek-ai/DeepSeek-V4-Flash-0731"
     ],
     "api.deepinfra.com": [
-      "Cloudflare/clef",
-      "Cloudflare/clef-flash",
       "inclusionAI/Ling-3.0-flash",
       "inclusionAI/Ling-3.0-flash-VL",
       "microsoft/phi-4",
-      "nace-ai/drex-max",
-      "nace-ai/drex-max-finance",
-      "nace-ai/drex-max-v2",
       "nace-ai/drex-v1.5",
       "nace-ai/drex-v2.0",
       "thinkingmachines/Inkling-Small"
-    ],
-    "api.empiriolabs.ai": [
-      "step-5-preview"
     ],
     "api.eu.munito.ai": [
       "aleph-alpha/kolibri-1",
@@ -549,6 +534,7 @@
       "sciforium/deepseek-v4.1-flash-1017",
       "scx-ai-gp/deepseek-v4.1-flash",
       "scx-ai-gp/deepseek-v4.1-flash-1017",
+      "scx-ai-gp/deepseek-v4.1-flash-1214",
       "scx-ai-gp/glm-5.2",
       "scx-ai-gp/glm-5.3",
       "scx-ai-gp/glm-5.3-flash",
@@ -768,7 +754,6 @@
       "sonar-reasoning-pro"
     ],
     "api.orcarouter.ai": [
-      "deepseek/deepseek-v4-flash-free",
       "minimax/minimax-m2.5-highspeed",
       "minimax/minimax-m2.7",
       "minimax/minimax-m2.7-highspeed",
@@ -776,7 +761,6 @@
       "qwen/qwen3-vl-235b-a22b-instruct",
       "qwen/qwen3-vl-235b-a22b-thinking",
       "qwen/qwen3-vl-8b-instruct",
-      "tencent/hy3-free",
       "z-ai/glm-4.5",
       "z-ai/glm-4.5-air",
       "z-ai/glm-4.6"
@@ -921,7 +905,6 @@
     "api.unorouter.com": [
       "deepseek-v4-flash:free",
       "gemma-4-31b-it:free",
-      "glm-4.5-flash:free",
       "step-3.7-flash:free"
     ],
     "api.unrestricted.sh": [
@@ -977,6 +960,17 @@
       "muse-glimmer-30b-tr",
       "qwen3-6-35b",
       "trendyol-asure-12b"
+    ],
+    "nano-gpt.com": [
+      "TEE/deepseek-v4.1-flash-1017-uncensored",
+      "TEE/deepseek-v4.1-flash-1214",
+      "TEE/deepseek-v4.1-flash-1214:thinking",
+      "TEE/ergo-1.0",
+      "TEE/glm-5.2",
+      "TEE/glm-5.2:thinking",
+      "TEE/kimi-k3",
+      "TEE/qwen3.6-27b",
+      "TEE/qwen3.8-27b-uncensored-fp8"
     ],
     "nokeep.ai": [
       "deepseek-v4.1-flash-1017-uncensored",
@@ -1084,14 +1078,9 @@
       "tinsel-alpha-free",
       "trinity-large-preview-free"
     ],
-    "routellm.abacus.ai": [
-      "gemini-2.5-flash",
-      "gemini-2.5-pro",
-      "gpt-5",
-      "gpt-5-mini",
-      "gpt-5-nano",
-      "moonshotai/Kimi-K2.7-Code",
-      "thinkingmachines/Inkling"
+    "openrouter.ai": [
+      "meta/muse-spark-1.2-contributor",
+      "meta/muse-spark-1.3-contributor"
     ],
     "router.huggingface.co": [
       "CohereLabs/c4ai-command-r-08-2024",
@@ -1099,7 +1088,8 @@
       "Qwen/Qwen3-Embedding-8B",
       "Qwen/Qwen3.8-Flash-Next",
       "inclusionAI/Ling-3.0-flash",
-      "inclusionAI/Ling-3.0-flash-VL"
+      "inclusionAI/Ling-3.0-flash-VL",
+      "meta-llama/Llama-3.2-3B-Instruct"
     ],
     "router.requesty.ai": [
       "claude-fable-5",
@@ -1316,10 +1306,15 @@
       "qwen/qwen3.6-35b-a3b-eu"
     ],
     "us.api.deepinfra.com": [
+      "Cloudflare/clef",
+      "Cloudflare/clef-flash",
       "Sao10K/L3.1-70B-Euryale-v2.2",
       "canopylabs/orpheus-3b-0.1-ft",
       "inclusionAI/Ling-3.0-flash-VL",
       "microsoft/phi-4",
+      "nace-ai/drex-max",
+      "nace-ai/drex-max-finance",
+      "nace-ai/drex-max-v2",
       "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
       "nvidia/Nemotron-3.5-Embed-1B-BF16",
@@ -2182,6 +2177,7 @@
       "aimlapi/deepseek-v4.1-flash-1214-uncensored",
       "aimlapi/dynamic-router",
       "aimlapi/foxglove",
+      "aimlapi/nemochonk-nano-95b-a7b-uncensored",
       "aimlapi/qwen4-35b-a3b-uncensored",
       "aimlapi/seedance-2.5-flash-uncensored",
       "aimlapi/seedance-2.5-uncensored",
@@ -3021,6 +3017,8 @@
       "ministral-3b-latest",
       "ministral-8b",
       "ministral-8b-latest",
+      "mistral-5-0-flash",
+      "mistral-5-0-nano",
       "mistral-7b-instruct-v0.2",
       "mistral-7b-instruct-v0.2-lora",
       "mistral-code-agent-latest",
@@ -3329,13 +3327,13 @@
       "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
       "Qwen/Qwen3.5-4B",
       "ResembleAI/chatterbox",
-      "TheDrummer/Artemis-31B-v1.2",
       "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B",
       "google/gemma-4-E4B",
       "google/gemma-4-E4B-it",
       "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
       "meta-llama/Llama-3.1-8B",
       "meta-llama/Meta-Llama-3-8B-Instruct",
+      "mistralai/Mistral-7B-Instruct-v0.3",
       "nvidia/Nemotron-Cascade-14B-Thinking"
     ],
     "api.flyrouter.ai": [
@@ -3507,7 +3505,6 @@
       "alitp/qwen4-max-preview",
       "alitp/wan2.7-image-pro",
       "anime-xl",
-      "az/FW-GLM-5.3-Flash",
       "az/claude-opus-5-5-fast",
       "cb/deepseek-v4.1-flash-sg",
       "cb/kimi-k2.7",
@@ -3821,6 +3818,7 @@
       "cogview-4",
       "custom",
       "deepseek-v4.1-flash-1017-ultrafast",
+      "deepseek-v4.1-flash-1214-abliterated",
       "deepseek-v4.1-flash-cyber",
       "deepseek-v4.1-flash-latest",
       "flux-3-klein",
@@ -4714,6 +4712,7 @@
     ],
     "api.mor.org": [
       "Abliterated Large Flash",
+      "Abliterated Large Flash v2 (Abliterated)",
       "Abliterated Large V2",
       "BGE-EN-ICL",
       "Claude Opus 5.5 Fast",
@@ -4801,6 +4800,7 @@
       "venice-uncensored:web"
     ],
     "api.mordiem.com": [
+      "abliteration-abliterated-model-large-flash-v2",
       "claude-opus-5-5-fast",
       "deepseek-v4-1-flash-1017-ultrafast",
       "deepseek-v4-1-flash-260910",
@@ -4892,6 +4892,9 @@
       "minimax-h3-max-recast",
       "minimax-h3-max-turbo-image-to-video",
       "minimax-h3-max-turbo-text-to-video",
+      "muse-image-2-edit",
+      "muse-video-2-extend-video",
+      "muse-video-2-video-to-video",
       "nano-banana-3",
       "nano-banana-3-edit",
       "openai-gpt-61-sol-ultrafast",
@@ -6079,6 +6082,7 @@
       "coralbricks/qwen4-35b-a3b-fast",
       "coralbricks/qwen4-35b-a3b-value",
       "daily-co/phonellm-mini-alpha-2",
+      "dealignai/deepseek-v4.1-flash-1214-uncensored",
       "decart/lucy-2.5",
       "decart/lucy-image-2",
       "decart/lucy-restyle-2",
@@ -6661,6 +6665,7 @@
       "anything-xl",
       "autismmix-sdxl",
       "beam",
+      "bge-small-en-v1.5:free",
       "custom-civitai",
       "cyberrealistic-pony",
       "cyberrealistic-pony:free",
@@ -6668,6 +6673,7 @@
       "dreamshaper-v8",
       "dreamshaper-xl",
       "dreamshaper:free",
+      "embeddinggemma-300m:free",
       "epicrealism",
       "flat-2d-animerge:free",
       "flux-1-dev-runware",
@@ -6675,13 +6681,13 @@
       "flux.2-klein-9b",
       "free-auto",
       "fustercluck:free",
-      "gemma-4-12b:free",
       "gemma-4-26b-a4b-it-chimerax:free",
       "gemma-4-26b-a4b-it-darksoul:free",
       "gemma-4-26b-a4b-it-luminous:free",
       "gemma-4-26b-a4b-it-meromero:free",
       "gemma-4-26b-a4b-it-moonlight:free",
       "gemma-4-26b:free",
+      "glm-4.5-flash:free",
       "glm-4.7-thinking",
       "gpt-6:free",
       "gpt-image-2.5",
@@ -6715,7 +6721,6 @@
       "juggernaut-xl:free",
       "k2-horizon:free",
       "laguna-xs-2.1:free",
-      "llama-3.2-11b-vision:free",
       "majicmix-realistic",
       "manta-mini-1.0:free",
       "minicpm5-2b:free",
@@ -6749,6 +6754,7 @@
       "quiet-goodnight-xl:free",
       "qwen-sea-lion-v4.5-27b-it:free",
       "qwen2.5-coder-32b:free",
+      "qwen3-embedding-0.6b:free",
       "realistic-vision-v6",
       "rev-animated",
       "rev-animated:free",
@@ -9424,6 +9430,8 @@
       "meshy/t2.5/text-to-3d",
       "meshy/t2/image-to-3d",
       "meshy/t2/text-to-3d",
+      "meshy/t3-preview/image-to-3d",
+      "meshy/t3-preview/text-to-3d",
       "meshy/v6-lite/retexture",
       "meshy/v6/retexture",
       "meshy/v7.1/image-to-3d",
@@ -9514,6 +9522,7 @@
       "perceptron/isaac-01",
       "perceptron/isaac-01/openai/v1/chat/completions",
       "pixelcut/background-removal",
+      "pixelcut/expand",
       "pixelcut/looping-video",
       "pixelcut/product-photo",
       "pixelcut/video-background-removal",
@@ -10506,6 +10515,7 @@
     ],
     "ollama.com": [
       "beam",
+      "clef-2:35b-a3b",
       "clef:27b",
       "ergo",
       "nemotron-3-super"
@@ -10754,7 +10764,6 @@
       "abyss1",
       "ace-step-1-5-xl",
       "aimlapi-seedance-2.5-flash-uncensored",
-      "aimlapi-seedance-2.5-uncensored",
       "anthropic/voyage-multilingual-2",
       "aplomb-1",
       "aplomb-1-decision",
@@ -10916,9 +10925,9 @@
       "glm-5.3-flash-uncensored-roleplay",
       "glm-image",
       "glm-tts",
+      "gpt-6-luna-healthcare",
       "gpt-chat-latest",
       "gpt-latest",
-      "h3-max",
       "hemmingway-1",
       "hemmingway-1.5",
       "hermes-high",
@@ -10953,7 +10962,7 @@
       "llama-3.1-nemotron-70b-instruct-hf",
       "longcat-2.5",
       "longcat-image",
-      "m2-7-highspeed",
+      "m2",
       "magnum-v2-72b",
       "manta-flash-1.0",
       "manta-mini-1.0",
@@ -11014,7 +11023,6 @@
       "qwen3-5-omni-flash",
       "qwen3-5-omni-plus",
       "qwen3-8b",
-      "qwen3.5-plus-20260218",
       "qwen3.6-max-preview",
       "qwen3.7-text-embedding",
       "qwen3.8-27b-antislop",
@@ -11032,6 +11040,7 @@
       "qwen4-35b-a3b-abliterated",
       "qwen4-35b-a3b-unc-fast",
       "qwen4-uncensored-roleplay",
+      "ray-2",
       "ray-flash-2",
       "recraft-v4-style",
       "recraft-v4-style-pro",
@@ -11063,7 +11072,6 @@
       "tongyi-embedding-vision-flash",
       "tongyi-embedding-vision-plus",
       "veiled-calla-12b",
-      "video-1-text-to-video",
       "voyage-code-2",
       "voyage-large-2",
       "voyage-large-2-instruct",
@@ -11344,6 +11352,9 @@
       "sentence-transformers/clip-ViT-B-32",
       "sentence-transformers/clip-ViT-B-32-multilingual-v1",
       "shibing624/text2vec-base-chinese"
+    ],
+    "us.pass.wafer.ai": [
+      "Ergo"
     ],
     "void-api.tech": [
       "deepseek-flash",

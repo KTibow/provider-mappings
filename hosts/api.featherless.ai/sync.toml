@@ -11,6 +11,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["OBLITERATUS/Qwen3.8-27B-OBLITERATED"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
 ["Qwen/Qwen3-Coder-30B-A3B-Instruct"]
 model = "qwen/qwen3-coder-30b-a3b-instruct"
 pin = "pinned"
@@ -61,10 +65,6 @@ pin = "pinned"
 
 ["google/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
-pin = "pinned"
-
-["google/gemma-4-26B-A4B"]
-model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
 ["google/gemma-4-26B-A4B-it"]

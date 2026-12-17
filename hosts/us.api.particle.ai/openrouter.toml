@@ -10,10 +10,12 @@ quant = "mxfp4"
 ["deepseek-ai/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+quant = "fp8"
 
 ["deepseek-ai/deepseek-v41-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
+quant = "fp8"
 
 ["moonshotai/kimi-k3"]
 model = "moonshotai/kimi-k3"
@@ -28,6 +30,7 @@ quant = "mxfp4"
 ["particle-ai/particle-1"]
 model = "particle-ai/particle-1"
 pin = "pinned"
+quant = "fp8"
 
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"

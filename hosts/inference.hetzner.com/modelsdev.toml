@@ -6,6 +6,10 @@
 model = "aleph-alpha/kolibri-1"
 pin = "pinned"
 
+["Qwen/Qwen4-35B-A3B"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"

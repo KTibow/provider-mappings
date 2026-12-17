@@ -67,3 +67,13 @@ quant = "fp8"
 model = "morph/morph-v3-large"
 pin = "pinned"
 quant = "fp8"
+
+["prism-text"]
+model = "morph/prism"
+pin = "pinned"
+quant = "bf16"
+
+["reflex"]
+model = "morph/reflex"
+pin = "pinned"
+quant = "bf16"

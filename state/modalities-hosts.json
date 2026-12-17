@@ -183,7 +183,8 @@
   "api.uncensored.com": "text>text"
  },
  "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.vercel.sh": "file,image,text>text"
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.uberllm.dev": "image,text>text"
  },
  "anthropic/claude-opus-5-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text",

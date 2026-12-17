@@ -2398,6 +2398,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["scx-ai-gp/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["scx-ai-gp/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"

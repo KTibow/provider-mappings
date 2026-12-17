@@ -2,26 +2,46 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["Qwen/Qwen3-235B-A22B-Instruct-2507"]
-model = "qwen/qwen3-235b-a22b-2507"
+["Qwen/Qwen3.5-122B-A10B"]
+model = "qwen/qwen3.5-122b-a10b"
 pin = "pinned"
 
-["Qwen/Qwen3-235B-A22B-Thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
+["Qwen/Qwen3.5-27B"]
+model = "qwen/qwen3.5-27b"
 pin = "pinned"
 
-["Qwen/Qwen3-30B-A3B-Instruct-2507"]
-model = "qwen/qwen3-30b-a3b-instruct-2507"
+["Qwen/Qwen3.5-35B-A3B"]
+model = "qwen/qwen3.5-35b-a3b"
 pin = "pinned"
 
-["Qwen/Qwen3-Coder-30B-A3B-Instruct"]
-model = "qwen/qwen3-coder-30b-a3b-instruct"
+["Qwen/Qwen3.5-397B-A17B"]
+model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"
 
-["ZhipuAI/GLM-4.5"]
-model = "z-ai/glm-4.5"
+["Qwen/Qwen3.8-27B"]
+model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
-["ZhipuAI/GLM-4.6"]
-model = "z-ai/glm-4.6"
+["Qwen/Qwen3.8-Flash-Next"]
+model = "qwen/qwen3.8-flash-next"
+pin = "pinned"
+
+["Qwen/Qwen4-35B-A3B"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["ZhipuAI/GLM-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["deepseek-ai/DeepSeek-V4-Pro-0813"]
+model = "deepseek/deepseek-v4-pro-0813"
+pin = "pinned"
+
+["deepseek-ai/DeepSeek-V4.1-Flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"

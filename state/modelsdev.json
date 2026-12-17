@@ -73,6 +73,7 @@
       "z-ai/glm-5.2-fast",
       "z-ai/glm-5.3-fast",
       "~deepseek/deepseek-flash-latest:tee",
+      "~recursive/flint-latest:free",
       "~z-ai/glm-flash-latest:tee",
       "~z-ai/glm-latest:free"
     ],
@@ -195,9 +196,6 @@
       "Kloker",
       "Kloker-Integration-Architect",
       "Kloker-Integration-Developer"
-    ],
-    "api-inference.modelscope.cn": [
-      "Qwen/Qwen3-30B-A3B-Thinking-2507"
     ],
     "api-sherlock.cloudferro.com": [
       "speakleash/Bielik-11B-v3.0-Instruct"
@@ -413,6 +411,7 @@
       "moonshot/kimi-k3.1-pro-highspeed",
       "qwen-plus-latest",
       "runpod/kimi-k3.1-pro-highspeed",
+      "scx-ai-gp/deepseek-v4.1-flash-latest",
       "scx-ai-gp/glm-5.2-fast",
       "scx-ai-gp/glm-5.3-fast",
       "scx-ai-gp/kimi-k3.1-pro-highspeed",
@@ -890,7 +889,6 @@
       "google/gemini-flash-lite-latest",
       "google/gemini-pro-latest",
       "google/gemma-4-26b-a4b-it-cybersecurity",
-      "google/gemma4-31b-splituntied",
       "heabsy/cyberheabsy",
       "heabsy/qwen3.8-27b-uncensored-fast",
       "heabsy/qwen4-35b-a3b-unc-fast",
@@ -949,12 +947,10 @@
       "pokee-isaac",
       "qwen/qwen3.8-27b-antislop",
       "qwen/qwen3.8-27b-cybersecurity",
-      "qwen/qwen3.8-27b-darkidol",
       "qwen/qwen3.8-27b-fable",
       "qwen/qwen3.8-27b-fimi",
       "qwen/qwen3.8-27b-kimiko",
       "qwen/qwen3.8-27b-kiwen",
-      "qwen/qwen3.8-27b-novelist",
       "qwen/qwen3.8-27b-queen",
       "qwen/qwen3.8-27b-swift",
       "qwen/qwen3.8-27b-synthia",
@@ -1021,6 +1017,7 @@
       "~z-ai/glm-flash-latest:tee"
     ],
     "routellm.abacus.ai": [
+      "claude-opus-5-5-fast",
       "route-llm"
     ],
     "router.inference.ai.exchange": [

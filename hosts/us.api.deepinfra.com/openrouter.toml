@@ -15,6 +15,16 @@ model = "baai/bge-m3"
 pin = "pinned"
 quant = "fp32"
 
+["Cloudflare/clef"]
+model = "cloudflare/clef"
+pin = "pinned"
+quant = "fp8"
+
+["Cloudflare/clef-flash"]
+model = "cloudflare/clef-flash"
+pin = "pinned"
+quant = "fp8"
+
 ["MiniMaxAI/MiniMax-M3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
@@ -311,6 +321,19 @@ quant = "mxfp4"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 quant = "bf16"
+
+["nace-ai/drex-max"]
+model = "nace-ai/drex-max"
+pin = "pinned"
+
+["nace-ai/drex-max-finance"]
+model = "nace-ai/drex-max-finance"
+pin = "pinned"
+
+["nace-ai/drex-max-v2"]
+model = "nace-ai/drex-max-v2"
+pin = "pinned"
+quant = "fp4"
 
 ["nvidia/NVIDIA-Nemotron-3-Super-120B-A12B"]
 model = "nvidia/nemotron-3-super-120b-a12b"

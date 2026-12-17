@@ -811,6 +811,18 @@ pin = "pinned"
 model = "meta/muse-spark-open"
 pin = "pinned"
 
+["muse-video-2-image-to-video"]
+model = "meta/muse-video-2:image-to-video"
+pin = "pinned"
+
+["muse-video-2-reference-to-video"]
+model = "meta/muse-video-2:reference-to-video"
+pin = "pinned"
+
+["muse-video-2-text-to-video"]
+model = "meta/muse-video-2"
+pin = "pinned"
+
 ["muse-wonder"]
 model = "meta/muse-wonder"
 pin = "pinned"
