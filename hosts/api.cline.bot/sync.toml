@@ -425,6 +425,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["mistralai/codestral-2508"]
 model = "mistralai/codestral-2508"
 pin = "pinned"
@@ -439,6 +443,14 @@ pin = "pinned"
 
 ["mistralai/ministral-8b-2512"]
 model = "mistralai/ministral-8b-2512"
+pin = "pinned"
+
+["mistralai/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistralai/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
 ["mistralai/mistral-large-2512"]

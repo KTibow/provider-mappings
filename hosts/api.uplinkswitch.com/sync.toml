@@ -19,6 +19,22 @@ pin = "pinned"
 model = "abliteration-ai/abliterated-model-large-v2"
 pin = "pinned"
 
+["aion-3.0"]
+model = "aion-labs/aion-3.0"
+pin = "pinned"
+
+["aion-3.0-mini"]
+model = "aion-labs/aion-3.0-mini"
+pin = "pinned"
+
+["aion-3.5"]
+model = "aion-labs/aion-3.5"
+pin = "pinned"
+
+["aion-3.5-mini"]
+model = "aion-labs/aion-3.5-mini"
+pin = "pinned"
+
 ["aion-rp-llama-3.1-8b"]
 model = "aion-labs/aion-rp-llama-3.1-8b"
 pin = "pinned"
@@ -283,6 +299,10 @@ pin = "pinned"
 model = "google/gemma-4-31b-it-uncensored"
 pin = "pinned"
 
+["gemma-4-uncensored"]
+model = "google/gemma-4-uncensored"
+pin = "pinned"
+
 ["glm-4.5"]
 model = "z-ai/glm-4.5"
 pin = "pinned"
@@ -293,6 +313,10 @@ pin = "pinned"
 
 ["glm-4.6v"]
 model = "z-ai/glm-4.6v"
+pin = "pinned"
+
+["glm-4.7-flash-heretic"]
+model = "olafangensan/glm-4.7-flash-heretic"
 pin = "pinned"
 
 ["glm-5"]

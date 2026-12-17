@@ -35,10 +35,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["motif-technologies/motif-3"]
-model = "motif-technologies/motif-3"
-pin = "pinned"
-
 ["nvidia/nvidia-nemotron-3.5-transcribe-30b-a4b"]
 model = "nvidia/nemotron-3.5-transcribe"
 pin = "pinned"

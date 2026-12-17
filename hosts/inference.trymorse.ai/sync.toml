@@ -291,8 +291,8 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-mini-uncensored"
 pin = "pinned"
 
-["thinkingmachines/inkling-small"]
-model = "thinkingmachines/inkling-small"
+["thinkingmachines/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash"]

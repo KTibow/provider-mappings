@@ -304,6 +304,7 @@
       "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
       "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
       "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
       "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
       "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
       "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
@@ -789,6 +790,7 @@
       "qwen4-35b-a3b-uncensored"
     ],
     "llm.chutes.ai": [
+      "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
       "google/gemma-4-31B-turbo-TEE",
       "zai-org/GLM-5.2-Fast"
     ],

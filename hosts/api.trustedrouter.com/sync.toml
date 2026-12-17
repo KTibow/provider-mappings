@@ -271,6 +271,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
+["dealignai/glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
 ["deepseek/deepseek-r1"]
 model = "deepseek/deepseek-r1"
 pin = "pinned"
@@ -1677,10 +1681,6 @@ pin = "pinned"
 
 ["sesame/csm-1b"]
 model = "sesame/csm-1b"
-pin = "pinned"
-
-["stepfun-ai/step-3.7-flash"]
-model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
 ["stepfun-ai/step-5-preview"]

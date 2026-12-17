@@ -30,10 +30,6 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-bolt-e4b"
 pin = "pinned"
 
-["nvidia/nemotron-3.5-content-safety"]
-model = "nvidia/nemotron-3.5-content-safety"
-pin = "pinned"
-
 ["nvidia/nemotron-3.5-lightning-30b-a3b"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"

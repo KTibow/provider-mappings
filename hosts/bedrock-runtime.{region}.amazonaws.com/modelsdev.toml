@@ -382,6 +382,10 @@ pin = "pinned"
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
+["in.anthropic.claude-haiku-5-5"]
+model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
 ["in.anthropic.claude-opus-5"]
 model = "anthropic/claude-opus-5"
 pin = "pinned"

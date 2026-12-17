@@ -661,6 +661,7 @@
   "api.minimax.cn": "image,text,video>text",
   "api.minimax.io": "image,text,video>text",
   "nano-gpt.com": "image,text>text",
+  "tokenhub-intl.tencentcloudmaas.com": "image,text,video>text",
   "tokenhub.tencentmaas.com": "image,text,video>text"
  },
  "minimax/minimax-m1-80k": {
@@ -782,6 +783,7 @@
   "api.kimi.com": "image,text,video>text",
   "api.llmgateway.io": "image,text,video>text",
   "ark.cn-beijing.volces.com": "image,text,video>text",
+  "tokenhub-intl.tencentcloudmaas.com": "image,text,video>text",
   "tokenhub.tencentmaas.com": "image,text,video>text"
  },
  "moonshotai/kimi-k3-fast": {
@@ -1091,6 +1093,9 @@
  },
  "sdaia/allam-2-7b": {
   "api.groq.com": "text>text"
+ },
+ "sensenova/sensenova-6.9-flash": {
+  "token.sensenova.cn": "image,text>text"
  },
  "stabilityai/stable-audio-2.5": {
   "inference.do-ai.run": "text>audio"

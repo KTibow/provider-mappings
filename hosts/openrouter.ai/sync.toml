@@ -1176,6 +1176,14 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
+["mistralai/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistralai/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistralai/mistral-embed-2312"]
 model = "mistralai/mistral-embed-2312"
 pin = "pinned"

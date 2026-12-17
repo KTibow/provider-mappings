@@ -387,10 +387,6 @@ pin = "pinned"
 model = "stepfun/step-5"
 pin = "pinned"
 
-["step-5-preview"]
-model = "stepfun/step-5-preview"
-pin = "pinned"
-
 ["stepaudio-3-asr-max"]
 model = "stepfun/stepaudio-3-asr-max"
 pin = "pinned"

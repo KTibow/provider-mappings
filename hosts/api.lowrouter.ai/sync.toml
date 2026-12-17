@@ -471,6 +471,14 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
+["auto/mistralai/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["auto/mistralai/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["auto/mistralai/mistral-embed-2312"]
 model = "mistralai/mistral-embed-2312"
 pin = "pinned"
@@ -1781,6 +1789,14 @@ pin = "pinned"
 
 ["mistral/mistralai/ministral-3-8b-instruct-2512"]
 model = "mistralai/ministral-8b-2512"
+pin = "pinned"
+
+["mistral/mistralai/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral/mistralai/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
 ["mistral/mistralai/mistral-embed-2312"]

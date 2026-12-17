@@ -21,3 +21,7 @@ pin = "pinned"
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
+
+["sensenova-6.9-flash"]
+model = "sensenova/sensenova-6.9-flash"
+pin = "pinned"

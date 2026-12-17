@@ -155,6 +155,14 @@ pin = "pinned"
 model = "elevenlabs/eleven-v4-turbo"
 pin = "pinned"
 
+["embed-v5.0-fast"]
+model = "cohere/embed-5-fast"
+pin = "pinned"
+
+["embed-v5.0-pro"]
+model = "cohere/embed-5-pro"
+pin = "pinned"
+
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -1025,6 +1033,14 @@ pin = "pinned"
 
 ["reka-edge-2603"]
 model = "rekaai/reka-edge"
+pin = "pinned"
+
+["rerank-v5.0-fast"]
+model = "cohere/rerank-5-fast"
+pin = "pinned"
+
+["rerank-v5.0-pro"]
+model = "cohere/rerank-5-pro"
 pin = "pinned"
 
 ["sakana-namazu"]

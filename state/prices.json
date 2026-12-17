@@ -2578,13 +2578,6 @@
    "id": "meta/muse-spark-1.2-contributor",
    "input": 0.1,
    "output": 0.2
-  },
-  "official": {
-   "cache_read": 0.002,
-   "host": "api.meta.ai",
-   "id": "muse-spark-1.2-contributor",
-   "input": 0.1,
-   "output": 0.2
   }
  },
  "meta/muse-spark-1.3": {
@@ -2608,13 +2601,6 @@
    "cache_read": 0.002,
    "host": "ai-gateway.kilo.ai",
    "id": "meta/muse-spark-1.3-contributor",
-   "input": 0.1,
-   "output": 0.2
-  },
-  "official": {
-   "cache_read": 0.002,
-   "host": "api.meta.ai",
-   "id": "muse-spark-1.3-contributor",
    "input": 0.1,
    "output": 0.2
   }
@@ -5502,6 +5488,15 @@
    "id": "scaledown/toolcall",
    "input": 0.05,
    "output": 0
+  }
+ },
+ "sensenova/sensenova-6.9-flash": {
+  "cheapest": {
+   "cache_read": 0.015,
+   "host": "token.sensenova.cn",
+   "id": "sensenova-6.9-flash",
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "sentence-transformers/multi-qa-mpnet-base-dot-v1": {

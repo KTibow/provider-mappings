@@ -583,6 +583,14 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
+["mistralai/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistralai/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistralai/mistral-large-2512"]
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
@@ -1537,6 +1545,11 @@ pin = "floating"
 ["~openai/gpt-terra-latest"]
 model = "~openai/gpt-terra-latest"
 pin = "floating"
+
+["~recursive/flint-latest:free"]
+model = "~recursive/flint-latest"
+pin = "floating"
+free = true
 
 ["~x-ai/grok-latest"]
 model = "~x-ai/grok-latest"
