@@ -182,9 +182,6 @@
   "api.llmgateway.io": "text>text",
   "api.uncensored.com": "text>text"
  },
- "anthropic/claude-opus-4.7-fast": {
-  "api.uberllm.dev": "image,text>text"
- },
  "anthropic/claude-opus-4.8-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text"
  },
@@ -638,18 +635,8 @@
   "api.wavespeed.ai": "image,text>video",
   "fal.run": "image,text>video"
  },
- "lightricks/ltx-2-19b": {
-  "api.wavespeed.ai": "text>video"
- },
- "lightricks/ltx-2-19b:image-to-video": {
-  "api.wavespeed.ai": "image,text>video"
- },
  "lightricks/ltx-2-fast": {
-  "api.poe.com": "image,text>video",
-  "api.wavespeed.ai": "text>video"
- },
- "lightricks/ltx-2-fast:image-to-video": {
-  "api.wavespeed.ai": "image,text>video"
+  "api.poe.com": "image,text>video"
  },
  "lightricks/ltx-2.3": {
   "api.trustedrouter.com": "image,text>video",
@@ -706,9 +693,11 @@
   "fal.run": "image,text>image"
  },
  "meta/muse-video-2:image-to-video": {
+  "api.wavespeed.ai": "image,text>video",
   "fal.run": "image,text>video"
  },
  "meta/muse-video-2:reference-to-video": {
+  "api.wavespeed.ai": "image,text>video",
   "fal.run": "image,text>video"
  },
  "microsoft/mai-image-2.7-flash:edit": {
@@ -1351,6 +1340,7 @@
   "openrouter.ai": "file,image,text>text"
  },
  "~perplexity/guardian-decider-latest": {
+  "api.llmgateway.io": "image,text>decisions",
   "api.orbio.so": "image,text>decisions",
   "openrouter.ai": "image,text>decisions"
  },

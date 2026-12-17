@@ -1863,9 +1863,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.21,
-   "input": 0.64403,
-   "output": 1.5804
+   "cache_read": 0.2,
+   "input": 0.888188,
+   "output": 1.5082
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1913,9 +1913,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.002,
-   "input": 0.1,
-   "output": 0.4
+   "cache_read": 0.0025,
+   "input": 0.045,
+   "output": 0.25
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {
@@ -1930,9 +1930,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.009,
+   "input": 0.034,
+   "output": 0.46
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3662,6 +3662,20 @@
   ],
   "permaslug": "langchain/raven-1-20261208"
  },
+ "levanto/sage2": {
+  "input": [
+   "text"
+  ],
+  "name": "Levanto: Sage 2",
+  "output": [
+   "decisions"
+  ],
+  "permaslug": "levanto/sage2-20261209",
+  "price": {
+   "input": 0.1,
+   "output": 1
+  }
+ },
  "liquid/d1": {
   "delisted": "2026-11-20",
   "input": [
@@ -4577,9 +4591,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -5734,9 +5748,9 @@
   ],
   "permaslug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
   "price": {
-   "cache_read": 0.1,
-   "input": 0.5,
-   "output": 2.2
+   "cache_read": 0.06,
+   "input": 0.3,
+   "output": 1.2
   }
  },
  "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b": {
@@ -8231,9 +8245,9 @@
   ],
   "permaslug": "qwen/qwen3.5-397b-a17b-20260216",
   "price": {
-   "cache_read": 0.12,
-   "input": 0.6,
-   "output": 3.6
+   "cache_read": 0.22,
+   "input": 0.45,
+   "output": 3
   }
  },
  "qwen/qwen3.5-9b": {
@@ -8249,9 +8263,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.0765,
-   "input": 0.085,
-   "output": 0.125
+   "cache_read": 0.073,
+   "input": 0.081,
+   "output": 0.119
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -8452,9 +8466,9 @@
   ],
   "permaslug": "qwen/qwen3.8-27b-20260814",
   "price": {
-   "cache_read": 0.1,
-   "input": 0.45,
-   "output": 3
+   "cache_read": 0.0175,
+   "input": 0.035,
+   "output": 1.5
   }
  },
  "qwen/qwen3.8-flash": {
@@ -8476,6 +8490,7 @@
   }
  },
  "qwen/qwen3.8-flash-next": {
+  "delisted": "2026-12-17",
   "hf": "Qwen/Qwen3.8-Flash-Next",
   "input": [
    "image",
@@ -10437,9 +10452,9 @@
   ],
   "permaslug": "z-ai/glm-5.1-20260406",
   "price": {
-   "cache_read": 0.17446,
-   "input": 0.9394,
-   "output": 2.9524
+   "cache_read": 0.26,
+   "input": 1.4,
+   "output": 4.4
   }
  },
  "z-ai/glm-5.2": {

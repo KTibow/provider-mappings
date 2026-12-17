@@ -382,6 +382,7 @@
       "bytedance/seed-2-0-lite-260428",
       "bytedance/seed-2-0-mini-260428",
       "bytedance/seed-2-0-pro-260328",
+      "canopywave/deepseek-v4.1-flash-latest",
       "cloudflare/deepseek-v4.1-flash-latest",
       "custom",
       "deepinfra/deepseek-v4.1-flash-latest",
@@ -418,6 +419,7 @@
       "seed-2-0-lite-260428",
       "seed-2-0-mini-260428",
       "seed-2-0-pro-260328",
+      "together-ai/deepseek-v4.1-flash-latest",
       "vertex-openai/grok-4-20-non-reasoning",
       "xai/grok-4-20-beta-0309-non-reasoning",
       "zai/glm-4-32b-0414-128k",
@@ -642,6 +644,7 @@
       "trustedrouter/zdr"
     ],
     "api.venice.ai": [
+      "abliteration-abliterated-model-large-flash-v2",
       "claude-opus-5-5-fast",
       "deepseek-v4-1-flash-1017-ultrafast",
       "obliteratus-kimi-k3-1-pro",
@@ -674,6 +677,9 @@
       "deepseek-v4-1-flash-economy-261017",
       "deepseek-v4-1-flash-economy-261214",
       "deepseek-v4.1-flash-economy"
+    ],
+    "cloud-api.near.ai": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated"
     ],
     "dashscope-intl.aliyuncs.com": [
       "glm-5.2-fast-preview",

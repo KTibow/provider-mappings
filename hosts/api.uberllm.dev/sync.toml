@@ -67,10 +67,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.7"
 pin = "pinned"
 
-["anthropic/claude-opus-4.7-fast"]
-model = "anthropic/claude-opus-4.7-fast"
-pin = "pinned"
-
 ["anthropic/claude-opus-4.8"]
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
@@ -816,10 +812,6 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
-["tencent/hy4-preview"]
-model = "tencent/hy4-preview"
-pin = "pinned"
-
 ["thinking-machines/inkling"]
 model = "thinkingmachines/inkling"
 pin = "pinned"
@@ -870,6 +862,10 @@ pin = "pinned"
 
 ["x-ai/grok-4.7"]
 model = "x-ai/grok-4.7"
+pin = "pinned"
+
+["xiaomi/mimo-v2-5"]
+model = "xiaomi/mimo-v2.5"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash"]

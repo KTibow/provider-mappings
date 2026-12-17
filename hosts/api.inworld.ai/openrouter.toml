@@ -2,40 +2,16 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
-["inworld/models/GLM-5.1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-
-["inworld/models/GLM-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["inworld/models/GLM-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
 ["inworld/models/GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["inworld/models/deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
 ["inworld/models/deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
-["inworld/models/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
 ["inworld/models/deepseek-v4-pro-0813"]
 model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
-["inworld/models/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
 ["inworld/models/deepseek-v4.1-flash-1017"]
@@ -48,18 +24,6 @@ pin = "pinned"
 
 ["inworld/models/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
-pin = "pinned"
-
-["inworld/models/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["inworld/models/muse-spark-open"]
-model = "meta/muse-spark-open"
-pin = "pinned"
-
-["inworld/models/qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["inworld/models/qwen4-35b-a3b"]

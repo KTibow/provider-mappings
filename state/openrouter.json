@@ -18,22 +18,6 @@
     },
     {
       "chosen": {
-        "model": "qwen/qwen3.8-flash-next",
-        "note": "its name matches the native id",
-        "source": "openrouter"
-      },
-      "host": "api.featherless.ai",
-      "id": "Qwen/Qwen3.8-Flash-Next",
-      "others": [
-        {
-          "model": "qwen/qwen3.8-flash",
-          "note": "qwen/qwen3.8-flash-20260826",
-          "source": "openrouter"
-        }
-      ]
-    },
-    {
-      "chosen": {
         "model": "mistralai/mistral-large-2407",
         "note": "its name matches the native id",
         "source": "openrouter"

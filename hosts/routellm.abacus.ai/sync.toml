@@ -319,6 +319,10 @@ pin = "floating"
 model = "meta/muse-image"
 pin = "pinned"
 
+["meta_muse_image2"]
+model = "meta/muse-image-2"
+pin = "pinned"
+
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"

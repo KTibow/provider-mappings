@@ -147,6 +147,14 @@ pin = "pinned"
 model = "elevenlabs/eleven-v3"
 pin = "pinned"
 
+["eleven-v4"]
+model = "elevenlabs/eleven-v4"
+pin = "pinned"
+
+["eleven-v4-turbo"]
+model = "elevenlabs/eleven-v4-turbo"
+pin = "pinned"
+
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -583,6 +591,14 @@ pin = "pinned"
 model = "x-ai/grok-stt-1.0"
 pin = "pinned"
 
+["guardian-1-decider"]
+model = "perplexity/guardian-1-decider"
+pin = "pinned"
+
+["guardian-decider-latest"]
+model = "~perplexity/guardian-decider-latest"
+pin = "floating"
+
 ["happyhorse-1-0"]
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
@@ -637,6 +653,10 @@ pin = "pinned"
 
 ["jev-1.14.0"]
 model = "typesafe/jev-1.14"
+pin = "pinned"
+
+["jev-1.16.0"]
+model = "typesafe/jev-1.16"
 pin = "pinned"
 
 ["jev-latest"]
@@ -819,6 +839,10 @@ pin = "pinned"
 model = "meta/muse-image"
 pin = "pinned"
 
+["muse-image-2.0"]
+model = "meta/muse-image-2"
+pin = "pinned"
+
 ["muse-spark-1.1"]
 model = "meta/muse-spark-1.1"
 pin = "pinned"
@@ -833,6 +857,10 @@ pin = "pinned"
 
 ["muse-spark-open"]
 model = "meta/muse-spark-open"
+pin = "pinned"
+
+["muse-video-2.0"]
+model = "meta/muse-video-2"
 pin = "pinned"
 
 ["muse-wonder-1.0"]
@@ -1003,6 +1031,10 @@ pin = "pinned"
 model = "sakana/sakana-namazu"
 pin = "pinned"
 
+["scribe-v2"]
+model = "elevenlabs/scribe-v2"
+pin = "pinned"
+
 ["seedance-2-0"]
 model = "bytedance/seedance-2.0"
 pin = "pinned"
@@ -1081,6 +1113,10 @@ pin = "pinned"
 
 ["wan-2-7-image"]
 model = "alibaba/wan-2.7-image"
+pin = "pinned"
+
+["whisper-large-v3-turbo"]
+model = "openai/whisper-large-v3-turbo"
 pin = "pinned"
 
 ["z-image-turbo"]

@@ -163,6 +163,10 @@ pin = "pinned"
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
 
+["muse-image-2"]
+model = "meta/muse-image-2"
+pin = "pinned"
+
 ["muse-spark-1-1"]
 model = "meta/muse-spark-1.1"
 pin = "pinned"
@@ -173,6 +177,10 @@ pin = "pinned"
 
 ["muse-spark-1-3"]
 model = "meta/muse-spark-1.3"
+pin = "pinned"
+
+["muse-video-2"]
+model = "meta/muse-video-2"
 pin = "pinned"
 
 ["openai-whisper-1"]

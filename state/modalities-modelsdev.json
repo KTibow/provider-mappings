@@ -820,6 +820,7 @@
  },
  "moonshotai/kimi-k3.1-pro-uncensored": {
   "api.llmgateway.io": "text>text",
+  "kenari.id": "text>text",
   "nano-gpt.com": "image,text>text"
  },
  "nex-agi/nex-n2-pro": {

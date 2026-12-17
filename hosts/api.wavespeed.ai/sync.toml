@@ -511,12 +511,12 @@ pin = "pinned"
 model = "kwaivgi/kling-video-o1"
 pin = "pinned"
 
-["lightricks/ltx-2-fast/image-to-video"]
-model = "lightricks/ltx-2-fast:image-to-video"
+["lightricks/ltx-2.3/image-to-video"]
+model = "lightricks/ltx-2.3:image-to-video"
 pin = "pinned"
 
-["lightricks/ltx-2-fast/text-to-video"]
-model = "lightricks/ltx-2-fast"
+["lightricks/ltx-2.3/text-to-video"]
+model = "lightricks/ltx-2.3"
 pin = "pinned"
 
 ["meta/muse-image/edit"]
@@ -525,6 +525,18 @@ pin = "pinned"
 
 ["meta/muse-image/text-to-image"]
 model = "meta/muse-image"
+pin = "pinned"
+
+["meta/muse-video-2/image-to-video"]
+model = "meta/muse-video-2:image-to-video"
+pin = "pinned"
+
+["meta/muse-video-2/reference-to-video"]
+model = "meta/muse-video-2:reference-to-video"
+pin = "pinned"
+
+["meta/muse-video-2/text-to-video"]
+model = "meta/muse-video-2"
 pin = "pinned"
 
 ["microsoft/mai-image-2.7-flash/edit"]
@@ -753,22 +765,6 @@ pin = "pinned"
 
 ["wavespeed-ai/krea-v2/turbo"]
 model = "krea/krea-2-turbo"
-pin = "pinned"
-
-["wavespeed-ai/ltx-2-19b/image-to-video"]
-model = "lightricks/ltx-2-19b:image-to-video"
-pin = "pinned"
-
-["wavespeed-ai/ltx-2-19b/text-to-video"]
-model = "lightricks/ltx-2-19b"
-pin = "pinned"
-
-["wavespeed-ai/ltx-2.3/image-to-video"]
-model = "lightricks/ltx-2.3:image-to-video"
-pin = "pinned"
-
-["wavespeed-ai/ltx-2.3/text-to-video"]
-model = "lightricks/ltx-2.3"
 pin = "pinned"
 
 ["wavespeed-ai/minimax-h3-image/edit"]

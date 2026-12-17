@@ -891,6 +891,10 @@ pin = "pinned"
 model = "kt/midm-k-3.0-pro"
 pin = "pinned"
 
+["levanto/sage2"]
+model = "levanto/sage2"
+pin = "pinned"
+
 ["liquid/d1-ultra"]
 model = "liquid/d1-ultra"
 pin = "pinned"
@@ -1919,10 +1923,6 @@ pin = "pinned"
 
 ["qwen/qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
-["qwen/qwen3.8-flash-next"]
-model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
 
 ["qwen/qwen3.8-max-0902"]

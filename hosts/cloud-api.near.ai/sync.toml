@@ -93,6 +93,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
+["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek/deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
@@ -131,6 +135,14 @@ pin = "pinned"
 
 ["google/gemini-4-neon"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["levanto/sage-2"]
+model = "levanto/sage2"
+pin = "pinned"
+
+["levanto/sage2"]
+model = "levanto/sage2"
 pin = "pinned"
 
 ["moonshotai/kimi-k2.6"]

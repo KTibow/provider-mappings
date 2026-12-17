@@ -1075,7 +1075,15 @@ pin = "pinned"
 model = "openai/gpt-4.1"
 pin = "pinned"
 
+["openai/gpt-4.1-2025-04-14"]
+model = "openai/gpt-4.1"
+pin = "pinned"
+
 ["openai/gpt-4.1-mini"]
+model = "openai/gpt-4.1-mini"
+pin = "pinned"
+
+["openai/gpt-4.1-mini-2025-04-14"]
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
@@ -1083,8 +1091,20 @@ pin = "pinned"
 model = "openai/gpt-4o"
 pin = "pinned"
 
+["openai/gpt-4o-2024-08-06"]
+model = "openai/gpt-4o-2024-08-06"
+pin = "pinned"
+
+["openai/gpt-4o-2024-11-20"]
+model = "openai/gpt-4o-2024-11-20"
+pin = "pinned"
+
 ["openai/gpt-4o-mini"]
 model = "openai/gpt-4o-mini"
+pin = "pinned"
+
+["openai/gpt-4o-mini-2024-07-18"]
+model = "openai/gpt-4o-mini-2024-07-18"
 pin = "pinned"
 
 ["openai/gpt-5-mini"]
@@ -1092,6 +1112,10 @@ model = "openai/gpt-5-mini"
 pin = "pinned"
 
 ["openai/gpt-5.1"]
+model = "openai/gpt-5.1"
+pin = "pinned"
+
+["openai/gpt-5.1-2025-11-13"]
 model = "openai/gpt-5.1"
 pin = "pinned"
 
@@ -1128,6 +1152,10 @@ model = "openai/gpt-5.4-mini"
 pin = "pinned"
 
 ["openai/gpt-5.4-nano"]
+model = "openai/gpt-5.4-nano"
+pin = "pinned"
+
+["openai/gpt-5.4-nano-2026-03-17"]
 model = "openai/gpt-5.4-nano"
 pin = "pinned"
 

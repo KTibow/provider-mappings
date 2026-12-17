@@ -83,10 +83,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["TEE/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
-pin = "pinned"
-
 ["TEE/qwen3.6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
@@ -613,10 +609,6 @@ pin = "pinned"
 
 ["lyber/kimi-k3.1-pro-abliterated"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
-pin = "pinned"
-
-["lyber/ling-3.1-flash-abliterated"]
-model = "inclusionai/ling-3.1-flash-uncensored"
 pin = "pinned"
 
 ["mercury-2"]

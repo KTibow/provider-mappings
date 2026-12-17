@@ -37,8 +37,8 @@ model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 quant = "fp8"
 
-["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
-model = "deepseek/deepseek-v4.1-flash-1214"
+["google/gemma-4-31B-it"]
+model = "google/gemma-4-31b-it"
 pin = "pinned"
 quant = "fp8"
 
@@ -46,6 +46,11 @@ quant = "fp8"
 model = "inclusionai/ling-3.2-air"
 pin = "pinned"
 quant = "fp8"
+
+["moonshotai/Kimi-K3.1-Pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+quant = "mxfp4"
 
 ["stepfun-ai/Step-5-Preview"]
 model = "stepfun/step-5-preview"

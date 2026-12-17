@@ -1195,8 +1195,16 @@ pin = "pinned"
 model = "meta/muse-ember"
 pin = "pinned"
 
+["openrouter/meta/muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["openrouter/meta/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
+pin = "pinned"
+
+["openrouter/meta/muse-image-2"]
+model = "meta/muse-image-2"
 pin = "pinned"
 
 ["openrouter/meta/muse-spark-1.1"]

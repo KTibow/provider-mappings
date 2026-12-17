@@ -447,6 +447,10 @@ pin = "pinned"
 model = "~google/gemini-flash-latest"
 pin = "floating"
 
+["gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
 ["gemini-pro-latest"]
 model = "~google/gemini-pro-latest"
 pin = "floating"
@@ -621,10 +625,6 @@ pin = "pinned"
 
 ["gpt-4o-2024-11-20"]
 model = "openai/gpt-4o-2024-11-20"
-pin = "pinned"
-
-["gpt-4o-mini"]
-model = "openai/gpt-4o-mini"
 pin = "pinned"
 
 ["gpt-5-mini"]
@@ -1704,6 +1704,10 @@ pin = "pinned"
 
 ["venice-uncensored"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+pin = "pinned"
+
+["veo3.1-lite"]
+model = "google/veo-3.1-lite"
 pin = "pinned"
 
 ["voxtral-mini-transcribe-3.0"]

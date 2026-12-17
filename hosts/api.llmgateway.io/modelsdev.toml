@@ -618,6 +618,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["canopywave/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["canopywave/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -1634,6 +1638,10 @@ pin = "pinned"
 model = "meta/muse-ember"
 pin = "pinned"
 
+["meta/muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["meta/muse-spark-1.1"]
 model = "meta/muse-spark-1.1"
 pin = "pinned"
@@ -1900,6 +1908,10 @@ pin = "pinned"
 
 ["muse-ember-1.0"]
 model = "meta/muse-ember"
+pin = "pinned"
+
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
 pin = "pinned"
 
 ["muse-glimmer-30b"]
@@ -2564,6 +2576,10 @@ pin = "pinned"
 
 ["together-ai/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["together-ai/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["together-ai/glm-4.7"]

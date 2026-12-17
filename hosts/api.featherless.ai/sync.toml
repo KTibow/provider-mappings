@@ -11,16 +11,16 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["OBLITERATUS/Qwen3.8-27B-OBLITERATED"]
-model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-
 ["Qwen/Qwen3-Coder-30B-A3B-Instruct"]
 model = "qwen/qwen3-coder-30b-a3b-instruct"
 pin = "pinned"
 
 ["Qwen/Qwen3-Coder-Next"]
 model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
+["Qwen/Qwen3-VL-8B-Instruct"]
+model = "qwen/qwen3-vl-8b-instruct"
 pin = "pinned"
 
 ["Qwen/Qwen3.5-9B"]
@@ -47,6 +47,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["dphn/Dolphin-Mistral-24B-Venice-Edition"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"
@@ -65,10 +69,6 @@ pin = "pinned"
 
 ["google/gemma-4-26B-A4B-it"]
 model = "google/gemma-4-26b-a4b-it"
-pin = "pinned"
-
-["google/gemma-4-31B-it"]
-model = "google/gemma-4-31b-it"
 pin = "pinned"
 
 ["google/gemma-4-E2B-it"]
@@ -97,10 +97,6 @@ pin = "pinned"
 
 ["moonshotai/Kimi-K3"]
 model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["moonshotai/Kimi-K3.1-Pro"]
-model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["openai/gpt-oss-120b"]

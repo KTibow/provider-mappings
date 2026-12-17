@@ -1145,10 +1145,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
-["qwen/qwen3.8-flash-next"]
-model = "qwen/qwen3.8-flash-next"
-pin = "pinned"
-
 ["qwen/qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
