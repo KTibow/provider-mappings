@@ -479,10 +479,6 @@ pin = "pinned"
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
-["gemma-4-31b-it"]
-model = "google/gemma-4-31b-it"
-pin = "pinned"
-
 ["gemma-4-31b-it:thinking"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -738,6 +734,10 @@ pin = "pinned"
 model = "~openai/gpt-astra-latest"
 pin = "floating"
 
+["gpt-audio-mini"]
+model = "openai/gpt-audio-mini"
+pin = "pinned"
+
 ["gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -930,10 +930,6 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
-["ling-3.1-flash-abliterated"]
-model = "inclusionai/ling-3.1-flash-uncensored"
-pin = "pinned"
-
 ["ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
 pin = "pinned"
@@ -1118,6 +1114,10 @@ pin = "pinned"
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
 
+["muse-image-2"]
+model = "meta/muse-image-2"
+pin = "pinned"
+
 ["muse-spark-1.1"]
 model = "meta/muse-spark-1.1"
 pin = "pinned"
@@ -1132,6 +1132,10 @@ pin = "pinned"
 
 ["muse-spark-open"]
 model = "meta/muse-spark-open"
+pin = "pinned"
+
+["muse-video-2"]
+model = "meta/muse-video-2"
 pin = "pinned"
 
 ["muse-wonder"]
@@ -1704,10 +1708,6 @@ pin = "pinned"
 
 ["venice-uncensored"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
-pin = "pinned"
-
-["veo3.1-lite"]
-model = "google/veo-3.1-lite"
 pin = "pinned"
 
 ["voxtral-mini-transcribe-3.0"]

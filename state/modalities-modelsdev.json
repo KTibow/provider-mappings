@@ -147,8 +147,7 @@
   "nano-gpt.com": "audio,image,text,video>text"
  },
  "alibaba/qwen3.6-max-preview": {
-  "api-gateway.merge.dev": "text>text",
-  "nano-gpt.com": "text>text"
+  "api-gateway.merge.dev": "text>text"
  },
  "alibaba/qwen3.8-max-preview": {
   "ai-gateway.vercel.sh": "image,text>text",
@@ -430,8 +429,7 @@
   "generativelanguage.googleapis.com": "audio,file,image,text,video>image,text"
  },
  "google/diffusiongemma-26b-a4b-it": {
-  "api.trustedtokens.eu": "image,text>text",
-  "nano-gpt.com": "text>text"
+  "api.trustedtokens.eu": "image,text>text"
  },
  "google/gemini-2.0-flash": {
   "api.poe.com": "audio,image,text,video>text"
@@ -478,7 +476,7 @@
  "google/gemma-4-12b-it": {
   "api.kitani.ai": "text>text",
   "api.siliconflow.com": "image,text>text",
-  "nano-gpt.com": "image,text>text"
+  "nano-gpt.com": "text>text"
  },
  "google/gemma-4-26b-a4b-it-uncensored": {
   "nano-gpt.com": "text>text"
@@ -556,9 +554,6 @@
   "ai-gateway.vercel.sh": "text>text",
   "api.novita.ai": "text>text",
   "tokenharbor.ai": "text>text"
- },
- "inclusionai/ling-3.1-flash-uncensored": {
-  "nano-gpt.com": "text>text"
  },
  "inclusionai/ring-2.6-1t": {
   "opencode.ai": "text>text"
@@ -1324,7 +1319,7 @@
   "api.aimlapi.com": "audio,file,image,text,video>text",
   "api.edenai.run": "audio,file,image,text,video>text",
   "api.orcarouter.ai": "audio,file,image,text,video>text",
-  "nano-gpt.com": "file,image,text>text",
+  "nano-gpt.com": "audio,file,image,text,video>text",
   "openrouter.ai": "audio,file,image,text,video>text"
  },
  "~google/gemini-hydrogen-latest": {

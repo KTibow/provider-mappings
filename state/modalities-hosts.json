@@ -183,7 +183,8 @@
   "api.uncensored.com": "text>text"
  },
  "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.vercel.sh": "file,image,text>text"
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.uberllm.dev": "image,text>text"
  },
  "anthropic/claude-opus-5-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text",
@@ -358,6 +359,7 @@
   "router-api.0g.ai": "image,text>text"
  },
  "deepseek/deepseek-v4.1-flash-uncensored": {
+  "api.impossibl.com": "image,text>text",
   "api.koscompute.com": "text>text",
   "api.llmgateway.io": "image,text>text",
   "api.logits.com": "image,text>text",
@@ -541,6 +543,7 @@
   "ai-gateway.vercel.sh": "text>text",
   "api.inceptionlabs.ai": "text>text",
   "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text",
   "llmtr.com": "text>text"
  },
  "inworld/inworld-tts-1.5-max": {
@@ -685,6 +688,7 @@
   "api.venice.ai": "image,text>video"
  },
  "meta/muse-image-2:edit": {
+  "api.wavespeed.ai": "image,text>image",
   "fal.run": "image,text>image"
  },
  "meta/muse-image:edit": {
@@ -693,10 +697,12 @@
   "fal.run": "image,text>image"
  },
  "meta/muse-video-2:image-to-video": {
+  "api.venice.ai": "image,text>video",
   "api.wavespeed.ai": "image,text>video",
   "fal.run": "image,text>video"
  },
  "meta/muse-video-2:reference-to-video": {
+  "api.venice.ai": "image,text>video",
   "api.wavespeed.ai": "image,text>video",
   "fal.run": "image,text>video"
  },
@@ -1186,6 +1192,7 @@
   "llm.chutes.ai": "text>text"
  },
  "z-ai/glm-5.3-uncensored": {
+  "api.impossibl.com": "text>text",
   "api.uberllm.dev": "text>text",
   "go.fastrouter.ai": "text>text",
   "inference.phala.com": "text>text"

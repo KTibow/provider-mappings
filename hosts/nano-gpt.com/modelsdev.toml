@@ -498,10 +498,6 @@ pin = "pinned"
 model = "google/gemma-4-12b-it"
 pin = "pinned"
 
-["google/diffusiongemma"]
-model = "google/diffusiongemma-26b-a4b-it"
-pin = "pinned"
-
 ["google/gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
@@ -672,10 +668,6 @@ pin = "pinned"
 
 ["lyber/kimi-k3.1-pro-abliterated"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
-pin = "pinned"
-
-["lyber/ling-3.1-flash-abliterated"]
-model = "inclusionai/ling-3.1-flash-uncensored"
 pin = "pinned"
 
 ["meituan/longcat-2.5"]
@@ -1326,10 +1318,6 @@ pin = "pinned"
 
 ["qwen/qwen3.6-flash"]
 model = "qwen/qwen3.6-flash"
-pin = "pinned"
-
-["qwen/qwen3.6-max-preview"]
-model = "alibaba/qwen3.6-max-preview"
 pin = "pinned"
 
 ["qwen/qwen3.6-plus"]

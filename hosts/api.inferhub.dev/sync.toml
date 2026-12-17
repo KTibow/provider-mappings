@@ -11,16 +11,16 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["ag/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
 ["ag/gemini-4-neon"]
 model = "google/gemini-4-neon"
-pin = "pinned"
-
-["ali/deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
 ["ali/deepseek-v4-pro-0813"]
@@ -39,20 +39,8 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["ali/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["ali/glm-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
 ["ali/glm-5.4"]
 model = "z-ai/glm-5.4"
-pin = "pinned"
-
-["ali/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["ali/kimi-k3.1-pro"]
@@ -65,18 +53,6 @@ pin = "pinned"
 
 ["ali/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["ali/qwen3.8-flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
-["ali/qwen3.8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
-
-["ali/qwen3.8-max-0902"]
-model = "qwen/qwen3.8-max-0902"
 pin = "pinned"
 
 ["ali/qwen4-max"]
@@ -395,6 +371,18 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["cb/deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["cb/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["cb/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["cbcn/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -405,14 +393,6 @@ pin = "pinned"
 
 ["cbcn/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["cbcn/glm-5.1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-
-["cbcn/glm-5.2"]
-model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["cbcn/glm-5.3"]
@@ -427,23 +407,6 @@ pin = "pinned"
 model = "z-ai/glm-5.4"
 pin = "pinned"
 
-["cbcn/hy4-preview"]
-model = "tencent/hy4-preview"
-pin = "pinned"
-
-["cbcn/hy4flash-free"]
-model = "tencent/hy4-flash"
-pin = "pinned"
-free = true
-
-["cbcn/kimi-k2.5"]
-model = "moonshotai/kimi-k2.5"
-pin = "pinned"
-
-["cbcn/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
 ["cbcn/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
@@ -452,32 +415,8 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["cbcn/mimo-v2.6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
-["cbcn/minimax-m2.7"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-
-["cbcn/minimax-m3"]
-model = "minimax/minimax-m3"
-pin = "pinned"
-
 ["cbcn/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
-["cbcn/minimax-m4"]
-model = "minimax/minimax-m4"
-pin = "pinned"
-
-["cbcn/step-5"]
-model = "stepfun/step-5"
-pin = "pinned"
-
-["cbcn/step-5-preview"]
-model = "stepfun/step-5-preview"
 pin = "pinned"
 
 ["cc/claude-fable-5"]
@@ -730,6 +669,10 @@ pin = "pinned"
 
 ["cmc/zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["cp/cline-pass/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["cp/cline-pass/deepseek-v4.1-flash"]
@@ -1120,14 +1063,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["kiro/claude-haiku-4.5"]
-model = "anthropic/claude-haiku-4.5"
-pin = "pinned"
-
-["kiro/claude-haiku-5.5"]
-model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-
 ["kiro/claude-opus-4.5"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
@@ -1168,10 +1103,6 @@ pin = "pinned"
 model = "z-ai/glm-5"
 pin = "pinned"
 
-["kiro/gpt-5.6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
 ["kiro/gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
@@ -1182,18 +1113,6 @@ pin = "pinned"
 
 ["kiro/kimi-k3"]
 model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["kiro/minimax-m2.1"]
-model = "minimax/minimax-m2.1"
-pin = "pinned"
-
-["kiro/minimax-m2.5"]
-model = "minimax/minimax-m2.5"
-pin = "pinned"
-
-["kiro/qwen3-coder-next"]
-model = "qwen/qwen3-coder-next"
 pin = "pinned"
 
 ["kling-video-o-1"]
@@ -1382,18 +1301,6 @@ pin = "pinned"
 
 ["mmcn/MiniMax-M4"]
 model = "minimax/minimax-m4"
-pin = "pinned"
-
-["moon/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["moon/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["moon/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["muse-ember-1.0"]

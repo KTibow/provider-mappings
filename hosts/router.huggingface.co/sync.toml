@@ -83,10 +83,6 @@ pin = "pinned"
 model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
 
-["Qwen/Qwen3-30B-A3B-Instruct-2507"]
-model = "qwen/qwen3-30b-a3b-instruct-2507"
-pin = "pinned"
-
 ["Qwen/Qwen3-32B"]
 model = "qwen/qwen3-32b"
 pin = "pinned"
@@ -149,10 +145,6 @@ pin = "pinned"
 
 ["Qwen/Qwen3.8-27B"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["Qwen/Qwen3.8-Flash-Next"]
-model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
 
 ["Qwen/Qwen4-35B-A3B"]

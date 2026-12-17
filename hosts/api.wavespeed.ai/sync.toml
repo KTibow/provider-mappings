@@ -519,6 +519,14 @@ pin = "pinned"
 model = "lightricks/ltx-2.3"
 pin = "pinned"
 
+["meta/muse-image-2/edit"]
+model = "meta/muse-image-2:edit"
+pin = "pinned"
+
+["meta/muse-image-2/text-to-image"]
+model = "meta/muse-image-2"
+pin = "pinned"
+
 ["meta/muse-image/edit"]
 model = "meta/muse-image:edit"
 pin = "pinned"

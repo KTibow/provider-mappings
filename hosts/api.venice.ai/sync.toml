@@ -727,12 +727,28 @@ pin = "pinned"
 model = "meta/muse-image"
 pin = "pinned"
 
+["muse-image-2"]
+model = "meta/muse-image-2"
+pin = "pinned"
+
 ["muse-image-edit"]
 model = "meta/muse-image:edit"
 pin = "pinned"
 
 ["muse-spark-open"]
 model = "meta/muse-spark-open"
+pin = "pinned"
+
+["muse-video-2-image-to-video"]
+model = "meta/muse-video-2:image-to-video"
+pin = "pinned"
+
+["muse-video-2-reference-to-video"]
+model = "meta/muse-video-2:reference-to-video"
+pin = "pinned"
+
+["muse-video-2-text-to-video"]
+model = "meta/muse-video-2"
 pin = "pinned"
 
 ["muse-wonder"]

@@ -453,83 +453,83 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["azure-zdr/gpt-5.6-luna"]
+["azure-enterprise/gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
 
-["azure-zdr/gpt-5.6-luna-global"]
+["azure-enterprise/gpt-5.6-luna-global"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
 
-["azure-zdr/gpt-5.6-sol"]
+["azure-enterprise/gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
 
-["azure-zdr/gpt-5.6-sol-global"]
+["azure-enterprise/gpt-5.6-sol-global"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
 
-["azure-zdr/gpt-5.6-terra"]
+["azure-enterprise/gpt-5.6-terra"]
 model = "openai/gpt-5.6-terra"
 pin = "pinned"
 
-["azure-zdr/gpt-5.6-terra-global"]
+["azure-enterprise/gpt-5.6-terra-global"]
 model = "openai/gpt-5.6-terra"
 pin = "pinned"
 
-["azure-zdr/gpt-6-astra-global"]
+["azure-enterprise/gpt-6-astra-global"]
 model = "openai/gpt-6-astra"
 pin = "pinned"
 
-["azure-zdr:eu/gpt-6-luna"]
+["azure-enterprise:eu/gpt-6-luna"]
 model = "openai/gpt-6-luna"
 pin = "pinned"
 
-["azure-zdr:eu/gpt-6-sol"]
+["azure-enterprise:eu/gpt-6-sol"]
 model = "openai/gpt-6-sol"
 pin = "pinned"
 
-["azure-zdr:eu/gpt-6.1-sol"]
+["azure-enterprise:eu/gpt-6.1-sol"]
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
-["azure-zdr:eu/gpt-6.1-terra"]
+["azure-enterprise:eu/gpt-6.1-terra"]
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
-["azure-zdr:eu/gpt-6.2-astra"]
+["azure-enterprise:eu/gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
-["azure-zdr:eu/gpt-6.2-sol"]
+["azure-enterprise:eu/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["azure-zdr:global/gpt-6-luna"]
+["azure-enterprise:global/gpt-6-luna"]
 model = "openai/gpt-6-luna"
 pin = "pinned"
 
-["azure-zdr:global/gpt-6-sol"]
+["azure-enterprise:global/gpt-6-sol"]
 model = "openai/gpt-6-sol"
 pin = "pinned"
 
-["azure-zdr:global/gpt-6.1-sol"]
+["azure-enterprise:global/gpt-6.1-sol"]
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
-["azure-zdr:global/gpt-6.1-terra"]
+["azure-enterprise:global/gpt-6.1-terra"]
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
-["azure-zdr:global/gpt-6.2-astra"]
+["azure-enterprise:global/gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
-["azure-zdr:global/gpt-6.2-sol"]
+["azure-enterprise:global/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["azure-zdr:se/text-embedding-3-large"]
+["azure-enterprise:se/text-embedding-3-large"]
 model = "openai/text-embedding-3-large"
 pin = "pinned"
 
@@ -5209,63 +5209,63 @@ pin = "pinned"
 model = "google/veo-3.1"
 pin = "pinned"
 
-["vertexai-zdr/claude-haiku-5-5"]
+["vertexai-enterprise/claude-haiku-5-5"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
-["vertexai-zdr/claude-haiku-5-5-eu"]
+["vertexai-enterprise/claude-haiku-5-5-eu"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
-["vertexai-zdr/gemini-3.1-pro-preview"]
+["vertexai-enterprise/gemini-3.1-pro-preview"]
 model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
 
-["vertexai-zdr/gemini-3.5-flash-lite"]
+["vertexai-enterprise/gemini-3.5-flash-lite"]
 model = "google/gemini-3.5-flash-lite"
 pin = "pinned"
 
-["vertexai-zdr/gemini-3.5-flash-lite-eu"]
+["vertexai-enterprise/gemini-3.5-flash-lite-eu"]
 model = "google/gemini-3.5-flash-lite"
 pin = "pinned"
 
-["vertexai-zdr/gemini-3.6-flash"]
+["vertexai-enterprise/gemini-3.6-flash"]
 model = "google/gemini-3.6-flash"
 pin = "pinned"
 
-["vertexai-zdr/gemini-3.6-flash-eu"]
+["vertexai-enterprise/gemini-3.6-flash-eu"]
 model = "google/gemini-3.6-flash"
 pin = "pinned"
 
-["vertexai-zdr/gemini-3.7-flash"]
+["vertexai-enterprise/gemini-3.7-flash"]
 model = "google/gemini-3.7-flash"
 pin = "pinned"
 
-["vertexai-zdr/gemini-3.7-flash-eu"]
+["vertexai-enterprise/gemini-3.7-flash-eu"]
 model = "google/gemini-3.7-flash"
 pin = "pinned"
 
-["vertexai-zdr/gemini-3.8-flash"]
+["vertexai-enterprise/gemini-3.8-flash"]
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
-["vertexai-zdr/gemini-3.8-flash-eu"]
+["vertexai-enterprise/gemini-3.8-flash-eu"]
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
-["vertexai-zdr/gemini-4-argon"]
+["vertexai-enterprise/gemini-4-argon"]
 model = "google/gemini-4-argon"
 pin = "pinned"
 
-["vertexai-zdr/gemini-4-argon-eu"]
+["vertexai-enterprise/gemini-4-argon-eu"]
 model = "google/gemini-4-argon"
 pin = "pinned"
 
-["vertexai-zdr/gemini-4-hydrogen"]
+["vertexai-enterprise/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
-["vertexai-zdr/gemini-4-hydrogen-eu"]
+["vertexai-enterprise/gemini-4-hydrogen-eu"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 

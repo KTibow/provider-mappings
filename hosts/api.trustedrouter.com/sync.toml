@@ -919,8 +919,16 @@ pin = "pinned"
 model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"
 
+["moonshotai/kimi-k2-0905"]
+model = "moonshotai/kimi-k2-0905"
+pin = "pinned"
+
 ["moonshotai/kimi-k2-6"]
 model = "moonshotai/kimi-k2.6"
+pin = "pinned"
+
+["moonshotai/kimi-k2-instruct"]
+model = "moonshotai/kimi-k2"
 pin = "pinned"
 
 ["moonshotai/kimi-k2-instruct-0905"]
