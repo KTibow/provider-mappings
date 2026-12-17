@@ -891,10 +891,6 @@ pin = "pinned"
 model = "kt/midm-k-3.0-pro"
 pin = "pinned"
 
-["langchain/raven-1"]
-model = "langchain/raven-1"
-pin = "pinned"
-
 ["liquid/d1-ultra"]
 model = "liquid/d1-ultra"
 pin = "pinned"
@@ -963,6 +959,10 @@ pin = "pinned"
 model = "meta/muse-image"
 pin = "pinned"
 
+["meta/muse-image-2"]
+model = "meta/muse-image-2"
+pin = "pinned"
+
 ["meta/muse-spark-1.1"]
 model = "meta/muse-spark-1.1"
 pin = "pinned"
@@ -985,6 +985,10 @@ pin = "pinned"
 
 ["meta/muse-spark-open"]
 model = "meta/muse-spark-open"
+pin = "pinned"
+
+["meta/muse-video-2"]
+model = "meta/muse-video-2"
 pin = "pinned"
 
 ["meta/muse-voice-transcribe-1.0"]
@@ -1649,6 +1653,10 @@ pin = "pinned"
 model = "perceptron/perceptron-mk1.5"
 pin = "pinned"
 
+["perplexity/guardian-1-decider"]
+model = "perplexity/guardian-1-decider"
+pin = "pinned"
+
 ["perplexity/pplx-decider-flash-v1.2"]
 model = "perplexity/pplx-decider-flash-v1.2"
 pin = "pinned"
@@ -2241,6 +2249,10 @@ pin = "pinned"
 model = "typesafe/jev-1.14"
 pin = "pinned"
 
+["typesafe/jev-1.16"]
+model = "typesafe/jev-1.16"
+pin = "pinned"
+
 ["upstage/solar-decide"]
 model = "upstage/solar-decide"
 pin = "pinned"
@@ -2487,6 +2499,10 @@ pin = "floating"
 
 ["~openai/gpt-terra-latest"]
 model = "~openai/gpt-terra-latest"
+pin = "floating"
+
+["~perplexity/guardian-decider-latest"]
+model = "~perplexity/guardian-decider-latest"
 pin = "floating"
 
 ["~perplexity/pplx-decider-flash-latest"]

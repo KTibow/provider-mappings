@@ -75,6 +75,10 @@ pin = "pinned"
 model = "openai/gpt-oss-safeguard-20b"
 pin = "pinned"
 
+["openuncensored/deepseek-v4.1-flash-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["qwen/qwen3.8-27b-obliterated"]
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"

@@ -10,6 +10,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseekv4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["gemma4"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -20,6 +24,10 @@ pin = "pinned"
 
 ["glm5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["qwen38-27b"]
+model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["sarvam-105b"]

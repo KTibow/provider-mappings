@@ -51,6 +51,10 @@ pin = "pinned"
 model = "alibaba/wan-2.7"
 pin = "pinned"
 
+["anthracite-org/magnum-v4-72b"]
+model = "anthracite-org/magnum-v4-72b"
+pin = "pinned"
+
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -703,14 +707,6 @@ pin = "pinned"
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
-["lyber/deepseek-v4.1-flash-1017-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
-pin = "pinned"
-
-["lyber/hy4-abliterated"]
-model = "tencent/hy4-uncensored"
-pin = "pinned"
-
 ["magicpath/juice-1"]
 model = "juice/juice-1"
 pin = "pinned"
@@ -923,16 +919,8 @@ pin = "pinned"
 model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"
 
-["moonshotai/kimi-k2-0905"]
-model = "moonshotai/kimi-k2-0905"
-pin = "pinned"
-
 ["moonshotai/kimi-k2-6"]
 model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["moonshotai/kimi-k2-instruct"]
-model = "moonshotai/kimi-k2"
 pin = "pinned"
 
 ["moonshotai/kimi-k2-instruct-0905"]
@@ -1079,6 +1067,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
+["olafangensan/glm-4.7-flash-heretic"]
+model = "olafangensan/glm-4.7-flash-heretic"
+pin = "pinned"
+
 ["openai/gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"
@@ -1107,6 +1099,10 @@ pin = "pinned"
 model = "openai/gpt-5.2"
 pin = "pinned"
 
+["openai/gpt-5.2-2025-12-11"]
+model = "openai/gpt-5.2"
+pin = "pinned"
+
 ["openai/gpt-5.2-pro"]
 model = "openai/gpt-5.2-pro"
 pin = "pinned"
@@ -1119,7 +1115,15 @@ pin = "pinned"
 model = "openai/gpt-5.4"
 pin = "pinned"
 
+["openai/gpt-5.4-2026-03-05"]
+model = "openai/gpt-5.4"
+pin = "pinned"
+
 ["openai/gpt-5.4-mini"]
+model = "openai/gpt-5.4-mini"
+pin = "pinned"
+
+["openai/gpt-5.4-mini-2026-03-17"]
 model = "openai/gpt-5.4-mini"
 pin = "pinned"
 
@@ -1132,6 +1136,10 @@ model = "openai/gpt-5.4-pro"
 pin = "pinned"
 
 ["openai/gpt-5.5"]
+model = "openai/gpt-5.5"
+pin = "pinned"
+
+["openai/gpt-5.5-2026-04-23"]
 model = "openai/gpt-5.5"
 pin = "pinned"
 
@@ -1687,6 +1695,10 @@ pin = "pinned"
 model = "thedrummer/cydonia-24b-v4.1"
 pin = "pinned"
 
+["thedrummer/skyfall-36b-v2"]
+model = "thedrummer/skyfall-36b-v2"
+pin = "pinned"
+
 ["thedrummer/unslopnemo-12b"]
 model = "thedrummer/unslopnemo-12b"
 pin = "pinned"
@@ -1898,10 +1910,6 @@ pin = "pinned"
 ["z-ai/glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
-
-["z-ai/glm-flash-latest"]
-model = "~z-ai/glm-flash-latest"
-pin = "floating"
 
 ["zai-org/glm-4.5-air"]
 model = "z-ai/glm-4.5-air"

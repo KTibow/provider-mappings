@@ -1337,11 +1337,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1017": {
   "cheapest": {
-   "cache_read": 0.006,
-   "host": "router.huggingface.co",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "input": 0.08,
-   "output": 0.1
+   "cache_read": 0.0026,
+   "host": "router.inference.ai.exchange",
+   "id": "deepseek-v4.1-flash-1017",
+   "input": 0.059,
+   "output": 0.206
   }
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
@@ -1356,10 +1356,10 @@
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
    "cache_read": 0.006,
-   "host": "router.huggingface.co",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "input": 0.08,
-   "output": 0.1
+   "host": "api.engy.ai",
+   "id": "deepseek-v4.1-flash-1214",
+   "input": 0.06,
+   "output": 0.24
   },
   "official": {
    "cache_read": 0.003,
@@ -5059,11 +5059,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.036,
+   "cache_read": 0.03825,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.04,
-   "output": 0.059
+   "input": 0.0425,
+   "output": 0.0625
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5421,8 +5421,8 @@
  "sakana/fugu-max-v2": {
   "cheapest": {
    "cache_read": 0.1,
-   "host": "api.sakana.ai",
-   "id": "fugu-max",
+   "host": "api.empiriolabs.ai",
+   "id": "fugu-max-v2-0",
    "input": 1,
    "output": 4.5
   },
@@ -5765,11 +5765,11 @@
  },
  "tencent/hy4-flash": {
   "cheapest": {
-   "cache_read": 0.0015,
+   "cache_read": 0.0024,
    "host": "router.huggingface.co",
    "id": "tencent/Hy4-flash",
-   "input": 0.035,
-   "output": 0.1405
+   "input": 0.04,
+   "output": 0.16
   }
  },
  "tencent/hy4-preview": {
@@ -5915,18 +5915,18 @@
  },
  "upstage/solar-mini-4-5": {
   "cheapest": {
-   "cache_read": 0.001,
-   "host": "nano-gpt.com",
-   "id": "upstage/solar-mini-4-5",
-   "input": 0.01,
-   "output": 0.04
-  },
-  "official": {
-   "cache_read": 0.01,
+   "cache_read": 0.003,
    "host": "api.upstage.ai",
    "id": "solar-mini-4-5",
-   "input": 0.1,
-   "output": 0.4
+   "input": 0.03,
+   "output": 0.12
+  },
+  "official": {
+   "cache_read": 0.003,
+   "host": "api.upstage.ai",
+   "id": "solar-mini-4-5",
+   "input": 0.03,
+   "output": 0.12
   }
  },
  "upstage/solar-mini4": {
@@ -6476,7 +6476,6 @@
  },
  "z-ai/glm-5.2": {
   "cheapest": {
-   "cache_read": 0.0153,
    "host": "api.edenai.run",
    "id": "glm-5.2",
    "input": 0.17,

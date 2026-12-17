@@ -280,7 +280,6 @@
     "api.edenai.run": [
       "codestral-latest",
       "devstral-medium-latest",
-      "glm-5.3-fast",
       "grok-4-fast-non-reasoning",
       "grok-4.20-0309-non-reasoning",
       "magistral-medium-latest",
@@ -384,7 +383,6 @@
       "bytedance/seed-2-0-mini-260428",
       "bytedance/seed-2-0-pro-260328",
       "cloudflare/deepseek-v4.1-flash-latest",
-      "consensusprotocol/deepseek-v4.1-flash-latest",
       "custom",
       "deepinfra/deepseek-v4.1-flash-latest",
       "deepinfra/nemotron-3-ultra-550b",
@@ -456,6 +454,7 @@
       "MiniMax-M2.7:web",
       "deepseek-v4-flash:web",
       "gemma-4-31b:web",
+      "glm-5.2:web",
       "kimi-k2.7-code:web",
       "qwen3-235b:web"
     ],

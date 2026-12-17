@@ -495,10 +495,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
-["lyber/ling-3.1-flash-abliterated"]
-model = "inclusionai/ling-3.1-flash-uncensored"
-pin = "pinned"
-
 ["meta-llama/llama-3.1-70b-instruct"]
 model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"
@@ -933,6 +929,14 @@ pin = "pinned"
 model = "perceptron/perceptron-mk1.5"
 pin = "pinned"
 
+["perplexity-ai/pplx-decider-v1.3"]
+model = "perplexity/pplx-decider-v1.3"
+pin = "pinned"
+
+["perplexity/guardian-1-decider"]
+model = "perplexity/guardian-1-decider"
+pin = "pinned"
+
 ["perplexity/pplx-decider-flash-v1.2"]
 model = "perplexity/pplx-decider-flash-v1.2"
 pin = "pinned"
@@ -1267,6 +1271,10 @@ pin = "pinned"
 
 ["typesafe/jev-1.14"]
 model = "typesafe/jev-1.14"
+pin = "pinned"
+
+["typesafe/jev-1.16"]
+model = "typesafe/jev-1.16"
 pin = "pinned"
 
 ["typesafe/jev-latest"]

@@ -2,10 +2,6 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["MiniMaxAI/MiniMax-M2.5"]
-model = "minimax/minimax-m2.5"
-pin = "pinned"
-
 ["meta-llama/Llama-3.3-70B-Instruct"]
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"

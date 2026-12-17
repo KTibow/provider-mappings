@@ -807,6 +807,10 @@ pin = "pinned"
 model = "meta/muse-ember"
 pin = "pinned"
 
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
@@ -985,6 +989,10 @@ pin = "pinned"
 
 ["recraft-v4.1-flash"]
 model = "recraft/recraft-v4.1-flash"
+pin = "pinned"
+
+["recraft-v4.1-flash-v2"]
+model = "recraft/recraft-v4.1-flash-v2"
 pin = "pinned"
 
 ["reka-edge-2603"]

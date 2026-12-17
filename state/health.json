@@ -7,20 +7,16 @@
   "error": "list shrank to 98 entries (had 288 mapped rows)",
   "failing_since": "2026-12-10"
  },
- "api.hubris.pw": {
-  "error": "fetch failed",
-  "failing_since": "2026-12-16"
- },
  "api.tryaiflow.io": {
   "error": "GET https://api.tryaiflow.io/v1/models -> HTTP 403: Forbidden",
   "failing_since": "2026-12-09"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261216180440536850689QYzHv4AR)\",\"type\":\"AgnesAI_error\"}}",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261217000807489557149TaqoYGrq)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-16"
  },
- "router.inference.ai.exchange": {
-  "error": "list shrank to 185 entries (had 430 mapped rows)",
-  "failing_since": "2026-12-14"
+ "gateway.dothoosh.com": {
+  "error": "fetch failed",
+  "failing_since": "2026-12-17"
  }
 }

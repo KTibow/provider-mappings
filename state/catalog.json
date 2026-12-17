@@ -1863,9 +1863,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.2,
-   "input": 0.79613,
-   "output": 1.5594
+   "cache_read": 0.21,
+   "input": 0.64403,
+   "output": 1.5804
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1913,9 +1913,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.0025,
-   "input": 0.045,
-   "output": 0.25
+   "cache_read": 0.002,
+   "input": 0.1,
+   "output": 0.4
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {
@@ -1930,9 +1930,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.01,
-   "input": 0.036,
-   "output": 0.5
+   "cache_read": 0.003,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3054,9 +3054,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.045,
-   "input": 0.09,
-   "output": 0.27
+   "cache_read": 0.03825,
+   "input": 0.0765,
+   "output": 0.2295
   }
  },
  "google/gemma-4-31b-it": {
@@ -3550,8 +3550,8 @@
   ],
   "permaslug": "juice/juice-1-20261215",
   "price": {
-   "input": 4,
-   "output": 22
+   "input": 3.2,
+   "output": 17.6
   }
  },
  "krea/k3-edit": {
@@ -3650,18 +3650,17 @@
   "permaslug": "kwaivgi/kling-video-o1-20260420"
  },
  "langchain/raven-1": {
+  "formerly": [
+   "langchain/raven-1:free"
+  ],
   "input": [
    "text"
   ],
-  "name": "LangChain: Raven 1",
+  "name": "LangChain: raven-1",
   "output": [
    "decisions"
   ],
-  "permaslug": "langchain/raven-1-20261208",
-  "price": {
-   "input": 0.0025,
-   "output": 0
-  }
+  "permaslug": "langchain/raven-1-20261208"
  },
  "liquid/d1": {
   "delisted": "2026-11-20",
@@ -4043,6 +4042,17 @@
   ],
   "permaslug": "meta/muse-image-1.0-eval-20260824"
  },
+ "meta/muse-image-2": {
+  "input": [
+   "image",
+   "text"
+  ],
+  "name": "Meta: Muse Image 2",
+  "output": [
+   "image"
+  ],
+  "permaslug": "meta/muse-image-2-20261216"
+ },
  "meta/muse-spark-1.1": {
   "input": [
    "file",
@@ -4152,6 +4162,19 @@
    "input": 1.25,
    "output": 4.25
   }
+ },
+ "meta/muse-video-2": {
+  "input": [
+   "audio",
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "Meta: Muse Video 2",
+  "output": [
+   "video"
+  ],
+  "permaslug": "meta/muse-video-2-20261216"
  },
  "meta/muse-voice-transcribe-1.0": {
   "input": [
@@ -7359,6 +7382,21 @@
    "output": 1.5
   }
  },
+ "perplexity/guardian-1-decider": {
+  "input": [
+   "image",
+   "text"
+  ],
+  "name": "Perplexity: Guardian 1 Decider",
+  "output": [
+   "decisions"
+  ],
+  "permaslug": "perplexity/guardian-1-decider-20261216",
+  "price": {
+   "input": 0.02,
+   "output": 0
+  }
+ },
  "perplexity/pplx-decider-flash-v1.2": {
   "hf": "perplexity-ai/pplx-decider-flash-v1.2",
   "input": [
@@ -8414,9 +8452,9 @@
   ],
   "permaslug": "qwen/qwen3.8-27b-20260814",
   "price": {
-   "cache_read": 0.0175,
-   "input": 0.035,
-   "output": 1.5
+   "cache_read": 0.1,
+   "input": 0.45,
+   "output": 3
   }
  },
  "qwen/qwen3.8-flash": {
@@ -8807,7 +8845,7 @@
   "permaslug": "reflection/beam-1.0-501b-a23b-20261016",
   "price": {
    "cache_read": 0.04,
-   "input": 0.3,
+   "input": 0.26,
    "output": 1
   }
  },
@@ -9769,6 +9807,21 @@
    "output": 0
   }
  },
+ "typesafe/jev-1.16": {
+  "input": [
+   "image",
+   "text"
+  ],
+  "name": "TypeSafe: Jev 1.16",
+  "output": [
+   "decisions"
+  ],
+  "permaslug": "typesafe/jev-1.16-20261216",
+  "price": {
+   "input": 0.021,
+   "output": 0
+  }
+ },
  "unbiased/pareto-26.10": {
   "delisted": "2026-11-25",
   "input": [
@@ -10610,6 +10663,10 @@
  "~openai/gpt-terra-latest": {
   "floating": true,
   "name": "OpenAI: GPT Terra Latest"
+ },
+ "~perplexity/guardian-decider-latest": {
+  "floating": true,
+  "name": "Perplexity: Guardian Decider Latest"
  },
  "~perplexity/pplx-decider-flash-latest": {
   "floating": true,

@@ -138,6 +138,14 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
+["gpt-6.3-astra-dz"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["mai-transcribe-1.5"]
 model = "microsoft/mai-transcribe-1.5"
 pin = "pinned"

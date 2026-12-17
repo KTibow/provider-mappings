@@ -9,3 +9,7 @@ pin = "pinned"
 ["jev-1.14.0"]
 model = "typesafe/jev-1.14"
 pin = "pinned"
+
+["jev-1.16.0"]
+model = "typesafe/jev-1.16"
+pin = "pinned"

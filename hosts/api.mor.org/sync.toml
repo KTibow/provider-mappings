@@ -7,14 +7,6 @@
 model = "aion-labs/aion-3.0"
 pin = "pinned"
 
-["BAAI/bge-base-en-v1.5"]
-model = "baai/bge-base-en-v1.5"
-pin = "pinned"
-
-["BAAI/bge-large-en-v1.5"]
-model = "baai/bge-large-en-v1.5"
-pin = "pinned"
-
 ["ByteDance/Seed-2.0-code"]
 model = "bytedance-seed/seed-2.0-code"
 pin = "pinned"
@@ -244,10 +236,6 @@ pin = "pinned"
 
 ["Hy4"]
 model = "tencent/hy4"
-pin = "pinned"
-
-["Inkling 2 Mini"]
-model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
 ["Kimi K2.6"]
@@ -527,14 +515,6 @@ pin = "pinned"
 model = "inclusionai/lingsante-3.1-air-vl"
 pin = "pinned"
 
-["intfloat/e5-base-v2"]
-model = "intfloat/e5-base-v2"
-pin = "pinned"
-
-["intfloat/e5-large-v2"]
-model = "intfloat/e5-large-v2"
-pin = "pinned"
-
 ["kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -679,44 +659,12 @@ pin = "pinned"
 model = "bytedance-seed/seedream-5-0-lite"
 pin = "pinned"
 
-["sentence-transformers/all-MiniLM-L12-v2"]
-model = "sentence-transformers/all-minilm-l12-v2"
-pin = "pinned"
-
-["sentence-transformers/all-MiniLM-L6-v2"]
-model = "sentence-transformers/all-minilm-l6-v2"
-pin = "pinned"
-
-["sentence-transformers/all-mpnet-base-v2"]
-model = "sentence-transformers/all-mpnet-base-v2"
-pin = "pinned"
-
-["sentence-transformers/multi-qa-mpnet-base-dot-v1"]
-model = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
-pin = "pinned"
-
-["sentence-transformers/paraphrase-MiniLM-L6-v2"]
-model = "sentence-transformers/paraphrase-minilm-l6-v2"
-pin = "pinned"
-
 ["tencent/Hy4-flash"]
 model = "tencent/hy4-flash"
 pin = "pinned"
 
 ["text-embedding-bge-m3"]
 model = "baai/bge-m3"
-pin = "pinned"
-
-["thenlper/gte-base"]
-model = "thenlper/gte-base"
-pin = "pinned"
-
-["thinkingmachines/Inkling-2-Small"]
-model = "thinkingmachines/inkling-2-small"
-pin = "pinned"
-
-["thinkingmachines/Inkling-Small"]
-model = "thinkingmachines/inkling-small"
 pin = "pinned"
 
 ["venice-uncensored"]

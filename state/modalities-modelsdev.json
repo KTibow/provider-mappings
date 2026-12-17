@@ -245,6 +245,7 @@
   "api.deepinfra.com": "image,text>text",
   "api.edenai.run": "image,text>text",
   "api.empiriolabs.ai": "image,text,video>text",
+  "api.moneo.one": "text>text",
   "api.ofox.ai": "image,text,video>text",
   "api.qnaigc.com": "image,text,video>text",
   "ark.ap-southeast.bytepluses.com": "image,text,video>text",
@@ -792,7 +793,6 @@
   "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text",
   "api.abliteratedllm.dev": "image,text>text",
-  "api.edenai.run": "image,text>text",
   "api.fireworks.ai": "image,text>text",
   "api.llmgateway.io": "image,text,video>text",
   "api.venice.ai": "image,text>text",
@@ -1082,6 +1082,7 @@
   "api.sakana.ai": "image,text>text"
  },
  "sakana/fugu-max-v2": {
+  "api.empiriolabs.ai": "image,text>text",
   "api.sakana.ai": "file,image,text>text"
  },
  "sao10k/l3.3-euryale-70b": {

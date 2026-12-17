@@ -2,8 +2,8 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
-["deepseek-ai/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
+["deepseek-ai/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["zai-org/glm-5.3"]

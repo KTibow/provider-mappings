@@ -454,10 +454,9 @@ pin = "pinned"
 model = "meta/muse-ember"
 pin = "pinned"
 
-["meta/muse-ember-1.1:free"]
+["meta/muse-ember-1.1"]
 model = "meta/muse-ember-1.1"
 pin = "pinned"
-free = true
 
 ["meta/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
