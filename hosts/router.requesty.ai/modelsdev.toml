@@ -198,14 +198,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
-["deepseek-v4-pro-0813@eu"]
-model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
-["deepseek-v4-pro@eu"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
 ["deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -714,10 +706,6 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["minimax-m3.1-flash@eu"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
 ["minimax-m3@eu"]
 model = "minimax/minimax-m3"
 pin = "pinned"
@@ -799,10 +787,6 @@ model = "qwen/qwen3.7-plus"
 pin = "pinned"
 
 ["qwen3.8-2.4T-A95B"]
-model = "qwen/qwen3.8-2.4t-a95b"
-pin = "pinned"
-
-["qwen3.8-2.4T-A95B@eu"]
 model = "qwen/qwen3.8-2.4t-a95b"
 pin = "pinned"
 

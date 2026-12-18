@@ -384,8 +384,16 @@ pin = "pinned"
 model = "openai/gpt-5"
 pin = "pinned"
 
+["azure/gpt-6-astra"]
+model = "openai/gpt-6-astra"
+pin = "pinned"
+
 ["azure/gpt-6-astra@eastus2"]
 model = "openai/gpt-6-astra"
+pin = "pinned"
+
+["azure/gpt-6-luna"]
+model = "openai/gpt-6-luna"
 pin = "pinned"
 
 ["azure/gpt-6-luna@eastus2"]
@@ -412,6 +420,10 @@ pin = "pinned"
 model = "openai/gpt-6-luna"
 pin = "pinned"
 
+["azure/gpt-6-sol"]
+model = "openai/gpt-6-sol"
+pin = "pinned"
+
 ["azure/gpt-6-sol@eastus2"]
 model = "openai/gpt-6-sol"
 pin = "pinned"
@@ -434,6 +446,10 @@ pin = "pinned"
 
 ["azure/gpt-6-sol@westeurope"]
 model = "openai/gpt-6-sol"
+pin = "pinned"
+
+["azure/gpt-6.1-sol"]
+model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
 ["azure/gpt-6.1-sol@eastus2"]
@@ -460,6 +476,10 @@ pin = "pinned"
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
+["azure/gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
 ["azure/gpt-6.1-terra@eastus"]
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
@@ -482,6 +502,10 @@ pin = "pinned"
 
 ["azure/gpt-6.1-terra@westeurope"]
 model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
+["azure/gpt-6.2-astra"]
+model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
 ["azure/gpt-6.2-astra@eastus"]
@@ -508,6 +532,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
+["azure/gpt-6.2-sol"]
+model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
 ["azure/gpt-6.2-sol@eastus"]
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
@@ -530,6 +558,10 @@ pin = "pinned"
 
 ["azure/gpt-6.2-sol@westeurope"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["azure/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["azure/gpt-6.3-astra@eastus2"]
@@ -1040,6 +1072,10 @@ pin = "pinned"
 model = "openai/gpt-5.6-terra"
 pin = "pinned"
 
+["bedrock/gpt-6-astra"]
+model = "openai/gpt-6-astra"
+pin = "pinned"
+
 ["bedrock/gpt-6-astra@us-east-1"]
 model = "openai/gpt-6-astra"
 pin = "pinned"
@@ -1050,6 +1086,10 @@ pin = "pinned"
 
 ["bedrock/gpt-6-astra@us-west-2"]
 model = "openai/gpt-6-astra"
+pin = "pinned"
+
+["bedrock/gpt-6-luna"]
+model = "openai/gpt-6-luna"
 pin = "pinned"
 
 ["bedrock/gpt-6-luna@us-east-1"]
@@ -1064,6 +1104,10 @@ pin = "pinned"
 model = "openai/gpt-6-luna"
 pin = "pinned"
 
+["bedrock/gpt-6-sol"]
+model = "openai/gpt-6-sol"
+pin = "pinned"
+
 ["bedrock/gpt-6-sol@us-east-1"]
 model = "openai/gpt-6-sol"
 pin = "pinned"
@@ -1074,6 +1118,10 @@ pin = "pinned"
 
 ["bedrock/gpt-6-sol@us-west-2"]
 model = "openai/gpt-6-sol"
+pin = "pinned"
+
+["bedrock/gpt-6.1-sol"]
+model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
 ["bedrock/gpt-6.1-sol@us-east-1"]
@@ -1088,6 +1136,10 @@ pin = "pinned"
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
+["bedrock/gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
 ["bedrock/gpt-6.1-terra@us-east-1"]
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
@@ -1098,6 +1150,10 @@ pin = "pinned"
 
 ["bedrock/gpt-6.1-terra@us-west-2"]
 model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
+["bedrock/gpt-6.2-astra"]
+model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
 ["bedrock/gpt-6.2-astra@us-east-1"]
@@ -1112,6 +1168,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
+["bedrock/gpt-6.2-sol"]
+model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
 ["bedrock/gpt-6.2-sol@us-east-1"]
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
@@ -1122,6 +1182,10 @@ pin = "pinned"
 
 ["bedrock/gpt-6.2-sol@us-west-2"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["bedrock/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["bedrock/gpt-6.3-astra@us-east-1"]
@@ -1546,6 +1610,7 @@ pin = "pinned"
 ["doubleword/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+quant = "fp4"
 
 ["doubleword/ergo-1.0"]
 model = "amazon/ergo-1.0"
@@ -2264,10 +2329,6 @@ model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 quant = "fp4"
 
-["tensorx/deepseek-v4-pro-0813"]
-model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
 ["tensorx/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -2279,6 +2340,7 @@ pin = "pinned"
 ["tensorx/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+quant = "fp4"
 
 ["tensorx/glm-5.2"]
 model = "z-ai/glm-5.2"
@@ -2311,10 +2373,6 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 quant = "fp8"
-
-["tensorx/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
 
 ["tensorx/qwen3.8-flash-next"]
 model = "qwen/qwen3.8-flash-next"

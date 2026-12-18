@@ -401,7 +401,6 @@
   "api.venice.ai": "image,text>text",
   "api.withhopper.com": "image,text>text",
   "cloud-api.near.ai": "text>text",
-  "llm.chutes.ai": "image,text>text",
   "nano-gpt.com": "image,text>text",
   "nokeep.ai": "image,text>text"
  },

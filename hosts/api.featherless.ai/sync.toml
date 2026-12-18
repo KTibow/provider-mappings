@@ -7,10 +7,6 @@
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["MiniMaxAI/MiniMax-M3.1-Flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
 ["OBLITERATUS/Qwen3.8-27B-OBLITERATED"]
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
@@ -57,6 +53,10 @@ pin = "pinned"
 
 ["dphn/Dolphin-Mistral-24B-Venice-Edition"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+pin = "pinned"
+
+["google/gemma-3-12b-it"]
+model = "google/gemma-3-12b-it"
 pin = "pinned"
 
 ["google/gemma-3-4b-it"]

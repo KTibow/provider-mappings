@@ -206,10 +206,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["atlascloud/grok-4-5"]
-model = "x-ai/grok-4.5"
-pin = "pinned"
-
 ["aws-bedrock/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"

@@ -1864,7 +1864,7 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.888188,
+   "input": 0.881228,
    "output": 1.5082
   }
  },
@@ -1879,9 +1879,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.044,
-   "input": 1.32,
-   "output": 3.96
+   "cache_read": 0.022,
+   "input": 0.66,
+   "output": 1.98
   }
  },
  "deepseek/deepseek-v4.1-flash": {
@@ -1930,9 +1930,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.009,
-   "input": 0.034,
-   "output": 0.46
+   "cache_read": 0.003,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -2761,7 +2761,6 @@
   "permaslug": "google/gemini-4-argon-20261013",
   "price": {
    "cache_read": 0.2,
-   "cache_write": 0.375,
    "input": 4,
    "output": 20
   }
@@ -2781,7 +2780,6 @@
   "permaslug": "google/gemini-4-carbon-20261110",
   "price": {
    "cache_read": 0.2,
-   "cache_write": 0.375,
    "input": 4,
    "output": 20
   }
@@ -2801,7 +2799,6 @@
   "permaslug": "google/gemini-4-hydrogen-20261112",
   "price": {
    "cache_read": 0.075,
-   "cache_write": 0.08333333333,
    "input": 1.5,
    "output": 7.5
   }
@@ -3072,8 +3069,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "input": 0.2,
-   "output": 0.4
+   "cache_read": 0.1,
+   "input": 0.1,
+   "output": 0.34
   }
  },
  "google/lyria-3-clip-preview": {
@@ -8297,9 +8295,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.0765,
-   "input": 0.085,
-   "output": 0.125
+   "cache_read": 0.061,
+   "input": 0.067,
+   "output": 0.099
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -8364,7 +8362,8 @@
   ],
   "permaslug": "qwen/qwen3.6-27b-20260422",
   "price": {
-   "input": 0.32,
+   "cache_read": 0.1,
+   "input": 0.45,
    "output": 3.2
   }
  },

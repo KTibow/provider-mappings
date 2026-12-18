@@ -634,6 +634,7 @@
     "api.together.xyz": [
       "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
       "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
       "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot"
     ],
     "api.tokenfactory.nebius.com": [
@@ -897,6 +898,7 @@
       "google/gemini-pro-latest",
       "google/gemma-4-26b-a4b-it-cybersecurity",
       "heabsy/cyberheabsy",
+      "heabsy/deepseek-v4.1-flash-1214-uncensored",
       "heabsy/qwen3.8-27b-uncensored-fast",
       "heabsy/qwen4-35b-a3b-unc-fast",
       "hemmingway/hemmingway-1",

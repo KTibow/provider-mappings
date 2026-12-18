@@ -3053,6 +3053,10 @@ pin = "pinned"
 model = "typesafe/jev-1.14"
 pin = "pinned"
 
+["jev-1.16.0"]
+model = "typesafe/jev-1.16"
+pin = "pinned"
+
 ["kimi-k2-0905"]
 model = "moonshotai/kimi-k2-0905"
 pin = "pinned"
@@ -4054,6 +4058,7 @@ pin = "pinned"
 ["novita/deepseek/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+quant = "fp8"
 
 ["novita/glm-4.7"]
 model = "z-ai/glm-4.7"
@@ -5164,6 +5169,7 @@ quant = "fp8"
 ["tensorx/deepseek/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+quant = "mxfp4"
 
 ["tensorx/minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
@@ -5223,6 +5229,10 @@ pin = "pinned"
 
 ["typesafe/jev-1.14.0"]
 model = "typesafe/jev-1.14"
+pin = "pinned"
+
+["typesafe/jev-1.16.0"]
+model = "typesafe/jev-1.16"
 pin = "pinned"
 
 ["veo-3.1-fast-generate-001"]
