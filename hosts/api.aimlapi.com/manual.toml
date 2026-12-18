@@ -7,3 +7,11 @@
 
 ["deepseek/deepseek-chat"]
 model = "deepseek/deepseek-v4.1-flash-1214"
+
+# "deepseek/deepseek-v4-flash" passes DeepSeek's own retired deepseek-v4-flash
+# name through (it answers "model": "deepseek-flash", as deepseek-chat does), and
+# DeepSeek serves that name with V4.1 Flash 1214. Pinned like deepseek-chat:
+# floating would take "current" from this host's own rows, which still say V4.
+
+["deepseek/deepseek-v4-flash"]
+model = "deepseek/deepseek-v4.1-flash-1214"
