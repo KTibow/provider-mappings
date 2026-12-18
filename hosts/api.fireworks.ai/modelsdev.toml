@@ -82,6 +82,10 @@ pin = "floating"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["accounts/fireworks/models/ultramarine-1-flash"]
+model = "paperinstruments/ultramarine-1-flash"
+pin = "pinned"
+
 ["accounts/fireworks/models/ultramarine-1-flash-us"]
 model = "paperinstruments/ultramarine-1-flash"
 pin = "pinned"

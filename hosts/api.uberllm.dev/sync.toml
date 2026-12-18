@@ -764,10 +764,6 @@ pin = "floating"
 model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 
-["qwen/qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
-pin = "pinned"
-
 ["qwen/qwen3-30b-a3b"]
 model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
@@ -822,6 +818,10 @@ pin = "pinned"
 
 ["qwen/qwen3.5-9b"]
 model = "qwen/qwen3.5-9b"
+pin = "pinned"
+
+["qwen/qwen3.5-flash"]
+model = "qwen/qwen3.5-flash-02-23"
 pin = "pinned"
 
 ["qwen/qwen3.6-27b"]

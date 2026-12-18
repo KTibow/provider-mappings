@@ -107,10 +107,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
-["deepseek-v4-1-flash-1214"]
-model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-
 ["deepseek-v4-1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -1145,6 +1141,18 @@ pin = "pinned"
 model = "bytedance/seedance-2.5"
 pin = "pinned"
 
+["seedance-2-6-image-to-video-basic"]
+model = "bytedance/seedance-2.6:image-to-video"
+pin = "pinned"
+
+["seedance-2-6-reference-to-video-basic"]
+model = "bytedance/seedance-2.6:reference-to-video"
+pin = "pinned"
+
+["seedance-2-6-text-to-video-basic"]
+model = "bytedance/seedance-2.6"
+pin = "pinned"
+
 ["seedream-v4-edit"]
 model = "bytedance-seed/seedream-4.5:edit"
 pin = "pinned"
@@ -1221,10 +1229,6 @@ pin = "pinned"
 model = "elevenlabs/eleven-turbo-v2.5"
 pin = "pinned"
 
-["tts-gemini-3-1-flash"]
-model = "google/gemini-3.1-flash-tts-preview"
-pin = "pinned"
-
 ["tts-inworld-1-5-max"]
 model = "inworld/inworld-tts-1.5-max"
 pin = "pinned"
@@ -1238,6 +1242,10 @@ model = "minimax/speech-02-hd"
 pin = "pinned"
 
 ["tts-orpheus"]
+model = "canopylabs/orpheus-3b-0.1-ft"
+pin = "pinned"
+
+["tts-orpheus-studio"]
 model = "canopylabs/orpheus-3b-0.1-ft"
 pin = "pinned"
 

@@ -499,10 +499,6 @@ pin = "pinned"
 model = "deepgram/nova-3"
 pin = "pinned"
 
-["deepseek/deepseek-chat"]
-model = "deepseek/deepseek-chat"
-pin = "pinned"
-
 ["deepseek/deepseek-chat-v3-0324"]
 model = "deepseek/deepseek-chat-v3-0324"
 pin = "pinned"
@@ -513,10 +509,6 @@ pin = "pinned"
 
 ["deepseek/deepseek-r1"]
 model = "deepseek/deepseek-r1"
-pin = "pinned"
-
-["deepseek/deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
 ["deepseek/deepseek-v4-flash-latest"]
@@ -730,6 +722,10 @@ pin = "pinned"
 ["google/gemini-flash-latest"]
 model = "~google/gemini-flash-latest"
 pin = "floating"
+
+["google/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
 
 ["google/gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"

@@ -3,7 +3,7 @@
 # and additions in manual.toml next to it.
 
 ["greenpt/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["greenpt/glm-5.3"]
@@ -12,6 +12,10 @@ pin = "pinned"
 
 ["greenpt/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["greenpt/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["regolo/apertus-70b"]
@@ -32,4 +36,8 @@ pin = "pinned"
 
 ["tinfoil/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["tinfoil/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
 pin = "pinned"

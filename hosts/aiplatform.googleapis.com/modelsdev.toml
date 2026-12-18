@@ -22,10 +22,6 @@ pin = "pinned"
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
-["claude-opus-4-1@20250805"]
-model = "anthropic/claude-opus-4.1"
-pin = "pinned"
-
 ["claude-opus-4-5@20251101"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
@@ -42,10 +38,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
 
-["claude-opus-4@20250514"]
-model = "anthropic/claude-opus-4-20250514"
-pin = "pinned"
-
 ["claude-opus-5-5@default"]
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
@@ -56,10 +48,6 @@ pin = "pinned"
 
 ["claude-sonnet-4-6@default"]
 model = "anthropic/claude-sonnet-4.6"
-pin = "pinned"
-
-["claude-sonnet-4@20250514"]
-model = "anthropic/claude-sonnet-4-20250514"
 pin = "pinned"
 
 ["claude-sonnet-5-5@default"]

@@ -327,6 +327,10 @@ pin = "pinned"
 model = "bytedance/seedance-2.5-flash"
 pin = "pinned"
 
+["bytedance/seedance-2.6"]
+model = "bytedance/seedance-2.6"
+pin = "pinned"
+
 ["bytedance/ui-tars-1.5-7b"]
 model = "bytedance/ui-tars-1.5-7b"
 pin = "pinned"
@@ -713,6 +717,10 @@ pin = "pinned"
 
 ["google/gemini-embedding-2-preview"]
 model = "google/gemini-embedding-2-preview"
+pin = "pinned"
+
+["google/gemini-helium"]
+model = "google/gemini-helium"
 pin = "pinned"
 
 ["google/gemini-nano-banana-2.1"]
@@ -1293,6 +1301,10 @@ pin = "pinned"
 
 ["nace-ai/drex-max-v2"]
 model = "nace-ai/drex-max-v2"
+pin = "pinned"
+
+["nex-agi/nex-ic"]
+model = "nex-agi/nex-ic"
 pin = "pinned"
 
 ["nousresearch/hermes-4-405b"]
@@ -2453,8 +2465,8 @@ pin = "floating"
 model = "~google/gemini-flash-latest"
 pin = "floating"
 
-["~google/gemini-hydrogen-latest"]
-model = "~google/gemini-hydrogen-latest"
+["~google/gemini-helium-latest"]
+model = "~google/gemini-helium-latest"
 pin = "floating"
 
 ["~google/gemini-neon-latest"]

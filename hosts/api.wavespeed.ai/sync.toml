@@ -199,6 +199,18 @@ pin = "pinned"
 model = "bytedance/seedance-2.5"
 pin = "pinned"
 
+["bytedance/seedance-2.6/image-to-video"]
+model = "bytedance/seedance-2.6:image-to-video"
+pin = "pinned"
+
+["bytedance/seedance-2.6/reference-to-video"]
+model = "bytedance/seedance-2.6:reference-to-video"
+pin = "pinned"
+
+["bytedance/seedance-2.6/text-to-video"]
+model = "bytedance/seedance-2.6"
+pin = "pinned"
+
 ["bytedance/seedance-v1.5-pro/image-to-video"]
 model = "bytedance/seedance-1.5-pro:image-to-video"
 pin = "pinned"

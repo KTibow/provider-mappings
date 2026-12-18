@@ -355,6 +355,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["google/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["google/gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
@@ -661,6 +665,10 @@ pin = "pinned"
 
 ["motif-technologies/motif-3"]
 model = "motif-technologies/motif-3"
+pin = "pinned"
+
+["nex-agi/nex-ic"]
+model = "nex-agi/nex-ic"
 pin = "pinned"
 
 ["nousresearch/hermes-4-405b"]
@@ -1238,11 +1246,6 @@ pin = "pinned"
 model = "scaledown/toolcall"
 pin = "pinned"
 
-["scaledown/toolcall-fast:free"]
-model = "scaledown/toolcall-fast"
-pin = "pinned"
-free = true
-
 ["scaledown/toolcall:free"]
 model = "scaledown/toolcall"
 pin = "pinned"
@@ -1449,11 +1452,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3-prime"
 pin = "pinned"
 
-["z-ai/glm-5.3:free"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-free = true
-
 ["z-ai/glm-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
@@ -1498,8 +1496,8 @@ pin = "floating"
 model = "~google/gemini-flash-latest"
 pin = "floating"
 
-["~google/gemini-hydrogen-latest"]
-model = "~google/gemini-hydrogen-latest"
+["~google/gemini-helium-latest"]
+model = "~google/gemini-helium-latest"
 pin = "floating"
 
 ["~google/gemini-neon-latest"]
@@ -1554,8 +1552,3 @@ pin = "floating"
 ["~z-ai/glm-latest"]
 model = "~z-ai/glm-latest"
 pin = "floating"
-
-["~z-ai/glm-latest:free"]
-model = "~z-ai/glm-latest"
-pin = "floating"
-free = true

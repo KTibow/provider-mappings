@@ -15,3 +15,12 @@ quant = "mxfp4"
 ["zai-org/GLM-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
+
+# ---------------------------------------------------------------------------
+# Rows below need a person to check them, so they are commented out.
+# Once verified, copy the row (uncommented) into manual.toml.
+
+# needs review: native id has "fast", which deepseek/deepseek-v4.1-flash-1214 lacks: a tier or variant, not the model itself
+# ["deepseek-v4.1-flash-1214-fast"]
+# model = "deepseek/deepseek-v4.1-flash-1214"
+# pin = "pinned"

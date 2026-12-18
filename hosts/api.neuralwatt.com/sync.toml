@@ -7,10 +7,6 @@
 model = "baseten/bison-1"
 pin = "pinned"
 
-["deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
 ["gemma-4-31b"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"

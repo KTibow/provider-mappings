@@ -3,7 +3,11 @@
 # and additions in manual.toml next to it.
 
 ["oathbreaker-deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["oathbreaker-deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["oathbreaker-glm-5.3"]

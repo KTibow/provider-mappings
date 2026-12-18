@@ -327,6 +327,16 @@
   "api.wavespeed.ai": "image,text>video",
   "fal.run": "image,text>video"
  },
+ "bytedance/seedance-2.6:image-to-video": {
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
+ "bytedance/seedance-2.6:reference-to-video": {
+  "api.venice.ai": "audio,image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
  "character-ai/ovi": {
   "api.wavespeed.ai": "text>video"
  },
@@ -810,7 +820,7 @@
   "api.abliteratedllm.dev": "image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.llmgateway.io": "text>text",
-  "api.logits.com": "image,text,video>text",
+  "api.logits.com": "file,image,text,video>text",
   "api.trustedrouter.com": "image,text>text",
   "api.uberllm.dev": "text>text",
   "api.venice.ai": "image,text>text",
@@ -1260,7 +1270,7 @@
   "api.trustedrouter.com": "text>text",
   "openrouter.ai": "audio,file,image,text,video>text"
  },
- "~google/gemini-hydrogen-latest": {
+ "~google/gemini-helium-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.orbio.so": "audio,file,image,text,video>text",
@@ -1416,7 +1426,7 @@
   "openrouter.ai": "image,text,video>text"
  },
  "~z-ai/glm-latest": {
-  "ai-gateway.kilo.ai": "text>text",
+  "ai-gateway.kilo.ai": "image,text,video>text",
   "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
   "api.thegrid.ai": "text>text",

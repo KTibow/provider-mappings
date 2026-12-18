@@ -162,10 +162,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
-["Qwen/Qwen3.8-Flash-Next"]
-model = "qwen/qwen3.8-flash-next"
-pin = "pinned"
-
 ["Qwen/Qwen4-35B-A3B"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
@@ -332,6 +328,14 @@ pin = "pinned"
 
 ["mistralai/Mistral-Large-4-1T-A52B"]
 model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
+["mistralai/NemoChonk-Flash-422B-A24B-Preview"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistralai/NemoChonk-Nano-95B-A7B-Preview"]
+model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
 ["moonshotai/Kimi-K2.5"]

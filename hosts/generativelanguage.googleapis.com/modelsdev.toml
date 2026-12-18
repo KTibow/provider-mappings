@@ -110,6 +110,10 @@ pin = "pinned"
 model = "google/gemini-embedding-2"
 pin = "pinned"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["gemini-pro-latest"]
 model = "~google/gemini-pro-latest"
 pin = "floating"

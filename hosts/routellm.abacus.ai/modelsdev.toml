@@ -18,6 +18,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
 
+["abacusai/Smaug-Flash"]
+model = "abacusai/smaug-flash"
+pin = "pinned"
+
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -128,6 +132,10 @@ pin = "pinned"
 
 ["gemini-3.8-flash"]
 model = "google/gemini-3.8-flash"
+pin = "pinned"
+
+["gemini-4-argon"]
+model = "google/gemini-4-argon"
 pin = "pinned"
 
 ["gemini-4-carbon"]

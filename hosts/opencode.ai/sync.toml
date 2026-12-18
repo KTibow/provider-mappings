@@ -323,6 +323,10 @@ free = true
 model = "typesafe/jev-1.14"
 pin = "pinned"
 
+["jev-1.16"]
+model = "typesafe/jev-1.16"
+pin = "pinned"
+
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

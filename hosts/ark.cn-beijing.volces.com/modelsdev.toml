@@ -2,6 +2,10 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["coze-2-2-turbo-261215"]
+model = "bytedance-seed/coze-2.2-turbo"
+pin = "pinned"
+
 ["deepseek-v4-1-flash-260910"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -82,6 +86,10 @@ pin = "pinned"
 model = "bytedance-seed/seed-2.1-pro"
 pin = "pinned"
 
+["doubao-seed-character-251128"]
+model = "bytedance-seed/seed-character-251128"
+pin = "pinned"
+
 ["doubao-seed-character-260628"]
 model = "bytedance-seed/seed-character"
 pin = "pinned"
@@ -120,10 +128,6 @@ pin = "pinned"
 
 ["kimi-k2.8-preview"]
 model = "moonshotai/kimi-k2.8-preview"
-pin = "pinned"
-
-["kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["kimi-k3-1-pro-261024"]

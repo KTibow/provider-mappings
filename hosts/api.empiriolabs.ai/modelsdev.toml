@@ -285,3 +285,7 @@ pin = "pinned"
 ["step-5"]
 model = "stepfun/step-5"
 pin = "pinned"
+
+["stepaudio-3-chat"]
+model = "stepfun/stepaudio-3-chat"
+pin = "pinned"

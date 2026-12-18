@@ -1,4 +1,7 @@
 {
+ "abacusai/smaug-flash": {
+  "routellm.abacus.ai": "text>text"
+ },
  "abliteration-ai/abliterated-model": {
   "api.abliteration.ai": "image,text>text",
   "nano-gpt.com": "image,text>text"
@@ -186,9 +189,6 @@
   "ai-gateway.helicone.ai": "image,text>text",
   "api.poe.com": "file,image,text>text"
  },
- "anthropic/claude-opus-4-20250514": {
-  "aiplatform.googleapis.com": "file,image,text>text"
- },
  "anthropic/claude-opus-4.8-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text"
  },
@@ -201,9 +201,6 @@
   "ai-gateway.helicone.ai": "image,text>text",
   "api.poe.com": "file,image,text>text",
   "opencode.ai": "file,image,text>text"
- },
- "anthropic/claude-sonnet-4-20250514": {
-  "aiplatform.googleapis.com": "file,image,text>text"
  },
  "arcee-ai/trinity-large-preview": {
   "opencode.ai": "text>text"
@@ -224,6 +221,9 @@
  },
  "baidu/cobuddy": {
   "api.novita.ai": "text>text"
+ },
+ "bytedance-seed/coze-2.2-turbo": {
+  "ark.cn-beijing.volces.com": "audio,file,image,text,video>text"
  },
  "bytedance-seed/seed-1-6": {
   "api.qnaigc.com": "image,text,video>text"
@@ -280,6 +280,9 @@
   "api.ofox.ai": "image,text,video>text",
   "ark.cn-beijing.volces.com": "file,image,text,video>text",
   "nano-gpt.com": "image,text>text"
+ },
+ "bytedance-seed/seed-character-251128": {
+  "ark.cn-beijing.volces.com": "text>text"
  },
  "bytedance-seed/seed-evolving": {
   "api.ofox.ai": "image,text,video>text",
@@ -573,6 +576,9 @@
  },
  "meituan/longcat-2.5-preview": {
   "opencode.ai": "image,text>text"
+ },
+ "meituan/longcat-2.6-flash-preview": {
+  "api.longcat.chat": "image,text,video>text"
  },
  "meragpt/restyler-1": {
   "meragpt.com": "text>text"
@@ -1115,6 +1121,11 @@
   "api.stepfun.ai": "audio,text>text",
   "api.stepfun.com": "audio,text>text"
  },
+ "stepfun/stepaudio-3-chat": {
+  "api.empiriolabs.ai": "audio,text>text",
+  "api.stepfun.ai": "audio,text>text",
+  "api.stepfun.com": "audio,text>text"
+ },
  "subquadratic/subq-savant-1.4": {
   "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text",
@@ -1324,6 +1335,10 @@
   "api.edenai.run": "audio,file,image,text,video>text",
   "api.orcarouter.ai": "audio,file,image,text,video>text",
   "nano-gpt.com": "audio,file,image,text,video>text",
+  "openrouter.ai": "audio,file,image,text,video>text"
+ },
+ "~google/gemini-helium-latest": {
+  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
   "openrouter.ai": "audio,file,image,text,video>text"
  },
  "~google/gemini-hydrogen-latest": {

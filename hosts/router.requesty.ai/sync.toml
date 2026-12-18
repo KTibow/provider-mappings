@@ -1817,6 +1817,7 @@ pin = "pinned"
 ["melious/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+quant = "fp8"
 
 ["melious/ergo-1.0"]
 model = "amazon/ergo-1.0"
@@ -2183,6 +2184,7 @@ pin = "pinned"
 ["sail/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+quant = "fp4"
 
 ["sail/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
@@ -2216,6 +2218,10 @@ pin = "pinned"
 
 ["scaleway/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["scaleway/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["scaleway/glm-5.2"]
@@ -2867,6 +2873,14 @@ pin = "pinned"
 
 ["vertex/gemini-4-neon@us"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["vertex/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
+["vertex/gemini-helium@us"]
+model = "google/gemini-helium"
 pin = "pinned"
 
 ["vertex/gemini-nano-banana-2.1"]

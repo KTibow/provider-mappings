@@ -1225,6 +1225,18 @@ pin = "pinned"
 model = "bytedance/seedance-2.5"
 pin = "pinned"
 
+["seedance-2-6-image-to-video-basic"]
+model = "bytedance/seedance-2.6:image-to-video"
+pin = "pinned"
+
+["seedance-2-6-reference-to-video-basic"]
+model = "bytedance/seedance-2.6:reference-to-video"
+pin = "pinned"
+
+["seedance-2-6-text-to-video-basic"]
+model = "bytedance/seedance-2.6"
+pin = "pinned"
+
 ["seedream-v4"]
 model = "bytedance-seed/seedream-4.5"
 pin = "pinned"
@@ -1305,10 +1317,6 @@ pin = "pinned"
 model = "elevenlabs/eleven-turbo-v2.5"
 pin = "pinned"
 
-["tts-gemini-3-1-flash"]
-model = "google/gemini-3.1-flash-tts-preview"
-pin = "pinned"
-
 ["tts-inworld-1-5-max"]
 model = "inworld/inworld-tts-1.5-max"
 pin = "pinned"
@@ -1322,6 +1330,10 @@ model = "minimax/speech-02-hd"
 pin = "pinned"
 
 ["tts-orpheus"]
+model = "canopylabs/orpheus-3b-0.1-ft"
+pin = "pinned"
+
+["tts-orpheus-studio"]
 model = "canopylabs/orpheus-3b-0.1-ft"
 pin = "pinned"
 

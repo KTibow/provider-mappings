@@ -311,6 +311,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["google/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["google/gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
@@ -600,6 +604,10 @@ pin = "pinned"
 
 ["motif-technologies/motif-3"]
 model = "motif-technologies/motif-3"
+pin = "pinned"
+
+["nex-agi/nex-ic"]
+model = "nex-agi/nex-ic"
 pin = "pinned"
 
 ["nousresearch/hermes-4-405b"]
@@ -1364,8 +1372,8 @@ pin = "floating"
 model = "~google/gemini-flash-latest"
 pin = "floating"
 
-["~google/gemini-hydrogen-latest"]
-model = "~google/gemini-hydrogen-latest"
+["~google/gemini-helium-latest"]
+model = "~google/gemini-helium-latest"
 pin = "floating"
 
 ["~google/gemini-neon-latest"]

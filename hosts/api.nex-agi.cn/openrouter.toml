@@ -12,6 +12,11 @@ model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 quant = "mxfp4"
 
+["nex-agi/Nex-IC"]
+model = "nex-agi/nex-ic"
+pin = "pinned"
+quant = "fp8"
+
 ["nex-agi/Nex-N2.5-Mini-paid"]
 model = "nex-agi/nex-n2.5-mini"
 pin = "pinned"

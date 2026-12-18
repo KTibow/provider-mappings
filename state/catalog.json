@@ -1274,6 +1274,19 @@
   ],
   "permaslug": "bytedance/seedance-2.5-flash-20261115"
  },
+ "bytedance/seedance-2.6": {
+  "input": [
+   "audio",
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "ByteDance: Seedance 2.6",
+  "output": [
+   "video"
+  ],
+  "permaslug": "bytedance/seedance-2.6-20261218"
+ },
  "bytedance/ui-tars-1.5-7b": {
   "hf": "ByteDance-Seed/UI-TARS-1.5-7B",
   "input": [
@@ -1706,8 +1719,8 @@
   ],
   "permaslug": "deepseek/deepseek-chat-v3",
   "price": {
-   "input": 0.32,
-   "output": 0.89
+   "input": 0.2574,
+   "output": 1.0287
   }
  },
  "deepseek/deepseek-chat-v3-0324": {
@@ -1930,8 +1943,8 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.15,
+   "cache_read": 0.0165,
+   "input": 0.034,
    "output": 0.6
   }
  },
@@ -2818,7 +2831,6 @@
   "permaslug": "google/gemini-4-neon-20261118",
   "price": {
    "cache_read": 0.15,
-   "cache_write": 0.08333333333,
    "input": 3,
    "output": 15
   }
@@ -2907,6 +2919,25 @@
   "price": {
    "input": 0.2,
    "output": 0
+  }
+ },
+ "google/gemini-helium": {
+  "input": [
+   "audio",
+   "file",
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "Google: Gemini Helium",
+  "output": [
+   "text"
+  ],
+  "permaslug": "google/gemini-helium-20261218",
+  "price": {
+   "cache_read": 0.075,
+   "input": 1.5,
+   "output": 7.5
   }
  },
  "google/gemini-nano-banana-2.1": {
@@ -3069,9 +3100,8 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.1,
-   "input": 0.1,
-   "output": 0.34
+   "input": 0.2,
+   "output": 0.4
   }
  },
  "google/lyria-3-clip-preview": {
@@ -3664,7 +3694,7 @@
   "input": [
    "text"
   ],
-  "name": "Levanto: Sage 2",
+  "name": "Levanto: Sage2",
   "output": [
    "decisions"
   ],
@@ -4038,9 +4068,9 @@
   ],
   "permaslug": "meta/muse-glimmer-30b-20260810",
   "price": {
-   "cache_read": 0.02,
-   "input": 0.13,
-   "output": 0.9
+   "cache_read": 0.04,
+   "input": 0.3,
+   "output": 1.2
   }
  },
  "meta/muse-image": {
@@ -4591,9 +4621,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -4741,6 +4771,7 @@
   }
  },
  "mistralai/mistral-5-flash": {
+  "hf": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
   "input": [
    "image",
    "text"
@@ -4757,6 +4788,7 @@
   }
  },
  "mistralai/mistral-5-nano": {
+  "hf": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
   "input": [
    "image",
    "text"
@@ -5606,6 +5638,23 @@
    "output": 0
   }
  },
+ "nex-agi/nex-ic": {
+  "hf": "nex-agi/Nex-IC",
+  "input": [
+   "image",
+   "text"
+  ],
+  "name": "Nex AGI: Nex-IC",
+  "output": [
+   "text"
+  ],
+  "permaslug": "nex-agi/nex-ic-20261217",
+  "price": {
+   "cache_read": 0.012,
+   "input": 0.6,
+   "output": 2.4
+  }
+ },
  "nex-agi/nex-n2.5-mini": {
   "delisted": "2026-11-30",
   "hf": "nex-agi/Nex-N2.5-mini",
@@ -5875,9 +5924,9 @@
   ],
   "permaslug": "nvidia/nemotron-3.5-lightning-20260807",
   "price": {
-   "cache_read": 0.006,
-   "input": 0.03,
-   "output": 0.15
+   "cache_read": 0.01,
+   "input": 0.02,
+   "output": 0.096
   }
  },
  "nvidia/nemotron-3.5-rerank-8b": {
@@ -8295,9 +8344,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.061,
-   "input": 0.067,
-   "output": 0.099
+   "cache_read": 0.038,
+   "input": 0.043,
+   "output": 0.063
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -10664,7 +10713,12 @@
   "floating": true,
   "name": "Google: Gemini Flash Latest"
  },
+ "~google/gemini-helium-latest": {
+  "floating": true,
+  "name": "Google: Gemini Helium Latest"
+ },
  "~google/gemini-hydrogen-latest": {
+  "delisted": "2026-12-18",
   "floating": true,
   "name": "Google: Gemini Hydrogen Latest"
  },
