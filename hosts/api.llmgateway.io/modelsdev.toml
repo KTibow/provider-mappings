@@ -2330,16 +2330,12 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
-["runware/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
-["runware/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
 ["runware/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["runware/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["runware/gemma-4-31b-it"]
@@ -2356,10 +2352,6 @@ pin = "pinned"
 
 ["runware/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["runware/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["runware/kimi-k3.1-pro"]

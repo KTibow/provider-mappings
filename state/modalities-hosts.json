@@ -183,8 +183,7 @@
   "api.uncensored.com": "text>text"
  },
  "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.vercel.sh": "file,image,text>text",
-  "api.uberllm.dev": "image,text>text"
+  "ai-gateway.vercel.sh": "file,image,text>text"
  },
  "anthropic/claude-opus-5-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text",
@@ -1418,7 +1417,7 @@
  },
  "~z-ai/glm-latest": {
   "ai-gateway.kilo.ai": "text>text",
-  "api.hubris.pw": "image,text,video>text",
+  "api.hubris.pw": "text>text",
   "api.orbio.so": "image,text,video>text",
   "api.thegrid.ai": "text>text",
   "openrouter.ai": "text>text"

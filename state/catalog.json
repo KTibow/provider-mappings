@@ -1706,8 +1706,8 @@
   ],
   "permaslug": "deepseek/deepseek-chat-v3",
   "price": {
-   "input": 0.2574,
-   "output": 1.0287
+   "input": 0.32,
+   "output": 0.89
   }
  },
  "deepseek/deepseek-chat-v3-0324": {
@@ -1783,9 +1783,9 @@
   ],
   "permaslug": "deepseek/deepseek-v3.2-20251201",
   "price": {
-   "cache_read": 0.028,
-   "input": 0.28,
-   "output": 0.42
+   "cache_read": 0.13,
+   "input": 0.26,
+   "output": 0.38
   }
  },
  "deepseek/deepseek-v3.2-exp": {
@@ -1864,8 +1864,8 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.84347,
-   "output": 1.5381
+   "input": 0.888188,
+   "output": 1.5082
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1879,9 +1879,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.022,
-   "input": 0.66,
-   "output": 1.98
+   "cache_read": 0.044,
+   "input": 1.32,
+   "output": 3.96
   }
  },
  "deepseek/deepseek-v4.1-flash": {
@@ -4593,9 +4593,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -8297,9 +8297,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.072,
-   "input": 0.08,
-   "output": 0.118
+   "cache_read": 0.0765,
+   "input": 0.085,
+   "output": 0.125
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -8381,9 +8381,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.108,
-   "input": 0.12,
-   "output": 0.9
+   "cache_read": 0.105,
+   "input": 0.117,
+   "output": 0.878
   }
  },
  "qwen/qwen3.6-flash": {
@@ -8500,9 +8500,9 @@
   ],
   "permaslug": "qwen/qwen3.8-27b-20260814",
   "price": {
-   "cache_read": 0.018,
-   "input": 0.04,
-   "output": 1.35
+   "cache_read": 0.1,
+   "input": 0.45,
+   "output": 3
   }
  },
  "qwen/qwen3.8-flash": {
@@ -9751,9 +9751,9 @@
   ],
   "permaslug": "thinkingmachines/inkling-2-mini-20261120",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.012,
+   "input": 0.06,
+   "output": 0.24
   }
  },
  "thinkingmachines/inkling-2-small": {
@@ -10423,9 +10423,9 @@
   ],
   "permaslug": "z-ai/glm-4.7-20251222",
   "price": {
-   "cache_read": 0.08,
-   "input": 0.4,
-   "output": 1.75
+   "cache_read": 0.11,
+   "input": 0.6,
+   "output": 2.2
   }
  },
  "z-ai/glm-4.7-flash": {

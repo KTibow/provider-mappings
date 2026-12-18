@@ -10,8 +10,20 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["meta-models/Muse-Glimmer-30B"]
 model = "meta/muse-glimmer-30b"
+pin = "pinned"
+
+["moonshotai/Kimi-K3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["reflection/Beam-1.0-501B-A23B"]
+model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
 ["zai-org/GLM-5.3"]

@@ -341,6 +341,10 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
+["Hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+
 ["Inkling 2 Mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"

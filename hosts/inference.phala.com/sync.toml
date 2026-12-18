@@ -110,7 +110,7 @@ pin = "pinned"
 ["z-ai/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
-quant = "fp8"
+quant = "nvfp4"
 
 ["z-ai/glm-5.3"]
 model = "z-ai/glm-5.3"
@@ -119,9 +119,7 @@ pin = "pinned"
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
-quant = "nvfp4"
 
 ["z-ai/glm-flash-latest"]
 model = "~z-ai/glm-flash-latest"
 pin = "floating"
-quant = "nvfp4"

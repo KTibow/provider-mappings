@@ -3,8 +3,32 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["all-minilm-l12-v2"]
+model = "sentence-transformers/all-minilm-l12-v2"
+pin = "pinned"
+
+["all-minilm-l6-v2"]
+model = "sentence-transformers/all-minilm-l6-v2"
+pin = "pinned"
+
+["all-mpnet-base-v2"]
+model = "sentence-transformers/all-mpnet-base-v2"
+pin = "pinned"
+
 ["beam-1.0-501b-a23b"]
 model = "reflection/beam-1.0-501b-a23b"
+pin = "pinned"
+
+["bge-base-en-v1.5"]
+model = "baai/bge-base-en-v1.5"
+pin = "pinned"
+
+["bge-large-en-v1.5"]
+model = "baai/bge-large-en-v1.5"
+pin = "pinned"
+
+["bge-m3"]
+model = "baai/bge-m3"
 pin = "pinned"
 
 ["claude-fable-5"]
@@ -139,6 +163,26 @@ pin = "pinned"
 model = "baseten/elephant-1"
 pin = "pinned"
 
+["embed-english-v3.0"]
+model = "cohere/embed-english-v3.0"
+pin = "pinned"
+
+["embed-multilingual-v3.0"]
+model = "cohere/embed-multilingual-v3.0"
+pin = "pinned"
+
+["embed-v4.0"]
+model = "cohere/embed-v4"
+pin = "pinned"
+
+["embed-v5.0-fast"]
+model = "cohere/embed-5-fast"
+pin = "pinned"
+
+["embed-v5.0-pro"]
+model = "cohere/embed-5-pro"
+pin = "pinned"
+
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -205,6 +249,14 @@ pin = "pinned"
 
 ["gemini-decision-1"]
 model = "google/gemini-decision-1"
+pin = "pinned"
+
+["gemini-embedding-001"]
+model = "google/gemini-embedding-001"
+pin = "pinned"
+
+["gemini-embedding-2"]
+model = "google/gemini-embedding-2"
 pin = "pinned"
 
 ["gemma-4-31b"]
@@ -411,6 +463,14 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
+["gte-base"]
+model = "thenlper/gte-base"
+pin = "pinned"
+
+["gte-large"]
+model = "thenlper/gte-large"
+pin = "pinned"
+
 ["hy3"]
 model = "tencent/hy3"
 pin = "pinned"
@@ -433,6 +493,10 @@ pin = "pinned"
 
 ["jev-1.14.0"]
 model = "typesafe/jev-1.14"
+pin = "pinned"
+
+["jev-1.16.0"]
+model = "typesafe/jev-1.16"
 pin = "pinned"
 
 ["kimi-k2-5"]
@@ -539,6 +603,10 @@ pin = "pinned"
 model = "mistralai/mistral-nemo"
 pin = "pinned"
 
+["multi-qa-mpnet-base-dot-v1"]
+model = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
+pin = "pinned"
+
 ["muse-ember"]
 model = "meta/muse-ember"
 pin = "pinned"
@@ -575,8 +643,20 @@ pin = "pinned"
 model = "meta/muse-wonder"
 pin = "pinned"
 
+["nemotron-3-embed-1b"]
+model = "nvidia/nemotron-3-embed-1b"
+pin = "pinned"
+
 ["nemotron-3-ultra-nvfp4"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+
+["nemotron-3.5-embed-1b"]
+model = "nvidia/nemotron-3.5-embed-1b"
+pin = "pinned"
+
+["nemotron-3.5-embed-8b"]
+model = "nvidia/nemotron-3.5-embed-8b"
 pin = "pinned"
 
 ["nemotron-3.5-super-vl"]
@@ -599,6 +679,10 @@ pin = "pinned"
 model = "writer/palmyra-x5"
 pin = "pinned"
 
+["paraphrase-minilm-l6-v2"]
+model = "sentence-transformers/paraphrase-minilm-l6-v2"
+pin = "pinned"
+
 ["qwen-plus"]
 model = "qwen/qwen-plus"
 pin = "pinned"
@@ -617,6 +701,14 @@ pin = "pinned"
 
 ["qwen3-coder-next"]
 model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
+["qwen3-embedding-4b"]
+model = "qwen/qwen3-embedding-4b"
+pin = "pinned"
+
+["qwen3-embedding-8b"]
+model = "qwen/qwen3-embedding-8b"
 pin = "pinned"
 
 ["qwen3.5-122b-a10b"]
@@ -701,4 +793,20 @@ pin = "pinned"
 
 ["step-3-7-flash"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["text-embedding-3-large"]
+model = "openai/text-embedding-3-large"
+pin = "pinned"
+
+["text-embedding-3-small"]
+model = "openai/text-embedding-3-small"
+pin = "pinned"
+
+["text-embedding-ada-002"]
+model = "openai/text-embedding-ada-002"
+pin = "pinned"
+
+["titan-embed-text-v2"]
+model = "amazon/titan-embed-text-v2"
 pin = "pinned"

@@ -7,7 +7,7 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp8"
 
-["glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
-quant = "bf16"
+quant = "fp8"

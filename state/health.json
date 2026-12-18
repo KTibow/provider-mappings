@@ -1,6 +1,6 @@
 {
  "api.aile.sh": {
-  "error": "list shrank to 293 entries (had 850 mapped rows)",
+  "error": "list shrank to 318 entries (had 850 mapped rows)",
   "failing_since": "2026-12-06"
  },
  "api.blazeapi.org": {
@@ -10,6 +10,10 @@
  "api.tryaiflow.io": {
   "error": "GET https://api.tryaiflow.io/v1/models -> HTTP 403: Forbidden",
   "failing_since": "2026-12-09"
+ },
+ "apihub.agnes-ai.com": {
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 202612180224255433956469pGGkr8I)\",\"type\":\"AgnesAI_error\"}}",
+  "failing_since": "2026-12-18"
  },
  "gateway.dothoosh.com": {
   "error": "fetch failed",
