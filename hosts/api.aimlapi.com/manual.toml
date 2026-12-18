@@ -1,0 +1,9 @@
+# Hand-maintained mappings for api.aimlapi.com; highest precedence.
+#
+# "deepseek/deepseek-chat" is not DeepSeek V3 here. The host's /models names it
+# "DeepSeek Chat (V4.1 Flash)": "DeepSeek retired the standalone model behind it
+# and routes the id to its current Flash build" (checked 2026-12-18). DeepSeek's
+# current Flash build is V4.1 Flash 1214. Repin when DeepSeek ships a newer one.
+
+["deepseek/deepseek-chat"]
+model = "deepseek/deepseek-v4.1-flash-1214"

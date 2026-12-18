@@ -10,12 +10,14 @@ import { execFileSync } from 'node:child_process'
 import { parseArgs } from 'node:util'
 import { ROOT } from './lib/paths.ts'
 import { byKey, sameRow, type Row } from './lib/rows.ts'
-import { gitTree, loadHostFiles, merge, workTree } from './lib/store.ts'
+import { readCatalogFile } from './lib/models.ts'
+import { catalogDates, gitTree, loadHostFiles, merge, workTree } from './lib/store.ts'
 
 const { values: args } = parseArgs({ options: { base: { type: 'string', default: 'HEAD' } } })
 const base = gitTree(args.base!)
-const before = base ? merge(loadHostFiles(base).files).rows : new Map()
-const after = merge(loadHostFiles(workTree).files).rows
+const dates = catalogDates(readCatalogFile())
+const before = base ? merge(loadHostFiles(base).files, dates).rows : new Map()
+const after = merge(loadHostFiles(workTree).files, dates).rows
 
 type Delta = { added: number; removed: number; changed: number }
 const perHost = new Map<string, Delta>()

@@ -21,7 +21,7 @@ import { byKey, readRowsFile, stableJson } from './lib/rows.ts'
 import { allClaims, readLists, readPrices, readReports, readState, type Conflict, type PriceRef } from './lib/state.ts'
 import { decode, modalities, operationModalities, vote, type Modalities } from './lib/modalities.ts'
 import hostConfig from './sync/host-config.ts'
-import { loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
+import { catalogDates, loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
 
 export interface BuildOutput {
   modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true; mode?: string; main?: string }>>
@@ -98,7 +98,7 @@ export const SCHEMA_VERSION = 1
 
 export function build(files: HostFiles): BuildOutput {
   const aliases = loadAliases()
-  const { rows, conflicts } = merge(files)
+  const { rows, conflicts } = merge(files, catalogDates(readCatalog()))
   // Rows written before OpenRouter renamed a model (or before model-aliases.toml
   // merged two ids) are published under the current id.
   const current = Registry.load(readCatalog())
@@ -127,7 +127,9 @@ export function build(files: HostFiles): BuildOutput {
       }
     }
 
-  for (const source of ['openrouter', 'modelsdev']) conflicts.push(...readState(source).conflicts)
+  // A sync's own conflict (several OpenRouter models list one id) is settled once a
+  // person maps the id.
+  for (const source of ['openrouter', 'modelsdev']) conflicts.push(...readState(source).conflicts.filter((c) => rows.get(c.host)?.get(c.id)?.source !== 'manual'))
   conflicts.sort((a, b) => byKey(a.host, b.host) || byKey(a.id, b.id))
 
   const needsReview: BuildOutput['needsReview'] = []

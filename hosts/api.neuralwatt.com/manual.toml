@@ -1,0 +1,8 @@
+# Hand-maintained mappings for api.neuralwatt.com; highest precedence.
+#
+# The host's /v1/models gives each id's huggingface_id in its metadata:
+# "deepseek-v4.1-flash" is deepseek-ai/DeepSeek-V4.1-Flash-1214 (checked 2026-12-18).
+# The 1017 checkpoint is its own id, "deepseek-ai/DeepSeek-V4.1-Flash-kestrel-1017".
+
+["deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash-1214"

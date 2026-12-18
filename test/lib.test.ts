@@ -5,8 +5,9 @@ import { nextCursor, nextPage } from '../lib/hostsync.ts'
 import { categoryModalities } from '../lib/modalities.ts'
 import { parseBaseUrl } from '../lib/host.ts'
 import { formatRows, guessPin, readRowsText, type Row, type RowsFile } from '../lib/rows.ts'
-import { formatServed, mainIds, merge, readServedText, undatedAlias, type HostFiles } from '../lib/store.ts'
+import { catalogDates, formatServed, mainIds, merge, readServedText, undatedAlias, type HostFiles } from '../lib/store.ts'
 import { mapEntries } from '../sync/hosts.ts'
+import type { Source } from '../lib/paths.ts'
 
 test('short names and the registry', () => {
   assert.equal(shortName('moonshotai/Kimi-K3'), 'kimi-k3')
@@ -233,6 +234,36 @@ test('a floating row takes its current checkpoint from lower sources, without a 
   assert.equal(r.current, 'deepseek/deepseek-v4.1-flash-1017') // highest lower source
   assert.equal(conflicts.length, 1) // models.dev still disagrees with OpenRouter about which checkpoint
   assert.deepEqual(conflicts[0]!.others, [{ source: 'modelsdev', model: 'deepseek/deepseek-v4.1-flash' }])
+})
+
+test('the newest checkpoint of a model wins a conflict, except over a person', () => {
+  const rows = (o: Record<string, string>): RowsFile => ({ rows: new Map(Object.entries(o).map(([k, model]) => [k, { model, pin: 'pinned' as const }])), review: new Map() })
+  const dates = catalogDates({
+    'deepseek/deepseek-v4-pro': { permaslug: 'deepseek/deepseek-v4-pro-20260423' },
+    'deepseek/deepseek-v4-pro-0813': { permaslug: 'deepseek/deepseek-v4-pro-20260813' },
+    'ling/ling-3.1-flash': { permaslug: 'ling/ling-3.1-flash-20261002' },
+    'openai/gpt-4o-mini': { permaslug: 'openai/gpt-4o-mini' },
+  })
+  assert.equal(dates('ling/ling-3.1-flash-1019'), '20261019') // year from the undated checkpoint
+  assert.equal(dates('openai/gpt-4o-mini-2024-07-18'), '20240718')
+  assert.equal(dates('mistralai/mistral-large-2407'), undefined) // not a month and day
+  const files: HostFiles = new Map([['h', new Map<Source, RowsFile>([
+    ['sync', rows({ pro: 'deepseek/deepseek-v4-pro', ling: 'ling/ling-3.1-flash', mini: 'openai/gpt-4o-mini-2024-07-18', other: 'deepseek/deepseek-v4-pro' })],
+    ['modelsdev', rows({ pro: 'deepseek/deepseek-v4-pro-0813', ling: 'ling/ling-3.1-flash-1019', mini: 'openai/gpt-4o-mini', other: 'deepseek/deepseek-v4-flash-0731' })],
+  ])], ['p', new Map<Source, RowsFile>([
+    ['manual', rows({ pro: 'deepseek/deepseek-v4-pro' })],
+    ['modelsdev', rows({ pro: 'deepseek/deepseek-v4-pro-0813' })],
+  ])]])
+  const { rows: merged, conflicts } = merge(files, dates)
+  const h = merged.get('h')!
+  assert.deepEqual([h.get('pro')!.model, h.get('pro')!.source], ['deepseek/deepseek-v4-pro-0813', 'modelsdev'])
+  assert.equal(h.get('ling')!.model, 'ling/ling-3.1-flash-1019')
+  assert.equal(h.get('mini')!.model, 'openai/gpt-4o-mini-2024-07-18') // the undated one's date isn't known
+  assert.equal(h.get('other')!.model, 'deepseek/deepseek-v4-pro') // another model: precedence
+  assert.equal(merged.get('p')!.get('pro')!.model, 'deepseek/deepseek-v4-pro')
+  // Still listed as conflicts, saying why the chosen row isn't the top source.
+  assert.deepEqual(conflicts.find((c) => c.host === 'h' && c.id === 'pro'), { host: 'h', id: 'pro', chosen: { source: 'modelsdev', model: 'deepseek/deepseek-v4-pro-0813', note: 'newest checkpoint' }, others: [{ source: 'sync', model: 'deepseek/deepseek-v4-pro' }] })
+  assert.equal(conflicts.length, 5)
 })
 
 test('catalog: a variant-only OpenRouter id becomes its plain id', () => {

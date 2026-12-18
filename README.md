@@ -182,8 +182,15 @@ host sync also prunes `served.txt`, an input, of ids a host's list supersedes; s
 below.) For each
 (host, native id), the highest-precedence source wins. The host sync doesn't map an
 id that `manual.toml` or OpenRouter already maps on that host, so in practice
-OpenRouter's endpoint data comes before matching on a host's list. When sources disagree on the
-model id, the disagreement is listed in `conflicts.json`.
+OpenRouter's endpoint data comes before matching on a host's list. One exception:
+when a lower source names a newer checkpoint of the same model (models.dev's
+`deepseek-v4-pro-0813` for a host's `deepseek-v4-pro`, which OpenRouter's permaslug
+dates 0423), the newest wins, unless a person mapped the id. Hosts repoint undated
+names forward and catalogs lag, and getting an older model by mistake is worse than
+a newer one. Checkpoint dates come from OpenRouter's permaslugs, else from the id.
+When sources disagree on the model id, the disagreement is listed in
+`conflicts.json`, with `"note": "newest checkpoint"` on the chosen row when this
+rule picked it.
 
 A row looks like this:
 

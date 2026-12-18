@@ -106,14 +106,63 @@ export function formatServed(header: string[], ids: Iterable<string>): string {
   return [...header.map((l) => (l ? `# ${l}` : '#')), ...[...new Set(ids)].sort(byKey)].join('\n') + '\n'
 }
 
-/** The merged view: per host, per native id, the row from the highest-precedence source. */
+/**
+ * The merged view: per host, per native id, the row from the highest-precedence
+ * source, except that a newer checkpoint of the same model wins (see newest).
+ */
 export type MergedRow = Row & { source: Source; current?: string }
 export interface Merged {
   rows: Map<string, Map<string, MergedRow>>
   conflicts: Conflict[]
 }
 
-export function merge(files: HostFiles): Merged {
+/** A model's checkpoint date, YYYYMMDD, when known. */
+export type DateOf = (model: string) => string | undefined
+
+const DATE_SUFFIX = /-(\d{4}-\d{2}-\d{2}|\d{8}|\d{4})$/
+
+/** The model id without its checkpoint date: "deepseek/deepseek-v4-pro-0813" -> "deepseek/deepseek-v4-pro". */
+export const undated = (model: string) => model.replace(DATE_SUFFIX, '')
+
+/**
+ * Checkpoint dates from OpenRouter's permaslugs ("deepseek/deepseek-v4-pro" is
+ * "…-20260423"), else from the id itself: "-2024-07-18", "-20240718", or "-0813"
+ * with the year of the undated model's checkpoint. A four-digit suffix that is not
+ * a month and day ("mistral-large-2407") is no date.
+ */
+export function catalogDates(catalog: Record<string, { permaslug?: string }>): DateOf {
+  const own = (m: string) => catalog[m]?.permaslug?.match(/-(\d{8})$/)?.[1]
+  return (model) => {
+    if (own(model)) return own(model)
+    const d = model.match(DATE_SUFFIX)?.[1]?.replace(/-/g, '')
+    if (!d) return undefined
+    if (d.length === 8) return d
+    const [mm, dd] = [+d.slice(0, 2), +d.slice(2)]
+    const year = own(undated(model))?.slice(0, 4)
+    return year && mm >= 1 && mm <= 12 && dd >= 1 && dd <= 31 ? year + d : undefined
+  }
+}
+
+/**
+ * Of the rows naming checkpoints of the same model as `top`, the newest. A host
+ * that repoints an undated name moves forward, catalogs lag behind it, and serving
+ * someone an older model by mistake is worse than a newer one. Rows whose date
+ * isn't known don't count; when `top`'s isn't known, `top` stays.
+ */
+export function newest(top: MergedRow, rows: MergedRow[], dateOf: DateOf): MergedRow {
+  const top_d = dateOf(top.model)
+  if (!top_d) return top
+  let best = top
+  let best_d = top_d
+  for (const r of rows) {
+    if (r.model.startsWith('~') || undated(r.model) !== undated(top.model)) continue
+    const d = dateOf(r.model)
+    if (d && d > best_d) [best, best_d] = [r, d]
+  }
+  return best
+}
+
+export function merge(files: HostFiles, dateOf?: DateOf): Merged {
   const rows: Merged['rows'] = new Map()
   const conflicts: Conflict[] = []
   for (const host of [...files.keys()].sort(byKey)) {
@@ -126,18 +175,24 @@ export function merge(files: HostFiles): Merged {
         const r = bySource.get(s)?.rows.get(id)
         return r ? [{ ...r, source: s }] : []
       })
-      const top: MergedRow = found[0]!
+      let top: MergedRow = found[0]!
       // A floating row ("deepseek-flash" -> "~deepseek/deepseek-flash-latest")
       // takes what it serves today from the highest lower source that names a
-      // fixed model for the same id (OpenRouter, models.dev). That is not a
-      // disagreement, so it is not a conflict.
+      // fixed model for the same id (OpenRouter, models.dev), or a newer
+      // checkpoint of it another names. That is not a disagreement, so it is not
+      // a conflict.
       if (top.pin === 'floating') {
-        const now = found.slice(1).find((r) => !r.model.startsWith('~'))?.model
+        const fixed = found.slice(1).filter((r) => !r.model.startsWith('~'))
+        const now = fixed[0] && (dateOf ? newest(fixed[0], fixed, dateOf) : fixed[0]).model
         if (now) top.current = now
+      } else if (dateOf && top.source !== 'manual') {
+        // A person's row is never overruled.
+        const pick = newest(top, found, dateOf)
+        if (pick !== top) top = { ...top, model: pick.model, source: pick.source }
       }
       out.set(id, top)
-      const others = found.slice(1).filter((r) => r.model !== top.model && r.model !== top.current)
-      if (others.length) conflicts.push({ host, id, chosen: { source: top.source, model: top.model }, others: others.map((o) => ({ source: o.source, model: o.model })) })
+      const others = found.filter((r) => r.source !== top.source && r.model !== top.model && r.model !== top.current)
+      if (others.length) conflicts.push({ host, id, chosen: { source: top.source, model: top.model, ...(top.source !== found[0]!.source ? { note: 'newest checkpoint' } : {}) }, others: others.map((o) => ({ source: o.source, model: o.model })) })
     }
     if (out.size) rows.set(host, out)
   }
