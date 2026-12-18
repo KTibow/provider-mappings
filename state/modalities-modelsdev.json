@@ -1367,7 +1367,7 @@
  },
  "~openai/gpt-astra-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text>text",
-  "api.edenai.run": "audio,file,image,text>text",
+  "api.edenai.run": "audio,file,image,text,video>text",
   "openrouter.ai": "audio,file,image,text>text"
  },
  "~openai/gpt-luna-latest": {

@@ -1153,12 +1153,8 @@ pin = "pinned"
 model = "respan/span-02"
 pin = "pinned"
 
-["ricursiveai/ripple-65b-preview"]
-model = "ricursiveai/ripple-65b-preview"
-pin = "pinned"
-
-["sakana/fugu-max"]
-model = "sakana/fugu-max"
+["sakana/fugu-ultra"]
+model = "sakana/fugu-ultra"
 pin = "pinned"
 
 ["scaledown/classify-1"]

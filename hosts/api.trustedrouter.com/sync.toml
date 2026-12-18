@@ -943,10 +943,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k2"
 pin = "pinned"
 
-["moonshotai/kimi-k2-instruct-0905"]
-model = "moonshotai/kimi-k2-0905"
-pin = "pinned"
-
 ["moonshotai/kimi-k2-thinking"]
 model = "moonshotai/kimi-k2-thinking"
 pin = "pinned"
@@ -1691,6 +1687,10 @@ pin = "pinned"
 model = "sesame/csm-1b"
 pin = "pinned"
 
+["stepfun-ai/step-5-preview"]
+model = "stepfun/step-5-preview"
+pin = "pinned"
+
 ["stepfun/step-3.5-flash"]
 model = "stepfun/step-3.5-flash"
 pin = "pinned"
@@ -1861,10 +1861,6 @@ pin = "pinned"
 
 ["x-ai/grok-voice-tts-1.0"]
 model = "x-ai/grok-voice-tts-1.0"
-pin = "pinned"
-
-["xiaomi/mimo-v2.5"]
-model = "xiaomi/mimo-v2.5"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash"]

@@ -811,6 +811,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["openrouter/deepseek/deepseek-v4.1-flash-1214:tee"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["openrouter/elevenlabs/eleven-flash-v2"]
 model = "elevenlabs/eleven-flash-v2"
 pin = "pinned"
@@ -1333,6 +1337,14 @@ pin = "pinned"
 
 ["openrouter/mistralai/ministral-8b-2512"]
 model = "mistralai/ministral-8b-2512"
+pin = "pinned"
+
+["openrouter/mistralai/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["openrouter/mistralai/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
 ["openrouter/mistralai/mistral-embed-2312"]
@@ -2053,10 +2065,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
-["openrouter/qwen/qwen3.8-flash-next"]
-model = "qwen/qwen3.8-flash-next"
-pin = "pinned"
-
 ["openrouter/qwen/qwen3.8-max-0902"]
 model = "qwen/qwen3.8-max-0902"
 pin = "pinned"
@@ -2355,10 +2363,6 @@ pin = "pinned"
 
 ["openrouter/upstage/solar-mini-4-5"]
 model = "upstage/solar-mini-4-5"
-pin = "pinned"
-
-["openrouter/upstage/solar-pro-4-contributor"]
-model = "upstage/solar-pro-4-contributor"
 pin = "pinned"
 
 ["openrouter/upstage/solar-pro4"]

@@ -858,6 +858,10 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["deepinfra/mistral-nemo"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
 ["deepinfra/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
@@ -1746,6 +1750,14 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
+["mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistral-large-2512"]
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
@@ -1760,6 +1772,10 @@ pin = "floating"
 
 ["mistral-medium-3-5"]
 model = "mistralai/mistral-medium-3-5"
+pin = "pinned"
+
+["mistral-nemo"]
+model = "mistralai/mistral-nemo"
 pin = "pinned"
 
 ["mistral-small-2506"]
@@ -1804,6 +1820,14 @@ pin = "pinned"
 
 ["mistral/ministral-8b-2512"]
 model = "mistralai/ministral-8b-2512"
+pin = "pinned"
+
+["mistral/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
 ["mistral/mistral-large-2512"]
@@ -2286,6 +2310,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["reka-ai/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["reka-ai/ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -2376,10 +2404,6 @@ pin = "pinned"
 
 ["sakana/sakana-namazu"]
 model = "sakana/sakana-namazu"
-pin = "pinned"
-
-["sciforium/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["scx-ai-gp/deepseek-v4.1-flash"]

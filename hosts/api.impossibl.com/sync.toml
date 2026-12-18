@@ -271,6 +271,10 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
+["mistral/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistral/mistral-large-3"]
 model = "mistralai/mistral-large-2512"
 pin = "pinned"

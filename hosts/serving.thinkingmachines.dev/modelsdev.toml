@@ -14,6 +14,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144:serving"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["thinkingmachines/Inkling-2-Mini:peft:262144:serving"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"

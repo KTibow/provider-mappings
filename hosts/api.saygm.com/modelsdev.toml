@@ -70,7 +70,15 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214-tee"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["ergo-1.0-tee"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
@@ -124,6 +132,10 @@ pin = "pinned"
 
 ["gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+
+["gemma-4-26b-a4b-it-tee"]
+model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
 ["glm-5.1-tee"]
@@ -236,6 +248,10 @@ pin = "pinned"
 
 ["o3"]
 model = "openai/o3"
+pin = "pinned"
+
+["qwen3.5-27b-tee"]
+model = "qwen/qwen3.5-27b"
 pin = "pinned"
 
 ["qwen3.6-27b-tee"]

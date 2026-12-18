@@ -21,6 +21,7 @@
       "callstack/apex",
       "deepseek/deepseek-v4.1-flash-1017-fast",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
+      "deepseek/deepseek-v4.1-flash-1214-fast",
       "deepseek/deepseek-v4.1-flash-fast",
       "google/gemini-4-neon-fast",
       "humansand/ampersand-v0.1",
@@ -100,6 +101,7 @@
       "callstack/apex",
       "deepseek/deepseek-v4.1-flash-1017-fast",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
+      "deepseek/deepseek-v4.1-flash-1214-fast",
       "deepseek/deepseek-v4.1-flash-fast",
       "google/gemini-4-neon-fast",
       "humansand/ampersand-v0.1",
@@ -303,6 +305,7 @@
       "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
       "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
       "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot",
       "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
       "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
       "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
@@ -412,6 +415,7 @@
       "moonshot/kimi-k3.1-pro-highspeed",
       "morph/deepseek-v4.1-flash-1214-abliterated",
       "qwen-plus-latest",
+      "reka-ai/deepseek-v4.1-flash-latest",
       "runpod/kimi-k3.1-pro-highspeed",
       "runware/deepseek-v4.1-flash-latest",
       "scx-ai-gp/deepseek-v4.1-flash-latest",
@@ -629,7 +633,8 @@
     ],
     "api.together.xyz": [
       "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
-      "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot"
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot"
     ],
     "api.tokenfactory.nebius.com": [
       "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast"
@@ -852,7 +857,6 @@
       "anthropic/claude-opus-4.6:thinking:max",
       "anthropic/claude-opus-latest",
       "anthropic/claude-sonnet-latest",
-      "astorias/kimi-k3.1-pro-uncensored:non-zdr",
       "auto-model",
       "auto-model-basic",
       "auto-model-premium",
@@ -963,7 +967,6 @@
       "routerhub/glm-5.3-flash-uncensored-roleplay",
       "routerhub/qwen4-abliterated",
       "routerhub/qwen4-uncensored-roleplay",
-      "sakana/fugu-ultra-v1.1",
       "shisa-ai/shisa-v2-llama3.3-70b",
       "shisa-ai/shisa-v2.1-llama3.3-70b",
       "sicariussicariistuff/assistant-pepe-32b",

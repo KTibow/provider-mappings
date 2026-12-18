@@ -1417,7 +1417,7 @@
  },
  "~z-ai/glm-latest": {
   "ai-gateway.kilo.ai": "text>text",
-  "api.hubris.pw": "text>text",
+  "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
   "api.thegrid.ai": "text>text",
   "openrouter.ai": "text>text"

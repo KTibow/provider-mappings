@@ -19,6 +19,10 @@ pin = "pinned"
 model = "abliteration-ai/abliterated-model-large-v2"
 pin = "pinned"
 
+["aion-2.0"]
+model = "aion-labs/aion-2.0"
+pin = "pinned"
+
 ["aion-3.0"]
 model = "aion-labs/aion-3.0"
 pin = "pinned"
@@ -37,6 +41,10 @@ pin = "pinned"
 
 ["aion-rp-llama-3.1-8b"]
 model = "aion-labs/aion-rp-llama-3.1-8b"
+pin = "pinned"
+
+["beam-1.0-501b-a23b"]
+model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
 ["claude-fable-5"]
@@ -103,6 +111,14 @@ pin = "pinned"
 model = "mistralai/codestral-2508"
 pin = "pinned"
 
+["command-a"]
+model = "cohere/command-a"
+pin = "pinned"
+
+["command-r-08-2024"]
+model = "cohere/command-r-08-2024"
+pin = "pinned"
+
 ["command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -113,6 +129,10 @@ pin = "pinned"
 
 ["deepseek-r1"]
 model = "deepseek/deepseek-r1"
+pin = "pinned"
+
+["deepseek-r1t2-chimera"]
+model = "tngtech/deepseek-r1t2-chimera"
 pin = "pinned"
 
 ["deepseek-v3"]
@@ -183,6 +203,10 @@ pin = "pinned"
 model = "mistralai/devstral-2512"
 pin = "pinned"
 
+["ember-1"]
+model = "fireworks/ember-1"
+pin = "pinned"
+
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -193,6 +217,10 @@ pin = "pinned"
 
 ["ernie-light-dt-1.0-intl"]
 model = "baidu/ernie-light-dt-1.0-intl"
+pin = "pinned"
+
+["fugu-max"]
+model = "sakana/fugu-max"
 pin = "pinned"
 
 ["gemini-2.5-flash"]
@@ -303,6 +331,10 @@ pin = "pinned"
 model = "google/gemma-4-uncensored"
 pin = "pinned"
 
+["glimpse"]
+model = "elorian/glimpse"
+pin = "pinned"
+
 ["glm-4.5"]
 model = "z-ai/glm-4.5"
 pin = "pinned"
@@ -313,6 +345,10 @@ pin = "pinned"
 
 ["glm-4.6v"]
 model = "z-ai/glm-4.6v"
+pin = "pinned"
+
+["glm-4.7"]
+model = "z-ai/glm-4.7"
 pin = "pinned"
 
 ["glm-4.7-flash-heretic"]
@@ -490,6 +526,10 @@ pin = "pinned"
 
 ["hy4-uncensored"]
 model = "tencent/hy4-uncensored"
+pin = "pinned"
+
+["inkling"]
+model = "thinkingmachines/inkling"
 pin = "pinned"
 
 ["inkling-2-mini"]
@@ -672,6 +712,10 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
+["mistral-large-2512"]
+model = "mistralai/mistral-large-2512"
+pin = "pinned"
+
 ["mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
@@ -680,8 +724,16 @@ pin = "pinned"
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
 
+["mistral-nemo"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
 ["mistral-small-24b-instruct-2501"]
 model = "mistralai/mistral-small-24b-instruct-2501"
+pin = "pinned"
+
+["mistral-small-2603"]
+model = "mistralai/mistral-small-2603"
 pin = "pinned"
 
 ["mistral-small-3.1-24b-instruct"]
@@ -694,6 +746,10 @@ pin = "pinned"
 
 ["mistral-small-4-119b-2603"]
 model = "mistralai/mistral-small-2603"
+pin = "pinned"
+
+["motif-3"]
+model = "motif-technologies/motif-3"
 pin = "pinned"
 
 ["muse-ember-1.1"]
@@ -722,6 +778,10 @@ pin = "pinned"
 
 ["mythomax-l2-13b"]
 model = "gryphe/mythomax-l2-13b"
+pin = "pinned"
+
+["nemotron-3-nano-30b-a3b"]
+model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["nemotron-3-super-120b-a12b"]
@@ -758,6 +818,10 @@ pin = "pinned"
 
 ["particle-1"]
 model = "particle-ai/particle-1"
+pin = "pinned"
+
+["pixtral-large-2502"]
+model = "mistralai/pixtral-large-2502"
 pin = "pinned"
 
 ["qwen2.5-vl-72b-instruct"]

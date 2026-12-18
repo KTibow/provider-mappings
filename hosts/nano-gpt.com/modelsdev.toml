@@ -1428,18 +1428,6 @@ pin = "pinned"
 model = "relace/relace-search"
 pin = "pinned"
 
-["ricursiveai/ripple-65b-preview"]
-model = "ricursiveai/ripple-65b-preview"
-pin = "pinned"
-
-["sakana/fugu-max"]
-model = "sakana/fugu-max"
-pin = "pinned"
-
-["sakana/fugu-ultra"]
-model = "sakana/fugu-ultra"
-pin = "pinned"
-
 ["sarvam-105b"]
 model = "sarvam/sarvam-105b"
 pin = "pinned"

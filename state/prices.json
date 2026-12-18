@@ -3005,20 +3005,34 @@
  },
  "mistralai/mistral-5-flash": {
   "cheapest": {
-   "cache_read": 0.0125,
-   "host": "openrouter.ai",
-   "id": "mistralai/mistral-5-flash",
-   "input": 0.105,
-   "output": 0.3
+   "cache_read": 0.01,
+   "host": "api.edenai.run",
+   "id": "mistral-5-flash",
+   "input": 0.084,
+   "output": 0.24
+  },
+  "official": {
+   "cache_read": 0.025,
+   "host": "api.mistral.ai",
+   "id": "mistral-5-flash",
+   "input": 0.21,
+   "output": 0.6
   }
  },
  "mistralai/mistral-5-nano": {
   "cheapest": {
-   "cache_read": 0.00625,
-   "host": "openrouter.ai",
-   "id": "mistralai/mistral-5-nano",
-   "input": 0.0525,
-   "output": 0.15
+   "cache_read": 0.005,
+   "host": "api.edenai.run",
+   "id": "mistral-5-nano",
+   "input": 0.042,
+   "output": 0.12
+  },
+  "official": {
+   "cache_read": 0.0125,
+   "host": "api.mistral.ai",
+   "id": "mistral-5-nano",
+   "input": 0.105,
+   "output": 0.3
   }
  },
  "mistralai/mistral-large-2407": {
@@ -5043,11 +5057,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.038,
+   "cache_read": 0.03825,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.042,
-   "output": 0.062
+   "input": 0.0425,
+   "output": 0.0625
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5301,8 +5315,8 @@
  },
  "qwen/qwen4-35b-a3b": {
   "cheapest": {
-   "host": "openrouter.ai",
-   "id": "qwen/qwen4-35b-a3b",
+   "host": "router.huggingface.co",
+   "id": "Qwen/Qwen4-35B-A3B",
    "input": 0.02,
    "output": 0.15
   },
@@ -5810,11 +5824,11 @@
  },
  "thinkingmachines/inkling-2-mini": {
   "cheapest": {
-   "cache_read": 0.011399,
+   "cache_read": 0.01176,
    "host": "ai-gateway.kilo.ai",
    "id": "thinkingmachines/inkling-2-mini",
-   "input": 0.0241,
-   "output": 0.0965
+   "input": 0.02475,
+   "output": 0.099
   },
   "official": {
    "cache_read": 0.015,

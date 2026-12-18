@@ -3,16 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["bge-base-en-v1.5:free"]
-model = "baai/bge-base-en-v1.5"
-pin = "pinned"
-free = true
-
-["bge-large-en-v1.5:free"]
-model = "baai/bge-large-en-v1.5"
-pin = "pinned"
-free = true
-
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -183,19 +173,9 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["deepseek-v4.1-flash:free"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-free = true
-
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
-
-["flint-v1.1:free"]
-model = "recursive/flint-v1.1"
-pin = "pinned"
-free = true
 
 ["flux.2-flex"]
 model = "black-forest-labs/flux.2-flex"
@@ -216,11 +196,6 @@ pin = "pinned"
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
-
-["gemini-2.5-flash-lite:free"]
-model = "google/gemini-2.5-flash-lite"
-pin = "pinned"
-free = true
 
 ["gemini-2.5-flash:free"]
 model = "google/gemini-2.5-flash"
@@ -271,9 +246,19 @@ free = true
 model = "google/gemini-3.7-flash"
 pin = "pinned"
 
+["gemini-3.7-flash:free"]
+model = "google/gemini-3.7-flash"
+pin = "pinned"
+free = true
+
 ["gemini-3.8-flash"]
 model = "google/gemini-3.8-flash"
 pin = "pinned"
+
+["gemini-3.8-flash:free"]
+model = "google/gemini-3.8-flash"
+pin = "pinned"
+free = true
 
 ["gemini-4-argon"]
 model = "google/gemini-4-argon"
@@ -522,20 +507,30 @@ free = true
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["mimo-v2.6-flash:free"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+free = true
+
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
+pin = "pinned"
+
+["minimax-m2.5"]
+model = "minimax/minimax-m2.5"
 pin = "pinned"
 
 ["minimax-m2.7"]
 model = "minimax/minimax-m2.7"
 pin = "pinned"
 
+["minimax-m2.7:free"]
+model = "minimax/minimax-m2.7"
+pin = "pinned"
+free = true
+
 ["minimax-m3"]
 model = "minimax/minimax-m3"
-pin = "pinned"
-
-["minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["minimax-m3.1-flash:free"]
@@ -591,11 +586,6 @@ free = true
 ["qwen3.7-max"]
 model = "qwen/qwen3.7-max"
 pin = "pinned"
-
-["qwen3.8-27b-uncensored:free"]
-model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-free = true
 
 ["qwen3.8-27b:free"]
 model = "qwen/qwen3.8-27b"

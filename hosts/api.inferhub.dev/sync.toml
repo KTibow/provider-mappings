@@ -7,12 +7,16 @@
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["ag/claude-sonnet-5-5"]
+model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
-["ali/deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
+["ag/gemini-4-neon"]
+model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["ali/deepseek-v4-pro-0813"]
@@ -45,10 +49,6 @@ pin = "pinned"
 
 ["ali/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["ali/qwen3.8-max-0902"]
-model = "qwen/qwen3.8-max-0902"
 pin = "pinned"
 
 ["ali/qwen4-max"]
@@ -367,10 +367,6 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["cb/claude-opus-4.6"]
-model = "anthropic/claude-opus-4.6"
-pin = "pinned"
-
 ["cb/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -379,16 +375,12 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
-["cb/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
 ["cb/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
-["cb/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
+["cb/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["cbcn/deepseek-v4-flash"]
@@ -1550,14 +1542,6 @@ pin = "pinned"
 
 ["ocg/minimax-m3"]
 model = "minimax/minimax-m3"
-pin = "pinned"
-
-["ocg/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
-["ocg/minimax-m4"]
-model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["ocg/qwen3.7-plus"]

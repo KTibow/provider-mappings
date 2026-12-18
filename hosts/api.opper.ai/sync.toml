@@ -3387,6 +3387,14 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
+["mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistral-embed-2312"]
 model = "mistralai/mistral-embed-2312"
 pin = "pinned"
@@ -3500,6 +3508,14 @@ model = "z-ai/glm-5.4"
 pin = "pinned"
 quant = "fp8"
 
+["mistral:eu/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral:eu/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistral:eu/mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
@@ -3530,6 +3546,14 @@ pin = "pinned"
 
 ["mistral:global/ministral-8b-2512"]
 model = "mistralai/ministral-8b-2512"
+pin = "pinned"
+
+["mistral:global/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral:global/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
 ["mistral:global/mistral-embed-2312"]

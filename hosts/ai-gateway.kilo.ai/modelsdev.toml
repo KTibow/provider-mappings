@@ -258,6 +258,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek/deepseek-v4.1-flash-1214:tee"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["elorian/glimpse"]
 model = "elorian/glimpse"
 pin = "pinned"
