@@ -391,10 +391,6 @@ pin = "pinned"
 model = "openai/gpt-5.4"
 pin = "pinned"
 
-["cb/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["cb/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -1378,18 +1374,6 @@ pin = "pinned"
 
 ["mmcn/MiniMax-M4"]
 model = "minimax/minimax-m4"
-pin = "pinned"
-
-["moon/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["moon/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["moon/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["muse-ember-1.0"]

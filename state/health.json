@@ -1,6 +1,6 @@
 {
  "api.aile.sh": {
-  "error": "list shrank to 297 entries (had 850 mapped rows)",
+  "error": "list shrank to 296 entries (had 850 mapped rows)",
   "failing_since": "2026-12-06"
  },
  "api.blazeapi.org": {
@@ -12,7 +12,11 @@
   "failing_since": "2026-12-09"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261218195300234020333HemOq9li)\",\"type\":\"AgnesAI_error\"}}",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 202612182348394769104050m62Vq4y)\",\"type\":\"AgnesAI_error\"}}",
+  "failing_since": "2026-12-18"
+ },
+ "gateway.dothoosh.com": {
+  "error": "fetch failed",
   "failing_since": "2026-12-18"
  }
 }

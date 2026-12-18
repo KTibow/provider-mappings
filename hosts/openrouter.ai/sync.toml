@@ -344,6 +344,10 @@ pin = "pinned"
 model = "canopylabs/orpheus-3b-0.1-ft"
 pin = "pinned"
 
+["celeris/celeris-1.1-decision"]
+model = "celeris/celeris-1.1-decision"
+pin = "pinned"
+
 ["cloudflare/clairic"]
 model = "cloudflare/clairic"
 pin = "pinned"

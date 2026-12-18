@@ -1687,8 +1687,8 @@ pin = "pinned"
 model = "sesame/csm-1b"
 pin = "pinned"
 
-["stepfun-ai/step-5-preview"]
-model = "stepfun/step-5-preview"
+["stepfun-ai/step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["stepfun/step-3.5-flash"]

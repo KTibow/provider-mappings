@@ -475,6 +475,11 @@ pin = "pinned"
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
+["liquid/lfm-3-1.7b:free"]
+model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+free = true
+
 ["meta-llama/llama-3.1-70b-instruct"]
 model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"
@@ -1245,6 +1250,11 @@ pin = "pinned"
 ["scaledown/toolcall"]
 model = "scaledown/toolcall"
 pin = "pinned"
+
+["scaledown/toolcall-fast:free"]
+model = "scaledown/toolcall-fast"
+pin = "pinned"
+free = true
 
 ["scaledown/toolcall:free"]
 model = "scaledown/toolcall"

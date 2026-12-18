@@ -359,7 +359,7 @@
   "api.venice.ai": "text>text"
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
-  "api.trustedrouter.com": "image,text>text",
+  "api.trustedrouter.com": "text>text",
   "api.uberllm.dev": "image,text>text",
   "api.venice.ai": "image,text>text",
   "cloud-api.near.ai": "image,text>text",

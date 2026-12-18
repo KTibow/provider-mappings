@@ -920,10 +920,6 @@ pin = "pinned"
 model = "stepfun/step-5"
 pin = "pinned"
 
-["stepfun/step-5-preview"]
-model = "stepfun/step-5-preview"
-pin = "pinned"
-
 ["tencent/hy4"]
 model = "tencent/hy4"
 pin = "pinned"

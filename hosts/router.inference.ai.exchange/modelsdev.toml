@@ -2,12 +2,20 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
+pin = "pinned"
+
 ["deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
 ["deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["glm-5.2"]
+model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["glm-5.3"]
@@ -18,12 +26,20 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["mimo-v2.6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
 ["qwen3.8-27b"]

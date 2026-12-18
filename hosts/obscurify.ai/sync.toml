@@ -179,6 +179,10 @@ pin = "pinned"
 model = "bytedance-seed/seed-2.0-mini"
 pin = "pinned"
 
+["celeris/celeris-1.1-decision"]
+model = "celeris/celeris-1.1-decision"
+pin = "pinned"
+
 ["cloudflare/clef"]
 model = "cloudflare/clef"
 pin = "pinned"

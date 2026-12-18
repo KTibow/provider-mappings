@@ -1343,11 +1343,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1017": {
   "cheapest": {
-   "cache_read": 0.0026,
-   "host": "router.inference.ai.exchange",
-   "id": "deepseek-v4.1-flash-1017",
-   "input": 0.059,
-   "output": 0.206
+   "cache_read": 0.0025,
+   "host": "api.ambient.xyz",
+   "id": "ambient/large",
+   "input": 0.045,
+   "output": 0.25
   }
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
