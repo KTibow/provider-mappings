@@ -1207,18 +1207,21 @@
  },
  "~anthropic/claude-fable-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai.hackclub.com": "file,image,text>text",
   "api.hubris.pw": "file,image,text>text",
   "api.orbio.so": "file,image,text>text",
   "openrouter.ai": "file,image,text>text"
  },
  "~anthropic/claude-haiku-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai.hackclub.com": "file,image,text>text",
   "api.hubris.pw": "file,image,text>text",
   "api.orbio.so": "file,image,text>text",
   "openrouter.ai": "file,image,text>text"
  },
  "~anthropic/claude-opus-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai.hackclub.com": "file,image,text>text",
   "api.hubris.pw": "file,image,text>text",
   "api.orbio.so": "file,image,text>text",
   "api.thegrid.ai": "image,text>text",
@@ -1226,12 +1229,14 @@
  },
  "~anthropic/claude-sonnet-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai.hackclub.com": "file,image,text>text",
   "api.hubris.pw": "file,image,text>text",
   "api.orbio.so": "file,image,text>text",
   "openrouter.ai": "file,image,text>text"
  },
  "~deepseek/deepseek-flash-latest": {
   "ai-gateway.kilo.ai": "image,text>text",
+  "ai.hackclub.com": "image,text>text",
   "api.hubris.pw": "image,text>text",
   "api.orbio.so": "image,text>text",
   "api.thegrid.ai": "text>text",
@@ -1240,6 +1245,7 @@
  },
  "~deepseek/deepseek-pro-latest": {
   "ai-gateway.kilo.ai": "text>text",
+  "ai.hackclub.com": "text>text",
   "api.hubris.pw": "text>text",
   "api.orbio.so": "text>text",
   "api.thegrid.ai": "text>text",
@@ -1247,6 +1253,7 @@
  },
  "~deepseek/deepseek-v4-flash-latest": {
   "ai-gateway.kilo.ai": "text>text",
+  "ai.hackclub.com": "text>text",
   "api.cortecs.ai": "image,text>text",
   "api.hubris.pw": "text>text",
   "api.orbio.so": "text>text",
@@ -1254,6 +1261,7 @@
  },
  "~google/gemini-carbon-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "ai.hackclub.com": "audio,file,image,text,video>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.orbio.so": "audio,file,image,text,video>text",
   "openrouter.ai": "audio,file,image,text,video>text"
@@ -1264,6 +1272,7 @@
  },
  "~google/gemini-flash-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "ai.hackclub.com": "audio,file,image,text,video>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.opper.ai": "audio,file,image,text,video>text",
   "api.orbio.so": "audio,file,image,text,video>text",
@@ -1272,18 +1281,21 @@
  },
  "~google/gemini-helium-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "ai.hackclub.com": "audio,file,image,text,video>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.orbio.so": "audio,file,image,text,video>text",
   "openrouter.ai": "audio,file,image,text,video>text"
  },
  "~google/gemini-neon-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "ai.hackclub.com": "audio,file,image,text,video>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.orbio.so": "audio,file,image,text,video>text",
   "openrouter.ai": "audio,file,image,text,video>text"
  },
  "~google/gemini-pro-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
+  "ai.hackclub.com": "audio,file,image,text,video>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.llmgateway.io": "audio,image,text>text",
   "api.opper.ai": "audio,file,image,text,video>text",
@@ -1311,6 +1323,7 @@
  },
  "~moonshotai/kimi-latest": {
   "ai-gateway.kilo.ai": "image,text,video>text",
+  "ai.hackclub.com": "image,text,video>text",
   "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
   "api.thegrid.ai": "image,text>text",
@@ -1318,6 +1331,7 @@
  },
  "~moonshotai/kimi-pro-latest": {
   "ai-gateway.kilo.ai": "image,text,video>text",
+  "ai.hackclub.com": "image,text,video>text",
   "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
   "inference.phala.com": "image,text,video>text",
@@ -1325,24 +1339,28 @@
  },
  "~openai/gpt-astra-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text>text",
+  "ai.hackclub.com": "audio,file,image,text>text",
   "api.hubris.pw": "audio,file,image,text>text",
   "api.orbio.so": "audio,file,image,text>text",
   "openrouter.ai": "audio,file,image,text>text"
  },
  "~openai/gpt-luna-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai.hackclub.com": "file,image,text>text",
   "api.hubris.pw": "file,image,text>text",
   "api.orbio.so": "file,image,text>text",
   "openrouter.ai": "file,image,text>text"
  },
  "~openai/gpt-mini-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai.hackclub.com": "file,image,text>text",
   "api.hubris.pw": "file,image,text>text",
   "api.orbio.so": "file,image,text>text",
   "openrouter.ai": "file,image,text>text"
  },
  "~openai/gpt-sol-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai.hackclub.com": "file,image,text>text",
   "api.hubris.pw": "file,image,text>text",
   "api.orbio.so": "file,image,text>text",
   "api.thegrid.ai": "image,text>text",
@@ -1350,6 +1368,7 @@
  },
  "~openai/gpt-terra-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai.hackclub.com": "file,image,text>text",
   "api.hubris.pw": "file,image,text>text",
   "api.orbio.so": "file,image,text>text",
   "openrouter.ai": "file,image,text>text"
@@ -1396,6 +1415,7 @@
  },
  "~recursive/flint-latest": {
   "ai-gateway.kilo.ai": "text>text",
+  "ai.hackclub.com": "text>text",
   "api.hubris.pw": "text>text",
   "openrouter.ai": "text>text"
  },
@@ -1414,12 +1434,14 @@
  },
  "~x-ai/grok-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",
+  "ai.hackclub.com": "file,image,text>text",
   "api.hubris.pw": "file,image,text>text",
   "api.orbio.so": "file,image,text>text",
   "openrouter.ai": "file,image,text>text"
  },
  "~z-ai/glm-flash-latest": {
   "ai-gateway.kilo.ai": "image,text,video>text",
+  "ai.hackclub.com": "image,text,video>text",
   "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
   "inference.phala.com": "image,text,video>text",
@@ -1427,6 +1449,7 @@
  },
  "~z-ai/glm-latest": {
   "ai-gateway.kilo.ai": "image,text,video>text",
+  "ai.hackclub.com": "text>text",
   "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
   "api.thegrid.ai": "text>text",

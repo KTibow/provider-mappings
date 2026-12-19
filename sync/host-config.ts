@@ -87,6 +87,12 @@ const config: Record<string, HostConfig> = {
 
   // Lists that live somewhere other than <base>/models.
   'ai-gateway.kilo.ai': { models: 'https://ai-gateway.kilo.ai/api/v1/models' },
+  // Hack Club AI proxies OpenRouter under OpenRouter's ids, so it's filtered the
+  // same way. The account ignores Cerebras, which leaves no model unserved.
+  'ai.hackclub.com': {
+    models: 'https://ai.hackclub.com/proxy/v1/models',
+    include: (m) => !String(m.id).includes(':') || String(m.id).endsWith(':free'),
+  },
   'api.blazeapi.org': { models: 'https://api.blazeapi.org/paid/v1/models' },
   // Proxies Venice under Venice's ids ("llama-3.3-70b"), next to its own
   // display-name ids ("Claude Opus 4.7") and ":web" (web search) offers.

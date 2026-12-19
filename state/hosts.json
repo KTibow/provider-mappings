@@ -1704,6 +1704,16 @@
       "zai/glm-5.2-fast",
       "zai/glm-5.3-fast"
     ],
+    "ai.hackclub.com": [
+      "openai/gpt-chat-latest",
+      "openrouter/auto",
+      "openrouter/auto-beta",
+      "openrouter/auto-code",
+      "openrouter/free",
+      "openrouter/fusion",
+      "openrouter/pareto-code",
+      "typesafe/jev-router"
+    ],
     "aihubmix.com": [
       "AiHubmix-Phi-4-mini-reasoning",
       "AiHubmix-mistral-medium",
