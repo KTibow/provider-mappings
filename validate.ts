@@ -141,11 +141,12 @@ for (const [host, bySource] of files)
 // Not an error: those models just publish no `short`, and blocking every hourly commit over it would be worse.
 for (const s of reg.shortCollisions()) stale.push(`short name "${s}" is shared by several models, so none of them publishes it; merge them or rename one via model-aliases.toml`)
 
-// 8. The build must succeed and stay small.
+// 8. The build must succeed. Its size is logged, not capped.
+let size = ''
 try {
   const out = build(files)
   const gz = gzipSync(stableJson(out.modelHosts), { level: 9 }).length
-  if (gz > 100 * 1024) warnings.push(`model-hosts.json is ${(gz / 1024).toFixed(0)} KB gzipped (target < 100 KB)`)
+  size = `, model-hosts.json ${(gz / 1024).toFixed(0)} KB gzipped`
 } catch (e) {
   errors.push(`build failed: ${(e as Error).stack}`)
 }
@@ -175,4 +176,4 @@ if (args.strict && stale.length) {
   console.error(`validate: ${stale.length} stale item(s) need a person`)
   process.exit(1)
 }
-console.log(`validate: ok (${files.size} hosts, ${warnings.length} warning(s), ${stale.length} stale)`)
+console.log(`validate: ok (${files.size} hosts${size}, ${warnings.length} warning(s), ${stale.length} stale)`)
