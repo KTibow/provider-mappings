@@ -16,7 +16,7 @@ import path from 'node:path'
 import { gzipSync } from 'node:zlib'
 import { Registry, readCatalogFile, splitVariant, variantRoot, type Catalog } from './lib/models.ts'
 import { loadAliases, resolveHost } from './lib/host.ts'
-import { DIST_DIR, ROOT, SOURCES, STATE_DIR, isMain } from './lib/paths.ts'
+import { DIST_DIR, ROOT, SOURCES, SPEEDS_FILE, STATE_DIR, isMain } from './lib/paths.ts'
 import { byKey, readRowsFile, stableJson } from './lib/rows.ts'
 import { allClaims, readLists, readPrices, readReports, readState, type Conflict, type PriceRef } from './lib/state.ts'
 import { decode, modalities, operationModalities, vote, type Modalities } from './lib/modalities.ts'
@@ -274,6 +274,7 @@ function main() {
   const modelsJson = stableJson(out.models)
   fs.writeFileSync(path.join(DIST_DIR, 'models.json'), modelsJson)
   fs.copyFileSync(path.join(ROOT, 'host-aliases.toml'), path.join(DIST_DIR, 'host-aliases.toml'))
+  if (fs.existsSync(SPEEDS_FILE)) fs.copyFileSync(SPEEDS_FILE, path.join(DIST_DIR, 'speeds.json'))
   // When and from what commit this was built (the workflow builds again after
   // committing), and how each source did, when this build follows a sync run.
   let commit = ''

@@ -21,7 +21,7 @@ import { undatedAlias } from '../lib/store.ts'
 import { SDK_DEFAULT_BASE, fillHostVariables } from '../lib/sdk-hosts.ts'
 import { probeHour } from '../lib/discover.ts'
 import { getJson } from '../lib/http.ts'
-import { HOSTS_DIR, STATE_DIR, hostFile } from '../lib/paths.ts'
+import { HOSTS_DIR, SPEEDS_FILE, STATE_DIR, hostFile } from '../lib/paths.ts'
 import { byKey, cleanQuant, emptyRows, formatRows, guessPin, readRowsFile, stableJson, writeIfChanged, type ReviewRow, type Row, type RowsFile } from '../lib/rows.ts'
 import { readState, writeReport, writeState, type Conflict, type Drop } from '../lib/state.ts'
 
@@ -65,6 +65,37 @@ interface Endpoint {
   quantization?: string | null
   is_disabled?: boolean
   is_hidden?: boolean
+  pricing?: { prompt?: string; completion?: string }
+  stats?: { p50_throughput?: number | null; p50_latency?: number | null; window_minutes?: number } | null
+}
+
+/** One OpenRouter endpoint's medians over its last stats window (usually 30 minutes). */
+export interface SpeedRow {
+  /** OpenRouter's provider slug, with its tag ("streamlake/fp8"). */
+  provider: string
+  /** Output tokens per second. */
+  tps: number | null
+  /** Milliseconds to the first token. */
+  latency_ms: number | null
+  /** USD per million tokens. */
+  input?: number
+  output?: number
+}
+
+function endpointSpeeds(eps: Endpoint[]): SpeedRow[] {
+  const perM = (v?: string) => {
+    const n = Number(v)
+    return v != null && Number.isFinite(n) && n >= 0 ? Math.round(n * 1e6 * 1e4) / 1e4 : undefined
+  }
+  return eps
+    .filter((e) => !e.is_disabled && !e.is_hidden && (e.stats?.p50_throughput != null || e.stats?.p50_latency != null))
+    .map((e) => ({
+      provider: e.provider_slug,
+      tps: e.stats?.p50_throughput ?? null,
+      latency_ms: e.stats?.p50_latency ?? null,
+      input: perM(e.pricing?.prompt),
+      output: perM(e.pricing?.completion),
+    }))
 }
 
 async function fetchRankings(): Promise<RankingRow[]> {
@@ -236,6 +267,7 @@ async function main() {
   let throttled = 0
   const empty = readState('openrouter').empty ?? {}
 
+  const speeds: Record<string, SpeedRow[]> = {}
   let i = 0
   for (const m of selected) {
     const model = canonOf(m)
@@ -263,6 +295,7 @@ async function main() {
       }
     } else delete empty[model]
     fetched.add(model)
+    speeds[model] = endpointSpeeds(eps)
     if (i % 25 === 0) console.log(`  ${i}/${Math.min(selected.length, LIMIT)} ${m.canonical_slug}`)
 
     for (const e of eps) {
@@ -399,6 +432,9 @@ async function main() {
   const live = [...next.values()].reduce((n, f) => n + f.rows.size, 0)
   const review = [...next.values()].reduce((n, f) => n + [...f.review.keys()].filter((k) => !f.rows.has(k)).length, 0)
   const stats = { skippedProviders: skipped.size, hosts: [...next.values()].filter((f) => f.rows.size).length, rows: live, review, conflicts: conflicts.size, selected: selected.length, fetched: fetched.size, failures: failures.length, drops: drops.length, filesChanged: changed }
+  // Speeds change every few minutes, so they're published but never committed.
+  fs.mkdirSync(path.dirname(SPEEDS_FILE), { recursive: true })
+  fs.writeFileSync(SPEEDS_FILE, stableJson({ fetched_at: new Date().toISOString(), models: speeds }, 1))
   writeReport({ source: 'openrouter', finishedAt: new Date().toISOString(), ok: failures.length === 0, failures, drops, stats })
   console.log(`openrouter: ${JSON.stringify(stats)} in ${Math.round((Date.now() - t0) / 1000)}s`)
   // A few models failing is routine (their rows were kept); fail the run when

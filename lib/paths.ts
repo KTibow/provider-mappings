@@ -7,6 +7,8 @@ export const STATE_DIR = path.join(ROOT, 'state')
 export const DIST_DIR = path.join(ROOT, 'dist')
 export const CACHE_DIR = path.join(ROOT, '.cache')
 export const REPORTS_DIR = path.join(CACHE_DIR, 'reports')
+/** OpenRouter's recent per-endpoint speeds, from the last sync; published, never committed. */
+export const SPEEDS_FILE = path.join(CACHE_DIR, 'speeds.json')
 export const ALIASES_TOML = path.join(ROOT, 'model-aliases.toml')
 export const ALIASES_FILE = path.join(ROOT, 'host-aliases.toml')
 export const LOCK_FILE = path.join(ROOT, 'upstream.lock')

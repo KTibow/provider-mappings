@@ -155,7 +155,10 @@ The site also publishes:
 - `unmapped.json`: ids a host lists that nothing could map;
 - `conflicts.json`: ids where sources disagree;
 - `needs-review.json`: rows held back for a person to check;
-- `host-aliases.toml`: hostnames that are the same API as another host.
+- `host-aliases.toml`: hostnames that are the same API as another host;
+- `speeds.json`: OpenRouter's recent medians per endpoint (`tps`, `latency_ms`,
+  price per million tokens) for the models the last sync fetched, which are the
+  busy and new ones. It changes every run, so it's published but not committed.
 
 ## Layout
 

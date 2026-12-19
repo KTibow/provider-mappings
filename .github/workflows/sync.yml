@@ -40,6 +40,13 @@ jobs:
         timeout-minutes: 30
         run: node sync/all.ts
 
+      # Speeds aren't committed; when this run didn't fetch them, republish the last ones.
+      - name: Carry over speeds
+        run: |
+          [ -f .cache/speeds.json ] && exit 0
+          mkdir -p .cache
+          curl -sfL https://kendell.dev/provider-mappings/speeds.json -o .cache/speeds.json || rm -f .cache/speeds.json
+
       - name: Build
         run: node build.ts
 
