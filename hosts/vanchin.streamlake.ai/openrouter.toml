@@ -49,6 +49,10 @@ model = "z-ai/glm-5.2"
 pin = "pinned"
 quant = "fp8"
 
+["mimo-v2.6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
 ["qwen3.5-397b-a17b"]
 model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"

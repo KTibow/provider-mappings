@@ -1239,10 +1239,6 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
-["tev1-4b-experimental"]
-model = "togethercomputer/tev1-4b-experimental"
-pin = "pinned"
-
 ["voxtral-mini-3b-2507"]
 model = "mistralai/voxtral-mini-3b-2507"
 pin = "pinned"

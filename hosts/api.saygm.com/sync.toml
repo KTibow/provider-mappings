@@ -55,6 +55,10 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
+["ergo-1.0-tee"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["gemini-3-pro-image"]
 model = "google/gemini-3-pro-image"
 pin = "pinned"

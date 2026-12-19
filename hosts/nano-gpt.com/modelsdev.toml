@@ -82,6 +82,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["TEE/kimi-k3.1-pro-uncensored"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["TEE/llama3-3-70b"]
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
@@ -786,6 +790,10 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
+["mistralai/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
 ["mistralai/mistral-5-nano"]
 model = "mistralai/mistral-5-nano"
 pin = "pinned"
@@ -1158,6 +1166,10 @@ pin = "pinned"
 
 ["phi-4-multimodal-instruct"]
 model = "microsoft/phi-4-multimodal-instruct"
+pin = "pinned"
+
+["prime-intellect/intellect-4"]
+model = "prime-intellect/intellect-4"
 pin = "pinned"
 
 ["prism-ml/ternary-bonsai-2-27b"]
@@ -1584,22 +1596,6 @@ pin = "pinned"
 model = "z-ai/glm-4.5-air"
 pin = "pinned"
 
-["z-ai/GLM-4.5:thinking"]
-model = "z-ai/glm-4.5"
-pin = "pinned"
-
-["z-ai/glm-4.5"]
-model = "z-ai/glm-4.5"
-pin = "pinned"
-
-["z-ai/glm-4.5v"]
-model = "z-ai/glm-4.5v"
-pin = "pinned"
-
-["z-ai/glm-4.5v:thinking"]
-model = "z-ai/glm-4.5v"
-pin = "pinned"
-
 ["z-ai/glm-4.6"]
 model = "z-ai/glm-4.6"
 pin = "pinned"
@@ -1654,10 +1650,6 @@ pin = "pinned"
 
 ["z-ai/glm-5-original:thinking"]
 model = "z-ai/glm-5"
-pin = "pinned"
-
-["z-ai/glm-5-turbo"]
-model = "z-ai/glm-5-turbo"
 pin = "pinned"
 
 ["z-ai/glm-5.1"]

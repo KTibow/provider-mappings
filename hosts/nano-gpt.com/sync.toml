@@ -15,18 +15,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["TEE/deepseek-v4.1-flash-1214"]
-model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-
-["TEE/deepseek-v4.1-flash-1214:thinking"]
-model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-
-["TEE/ergo-1.0"]
-model = "amazon/ergo-1.0"
-pin = "pinned"
-
 ["TEE/gemma-4-26b-a4b-uncensored"]
 model = "google/gemma-4-26b-a4b-it-uncensored"
 pin = "pinned"
@@ -61,10 +49,6 @@ pin = "pinned"
 
 ["TEE/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
-pin = "pinned"
-
-["TEE/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["TEE/kimi-k3.1-pro"]
@@ -703,6 +687,10 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
+["mistralai/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
 ["mistralai/mistral-5-nano"]
 model = "mistralai/mistral-5-nano"
 pin = "pinned"
@@ -1063,6 +1051,10 @@ pin = "pinned"
 
 ["perceptron/perceptron-mk1.5"]
 model = "perceptron/perceptron-mk1.5"
+pin = "pinned"
+
+["prime-intellect/intellect-4"]
+model = "prime-intellect/intellect-4"
 pin = "pinned"
 
 ["prism-ml/ternary-bonsai-2-27b"]

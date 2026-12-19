@@ -31,6 +31,10 @@ pin = "pinned"
 model = "aion-labs/aion-3.5-mini"
 pin = "pinned"
 
+["aion-labs/aion-rp-llama-3.1-8b"]
+model = "aion-labs/aion-rp-llama-3.1-8b"
+pin = "pinned"
+
 ["amazon/ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -79,10 +83,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
 
-["anthropic/claude-opus-4.8-fast"]
-model = "anthropic/claude-opus-4.8-fast"
-pin = "pinned"
-
 ["anthropic/claude-opus-5"]
 model = "anthropic/claude-opus-5"
 pin = "pinned"
@@ -109,6 +109,14 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["bytedance-seed/seed-2.0-lite"]
+model = "bytedance-seed/seed-2.0-lite"
+pin = "pinned"
+
+["bytedance-seed/seed-2.0-mini"]
+model = "bytedance-seed/seed-2.0-mini"
 pin = "pinned"
 
 ["bytedance/seed-2-1-turbo"]
@@ -215,32 +223,16 @@ pin = "pinned"
 model = "venice/e2ee-gemma-4-26b-a4b-uncensored"
 pin = "pinned"
 
-["google/gemini-2.5-flash"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-
 ["google/gemini-2.5-flash-lite"]
 model = "google/gemini-2.5-flash-lite"
-pin = "pinned"
-
-["google/gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
 pin = "pinned"
 
 ["google/gemini-3-6-flash"]
 model = "google/gemini-3.6-flash"
 pin = "pinned"
 
-["google/gemini-3-flash"]
-model = "google/gemini-3-flash-preview"
-pin = "pinned"
-
 ["google/gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
-pin = "pinned"
-
-["google/gemini-3.1-flash-image-preview"]
-model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-flash-lite"]
@@ -331,16 +323,8 @@ pin = "pinned"
 model = "ibm-granite/granite-4.2-8b"
 pin = "pinned"
 
-["inception/mercury-3"]
-model = "inception/mercury-3"
-pin = "pinned"
-
 ["inclusionai/ling-3.0-flash"]
 model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash-vl"]
-model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
 ["inclusionai/ling-3.1-flash"]
@@ -357,6 +341,10 @@ pin = "pinned"
 
 ["inference-net/schematron-v2-turbo"]
 model = "inference-net/schematron-v2-turbo"
+pin = "pinned"
+
+["kt/midm-k-3.0-pro"]
+model = "kt/midm-k-3.0-pro"
 pin = "pinned"
 
 ["liquid/lfm-2.5-24b-a2b"]
@@ -479,6 +467,10 @@ pin = "pinned"
 model = "mistralai/ministral-3b-2512"
 pin = "pinned"
 
+["mistralai/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
 ["mistralai/mistral-5-nano"]
 model = "mistralai/mistral-5-nano"
 pin = "pinned"
@@ -519,10 +511,6 @@ pin = "pinned"
 model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"
 
-["moonshotai/kimi-k2"]
-model = "moonshotai/kimi-k2"
-pin = "pinned"
-
 ["moonshotai/kimi-k2-thinking"]
 model = "moonshotai/kimi-k2-thinking"
 pin = "pinned"
@@ -557,6 +545,10 @@ pin = "pinned"
 
 ["morph/morph-v3-fast"]
 model = "morph/morph-v3-fast"
+pin = "pinned"
+
+["motif-technologies/motif-3"]
+model = "motif-technologies/motif-3"
 pin = "pinned"
 
 ["nousresearch/hermes-4-405b"]
@@ -788,6 +780,14 @@ pin = "pinned"
 model = "perceptron/perceptron-mk1.5"
 pin = "pinned"
 
+["prism-ml/ternary-bonsai-2-27b"]
+model = "prism-ml/ternary-bonsai-2-27b"
+pin = "pinned"
+
+["prism-ml/ternary-bonsai-2-9b"]
+model = "prism-ml/ternary-bonsai-2-9b"
+pin = "pinned"
+
 ["qwen/e2ee-qwen-2-5-7b-p"]
 model = "venice/e2ee-qwen2.5-7b"
 pin = "pinned"
@@ -832,6 +832,10 @@ pin = "pinned"
 model = "qwen/qwen3-coder-30b-a3b-instruct"
 pin = "pinned"
 
+["qwen/qwen3-coder-flash"]
+model = "qwen/qwen3-coder-flash"
+pin = "pinned"
+
 ["qwen/qwen3-coder-next"]
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
@@ -870,10 +874,6 @@ pin = "pinned"
 
 ["qwen/qwen3.5-flash"]
 model = "qwen/qwen3.5-flash-02-23"
-pin = "pinned"
-
-["qwen/qwen3.5-plus"]
-model = "qwen/qwen3.5-plus-02-15"
 pin = "pinned"
 
 ["qwen/qwen3.6-27b"]
@@ -944,10 +944,6 @@ pin = "pinned"
 model = "rekaai/reka-flash-3"
 pin = "pinned"
 
-["ricursiveai/ripple-65b-preview"]
-model = "ricursiveai/ripple-65b-preview"
-pin = "pinned"
-
 ["sakana/fugu-max"]
 model = "sakana/fugu-max"
 pin = "pinned"
@@ -974,6 +970,14 @@ pin = "pinned"
 
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["tencent/hy-mt2-1.8b"]
+model = "tencent/hy-mt2-1.8b"
+pin = "pinned"
+
+["tencent/hy-mt2-30b-a3b"]
+model = "tencent/hy-mt2-30b-a3b"
 pin = "pinned"
 
 ["tencent/hy4"]

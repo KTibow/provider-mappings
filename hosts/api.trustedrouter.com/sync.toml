@@ -1907,10 +1907,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
-["z-ai/glm-5-turbo"]
-model = "z-ai/glm-5-turbo"
-pin = "pinned"
-
 ["z-ai/glm-5.1"]
 model = "z-ai/glm-5.1"
 pin = "pinned"

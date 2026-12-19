@@ -1298,6 +1298,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["google-vertex/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"

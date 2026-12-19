@@ -492,10 +492,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
-["z-ai-glm-5-turbo"]
-model = "z-ai/glm-5-turbo"
-pin = "pinned"
-
 ["z-ai-glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"

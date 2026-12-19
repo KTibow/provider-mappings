@@ -1065,6 +1065,15 @@ pin = "pinned"
 model = "perplexity/sonar-reasoning-pro"
 pin = "pinned"
 
+["prime-intellect/intellect-4"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+
+["prime-intellect/intellect-4:free"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+free = true
+
 ["prism-ml/ternary-bonsai-2-27b"]
 model = "prism-ml/ternary-bonsai-2-27b"
 pin = "pinned"

@@ -59,10 +59,6 @@ pin = "floating"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
-["deepseek-v4-pro-0813"]
-model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
 ["deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -409,10 +405,6 @@ pin = "pinned"
 
 ["qwen3.6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
-pin = "pinned"
-
-["qwen3.8-2.4t-a95b"]
-model = "qwen/qwen3.8-2.4t-a95b"
 pin = "pinned"
 
 ["qwen3.8-27b"]

@@ -2035,7 +2035,7 @@
  },
  "google/gemma-3-27b-it": {
   "cheapest": {
-   "host": "api.deepinfra.com",
+   "host": "ai-gateway.kilo.ai",
    "id": "google/gemma-3-27b-it",
    "input": 0.08,
    "output": 0.16
@@ -3934,11 +3934,11 @@
  },
  "openai/gpt-5.4-mini": {
   "cheapest": {
-   "cache_read": 0.038625,
-   "host": "api.saygm.com",
+   "cache_read": 0.0375,
+   "host": "www.xpersona.co",
    "id": "gpt-5.4-mini",
-   "input": 0.38625,
-   "output": 2.3175
+   "input": 0.375,
+   "output": 4
   },
   "official": {
    "cache_read": 0.075,
@@ -3950,11 +3950,11 @@
  },
  "openai/gpt-5.4-nano": {
   "cheapest": {
-   "cache_read": 0.0103,
-   "host": "api.saygm.com",
-   "id": "gpt-5.4-nano",
-   "input": 0.103,
-   "output": 0.64375
+   "cache_read": 0.017,
+   "host": "api.ofox.ai",
+   "id": "openai/gpt-5.4-nano",
+   "input": 0.17,
+   "output": 1.0625
   },
   "official": {
    "cache_read": 0.02,
@@ -3997,8 +3997,8 @@
   "cheapest": {
    "host": "api.saygm.com",
    "id": "gpt-5.5-pro",
-   "input": 15.45,
-   "output": 92.7
+   "input": 27.192,
+   "output": 163.152
   },
   "official": {
    "host": "api.openai.com",
@@ -4299,12 +4299,12 @@
  },
  "openai/gpt-6.3-astra": {
   "cheapest": {
-   "cache_read": 0.3296,
-   "cache_write": 8.24,
+   "cache_read": 0.36256,
+   "cache_write": 9.064,
    "host": "api.saygm.com",
    "id": "gpt-6.3-astra",
-   "input": 6.592,
-   "output": 32.96
+   "input": 7.2512,
+   "output": 36.256
   },
   "official": {
    "cache_read": 0.4,
@@ -4797,6 +4797,15 @@
    "output": 0.12
   }
  },
+ "prime-intellect/intellect-4": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "ai-gateway.kilo.ai",
+   "id": "prime-intellect/intellect-4",
+   "input": 0.1,
+   "output": 0.4
+  }
+ },
  "prism-ml/ternary-bonsai-2-27b": {
   "cheapest": {
    "cache_read": 0.0375,
@@ -5100,11 +5109,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.054,
+   "cache_read": 0.047,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.06,
-   "output": 0.088
+   "input": 0.053,
+   "output": 0.077
   }
  },
  "qwen/qwen3.5-flash-02-23": {

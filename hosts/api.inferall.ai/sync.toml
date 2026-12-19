@@ -267,10 +267,6 @@ pin = "pinned"
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
-["stepfun-ai/step-5-preview"]
-model = "stepfun/step-5-preview"
-pin = "pinned"
-
 ["thinkingmachines/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"

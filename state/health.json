@@ -1,19 +1,19 @@
 {
  "api.aile.sh": {
-  "error": "list shrank to 322 entries (had 850 mapped rows)",
+  "error": "list shrank to 298 entries (had 850 mapped rows)",
   "failing_since": "2026-12-06"
  },
  "api.blazeapi.org": {
   "error": "list shrank to 98 entries (had 288 mapped rows)",
   "failing_since": "2026-12-10"
  },
+ "api.siliconflow.com": {
+  "error": "GET https://api.siliconflow.com/v1/models -> HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"}",
+  "failing_since": "2026-12-19"
+ },
  "api.tryaiflow.io": {
   "error": "GET https://api.tryaiflow.io/v1/models -> HTTP 403: Forbidden",
   "failing_since": "2026-12-09"
- },
- "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261219051037581431981In01sH6g)\",\"type\":\"AgnesAI_error\"}}",
-  "failing_since": "2026-12-18"
  },
  "gateway.dothoosh.com": {
   "error": "fetch failed",
