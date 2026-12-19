@@ -447,8 +447,7 @@ of the sync.
 6. fail if a source failed or something hand-maintained is stale
    (`validate.ts --strict`), so the run ends red with the data already published.
 
-The commit message summarises the rows added, removed and changed per host.
-Dependabot opens weekly pull requests for the pinned actions and dependencies. A push
+The commit message summarises the rows added, removed and changed per host. A push
 to `main`, such as a merged PR, rebuilds and republishes. `main` must allow pushes
 from `github-actions[bot]`.
 
