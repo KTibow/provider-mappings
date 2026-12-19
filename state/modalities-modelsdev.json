@@ -20,6 +20,9 @@
   "api.venice.ai": "text>text",
   "nano-gpt.com": "text>text"
  },
+ "affine/affine-i-9b": {
+  "llm.chutes.ai": "image,text>text"
+ },
  "aisingapore/gemma-sea-lion-v4-27b-it": {
   "api.cloudflare.com": "text>text",
   "api.edenai.run": "text>text",
@@ -824,6 +827,7 @@
  },
  "moonshotai/kimi-k3.1-pro-uncensored": {
   "api.llmgateway.io": "text>text",
+  "cloud-api.near.ai": "text>text",
   "inference.phala.com": "image,text,video>text",
   "kenari.id": "text>text",
   "nano-gpt.com": "image,text>text"
@@ -1138,9 +1142,6 @@
   "ai-gateway.vercel.sh": "file,image,text>text",
   "api.subq.ai": "file,image,text>text",
   "opencode.ai": "file,image,text>text"
- },
- "substrate-ai/orion-plus": {
-  "api.cortecs.ai": "image,text>text"
  },
  "substrate-ai/orion-pro": {
   "api.cortecs.ai": "image,text>text"

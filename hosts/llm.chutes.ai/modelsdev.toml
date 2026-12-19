@@ -70,6 +70,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
+["sn120/SN120-I-9B-TEE"]
+model = "affine/affine-i-9b"
+pin = "pinned"
+
 ["thinkingmachines/Inkling-2-Mini-TEE"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"

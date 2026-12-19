@@ -403,6 +403,10 @@ pin = "pinned"
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
+["auto/meta/muse-glimmer-1.5-30b"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
 ["auto/meta/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
@@ -1265,6 +1269,10 @@ pin = "pinned"
 
 ["deepinfra/meta-llama/llama-3.3-70b-instruct"]
 model = "meta-llama/llama-3.3-70b-instruct"
+pin = "pinned"
+
+["deepinfra/meta/muse-glimmer-1.5-30b"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["deepinfra/meta/muse-glimmer-30b"]

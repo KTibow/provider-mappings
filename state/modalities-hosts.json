@@ -433,8 +433,7 @@
   "api.wavespeed.ai": "image,text>image"
  },
  "google/gemini-3.1-pro": {
-  "api.lowrouter.ai": "image,text>text",
-  "api.uberllm.dev": "image,text>text"
+  "api.lowrouter.ai": "image,text>text"
  },
  "google/gemini-nano-banana-2.1:edit": {
   "api.venice.ai": "image,text>image",

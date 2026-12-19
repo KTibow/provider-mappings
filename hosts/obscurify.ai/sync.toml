@@ -675,10 +675,6 @@ pin = "pinned"
 model = "motif-technologies/motif-3"
 pin = "pinned"
 
-["nace-ai/drex-max"]
-model = "nace-ai/drex-max"
-pin = "pinned"
-
 ["nace-ai/drex-max-finance"]
 model = "nace-ai/drex-max-finance"
 pin = "pinned"

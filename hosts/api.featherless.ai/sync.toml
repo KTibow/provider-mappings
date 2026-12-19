@@ -55,6 +55,10 @@ pin = "pinned"
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"
 
+["google/gemma-3-12b-it"]
+model = "google/gemma-3-12b-it"
+pin = "pinned"
+
 ["google/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
 pin = "pinned"

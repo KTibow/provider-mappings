@@ -7,12 +7,40 @@
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
+["gemini-2.5-flash-image"]
+model = "google/gemini-2.5-flash-image"
+pin = "pinned"
+
+["gemini-3-pro-image"]
+model = "google/gemini-3-pro-image"
+pin = "pinned"
+
+["gemini-3.1-flash-image"]
+model = "google/gemini-3.1-flash-image"
+pin = "pinned"
+
+["gemini-3.1-flash-lite"]
+model = "google/gemini-3.1-flash-lite"
+pin = "pinned"
+
+["gemini-3.1-flash-lite-image"]
+model = "google/gemini-3.1-flash-lite-image"
+pin = "pinned"
+
 ["gemini-3.5-flash-lite"]
 model = "google/gemini-3.5-flash-lite"
 pin = "pinned"
 
 ["gemini-3.8-flash"]
 model = "google/gemini-3.8-flash"
+pin = "pinned"
+
+["gemini-nano-banana-2.1"]
+model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+
+["gemini-nano-banana-3"]
+model = "google/gemini-nano-banana-3"
 pin = "pinned"
 
 ["gpt-6-astra"]
@@ -39,8 +67,20 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["gpt-image-2"]
 model = "openai/gpt-image-2"
+pin = "pinned"
+
+["gpt-image-2.6-flare"]
+model = "openai/gpt-image-2.6-flare"
+pin = "pinned"
+
+["gpt-image-2.6-sunburst"]
+model = "openai/gpt-image-2.6-sunburst"
 pin = "pinned"
 
 ["kimi-k2.6"]

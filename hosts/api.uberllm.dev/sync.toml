@@ -239,16 +239,8 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
-["google/gemini-3.1-flash-lite-image"]
-model = "google/gemini-3.1-flash-lite-image"
-pin = "pinned"
-
 ["google/gemini-3.1-flash-lite-preview"]
 model = "google/gemini-3.1-flash-lite-preview"
-pin = "pinned"
-
-["google/gemini-3.1-pro"]
-model = "google/gemini-3.1-pro"
 pin = "pinned"
 
 ["google/gemini-3.1-pro-preview"]
@@ -285,6 +277,10 @@ pin = "pinned"
 
 ["google/gemini-4-neon"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["google/gemini-helium"]
+model = "google/gemini-helium"
 pin = "pinned"
 
 ["google/gemma-3-12b-it"]
@@ -369,6 +365,10 @@ pin = "pinned"
 
 ["meta-llama/muse-ember-1.1"]
 model = "meta/muse-ember-1.1"
+pin = "pinned"
+
+["meta-llama/muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["meta-llama/muse-glimmer-30b"]

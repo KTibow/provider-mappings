@@ -799,6 +799,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["ministral-14b-2512"]
 model = "mistralai/ministral-14b-2512"
 pin = "pinned"

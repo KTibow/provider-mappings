@@ -87,11 +87,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["deepseek-v4.1-flash-free"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-free = true
-
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
@@ -252,12 +247,12 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
 
-["kimi-k3"]
-model = "moonshotai/kimi-k3"
+["kimi-k2.6"]
+model = "moonshotai/kimi-k2.6"
 pin = "pinned"
 
-["kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
+["kimi-k3"]
+model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["minimax-h3"]
@@ -318,10 +313,6 @@ pin = "pinned"
 
 ["qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
-pin = "pinned"
-
-["qwen4-max"]
-model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["seedance_2.0_fast"]

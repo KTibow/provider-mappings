@@ -1957,8 +1957,8 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.0165,
-   "input": 0.034,
+   "cache_read": 0.003,
+   "input": 0.15,
    "output": 0.6
   }
  },
@@ -4653,9 +4653,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -5592,6 +5592,7 @@
   }
  },
  "nace-ai/drex-max": {
+  "delisted": "2026-12-19",
   "input": [
    "image",
    "text"
@@ -5608,6 +5609,7 @@
   }
  },
  "nace-ai/drex-max-finance": {
+  "delisted": "2026-12-19",
   "input": [
    "image",
    "text"

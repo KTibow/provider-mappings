@@ -259,7 +259,6 @@
       "zai-org/GLM-5.2-Fast"
     ],
     "api.concentrate.ai": [
-      "deepseek-v4-1-fast",
       "deepseek-v4-1-flash-fast",
       "grok-4.20-non-reasoning"
     ],

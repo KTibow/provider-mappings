@@ -7,6 +7,10 @@
   "error": "list shrank to 98 entries (had 288 mapped rows)",
   "failing_since": "2026-12-10"
  },
+ "api.hubris.pw": {
+  "error": "fetch failed",
+  "failing_since": "2026-12-19"
+ },
  "api.siliconflow.com": {
   "error": "GET https://api.siliconflow.com/v1/models -> HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"}",
   "failing_since": "2026-12-19"
@@ -15,8 +19,12 @@
   "error": "GET https://api.tryaiflow.io/v1/models -> HTTP 403: Forbidden",
   "failing_since": "2026-12-09"
  },
- "gateway.dothoosh.com": {
+ "apihub.agnes-ai.com": {
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261219160122279441997SW7q11Sr)\",\"type\":\"AgnesAI_error\"}}",
+  "failing_since": "2026-12-19"
+ },
+ "llmtr.com": {
   "error": "fetch failed",
-  "failing_since": "2026-12-18"
+  "failing_since": "2026-12-19"
  }
 }
