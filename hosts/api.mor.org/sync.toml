@@ -337,10 +337,6 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["Hy4"]
-model = "tencent/hy4"
-pin = "pinned"
-
 ["Inkling 2 Mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
@@ -431,10 +427,6 @@ pin = "pinned"
 
 ["Qwen 3.8 27B"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["Qwen 3.8 Flash"]
-model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
 ["Qwen 3.8 Max"]

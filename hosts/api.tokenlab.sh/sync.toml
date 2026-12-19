@@ -355,10 +355,6 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["grok-build-0.1"]
-model = "x-ai/grok-build-0.1"
-pin = "pinned"
-
 ["grok-imagine-image"]
 model = "x-ai/grok-imagine-image"
 pin = "pinned"
@@ -467,24 +463,8 @@ pin = "pinned"
 model = "minimax/hailuo-3-max"
 pin = "pinned"
 
-["minimax-m2"]
-model = "minimax/minimax-m2"
-pin = "pinned"
-
 ["minimax-m2.1"]
 model = "minimax/minimax-m2.1"
-pin = "pinned"
-
-["minimax-m2.5-highspeed"]
-model = "minimax/minimax-m2.5-highspeed"
-pin = "pinned"
-
-["minimax-m2.7"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-
-["minimax-m2.7-highspeed"]
-model = "minimax/minimax-m2.7-highspeed"
 pin = "pinned"
 
 ["minimax-m3"]

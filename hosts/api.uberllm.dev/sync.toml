@@ -207,10 +207,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
-["deepseek/e2ee-deepseek-v4-flash"]
-model = "venice/e2ee-deepseek-v4-flash"
-pin = "pinned"
-
 ["elorian/glimpse"]
 model = "elorian/glimpse"
 pin = "pinned"
@@ -988,10 +984,6 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
-["tencent/hy4-preview"]
-model = "tencent/hy4-preview"
-pin = "pinned"
-
 ["thinking-machines/inkling"]
 model = "thinkingmachines/inkling"
 pin = "pinned"
@@ -1050,10 +1042,6 @@ pin = "pinned"
 
 ["x-ai/grok-4.7"]
 model = "x-ai/grok-4.7"
-pin = "pinned"
-
-["xiaomi/mimo-v2-5"]
-model = "xiaomi/mimo-v2.5"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash"]

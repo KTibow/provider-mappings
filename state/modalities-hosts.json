@@ -1057,9 +1057,6 @@
  "uncensored-ai/uncensored-wan-2.2-ultra-fast": {
   "api.uncensored.com": "text>video"
  },
- "venice/e2ee-deepseek-v4-flash": {
-  "api.uberllm.dev": "text>text"
- },
  "venice/e2ee-gemma-4-26b-a4b-uncensored": {
   "api.uberllm.dev": "text>text",
   "api.venice.ai": "text>text"

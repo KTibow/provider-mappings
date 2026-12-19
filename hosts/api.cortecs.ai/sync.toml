@@ -47,6 +47,10 @@ pin = "pinned"
 model = "mistralai/codestral-2508"
 pin = "pinned"
 
+["deepseek-tng-r1t2-chimera"]
+model = "tngtech/deepseek-r1t2-chimera"
+pin = "pinned"
+
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -253,6 +257,10 @@ pin = "pinned"
 
 ["hermes-4-405b"]
 model = "nousresearch/hermes-4-405b"
+pin = "pinned"
+
+["hy4-flash"]
+model = "tencent/hy4-flash"
 pin = "pinned"
 
 ["inkling-2-mini"]
