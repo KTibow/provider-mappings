@@ -14,14 +14,6 @@ pin = "pinned"
 model = "canopylabs/orpheus-v1-english"
 pin = "pinned"
 
-["llama-3.1-8b-instant"]
-model = "meta-llama/llama-3.1-8b-instruct"
-pin = "pinned"
-
-["llama-3.3-70b-versatile"]
-model = "meta-llama/llama-3.3-70b-instruct"
-pin = "pinned"
-
 ["meta-llama/llama-prompt-guard-2-22m"]
 model = "meta/llama-prompt-guard-2-22m"
 pin = "pinned"

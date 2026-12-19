@@ -207,10 +207,6 @@ pin = "pinned"
 model = "cohere/command-a-plus"
 pin = "pinned"
 
-["coralbricks/deepseek-v4.1-flash-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
 ["deepseek/deepseek-chat"]
 model = "deepseek/deepseek-chat"
 pin = "pinned"

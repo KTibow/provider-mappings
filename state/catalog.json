@@ -1957,9 +1957,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0006,
+   "input": 0.019,
+   "output": 0.095
   }
  },
  "dots-studio/dots-3-note-preview": {

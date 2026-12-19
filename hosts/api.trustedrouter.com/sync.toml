@@ -563,6 +563,10 @@ pin = "pinned"
 model = "~google/gemini-flash-latest"
 pin = "floating"
 
+["google/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["google/gemini-nano-banana-3"]
 model = "google/gemini-nano-banana-3"
 pin = "pinned"
@@ -741,6 +745,10 @@ pin = "pinned"
 
 ["meta-llama/llama-guard-4-12b"]
 model = "meta-llama/llama-guard-4-12b"
+pin = "pinned"
+
+["meta-models/muse-glimmer-1.5-30b"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["meta-models/muse-glimmer-30b"]

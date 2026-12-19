@@ -378,6 +378,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
+["orion-plus-27.1"]
+model = "substrate-ai/orion-plus-27.1"
+pin = "pinned"
+
 ["orion-pro"]
 model = "substrate-ai/orion-pro"
 pin = "pinned"

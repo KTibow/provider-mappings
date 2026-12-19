@@ -11,10 +11,6 @@ pin = "pinned"
 model = "minimax/hailuo-3-max"
 pin = "pinned"
 
-["MiniMax-M2.1"]
-model = "minimax/minimax-m2.1"
-pin = "pinned"
-
 ["MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -259,6 +255,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
+["deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
 ["deepseek-v4-flash-0423"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -363,6 +363,10 @@ pin = "pinned"
 model = "fireworks/ember-1"
 pin = "pinned"
 
+["ergo-1.0-uncensored"]
+model = "amazon/ergo-1.0-uncensored"
+pin = "pinned"
+
 ["ernie-5.5-flash-preview"]
 model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
@@ -381,6 +385,10 @@ pin = "pinned"
 
 ["gemini-2.5-flash-lite"]
 model = "google/gemini-2.5-flash-lite"
+pin = "pinned"
+
+["gemini-2.5-pro"]
+model = "google/gemini-2.5-pro"
 pin = "pinned"
 
 ["gemini-3-pro-image-preview"]
@@ -489,10 +497,6 @@ pin = "pinned"
 
 ["glm-4.5:thinking"]
 model = "z-ai/glm-4.5"
-pin = "pinned"
-
-["glm-4.5v"]
-model = "z-ai/glm-4.5v"
 pin = "pinned"
 
 ["glm-4.5v:thinking"]
@@ -613,6 +617,10 @@ pin = "pinned"
 
 ["gpt-4o-2024-11-20"]
 model = "openai/gpt-4o-2024-11-20"
+pin = "pinned"
+
+["gpt-5-mini"]
+model = "openai/gpt-5-mini"
 pin = "pinned"
 
 ["gpt-5.1"]
@@ -754,6 +762,10 @@ pin = "floating"
 model = "ibm-granite/granite-4.2-8b"
 pin = "pinned"
 
+["grok-4-fast-reasoning"]
+model = "x-ai/grok-4-fast"
+pin = "pinned"
+
 ["grok-4.20"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
@@ -828,10 +840,6 @@ pin = "pinned"
 
 ["inkling-small:thinking"]
 model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
-["inkling:thinking"]
-model = "thinkingmachines/inkling"
 pin = "pinned"
 
 ["intellect-4"]
@@ -1664,10 +1672,6 @@ pin = "pinned"
 
 ["solar-pro4:thinking"]
 model = "upstage/solar-pro4"
-pin = "pinned"
-
-["sonar"]
-model = "perplexity/sonar"
 pin = "pinned"
 
 ["stable-diffusion-3.5-large"]

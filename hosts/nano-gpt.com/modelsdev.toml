@@ -318,10 +318,6 @@ pin = "pinned"
 model = "cohere/command-a-reasoning-08-2025"
 pin = "pinned"
 
-["coralbricks/deepseek-v4.1-flash-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
 ["deepseek-ai/DeepSeek-R1-0528"]
 model = "deepseek/deepseek-r1-0528"
 pin = "pinned"

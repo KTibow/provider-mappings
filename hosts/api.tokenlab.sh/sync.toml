@@ -163,6 +163,10 @@ pin = "pinned"
 model = "google/gemini-embedding-2"
 pin = "pinned"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
@@ -487,10 +491,6 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
-["minimax-music-2.6"]
-model = "minimax/music-2.6"
-pin = "pinned"
-
 ["mistral-medium-3.5"]
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
@@ -737,14 +737,6 @@ pin = "pinned"
 
 ["voyage-4"]
 model = "mongodb/voyage-4"
-pin = "pinned"
-
-["voyage-4-large"]
-model = "mongodb/voyage-4-large"
-pin = "pinned"
-
-["voyage-4-lite"]
-model = "mongodb/voyage-4-lite"
 pin = "pinned"
 
 ["wan-2.6"]

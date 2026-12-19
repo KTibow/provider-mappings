@@ -11,16 +11,20 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["ag/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
 ["ag/gemini-4-neon"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["ag/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
+["ali/deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
 ["ali/deepseek-v4-pro-0813"]
@@ -39,8 +43,24 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["ali/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["ali/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
 ["ali/glm-5.4"]
 model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["ali/kimi-k2.7-code"]
+model = "moonshotai/kimi-k2.7-code"
+pin = "pinned"
+
+["ali/kimi-k3"]
+model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["ali/kimi-k3.1-pro"]
@@ -53,6 +73,22 @@ pin = "pinned"
 
 ["ali/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["ali/qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["ali/qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+
+["ali/qwen3.8-max-0902"]
+model = "qwen/qwen3.8-max-0902"
+pin = "pinned"
+
+["ali/qwen3.8-omni-flash"]
+model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
 ["ali/qwen4-max"]
@@ -668,10 +704,6 @@ pin = "pinned"
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
 
-["cmc/gpt-6-luna"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-
 ["cmc/inclusionai/ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
@@ -836,6 +868,10 @@ pin = "pinned"
 model = "fireworks/ember-1"
 pin = "pinned"
 
+["ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["flux-3-video"]
 model = "black-forest-labs/flux-3-video"
 pin = "pinned"
@@ -902,6 +938,10 @@ pin = "pinned"
 
 ["gemini-4-neon"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["gemini-helium"]
+model = "google/gemini-helium"
 pin = "pinned"
 
 ["gemini-omni-flash"]
@@ -1085,26 +1125,6 @@ model = "x-ai/grok-imagine-image"
 pin = "pinned"
 
 ["grok-imagine-image-quality"]
-model = "x-ai/grok-imagine-image-quality"
-pin = "pinned"
-
-["grok/grok-4.5"]
-model = "x-ai/grok-4.5"
-pin = "pinned"
-
-["grok/grok-4.6"]
-model = "x-ai/grok-4.6"
-pin = "pinned"
-
-["grok/grok-4.7"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-
-["grok/grok-imagine-image"]
-model = "x-ai/grok-imagine-image"
-pin = "pinned"
-
-["grok/grok-imagine-image-quality"]
 model = "x-ai/grok-imagine-image-quality"
 pin = "pinned"
 
@@ -1440,6 +1460,10 @@ pin = "pinned"
 model = "meta/muse-ember-1.1"
 pin = "pinned"
 
+["muse-image-1.0"]
+model = "meta/muse-image"
+pin = "pinned"
+
 ["muse-spark-1.1"]
 model = "meta/muse-spark-1.1"
 pin = "pinned"
@@ -1462,6 +1486,10 @@ pin = "pinned"
 
 ["muse-spark-open"]
 model = "meta/muse-spark-open"
+pin = "pinned"
+
+["muse-video-2.0"]
+model = "meta/muse-video-2"
 pin = "pinned"
 
 ["muse-wonder-1.0"]

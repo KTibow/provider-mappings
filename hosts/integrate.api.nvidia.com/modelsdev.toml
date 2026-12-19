@@ -42,10 +42,6 @@ pin = "pinned"
 model = "nvidia/riva-translate-4b-instruct-v2"
 pin = "pinned"
 
-["openai/whisper-large-v3"]
-model = "openai/whisper-large-v3"
-pin = "pinned"
-
 ["poolside/laguna-xs-2.1"]
 model = "poolside/laguna-xs-2.1"
 pin = "pinned"

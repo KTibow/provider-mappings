@@ -177,11 +177,6 @@ pin = "pinned"
 model = "google/gemini-2.5-flash"
 pin = "pinned"
 
-["gemini-2.5-flash:free"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-free = true
-
 ["gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
 pin = "pinned"
@@ -189,11 +184,6 @@ pin = "pinned"
 ["gemini-3-flash"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
-
-["gemini-3-flash:free"]
-model = "google/gemini-3-flash-preview"
-pin = "pinned"
-free = true
 
 ["gemini-3.1-flash-lite:free"]
 model = "google/gemini-3.1-flash-lite"
@@ -228,6 +218,10 @@ pin = "pinned"
 
 ["gemini-3.8-flash"]
 model = "google/gemini-3.8-flash"
+pin = "pinned"
+
+["gemini-4-argon"]
+model = "google/gemini-4-argon"
 pin = "pinned"
 
 ["gemini-4-carbon"]
@@ -282,11 +276,6 @@ pin = "pinned"
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
-
-["glm-5.3-flash:free"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-free = true
 
 ["glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"
@@ -421,6 +410,11 @@ free = true
 model = "tencent/hy4"
 pin = "pinned"
 
+["hy4flash:free"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+free = true
+
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
 pin = "pinned"
@@ -474,6 +468,14 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
+["mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistral-large-3"]
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
@@ -488,11 +490,6 @@ pin = "pinned"
 
 ["nemotron-3-nano-omni-30b-a3b-reasoning:free"]
 model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-pin = "pinned"
-free = true
-
-["nemotron-3-ultra-550b-a55b:free"]
-model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 free = true
 
@@ -517,6 +514,11 @@ pin = "pinned"
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
+
+["qwen3.8-flash-next:free"]
+model = "qwen/qwen3.8-flash-next"
+pin = "pinned"
+free = true
 
 ["qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"

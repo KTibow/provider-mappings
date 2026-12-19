@@ -42,6 +42,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-prime"
 pin = "pinned"
 
+["alibaba/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["alibaba/kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -348,6 +352,10 @@ pin = "pinned"
 
 ["aws-mantle/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["aws-mantle/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["aws-mantle/gpt-oss-120b"]
@@ -884,6 +892,10 @@ pin = "pinned"
 
 ["deepinfra/qwen3.5-9b"]
 model = "qwen/qwen3.5-9b"
+pin = "pinned"
+
+["deepinfra/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["deepseek-v3.2"]
@@ -1722,6 +1734,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["minimax/minimax-m2"]
 model = "minimax/minimax-m2"
 pin = "pinned"
@@ -1752,6 +1768,10 @@ pin = "pinned"
 
 ["minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["minimax/minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["ministral-14b-2512"]

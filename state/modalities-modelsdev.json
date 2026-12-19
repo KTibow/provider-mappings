@@ -407,6 +407,7 @@
   "pass.wafer.ai": "text>text"
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
+  "api.entrim.ai": "image,text>text",
   "api.venice.ai": "image,text>text",
   "api.withhopper.com": "image,text>text",
   "cloud-api.near.ai": "text>text",
@@ -974,8 +975,6 @@
  },
  "openai/o1": {
   "ai-gateway.helicone.ai": "text>text",
-  "ai-gateway.kilo.ai": "file,image,text>text",
-  "ai-gateway.vercel.sh": "file,image,text>text",
   "api-gateway.merge.dev": "file,image,text>text",
   "api.poe.com": "image,text>text",
   "inference.do-ai.run": "image,text>text",
@@ -1143,6 +1142,9 @@
   "api.subq.ai": "file,image,text>text",
   "opencode.ai": "file,image,text>text"
  },
+ "substrate-ai/orion-plus-27.1": {
+  "api.cortecs.ai": "image,text>text"
+ },
  "substrate-ai/orion-pro": {
   "api.cortecs.ai": "image,text>text"
  },
@@ -1249,6 +1251,9 @@
  "xiaomi/mimo-v2.6-flash-uncensored": {
   "nano-gpt.com": "text>text"
  },
+ "xiaomi/mimo-v2.6-pro-mopd": {
+  "api.neuralwatt.com": "audio,image,text>text"
+ },
  "xiaomi/xiaomi-ocr-0": {
   "inference.phala.com": "image,text>text"
  },
@@ -1283,6 +1288,7 @@
  },
  "z-ai/glm-5.3-flash-uncensored": {
   "api.abliteratedllm.dev": "image,text>text",
+  "api.entrim.ai": "image,text,video>text",
   "api.refuseless.com": "image,text>text",
   "api.unrestricted.sh": "text>text",
   "api.venice.ai": "image,text>text",
@@ -1292,6 +1298,7 @@
   "uncensuredai.com": "image,text>text"
  },
  "z-ai/glm-5.3-uncensored": {
+  "api.entrim.ai": "text>text",
   "api.refuseless.com": "text>text",
   "inference.phala.com": "text>text",
   "nano-gpt.com": "text>text",

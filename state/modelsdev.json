@@ -219,6 +219,9 @@
       "glm-5.3-cyber-abliterated",
       "glm-5.3-fast"
     ],
+    "api.abliteration.ai": [
+      "abliterated-model-large-flash-v2"
+    ],
     "api.above.dev": [
       "glm-5.2-fast"
     ],
@@ -249,7 +252,6 @@
       "claudius"
     ],
     "api.cloudflare.com": [
-      "@cf/cloudflare/clairic-flash",
       "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
     ],
     "api.commandcode.ai": [
@@ -285,6 +287,9 @@
       "mistral-medium-latest",
       "voxtral-small-latest",
       "~gemini-pro-latest"
+    ],
+    "api.entrim.ai": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214-Uncensored"
     ],
     "api.fastino.ai": [
       "fastino/GLiNER-2.5-Decide",
@@ -748,11 +753,28 @@
     ],
     "infer.flow7.org": [
       "infer/claude-fable-5-1:low-cost",
+      "infer/claude-fable-5-2:low-cost",
+      "infer/claude-fable-5:low-cost",
       "infer/claude-opus-5-5:low-cost",
       "infer/claude-sonnet-5-5:low-cost",
+      "infer/gemini-3.5-flash-lite:low-cost",
       "infer/gemini-3.8-flash:low-cost",
+      "infer/gemini-4-carbon:low-cost",
+      "infer/gemini-4-hydrogen:low-cost",
+      "infer/gemini-4-neon:low-cost",
+      "infer/gpt-5.5:low-cost",
+      "infer/gpt-5.6-sol:low-cost",
+      "infer/gpt-5.6-terra:low-cost",
       "infer/gpt-6-astra:low-cost",
+      "infer/gpt-6-luna:low-cost",
+      "infer/gpt-6-sol:low-cost",
       "infer/gpt-6.1-sol:low-cost",
+      "infer/gpt-6.1-terra:low-cost",
+      "infer/gpt-6.2-astra:low-cost",
+      "infer/gpt-6.2-sol:low-cost",
+      "infer/gpt-6.3-astra:low-cost",
+      "infer/grok-4.5:low-cost",
+      "infer/grok-4.6:low-cost",
       "infer/grok-4.7:low-cost"
     ],
     "inference.baseten.co": [
@@ -790,12 +812,8 @@
       "nomic-embed-text"
     ],
     "integrate.api.nvidia.com": [
-      "google/google-paligemma",
       "nvidia/active-speaker-detection",
-      "nvidia/bevformer",
       "nvidia/magpie-tts-zeroshot",
-      "nvidia/sparsedrive",
-      "nvidia/streampetr",
       "nvidia/studiovoice",
       "nvidia/synthetic-video-detector",
       "qwen/qwen-image-edit"
@@ -873,7 +891,6 @@
       "claw-high",
       "claw-low",
       "claw-medium",
-      "creekside/qwen4-35b-a3b-uncensored",
       "dealignai/deepseek-v4.1-flash-1214-uncensored",
       "dealignai/deepseek-v4.1-flash-1214-uncensored:thinking",
       "dealignai/qwen4-35b-a3b-abliterated",
@@ -1148,6 +1165,8 @@
       "model-router"
     ],
     "{resource}.services.ai.azure.com": [
+      "claude-fable-5-2-fast",
+      "claude-opus-5-5-fast",
       "cohere-embed-v3-english",
       "cohere-embed-v3-multilingual"
     ],

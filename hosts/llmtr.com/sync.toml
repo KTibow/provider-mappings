@@ -287,6 +287,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["greenpt/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["greenpt/mistral-medium-3.5-128b"]
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
@@ -675,6 +679,15 @@ pin = "pinned"
 ["perplexity/sonar-reasoning-pro"]
 model = "perplexity/sonar-reasoning-pro"
 pin = "pinned"
+
+["prime-intellect/intellect-4"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+
+["prime-intellect/intellect-4-free"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+free = true
 
 ["prismml/ternary-bonsai-2-27b"]
 model = "prism-ml/ternary-bonsai-2-27b"

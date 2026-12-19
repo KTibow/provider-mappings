@@ -3,7 +3,7 @@
 # and additions in manual.toml next to it.
 
 ["deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["gemma-4-31b"]
@@ -23,11 +23,11 @@ model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["mimo-v2.6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
+model = "xiaomi/mimo-v2.6-pro-mopd"
 pin = "pinned"
 
 ["nw-flash"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["nw-large"]

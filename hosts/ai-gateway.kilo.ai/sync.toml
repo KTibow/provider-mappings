@@ -636,10 +636,6 @@ pin = "pinned"
 model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"
 
-["moonshotai/kimi-k2"]
-model = "moonshotai/kimi-k2"
-pin = "pinned"
-
 ["moonshotai/kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -964,10 +960,6 @@ pin = "pinned"
 
 ["openai/o3-mini"]
 model = "openai/o3-mini"
-pin = "pinned"
-
-["openai/o4-mini"]
-model = "openai/o4-mini"
 pin = "pinned"
 
 ["particle-ai/particle-1"]

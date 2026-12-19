@@ -131,7 +131,7 @@ model = "cohere/command-r7b-12-2024"
 pin = "pinned"
 
 ["deepseek/deepseek-chat"]
-model = "deepseek/deepseek-v4-flash"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["deepseek/deepseek-chat-v3-0324"]
@@ -139,7 +139,7 @@ model = "deepseek/deepseek-chat-v3-0324"
 pin = "pinned"
 
 ["deepseek/deepseek-v4-flash"]
-model = "deepseek/deepseek-v4-flash"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["deepseek/deepseek-v4-flash-vision-exp"]
