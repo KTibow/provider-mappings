@@ -2,6 +2,10 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["ath-maas/ovisocr3"]
+model = "ath-maas/ovisocr3"
+pin = "pinned"
+
 ["deepseek/deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
@@ -12,6 +16,10 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["google/gemma-4-31b-it"]
@@ -30,8 +38,36 @@ pin = "pinned"
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
+["moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["paddlepaddle/paddleocr-vl-1.6"]
+model = "paddlepaddle/paddleocr-vl-1.6"
+pin = "pinned"
+
+["phala/deepseek-v4.1-flash-1017-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["phala/gemma-4-26b-a4b-uncensored"]
+model = "google/gemma-4-26b-a4b-it-uncensored"
+pin = "pinned"
+
+["phala/glm-5.3-uncensored"]
+model = "z-ai/glm-5.3-uncensored"
+pin = "pinned"
+
+["phala/kimi-k3.1-pro-uncensored"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
+["phala/qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["qwen/qwen-2.5-7b-instruct"]
@@ -62,6 +98,14 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["xiaomi/xiaomi-ocr-0"]
+model = "xiaomi/xiaomi-ocr-0"
+pin = "pinned"
+
 ["z-ai/glm-5.1"]
 model = "z-ai/glm-5.1"
 pin = "pinned"
@@ -76,4 +120,8 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["z-ai/glm-ocr"]
+model = "z-ai/glm-ocr"
 pin = "pinned"

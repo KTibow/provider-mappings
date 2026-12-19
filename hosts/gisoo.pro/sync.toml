@@ -675,6 +675,10 @@ pin = "pinned"
 model = "bytedance/seedance-2.5-flash"
 pin = "pinned"
 
+["openrouter/bytedance/seedance-2.6"]
+model = "bytedance/seedance-2.6"
+pin = "pinned"
+
 ["openrouter/bytedance/ui-tars-1.5-7b"]
 model = "bytedance/ui-tars-1.5-7b"
 pin = "pinned"
@@ -1021,6 +1025,10 @@ pin = "pinned"
 
 ["openrouter/google/gemini-embedding-2-preview"]
 model = "google/gemini-embedding-2-preview"
+pin = "pinned"
+
+["openrouter/google/gemini-helium"]
+model = "google/gemini-helium"
 pin = "pinned"
 
 ["openrouter/google/gemini-nano-banana-2.1"]
@@ -1463,6 +1471,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["openrouter/moonshotai/kimi-k3:tee"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
 ["openrouter/morph/morph-v3-fast"]
 model = "morph/morph-v3-fast"
 pin = "pinned"
@@ -1473,6 +1485,10 @@ pin = "pinned"
 
 ["openrouter/motif-technologies/motif-3"]
 model = "motif-technologies/motif-3"
+pin = "pinned"
+
+["openrouter/nex-agi/nex-ic"]
+model = "nex-agi/nex-ic"
 pin = "pinned"
 
 ["openrouter/nousresearch/hermes-4-405b"]
@@ -1839,6 +1855,10 @@ pin = "pinned"
 
 ["openrouter/perplexity/sonar-reasoning-pro"]
 model = "perplexity/sonar-reasoning-pro"
+pin = "pinned"
+
+["openrouter/prime-intellect/intellect-4"]
+model = "prime-intellect/intellect-4"
 pin = "pinned"
 
 ["openrouter/prism-ml/ternary-bonsai-2-27b"]
@@ -2437,16 +2457,8 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
 pin = "pinned"
 
-["openrouter/z-ai/glm-4.5"]
-model = "z-ai/glm-4.5"
-pin = "pinned"
-
 ["openrouter/z-ai/glm-4.5-air"]
 model = "z-ai/glm-4.5-air"
-pin = "pinned"
-
-["openrouter/z-ai/glm-4.5v"]
-model = "z-ai/glm-4.5v"
 pin = "pinned"
 
 ["openrouter/z-ai/glm-4.6"]
@@ -2467,10 +2479,6 @@ pin = "pinned"
 
 ["openrouter/z-ai/glm-5"]
 model = "z-ai/glm-5"
-pin = "pinned"
-
-["openrouter/z-ai/glm-5-turbo"]
-model = "z-ai/glm-5-turbo"
 pin = "pinned"
 
 ["openrouter/z-ai/glm-5.1"]
@@ -2553,8 +2561,8 @@ pin = "floating"
 model = "~google/gemini-flash-latest"
 pin = "floating"
 
-["openrouter/~google/gemini-hydrogen-latest"]
-model = "~google/gemini-hydrogen-latest"
+["openrouter/~google/gemini-helium-latest"]
+model = "~google/gemini-helium-latest"
 pin = "floating"
 
 ["openrouter/~google/gemini-neon-latest"]

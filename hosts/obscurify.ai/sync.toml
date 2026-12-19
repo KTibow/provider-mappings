@@ -977,6 +977,10 @@ pin = "pinned"
 model = "perplexity/sonar-reasoning-pro"
 pin = "pinned"
 
+["prime-intellect/intellect-4"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+
 ["prism-ml/ternary-bonsai-2-27b"]
 model = "prism-ml/ternary-bonsai-2-27b"
 pin = "pinned"
@@ -1403,6 +1407,10 @@ pin = "pinned"
 
 ["z-ai/glm-5"]
 model = "z-ai/glm-5"
+pin = "pinned"
+
+["z-ai/glm-5.1"]
+model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["z-ai/glm-5.3"]

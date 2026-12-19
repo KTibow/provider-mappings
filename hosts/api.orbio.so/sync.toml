@@ -1721,6 +1721,10 @@ pin = "pinned"
 model = "perplexity/sonar-reasoning-pro"
 pin = "pinned"
 
+["prime-intellect/intellect-4"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+
 ["prism-ml/ternary-bonsai-2-27b"]
 model = "prism-ml/ternary-bonsai-2-27b"
 pin = "pinned"
@@ -2357,16 +2361,8 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
 pin = "pinned"
 
-["z-ai/glm-4.5"]
-model = "z-ai/glm-4.5"
-pin = "pinned"
-
 ["z-ai/glm-4.5-air"]
 model = "z-ai/glm-4.5-air"
-pin = "pinned"
-
-["z-ai/glm-4.5v"]
-model = "z-ai/glm-4.5v"
 pin = "pinned"
 
 ["z-ai/glm-4.6"]
@@ -2387,10 +2383,6 @@ pin = "pinned"
 
 ["z-ai/glm-5"]
 model = "z-ai/glm-5"
-pin = "pinned"
-
-["z-ai/glm-5-turbo"]
-model = "z-ai/glm-5-turbo"
 pin = "pinned"
 
 ["z-ai/glm-5.1"]

@@ -123,10 +123,6 @@ pin = "pinned"
 model = "olafangensan/glm-4.7-flash-heretic"
 pin = "pinned"
 
-["GLM 5 Turbo"]
-model = "z-ai/glm-5-turbo"
-pin = "pinned"
-
 ["GLM 5.1"]
 model = "z-ai/glm-5.1"
 pin = "pinned"
@@ -339,6 +335,10 @@ pin = "pinned"
 
 ["Grok 4.7"]
 model = "x-ai/grok-4.7"
+pin = "pinned"
+
+["Hy4"]
+model = "tencent/hy4"
 pin = "pinned"
 
 ["Inkling 2 Mini"]

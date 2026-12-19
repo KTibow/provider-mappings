@@ -3,6 +3,12 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["PrimeIntellect/INTELLECT-4-free"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+quant = "mxfp8"
+free = true
+
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"

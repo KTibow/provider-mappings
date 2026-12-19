@@ -67,6 +67,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-uncensored"
 pin = "pinned"
 
+["phala/kimi-k3.1-pro-uncensored"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["phala/qwen3.8-27b-uncensored"]
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"

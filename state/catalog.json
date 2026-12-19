@@ -3063,8 +3063,9 @@
   ],
   "permaslug": "google/gemma-3-27b-it",
   "price": {
+   "cache_read": 0.04,
    "input": 0.08,
-   "output": 0.16
+   "output": 0.45
   }
  },
  "google/gemma-3-4b-it": {
@@ -4635,9 +4636,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -7227,8 +7228,9 @@
   ],
   "permaslug": "openai/gpt-oss-120b",
   "price": {
-   "input": 0.09,
-   "output": 0.36
+   "cache_read": 0.0185,
+   "input": 0.037,
+   "output": 0.17
   }
  },
  "openai/gpt-oss-20b": {
@@ -7700,6 +7702,22 @@
   "price": {
    "input": 2,
    "output": 8
+  }
+ },
+ "prime-intellect/intellect-4": {
+  "hf": "PrimeIntellect/INTELLECT-4",
+  "input": [
+   "text"
+  ],
+  "name": "Prime Intellect: INTELLECT-4",
+  "output": [
+   "text"
+  ],
+  "permaslug": "prime-intellect/intellect-4-20261218",
+  "price": {
+   "cache_read": 0.01,
+   "input": 0.1,
+   "output": 0.4
   }
  },
  "prism-ml/ternary-bonsai-2-27b": {
@@ -8358,9 +8376,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.06,
-   "input": 0.067,
-   "output": 0.099
+   "cache_read": 0.054,
+   "input": 0.06,
+   "output": 0.088
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -8562,9 +8580,9 @@
   ],
   "permaslug": "qwen/qwen3.8-27b-20260814",
   "price": {
-   "cache_read": 0.018,
-   "input": 0.04,
-   "output": 1.35
+   "cache_read": 0.059,
+   "input": 0.06,
+   "output": 1.96
   }
  },
  "qwen/qwen3.8-flash": {
@@ -10392,6 +10410,7 @@
   }
  },
  "z-ai/glm-4.5": {
+  "delisted": "2026-12-19",
   "hf": "zai-org/GLM-4.5",
   "input": [
    "text"
@@ -10424,6 +10443,7 @@
   }
  },
  "z-ai/glm-4.5v": {
+  "delisted": "2026-12-19",
   "hf": "zai-org/GLM-4.5V",
   "input": [
    "image",
@@ -10485,9 +10505,9 @@
   ],
   "permaslug": "z-ai/glm-4.7-20251222",
   "price": {
-   "cache_read": 0.11,
-   "input": 0.6,
-   "output": 2.2
+   "cache_read": 0.08,
+   "input": 0.4,
+   "output": 1.75
   }
  },
  "z-ai/glm-4.7-flash": {
@@ -10516,12 +10536,13 @@
   ],
   "permaslug": "z-ai/glm-5-20260211",
   "price": {
-   "cache_read": 0.2,
-   "input": 1,
-   "output": 3.2
+   "cache_read": 0.12,
+   "input": 0.6,
+   "output": 1.92
   }
  },
  "z-ai/glm-5-turbo": {
+  "delisted": "2026-12-19",
   "input": [
    "text"
   ],
@@ -10547,9 +10568,9 @@
   ],
   "permaslug": "z-ai/glm-5.1-20260406",
   "price": {
-   "cache_read": 0.26,
-   "input": 1.4,
-   "output": 4.4
+   "cache_read": 0.17014,
+   "input": 0.94,
+   "output": 2.95
   }
  },
  "z-ai/glm-5.2": {

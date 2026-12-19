@@ -11,10 +11,6 @@ pin = "pinned"
 model = "minimax/hailuo-3-max"
 pin = "pinned"
 
-["MiniMax-M2.1"]
-model = "minimax/minimax-m2.1"
-pin = "pinned"
-
 ["MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -367,10 +363,6 @@ pin = "pinned"
 model = "fireworks/ember-1"
 pin = "pinned"
 
-["ergo-1.0-uncensored"]
-model = "amazon/ergo-1.0-uncensored"
-pin = "pinned"
-
 ["ernie-5.5-flash-preview"]
 model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
@@ -385,14 +377,6 @@ pin = "pinned"
 
 ["flux-2-pro"]
 model = "black-forest-labs/flux.2-pro"
-pin = "pinned"
-
-["fugu-max"]
-model = "sakana/fugu-max"
-pin = "pinned"
-
-["fugu-ultra"]
-model = "sakana/fugu-ultra"
 pin = "pinned"
 
 ["gemini-2.5-flash-lite"]
@@ -623,10 +607,6 @@ pin = "pinned"
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
-["gpt-4o"]
-model = "openai/gpt-4o"
-pin = "pinned"
-
 ["gpt-4o-2024-08-06"]
 model = "openai/gpt-4o-2024-08-06"
 pin = "pinned"
@@ -653,6 +633,10 @@ pin = "pinned"
 
 ["gpt-5.1-codex-mini"]
 model = "openai/gpt-5.1-codex-mini"
+pin = "pinned"
+
+["gpt-5.2-2025-12-11"]
+model = "openai/gpt-5.2"
 pin = "pinned"
 
 ["gpt-5.2-codex"]
@@ -1070,6 +1054,10 @@ pin = "pinned"
 model = "mistralai/ministral-8b-2512"
 pin = "pinned"
 
+["mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
@@ -1152,6 +1140,14 @@ pin = "pinned"
 
 ["mythomax-l2-13b"]
 model = "gryphe/mythomax-l2-13b"
+pin = "pinned"
+
+["nemochonk-flash-422b-a24b-preview"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["nemochonk-nano-95b-a7b-preview"]
+model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
 ["nemotron-3-nano-30b-a3b"]
@@ -1570,10 +1566,6 @@ pin = "pinned"
 model = "relace/relace-search"
 pin = "pinned"
 
-["ripple-65b-preview"]
-model = "ricursiveai/ripple-65b-preview"
-pin = "pinned"
-
 ["schematron-v2-small"]
 model = "inference-net/schematron-v2-small"
 pin = "pinned"
@@ -1620,6 +1612,10 @@ pin = "pinned"
 
 ["seedance-2-5-flash"]
 model = "bytedance/seedance-2.5-flash"
+pin = "pinned"
+
+["seedance-2-6"]
+model = "bytedance/seedance-2.6"
 pin = "pinned"
 
 ["seedream-4-0"]

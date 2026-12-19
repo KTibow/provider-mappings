@@ -1126,6 +1126,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["gemma-4-26b-a4b-it"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
@@ -1240,6 +1244,10 @@ pin = "pinned"
 
 ["google-ai-studio/gemini-4-neon"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["google-ai-studio/gemini-helium"]
+model = "google/gemini-helium"
 pin = "pinned"
 
 ["google-vertex/gemini-3-flash-preview"]

@@ -74,6 +74,7 @@
       "z-ai/glm-5.2-fast",
       "z-ai/glm-5.3-fast",
       "~deepseek/deepseek-flash-latest:tee",
+      "~moonshotai/kimi-latest:tee",
       "~recursive/flint-latest:free",
       "~z-ai/glm-flash-latest:tee"
     ],
@@ -777,6 +778,10 @@
     "inference.generativeai.us-chicago-1.oci.oraclecloud.com": [
       "xai.grok-4.20-non-reasoning"
     ],
+    "inference.phala.com": [
+      "phala/deepseek-v4.1-flash-1214-uncensored",
+      "phala/qwen4-35b-a3b-uncensored"
+    ],
     "inference.runanywhere.ai": [
       "deepseek-v4-pro-fast",
       "deepseek-v4.1-flash-fast",
@@ -851,6 +856,7 @@
       "LatitudeGames/Wayfarer-Large-70B-Llama-3.3",
       "ReadyArt/MS3.2-The-Omega-Directive-24B-Unslop-v2.0",
       "Steelskull/L3.3-Nevoria-R1-70b",
+      "TEE/deepseek-v4.1-flash-1214-uncensored",
       "TEE/qwen4-35b-a3b-uncensored",
       "TheDrummer/artemis-31b-v1.2",
       "aisingapore/qwen-sea-lion-v4-32b-it",
@@ -1026,6 +1032,7 @@
       "openrouter/fusion",
       "openrouter/pareto-code",
       "~deepseek/deepseek-flash-latest:tee",
+      "~moonshotai/kimi-latest:tee",
       "~z-ai/glm-flash-latest:tee"
     ],
     "routellm.abacus.ai": [

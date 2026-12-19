@@ -175,6 +175,11 @@ pin = "pinned"
 # model = "moonshotai/kimi-k3.1-pro"
 # pin = "pinned"
 
+# needs review: native id has "ultrafast", which moonshotai/kimi-k3.1-pro lacks: a tier or variant, not the model itself
+# ["accounts/fireworks/routers/kimi-k3p1-pro-ultrafast"]
+# model = "moonshotai/kimi-k3.1-pro"
+# pin = "pinned"
+
 # needs review: native id has "spot", which nvidia/nemotron-3-ultra-550b-a55b lacks: a tier or variant, not the model itself
 # ["accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot"]
 # model = "nvidia/nemotron-3-ultra-550b-a55b"

@@ -1,9 +1,6 @@
 {
   "conflicts": [],
   "unlisted": {
-    "ai-gateway.kilo.ai": [
-      "~google/gemini-hydrogen-latest"
-    ],
     "aihubmix.com": [
       "gemini-2.5-pro",
       "gpt-image-1.5",
@@ -375,6 +372,7 @@
       "google-ai-studio/gemini-4-carbon",
       "google-ai-studio/gemini-4-hydrogen",
       "google-ai-studio/gemini-4-neon",
+      "google-ai-studio/gemini-helium",
       "google-vertex/gemini-3-flash-preview",
       "google-vertex/gemini-3.1-flash-lite",
       "google-vertex/gemini-3.1-pro-preview",
@@ -897,9 +895,22 @@
       "claude-sonnet-5-5",
       "deepseek-v3.2-tee",
       "deepseek-v4-flash-0731-tee",
+      "ergo-1.0-tee",
       "gemini-4-argon",
       "kimi-k2.6-tee",
       "o3"
+    ],
+    "api.siliconflow.com": [
+      "MiniMaxAI/MiniMax-M2.5",
+      "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+      "Qwen/Qwen3-VL-30B-A3B-Thinking",
+      "Qwen/Qwen3.5-397B-A17B",
+      "google/gemma-4-12B-it",
+      "nex-agi/Nex-N2-Pro",
+      "stepfun-ai/Step-3.5-Flash",
+      "tencent/Hunyuan-A13B-Instruct",
+      "tencent/Hy3",
+      "tencent/Hy4-preview"
     ],
     "api.sparrowcodes.com": [
       "z-ai/glm-4.7-flash",
@@ -912,6 +923,7 @@
       "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"
     ],
     "api.unorouter.com": [
+      "deepseek-v4-flash:free",
       "gemma-4-31b-it:free",
       "step-3.7-flash:free"
     ],
@@ -924,7 +936,8 @@
     ],
     "api.venice.ai": [
       "qwen3-235b-a22b-thinking-2507",
-      "xiaomi-mimo-v2-5"
+      "xiaomi-mimo-v2-5",
+      "z-ai-glm-5-turbo"
     ],
     "api.vultrinference.com": [
       "deepseek-v4.1-flash",
@@ -963,6 +976,9 @@
       "openai/whisper-large-v3",
       "qwen/qwen-image"
     ],
+    "llms.krea.ai": [
+      "deepseek/deepseek-v4.1-flash-1214"
+    ],
     "llmtr.com": [
       "gemma-4",
       "meta/muse-spark-1.2-contributor",
@@ -977,11 +993,15 @@
       "qwen/qwen3.5-397b-a17b"
     ],
     "nano-gpt.com": [
-      "TEE/deepseek-v4.1-flash-1017-uncensored",
-      "TEE/ergo-1.0",
-      "TEE/kimi-k3",
+      "TEE/glm-5.2",
+      "TEE/glm-5.2:thinking",
       "TEE/qwen3.6-27b",
-      "TEE/qwen3.8-27b-uncensored-fp8"
+      "TEE/qwen3.8-27b-uncensored-fp8",
+      "z-ai/GLM-4.5:thinking",
+      "z-ai/glm-4.5",
+      "z-ai/glm-4.5v",
+      "z-ai/glm-4.5v:thinking",
+      "z-ai/glm-5-turbo"
     ],
     "nokeep.ai": [
       "deepseek-v4.1-flash-1017-uncensored",
@@ -1089,9 +1109,12 @@
       "trinity-large-preview-free"
     ],
     "openrouter.ai": [
-      "~google/gemini-hydrogen-latest"
+      "z-ai/glm-4.5",
+      "z-ai/glm-4.5v",
+      "z-ai/glm-5-turbo"
     ],
     "routellm.abacus.ai": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "muse-spark-1.2"
     ],
     "router.huggingface.co": [
@@ -2443,6 +2466,7 @@
       "meshy/meshy-6-image-to-3d",
       "meshy/v6/image-to-3d",
       "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "meta/muse-glimmer-1.5-30b",
       "minimax-music",
       "minimax/h3",
       "minimax/h3-highspeed",
@@ -2495,6 +2519,7 @@
       "openai/gpt-chat-latest",
       "openai/gpt-live-1",
       "openai/gpt-live-1.1",
+      "openai/gpt-live-1.2",
       "openai/gpt-realtime-2.1",
       "openai/gpt-realtime-2.1-mini",
       "openai/tts-1",
@@ -2731,7 +2756,6 @@
       "bge-small-en-v1.5",
       "codestral",
       "codestral-embed",
-      "deepseek-v4-1-fast",
       "deepseek-v4-1-flash-fast",
       "embed-english-light-v3.0",
       "embed-multilingual-light-v3.0",
@@ -3357,7 +3381,6 @@
       "DeepHat/DeepHat-V1-7B",
       "LumineResearch/Lumine2",
       "Qwen/Qwen3-0.6B",
-      "Qwen/Qwen3-4B",
       "Qwen/Qwen3-4B-Instruct-2507",
       "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
       "Qwen/Qwen3.5-2B",
@@ -3370,7 +3393,8 @@
       "google/gemma-4-E4B-it",
       "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
       "meta-llama/Llama-3.1-8B",
-      "meta-llama/Meta-Llama-3-8B-Instruct"
+      "meta-llama/Meta-Llama-3-8B-Instruct",
+      "sabicap/sabi-noema"
     ],
     "api.flyrouter.ai": [
       "deepseek-v4-pro-abliterated",
@@ -3550,6 +3574,8 @@
       "anime-xl",
       "az/claude-opus-5-5-fast",
       "cb/deepseek-v4.1-flash-sg",
+      "cb/kimi-k2.7",
+      "cb/kimi-k2.8-preview",
       "cb/kimi-k3.1-pro-highspeed",
       "cbcn/hunyuan-image-alpha",
       "cbcn/hunyuan-image-alpha-edit",
@@ -5026,6 +5052,7 @@
       "zai-org/glm-5.3-flash-z-ai"
     ],
     "api.ofox.ai": [
+      "google/gemini-4-helium",
       "kwaivgi/kling-4.0",
       "kwaivgi/kling-4.0-flash",
       "kwaivgi/kling-4.5-preview",
@@ -5310,6 +5337,7 @@
       "xai/tts"
     ],
     "api.orbio.so": [
+      "amazon/ergo-1.0:batch",
       "amazon/ergo-1.0:tee",
       "anthropic/claude-fable-5.1:batch",
       "anthropic/claude-fable-5.2:batch",
@@ -5775,6 +5803,28 @@
       "MAGPiE",
       "coder"
     ],
+    "api.siliconflow.com": [
+      "ByteDance-Seed/Seed-OSS-36B-Instruct",
+      "FunAudioLLM/CosyVoice2-0.5B",
+      "MiniMaxAI/MiniMax-H3",
+      "OpenMOSS-Team/MOSS-Image",
+      "Qwen/Qwen-Image-Edit",
+      "Qwen/Qwen2.5-7B-Instruct",
+      "Qwen/Qwen3-8B",
+      "Qwen/Qwen3-Embedding-0.6B",
+      "Qwen/Qwen3-VL-32B-Instruct",
+      "Qwen/Qwen3-VL-32B-Thinking",
+      "XingChenAGI/Xing4.1-Preview",
+      "black-forest-labs/FLUX-1.1-pro",
+      "black-forest-labs/FLUX-1.1-pro-Ultra",
+      "black-forest-labs/FLUX.1-Kontext-dev",
+      "black-forest-labs/FLUX.1-Kontext-max",
+      "black-forest-labs/FLUX.1-Kontext-pro",
+      "black-forest-labs/FLUX.1-dev",
+      "black-forest-labs/FLUX.1-schnell",
+      "fishaudio/fish-speech-1.5",
+      "inclusionAI/Ling-flash-2.0"
+    ],
     "api.sparrowcodes.com": [
       "deepseek/deepseek-v4-flash-vision",
       "meta-llama/llama-3.3-70b",
@@ -5821,11 +5871,13 @@
     ],
     "api.subq.ai": [
       "subq-savant-1.4",
+      "subq-savant-1.5",
       "subq-savant-latest",
       "subq-snap-1.1",
       "subq-snap-1.2",
       "subq-snap-1.3",
-      "subq-snap-latest"
+      "subq-snap-latest",
+      "subq-snap-preview"
     ],
     "api.synthetic.new": [
       "infinite:small:vision",
@@ -6616,11 +6668,17 @@
     ],
     "api.uberllm.dev": [
       "anthropic/claude-opus-5.5-fast",
+      "callstack/apex",
+      "deepseek/deepseek-v4.1-flash-1017-fast",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
+      "deepseek/deepseek-v4.1-flash-fast",
       "deepseek/e2ee-deepseek-v4.1-flash-1017",
       "google/gemini-3-flash-preview-nothinking",
       "google/gemini-3-pro-preview",
+      "google/gemini-4-neon-fast",
       "meituan/longcat-2.5",
+      "moonshotai/kimi-k2.7-code-highspeed",
+      "openai/gpt-4o-fast",
       "qwen/qwen3-vl-235b-a22b-thinking",
       "z-ai/e2ee-glm-5.3-flash"
     ],
@@ -6709,6 +6767,7 @@
       "gemma-4-26b-a4b-it-chimerax:free",
       "gemma-4-26b-a4b-it-darksoul:free",
       "gemma-4-26b-a4b-it-luminous:free",
+      "gemma-4-26b-a4b-it-meromero:free",
       "gemma-4-26b-a4b-it-moonlight:free",
       "gemma-4-26b:free",
       "glm-4.5-flash:free",
@@ -6742,10 +6801,16 @@
       "jina-embeddings-v5-text-small:free",
       "juggernaut-xl:free",
       "k2-horizon:free",
+      "l3-70b-euryale-v2.1:free",
+      "l3-8b-stheno-v3.2:free",
+      "l3.3-ms-nevoria-70b:free",
       "laguna-xs-2.1:free",
+      "llama-3.2-11b-vision:free",
+      "manta-mini-1.0:free",
       "minicpm5-2b:free",
       "mistral-small",
       "mistral-small:free",
+      "mn-violet-lotus-12b:free",
       "nemotron-3.5-bolt-e4b:free",
       "nemotron-3.5-lightning-30b-a3b:free",
       "nemotron-sea-lion-v4.8-120b-a12b:free",
@@ -6770,6 +6835,7 @@
       "quiet-goodnight-xl:free",
       "qwen-sea-lion-v4.5-27b-it:free",
       "qwen2.5-coder-32b:free",
+      "qwen2.5-vl-7b-instruct-awq:free",
       "rev-animated:free",
       "riva-translate-4b-instruct-v2:free",
       "sea-lion-e5-embedding-600m:free",
@@ -7302,8 +7368,7 @@
       "wan-2-2-enhanced-image-to-video",
       "wan-2-7-enhanced-image-to-video",
       "wan-2-7-enhanced-text-to-video",
-      "wan-2-7-video-to-video",
-      "z-ai-glm-5-turbo"
+      "wan-2-7-video-to-video"
     ],
     "api.vultrinference.com": [
       "auk",
@@ -9692,6 +9757,7 @@
       "lyria-3.5",
       "openrouter/openai/gpt-chat-latest",
       "openrouter/~deepseek/deepseek-flash-latest:tee",
+      "openrouter/~moonshotai/kimi-latest:tee",
       "openrouter/~z-ai/glm-flash-latest:tee",
       "qwen-flash",
       "qwen-flash-character",
@@ -10532,6 +10598,7 @@
       "qwen/qwen3.8-27b:tee",
       "qwen/qwen4-35b-a3b-abliterated",
       "qwen/qwen4-35b-a3b:tee",
+      "readyart/wicked-tutu-31b-final",
       "routerhub/glm-5.3-flash-uncensored-roleplay",
       "routerhub/qwen4-abliterated",
       "surogate/rune-26b-a4b",
@@ -10792,13 +10859,11 @@
       "whisper-1-us"
     ],
     "router.inference.ai.exchange": [
-      "Kling 4.0",
       "MiniMax-H3-Highspeed",
       "MiniMax-H3-Lite",
       "MiniMax-M4-Highspeed",
       "abyss1",
       "ace-step-1-5-xl",
-      "aimlapi-seedance-2.5-uncensored",
       "anthropic/voyage-multilingual-2",
       "aplomb-1",
       "aplomb-1-decision",
@@ -10839,7 +10904,6 @@
       "collection:doubao",
       "collection:eva",
       "collection:flux-image",
-      "collection:fugu",
       "collection:gemini",
       "collection:live-chat",
       "collection:long-documents",
@@ -10889,11 +10953,11 @@
       "flux-pro-v1.1",
       "flux-pro-v1.1-ultra",
       "flux-realism",
-      "fugu-ultra-v1.1",
       "gemini-3-flash-preview-thinking",
       "gemini-3.1-pro-preview-high",
       "gemini-3.1-pro-preview-low",
       "gemini-3.5-flash-thinking",
+      "gemini-4-helium",
       "gemini-flash-lite-latest",
       "gemini-transcribe-1",
       "gemma-4-12b-it",
@@ -10955,9 +11019,10 @@
       "glm-5.3-flash-uncensored-roleplay",
       "glm-image",
       "glm-tts",
+      "gpt-6.3-astra-healthcare",
       "gpt-chat-latest",
       "gpt-latest",
-      "grok-3-beta",
+      "grok-3-mini-beta",
       "hemmingway-1",
       "hemmingway-1.5",
       "hermes-high",
@@ -10971,6 +11036,7 @@
       "holo3-35b-a3b:thinking",
       "hunyuan-image-3",
       "hunyuan-video-1-5",
+      "hydra-1-flash",
       "ideogram-v2",
       "ideogram-v2-turbo",
       "ideogram-v4-instant",
@@ -10978,12 +11044,12 @@
       "juggernaut-pro-flux",
       "kimi-k2.7-code-highspeed",
       "kimi-k3.1-pro-highspeed",
-      "kimi-k3.1-pro-uncensored:non-zdr",
       "kling-3-0-turbo",
+      "kling-4-0",
       "kling-4-0-flash",
       "kling-4-5-preview",
       "kling-o3",
-      "kling-v3-4k",
+      "kling-v3",
       "kolibri-1",
       "l3.1-70b-celeste-v0.1-bf16",
       "l3.3-70b-euryale-v2.3",
@@ -11052,6 +11118,7 @@
       "qwen3-5-omni-flash",
       "qwen3-5-omni-plus",
       "qwen3-8b",
+      "qwen3.5-plus-20260218",
       "qwen3.7-text-embedding",
       "qwen3.8-27b-antislop",
       "qwen3.8-27b-cybersecurity",
@@ -11096,7 +11163,7 @@
       "tongyi-embedding-vision-flash",
       "tongyi-embedding-vision-plus",
       "veiled-calla-12b",
-      "voyage-code-2",
+      "voyage-2-general",
       "voyage-large-2",
       "voyage-large-2-instruct",
       "wan-2-1",
@@ -11104,6 +11171,7 @@
       "wan2-1-image",
       "wan2-2-image",
       "wan2-5-image",
+      "wan2.2-t2v-plus",
       "wayfarer-large-70b-llama-3.3",
       "wizardlm-2-8x22b",
       "wizper",

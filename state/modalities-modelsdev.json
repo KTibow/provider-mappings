@@ -209,6 +209,9 @@
   "api.arcee.ai": "text>text",
   "inference.do-ai.run": "text>text"
  },
+ "ath-maas/ovisocr3": {
+  "inference.phala.com": "image,text>text"
+ },
  "baai/bge-multilingual-gemma2": {
   "api.scaleway.ai": "text>text"
  },
@@ -404,6 +407,7 @@
   "api.venice.ai": "image,text>text",
   "api.withhopper.com": "image,text>text",
   "cloud-api.near.ai": "text>text",
+  "inference.phala.com": "image,text>text",
   "nano-gpt.com": "image,text>text",
   "nokeep.ai": "image,text>text"
  },
@@ -481,6 +485,7 @@
   "nano-gpt.com": "text>text"
  },
  "google/gemma-4-26b-a4b-it-uncensored": {
+  "inference.phala.com": "image,text>text",
   "nano-gpt.com": "text>text"
  },
  "google/gemma-4-31b-it-uncensored": {
@@ -606,9 +611,6 @@
  },
  "meta/muse-image-1.0": {
   "ai-gateway.vercel.sh": "image,text>image"
- },
- "microsoft/mai-code-1.1-flash": {
-  "api.githubcopilot.com": "file,image,text>text"
  },
  "microsoft/mai-code-2": {
   "api.githubcopilot.com": "image,text>text"
@@ -822,6 +824,7 @@
  },
  "moonshotai/kimi-k3.1-pro-uncensored": {
   "api.llmgateway.io": "text>text",
+  "inference.phala.com": "image,text,video>text",
   "kenari.id": "text>text",
   "nano-gpt.com": "image,text>text"
  },
@@ -1037,6 +1040,9 @@
  "paddlepaddle/paddleocr-vl": {
   "api.novita.ai": "image,text>text"
  },
+ "paddlepaddle/paddleocr-vl-1.6": {
+  "inference.phala.com": "image,text>text"
+ },
  "paperinstruments/ultramarine-1-flash": {
   "ai-gateway.kilo.ai": "image,text>text",
   "ai-gateway.vercel.sh": "image,text>text",
@@ -1072,6 +1078,7 @@
  "qwen/qwen3.8-27b-uncensored": {
   "api.unrestricted.sh": "text>text",
   "cloud-api.near.ai": "image,text>text",
+  "inference.phala.com": "image,text,video>text",
   "llm.chutes.ai": "image,text>text",
   "nano-gpt.com": "image,text>text"
  },
@@ -1241,6 +1248,9 @@
  "xiaomi/mimo-v2.6-flash-uncensored": {
   "nano-gpt.com": "text>text"
  },
+ "xiaomi/xiaomi-ocr-0": {
+  "inference.phala.com": "image,text>text"
+ },
  "z-ai/glm-4-32b-0414-128k": {
   "api-gateway.merge.dev": "text>text",
   "api.llmgateway.io": "text>text",
@@ -1282,8 +1292,12 @@
  },
  "z-ai/glm-5.3-uncensored": {
   "api.refuseless.com": "text>text",
+  "inference.phala.com": "text>text",
   "nano-gpt.com": "text>text",
   "uncensuredai.com": "text>text"
+ },
+ "z-ai/glm-ocr": {
+  "inference.phala.com": "image,text>text"
  },
  "~anthropic/claude-fable-latest": {
   "ai-gateway.kilo.ai": "file,image,text>text",
@@ -1342,9 +1356,7 @@
   "openrouter.ai": "audio,file,image,text,video>text"
  },
  "~google/gemini-hydrogen-latest": {
-  "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
-  "api.edenai.run": "audio,file,image,text,video>text",
-  "openrouter.ai": "audio,file,image,text,video>text"
+  "api.edenai.run": "audio,file,image,text,video>text"
  },
  "~google/gemini-neon-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",

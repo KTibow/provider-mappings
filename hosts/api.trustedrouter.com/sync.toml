@@ -271,10 +271,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
-["dealignai/glm-5.3-flash-uncensored"]
-model = "z-ai/glm-5.3-flash-uncensored"
-pin = "pinned"
-
 ["deepseek/deepseek-r1"]
 model = "deepseek/deepseek-r1"
 pin = "pinned"

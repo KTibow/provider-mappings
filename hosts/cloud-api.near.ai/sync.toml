@@ -154,6 +154,14 @@ model = "moonshotai/kimi-k3"
 pin = "pinned"
 quant = "fp4"
 
+["moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["moonshotai/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["openai/gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"

@@ -143,11 +143,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
-["deepseek-v4-flash:free"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-free = true
-
 ["deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -176,6 +171,11 @@ free = true
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
+
+["gemini-2.5-flash:free"]
+model = "google/gemini-2.5-flash"
+pin = "pinned"
+free = true
 
 ["gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
@@ -220,10 +220,6 @@ pin = "pinned"
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
-["gemini-4-argon"]
-model = "google/gemini-4-argon"
-pin = "pinned"
-
 ["gemini-4-carbon"]
 model = "google/gemini-4-carbon"
 pin = "pinned"
@@ -259,10 +255,6 @@ free = true
 
 ["glm-5"]
 model = "z-ai/glm-5"
-pin = "pinned"
-
-["glm-5-turbo"]
-model = "z-ai/glm-5-turbo"
 pin = "pinned"
 
 ["glm-5.1"]
@@ -452,11 +444,6 @@ free = true
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
-["mimo-v2.6-flash:free"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-free = true
-
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
@@ -468,6 +455,11 @@ pin = "pinned"
 ["minimax-m2.7"]
 model = "minimax/minimax-m2.7"
 pin = "pinned"
+
+["minimax-m2.7:free"]
+model = "minimax/minimax-m2.7"
+pin = "pinned"
+free = true
 
 ["minimax-m3"]
 model = "minimax/minimax-m3"
@@ -488,6 +480,11 @@ pin = "pinned"
 ["mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
+
+["muse-glimmer-30b:free"]
+model = "meta/muse-glimmer-30b"
+pin = "pinned"
+free = true
 
 ["muse-wonder"]
 model = "meta/muse-wonder"

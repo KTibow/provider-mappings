@@ -17,34 +17,14 @@ model = "z-ai/glm-4.5v"
 pin = "pinned"
 quant = "fp8"
 
-["glm-4.6"]
-model = "z-ai/glm-4.6"
-pin = "pinned"
-quant = "fp4"
-
 ["glm-4.6v"]
 model = "z-ai/glm-4.6v"
-pin = "pinned"
-quant = "fp8"
-
-["glm-4.7"]
-model = "z-ai/glm-4.7"
-pin = "pinned"
-quant = "fp4"
-
-["glm-5"]
-model = "z-ai/glm-5"
 pin = "pinned"
 quant = "fp8"
 
 ["glm-5-turbo"]
 model = "z-ai/glm-5-turbo"
 pin = "pinned"
-
-["glm-5.1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-quant = "fp8"
 
 ["glm-5.2"]
 model = "z-ai/glm-5.2"

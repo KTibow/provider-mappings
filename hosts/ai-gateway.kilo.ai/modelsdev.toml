@@ -502,6 +502,11 @@ pin = "pinned"
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
+["liquid/lfm-3-1.7b:free"]
+model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+free = true
+
 ["meituan/longcat-2.5"]
 model = "meituan/longcat-2.5"
 pin = "pinned"
@@ -700,6 +705,10 @@ pin = "pinned"
 
 ["moonshotai/kimi-k3.1-pro-highspeed"]
 model = "moonshotai/kimi-k3.1-pro-highspeed"
+pin = "pinned"
+
+["moonshotai/kimi-k3:tee"]
+model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["morph/morph-v3-fast"]
@@ -1321,6 +1330,11 @@ pin = "pinned"
 model = "scaledown/toolcall"
 pin = "pinned"
 
+["scaledown/toolcall-fast:free"]
+model = "scaledown/toolcall-fast"
+pin = "pinned"
+free = true
+
 ["scaledown/toolcall:free"]
 model = "scaledown/toolcall"
 pin = "pinned"
@@ -1593,10 +1607,6 @@ pin = "floating"
 
 ["~google/gemini-helium-latest"]
 model = "~google/gemini-helium-latest"
-pin = "floating"
-
-["~google/gemini-hydrogen-latest"]
-model = "~google/gemini-hydrogen-latest"
 pin = "floating"
 
 ["~google/gemini-neon-latest"]

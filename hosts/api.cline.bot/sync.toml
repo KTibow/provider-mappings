@@ -807,6 +807,10 @@ pin = "pinned"
 model = "perplexity/sonar-reasoning-pro"
 pin = "pinned"
 
+["prime-intellect/intellect-4"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+
 ["qwen/qwen-2.5-72b-instruct"]
 model = "qwen/qwen-2.5-72b-instruct"
 pin = "pinned"

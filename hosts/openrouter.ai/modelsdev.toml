@@ -625,6 +625,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["moonshotai/kimi-k3:tee"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
 ["morph/morph-v3-fast"]
 model = "morph/morph-v3-fast"
 pin = "pinned"
@@ -1437,10 +1441,6 @@ pin = "floating"
 
 ["~google/gemini-helium-latest"]
 model = "~google/gemini-helium-latest"
-pin = "floating"
-
-["~google/gemini-hydrogen-latest"]
-model = "~google/gemini-hydrogen-latest"
 pin = "floating"
 
 ["~google/gemini-neon-latest"]

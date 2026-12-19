@@ -2,16 +2,11 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
-["google/gemma-4-31B-it"]
-model = "google/gemma-4-31b-it"
-pin = "pinned"
-quant = "nvfp4"
+# ---------------------------------------------------------------------------
+# Rows below need a person to check them, so they are commented out.
+# Once verified, copy the row (uncommented) into manual.toml.
 
-["moonshotai/Kimi-K3.1-Pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-quant = "mxfp4"
-
-["zai-org/GLM-5.4"]
-model = "z-ai/glm-5.4"
-pin = "pinned"
+# needs review: native id has "fast", which deepseek/deepseek-v4.1-flash-1214 lacks: a tier or variant, not the model itself
+# ["deepseek-v4.1-flash-1214-fast"]
+# model = "deepseek/deepseek-v4.1-flash-1214"
+# pin = "pinned"

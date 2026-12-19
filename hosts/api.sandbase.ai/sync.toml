@@ -241,6 +241,14 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["google/gemini-decision-1"]
+model = "google/gemini-decision-1"
+pin = "pinned"
+
+["google/gemini-decision-2"]
+model = "google/gemini-decision-2"
+pin = "pinned"
+
 ["google/gemini-helium"]
 model = "google/gemini-helium"
 pin = "pinned"
@@ -546,11 +554,6 @@ pin = "pinned"
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
-
-["z-ai/glm-5.3-flash:free"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-free = true
 
 ["z-ai/glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"

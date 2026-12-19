@@ -267,6 +267,10 @@ pin = "pinned"
 model = "google/gemini-embedding-2-preview"
 pin = "pinned"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["gemini-omni-flash-image-to-video"]
 model = "google/gemini-omni-flash:image-to-video"
 pin = "pinned"

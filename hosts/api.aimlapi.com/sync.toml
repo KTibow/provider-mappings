@@ -1091,6 +1091,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
 
+["moonshotai/kimi-k3-tee"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
 ["moonshotai/kimi-latest"]
 model = "~moonshotai/kimi-latest"
 pin = "floating"
@@ -1109,6 +1113,10 @@ pin = "pinned"
 
 ["nano-banana-2"]
 model = "google/gemini-3.1-flash-image-preview"
+pin = "pinned"
+
+["nex-agi/nex-ic"]
+model = "nex-agi/nex-ic"
 pin = "pinned"
 
 ["nousresearch/hermes-4-405b"]

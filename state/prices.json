@@ -792,6 +792,15 @@
    "output": 0.8
   }
  },
+ "ath-maas/ovisocr3": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "inference.phala.com",
+   "id": "ath-maas/ovisocr3",
+   "input": 0.03,
+   "output": 0.03
+  }
+ },
  "baai/bge-m3": {
   "cheapest": {
    "host": "api.novita.ai",
@@ -2026,7 +2035,7 @@
  },
  "google/gemma-3-27b-it": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
+   "host": "api.deepinfra.com",
    "id": "google/gemma-3-27b-it",
    "input": 0.08,
    "output": 0.16
@@ -2062,8 +2071,8 @@
  "google/gemma-4-26b-a4b-it-uncensored": {
   "cheapest": {
    "cache_read": 0.05,
-   "host": "nano-gpt.com",
-   "id": "TEE/gemma-4-26b-a4b-uncensored",
+   "host": "inference.phala.com",
+   "id": "phala/gemma-4-26b-a4b-uncensored",
    "input": 0.15,
    "output": 0.7
   }
@@ -2650,15 +2659,6 @@
    "id": "muse-wonder-1.0",
    "input": 4,
    "output": 20
-  }
- },
- "microsoft/mai-code-1.1-flash": {
-  "cheapest": {
-   "cache_read": 0.02,
-   "host": "api.githubcopilot.com",
-   "id": "mai-code-1.1-flash",
-   "input": 0.2,
-   "output": 1.2
   }
  },
  "microsoft/mai-code-2": {
@@ -4670,6 +4670,15 @@
    "output": 0.02
   }
  },
+ "paddlepaddle/paddleocr-vl-1.6": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "inference.phala.com",
+   "id": "paddlepaddle/paddleocr-vl-1.6",
+   "input": 0.02,
+   "output": 0.02
+  }
+ },
  "paperinstruments/ultramarine-1-flash": {
   "cheapest": {
    "cache_read": 0.03,
@@ -5091,11 +5100,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.046,
+   "cache_read": 0.054,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.051,
-   "output": 0.075
+   "input": 0.06,
+   "output": 0.088
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5349,8 +5358,8 @@
  },
  "qwen/qwen4-35b-a3b": {
   "cheapest": {
-   "host": "router.huggingface.co",
-   "id": "Qwen/Qwen4-35B-A3B",
+   "host": "openrouter.ai",
+   "id": "qwen/qwen4-35b-a3b",
    "input": 0.02,
    "output": 0.15
   },
@@ -6342,6 +6351,15 @@
    "output": 8.7
   }
  },
+ "xiaomi/xiaomi-ocr-0": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "inference.phala.com",
+   "id": "xiaomi/xiaomi-ocr-0",
+   "input": 0.03,
+   "output": 0.03
+  }
+ },
  "z-ai/glm-4-32b-0414-128k": {
   "cheapest": {
    "host": "api-gateway.merge.dev",
@@ -6668,6 +6686,15 @@
    "id": "glm-5v-turbo",
    "input": 1.2,
    "output": 4
+  }
+ },
+ "z-ai/glm-ocr": {
+  "cheapest": {
+   "cache_read": 0.01,
+   "host": "inference.phala.com",
+   "id": "z-ai/glm-ocr",
+   "input": 0.03,
+   "output": 0.03
   }
  }
 }

@@ -191,6 +191,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["glm-5-3-flash-uncensored"]
 model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
@@ -511,10 +515,6 @@ pin = "pinned"
 
 ["z-ai-glm-5-3-flash"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["z-ai-glm-5-turbo"]
-model = "z-ai/glm-5-turbo"
 pin = "pinned"
 
 ["z-ai-glm-5v-turbo"]

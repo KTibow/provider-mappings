@@ -87,6 +87,14 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
 
+["claude-opus-4.6"]
+model = "anthropic/claude-opus-4.6"
+pin = "pinned"
+
+["claude-opus-4.8"]
+model = "anthropic/claude-opus-4.8"
+pin = "pinned"
+
 ["claude-opus-5"]
 model = "anthropic/claude-opus-5"
 pin = "pinned"
@@ -96,6 +104,10 @@ model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
 ["claude-sonnet-4-6"]
+model = "anthropic/claude-sonnet-4.6"
+pin = "pinned"
+
+["claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
 

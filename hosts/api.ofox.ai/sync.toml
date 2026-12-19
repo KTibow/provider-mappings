@@ -99,6 +99,10 @@ pin = "pinned"
 model = "bytedance/seedance-2.5-flash"
 pin = "pinned"
 
+["bytedance/seedance-2.6"]
+model = "bytedance/seedance-2.6"
+pin = "pinned"
+
 ["deepseek/deepseek-v4-flash-0423"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"

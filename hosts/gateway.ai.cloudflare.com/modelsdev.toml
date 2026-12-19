@@ -150,6 +150,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["google/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["meta/muse-ember-1.0"]
 model = "meta/muse-ember"
 pin = "pinned"
