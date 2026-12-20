@@ -105,8 +105,9 @@ the first of these that exists:
   prompt tier, on the international US-dollar list where a maker has two;
 - `openrouter`: OpenRouter's listed price for the model, which is roughly its
   cheapest endpoint;
-- `cheapest`: the lowest price any models.dev provider lists (counting 3 input
-  tokens per output token).
+- `cheapest`: the lowest price any models.dev provider lists or any provider
+  charges on OpenRouter (counting 3 input tokens per output token). At the same
+  price, a host that serves the model wins over one that `resells` (`hosts.json`).
 
 Media models have none: they are not priced per token. Nor do floating `~…` ids.
 
@@ -151,7 +152,10 @@ The site also publishes:
   `short`, mapped to its model id (backcompat): the inverse of `surplus_legacy` in
   `models.json`;
 - `hosts.json`: per host, its row count, sources, keyless list URL, the host it
-  mirrors, and `not_listed` ids (claimed served, missing from its own list);
+  mirrors, `not_listed` ids (claimed served, missing from its own list), and
+  `resells` when it routes to other providers: it sells closed-weight models
+  (OpenRouter models with no Hugging Face id) from two or more labs, or
+  `sync/host-config.ts` says so;
 - `unmapped.json`: ids a host lists that nothing could map;
 - `conflicts.json`: ids where sources disagree;
 - `needs-review.json`: rows held back for a person to check;
@@ -174,7 +178,8 @@ state/catalog.json            OpenRouter catalog snapshot: ids, permaslugs, name
 state/<source>.json           what each sync could not map (feeds unmapped.json)
 state/host-lists.json         every host with a keyless /models, and the URL it answers at
 state/health.json             hosts whose list has stopped answering, since when
-state/prices.json             what models.dev says each model costs: on its maker's API, and at the cheapest
+state/prices.json             what each model costs on its maker's API (models.dev), and at the cheapest
+state/endpoint-prices.json    each model's cheapest OpenRouter endpoints, with their hosts
 state/modalities-<source>.json what each host's list (hosts) or models.dev entry says a model takes and returns
 sync/host-config.ts           list URLs discovery can't guess; hosts' quirks
 upstream.lock                 sha256 of the models.dev snapshot in use

@@ -21,6 +21,7 @@ import { byKey, readRowsFile, stableJson } from './lib/rows.ts'
 import { allClaims, readLists, readPrices, readReports, readState, type Conflict, type PriceRef } from './lib/state.ts'
 import { decode, modalities, operationModalities, vote, type Modalities } from './lib/modalities.ts'
 import hostConfig from './sync/host-config.ts'
+import { resellers } from './lib/resellers.ts'
 import { catalogDates, loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
 
 export interface BuildOutput {
@@ -51,6 +52,12 @@ export interface HostEntry {
    * Also regional endpoints of one API ("api.eu.mistral.ai").
    */
   mirrors?: { of: string; coverage: number; not_upstream?: string[] }
+  /**
+   * The host resells other providers' models rather than serving them itself
+   * (lib/resellers.ts). It only gets a model's `cheapest` price when it is
+   * strictly cheaper than every host that serves the model.
+   */
+  resells?: true
   /** Ids any source maps here (by hand, served.txt, OpenRouter, models.dev) that the host's own list doesn't have: likely dead routes. */
   not_listed?: string[]
 }
@@ -214,6 +221,7 @@ export function build(files: HostFiles): BuildOutput {
   const lists = readLists()
   const hostState = readState('hosts')
   const hosts: Record<string, HostEntry> = {}
+  const resold = resellers(new Map([...rows].map(([h, m]) => [h, [...m.values()].map((r) => r.model)])), reg.catalog, (h) => !!hostConfig[h]?.resells)
   for (const [host, m] of [...rows].sort(([a], [b]) => byKey(a, b))) {
     const bySource = new Map<string, number>()
     for (const r of m.values()) bySource.set(r.source, (bySource.get(r.source) ?? 0) + 1)
@@ -221,6 +229,7 @@ export function build(files: HostFiles): BuildOutput {
     if (lists[host]) e.list = lists[host]
     const gone = hostState.unlisted?.[host]
     if (gone?.length) e.not_listed = gone
+    if (resold.has(host)) e.resells = true
     hosts[host] = e
   }
   // Largest hosts first: a host can only mirror a larger host that is not itself a mirror.

@@ -5,7 +5,8 @@
  *   - `models`: the list URL, when it isn't <base>/models for a reported base URL
  *     (or the host isn't in models.dev or OpenRouter at all);
  *   - `next`, `hints`, `include`, `pin`, `quant`, `list`, `modalities`: quirks
- *     of a host's list (see lib/hostsync.ts).
+ *     of a host's list (see lib/hostsync.ts);
+ *   - `resells`: a router lib/resellers.ts can't spot by itself.
  */
 import { defaults, nextCursor, nextPage, type HostConfig, type Listed } from '../lib/hostsync.ts'
 import { categoryModalities, listedModalities, specModalities } from '../lib/modalities.ts'
@@ -35,6 +36,8 @@ const config: Record<string, HostConfig> = {
   // open-weight models. "e2ee-*" ids are separate end-to-end-encrypted offerings
   // of the same weights, so they do not inherit the checkpoint hint. The default
   // list is text models only; type=all adds image, video, audio and embeddings.
+  // Routes every request to a provider it picks; lists only open-weight models.
+  'router.huggingface.co': { resells: true },
   'api.venice.ai': {
     models: 'https://api.venice.ai/api/v1/models?type=all',
     hints: (m) => {

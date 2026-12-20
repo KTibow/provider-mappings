@@ -23,7 +23,7 @@ import { probeHour } from '../lib/discover.ts'
 import { getJson } from '../lib/http.ts'
 import { HOSTS_DIR, SPEEDS_FILE, STATE_DIR, hostFile } from '../lib/paths.ts'
 import { byKey, cleanQuant, emptyRows, formatRows, guessPin, readRowsFile, stableJson, writeIfChanged, type ReviewRow, type Row, type RowsFile } from '../lib/rows.ts'
-import { readState, writeReport, writeState, type Conflict, type Drop } from '../lib/state.ts'
+import { ENDPOINT_PRICES_FILE, readEndpointPrices, readState, writeReport, writeState, type Conflict, type Drop, type EndpointPrices, type PriceRef } from '../lib/state.ts'
 
 const OR = 'https://openrouter.ai'
 const RANKINGS_URL = `${OR}/api/frontend/v1/rankings/models?view=month`
@@ -65,7 +65,7 @@ interface Endpoint {
   quantization?: string | null
   is_disabled?: boolean
   is_hidden?: boolean
-  pricing?: { prompt?: string; completion?: string }
+  pricing?: { prompt?: string; completion?: string; input_cache_read?: string }
   stats?: { p50_throughput?: number | null; p50_latency?: number | null; window_minutes?: number } | null
 }
 
@@ -268,6 +268,8 @@ async function main() {
   const empty = readState('openrouter').empty ?? {}
 
   const speeds: Record<string, SpeedRow[]> = {}
+  /** model -> what each callable, cleanly mapped endpoint charges, for state/endpoint-prices.json. */
+  const endpointPrices = new Map<string, PriceRef[]>()
   let i = 0
   for (const m of selected) {
     const model = canonOf(m)
@@ -325,6 +327,18 @@ async function main() {
       const named = reg.resolve(nativeId)
       const nameReason = named && named !== row.model && !row.model.startsWith('~') && !undatedAlias(nativeId, row.model) ? `native id is the name of ${named}, not ${row.model}` : undefined
       const reason = reviewReason(e) ?? movingReason ?? tierReason ?? nameReason
+      // An endpoint's price, unless its tag is a service tier ("openai/flex",
+      // "/fast", "/batch") or a region rather than a quantization ("modelrun/fp4").
+      const perM = (v?: string) => (v != null && v !== '' && Number(v) >= 0 ? Math.round(Number(v) * 1e6 * 1e4) / 1e4 : undefined)
+      const input = perM(e.pricing?.prompt)
+      const output = perM(e.pricing?.completion)
+      const tags = e.provider_slug.split('/').slice(1)
+      if (!reason && row.pin === 'pinned' && input !== undefined && output !== undefined && input + output > 0 && tags.every((t) => /^(nv|mx)?(fp|bf|int)\d+$/i.test(t))) {
+        const cache = perM(e.pricing?.input_cache_read)
+        const list = endpointPrices.get(row.model) ?? []
+        list.push({ input, output, ...(cache !== undefined ? { cache_read: cache } : {}), host, id: nativeId })
+        endpointPrices.set(row.model, list)
+      }
       const k = `${host}\0${nativeId}`
       if (!claims.has(k)) claims.set(k, { host, id: nativeId, list: [] })
       claims.get(k)!.list.push({ model: row.model, slug: m.canonical_slug, row, reason })
@@ -432,6 +446,17 @@ async function main() {
   const live = [...next.values()].reduce((n, f) => n + f.rows.size, 0)
   const review = [...next.values()].reduce((n, f) => n + [...f.review.keys()].filter((k) => !f.rows.has(k)).length, 0)
   const stats = { skippedProviders: skipped.size, hosts: [...next.values()].filter((f) => f.rows.size).length, rows: live, review, conflicts: conflicts.size, selected: selected.length, fetched: fetched.size, failures: failures.length, drops: drops.length, filesChanged: changed }
+  // Endpoint prices: the cheapest of each model fetched this run (ties kept), the
+  // previous ones for the rest of the catalog.
+  const blend = (p: PriceRef) => 3 * p.input + p.output
+  const ep: EndpointPrices = {}
+  for (const [model, list] of Object.entries(readEndpointPrices())) if (!fetched.has(canon(model)) && catalogCanon.has(canon(model))) ep[model] = list
+  for (const [model, list] of endpointPrices) {
+    const min = Math.min(...list.map(blend))
+    const seen = new Set<string>()
+    ep[model] = list.filter((p) => blend(p) === min && !seen.has(p.host + '\0' + p.id) && seen.add(p.host + '\0' + p.id)).sort((a, b) => byKey(a.host, b.host) || byKey(a.id, b.id))
+  }
+  writeIfChanged(ENDPOINT_PRICES_FILE, stableJson(ep, 1))
   // Speeds change every few minutes, so they're published but never committed.
   fs.mkdirSync(path.dirname(SPEEDS_FILE), { recursive: true })
   fs.writeFileSync(SPEEDS_FILE, stableJson({ fetched_at: new Date().toISOString(), models: speeds }, 1))

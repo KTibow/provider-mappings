@@ -8,6 +8,7 @@ import { formatRows, guessPin, readRowsText, type Row, type RowsFile } from '../
 import { catalogDates, formatServed, mainIds, merge, readServedText, undatedAlias, type HostFiles } from '../lib/store.ts'
 import { mapEntries } from '../sync/hosts.ts'
 import type { Source } from '../lib/paths.ts'
+import { resellers } from '../lib/resellers.ts'
 
 test('short names and the registry', () => {
   assert.equal(shortName('moonshotai/Kimi-K3'), 'kimi-k3')
@@ -474,4 +475,15 @@ test('host sync: a video endpoint is not a text model, and an edit endpoint name
   const audio = new Registry({}, new Map([['venice/mmaudio-v2', { aliases: [], surplusLegacy: [] }]]))
   const out = mapEntries({ reg: audio, matcher: registryMatcher(audio), outputOf: () => ['audio'] }, fal, [{ id: 'fal-ai/mmaudio-v2', category: 'video-to-video' }])
   assert.deepEqual(out.unmapped, ['fal-ai/mmaudio-v2'])
+})
+
+test('resellers: closed-weight models from two labs, or declared', () => {
+  const catalog = { 'anthropic/claude-x': { permaslug: 'a' }, 'openai/gpt-x': { permaslug: 'b' }, 'deepseek/open-x': { permaslug: 'c', hf: 'deepseek-ai/open-x' } }
+  const hosts = new Map<string, string[]>([
+    ['gateway', ['anthropic/claude-x', 'openai/gpt-x:thinking', 'deepseek/open-x']],
+    ['maker', ['anthropic/claude-x']],
+    ['gpus', ['deepseek/open-x']],
+    ['router', ['deepseek/open-x']],
+  ])
+  assert.deepEqual([...resellers(hosts, catalog, (h) => h === 'router')].sort(), ['gateway', 'router'])
 })

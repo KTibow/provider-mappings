@@ -54,6 +54,11 @@ export interface HostDef {
    * modelsdev, by precedence). Other ids are matched as usual.
    */
   mirrors?: string
+  /**
+   * The host routes to other providers but lists no closed-weight models, so
+   * lib/resellers.ts can't tell by itself (Hugging Face's router).
+   */
+  resells?: boolean
 }
 
 /** sync/host-config.ts entry: an explicit list URL and/or quirks. */

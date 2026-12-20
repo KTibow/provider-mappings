@@ -39,11 +39,21 @@ export type PriceRef = Price & { host: string; id: string }
 /**
  * state/prices.json: model id -> the prices models.dev lists for it (sync/modelsdev.ts):
  * `official`, what the model's maker charges on its own API, and `cheapest`, the
- * lowest any provider charges.
+ * lowest any provider charges (with OpenRouter's endpoint prices; a host that
+ * resells others, lib/resellers.ts, only wins when it is strictly cheaper).
  */
 export type Prices = Record<string, { official?: PriceRef; cheapest?: PriceRef }>
 export const PRICES_FILE = path.join(STATE_DIR, 'prices.json')
 export const readPrices = (): Prices => (fs.existsSync(PRICES_FILE) ? (JSON.parse(fs.readFileSync(PRICES_FILE, 'utf8')) as Prices) : {})
+
+/**
+ * state/endpoint-prices.json: model id -> its cheapest OpenRouter endpoints on a
+ * host anyone can call (sync/openrouter.ts), what each provider charges on
+ * OpenRouter. They count toward `cheapest` with models.dev's prices.
+ */
+export type EndpointPrices = Record<string, PriceRef[]>
+export const ENDPOINT_PRICES_FILE = path.join(STATE_DIR, 'endpoint-prices.json')
+export const readEndpointPrices = (): EndpointPrices => (fs.existsSync(ENDPOINT_PRICES_FILE) ? (JSON.parse(fs.readFileSync(ENDPOINT_PRICES_FILE, 'utf8')) as EndpointPrices) : {})
 
 /**
  * state/modalities-<source>.json: what each host says a model takes and returns

@@ -17,9 +17,11 @@ import { NO_HOST, SDK_DEFAULT_BASE, fillHostVariables } from '../lib/sdk-hosts.t
 import { getText } from '../lib/http.ts'
 import { HOSTS_DIR, LOCK_FILE, hostFile } from '../lib/paths.ts'
 import { byKey, emptyRows, formatRows, guessPin, readRowsFile, stableJson, tomlString, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
-import { PRICES_FILE, writeClaims, writeReport, writeState, type Conflict, type Drop, type Prices } from '../lib/state.ts'
+import { PRICES_FILE, readEndpointPrices, writeClaims, writeReport, writeState, type Conflict, type Drop, type PriceRef, type Prices } from '../lib/state.ts'
 import { encode, modalities, type Claims, type Modalities } from '../lib/modalities.ts'
 import { addRowEvidence, loadHostFiles } from '../lib/store.ts'
+import { resellers } from '../lib/resellers.ts'
+import hostConfig from './host-config.ts'
 
 /** A run that would remove more than this share of rows writes nothing. */
 const MAX_DROP_SHARE = 0.25
@@ -82,7 +84,8 @@ async function main() {
   const aliases = loadAliases()
   const { reg } = await loadRegistry()
   const matcher = registryMatcher(reg)
-  addRowEvidence(matcher, loadHostFiles().files)
+  const files = loadHostFiles().files
+  addRowEvidence(matcher, files)
 
   const prev = new Map<string, RowsFile>()
   if (fs.existsSync(HOSTS_DIR))
@@ -220,16 +223,23 @@ async function main() {
   // "openai/…"), preferring its international list (OWN_API, else the provider
   // named exactly like the vendor: "zai", not its China region "zhipuai") and the
   // native id that is the model's own name.
-  // Cheapest: the lowest any provider lists, at 3 input tokens per output token.
+  // Cheapest: the lowest any provider lists here or charges on OpenRouter, at 3
+  // input tokens per output token. At the same price, a host that serves the
+  // model beats one that resells it.
   const alnum = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
   const blend = (p: Price) => 3 * p.input + p.output
+  const served = new Map<string, Set<string>>()
+  for (const [host, bySource] of files) for (const [source, f] of bySource) if (source !== 'modelsdev') served.set(host, new Set([...f.rows.values()].map((r) => r.model)))
+  for (const [host, f] of next) for (const r of f.rows.values()) (served.get(host) ?? served.set(host, new Set()).get(host)!).add(r.model)
+  const resold = resellers(served, reg.catalog, (h) => !!hostConfig[h]?.resells)
+  const cheaper = (a: PriceRef, b?: PriceRef) => !b || blend(a) < blend(b) || (blend(a) === blend(b) && !resold.has(a.host) && resold.has(b.host))
   const prices: Prices = {}
   const rank = new Map<string, number>()
   for (const [k, price] of [...priced].sort(([a], [b]) => byKey(a, b))) {
     const [host, id] = k.split('\0') as [string, string]
     const model = next.get(host)!.rows.get(id)!.model
     const e = (prices[model] ??= {})
-    if (!e.cheapest || blend(price) < blend(e.cheapest)) e.cheapest = { ...price, host, id }
+    if (cheaper({ ...price, host, id }, e.cheapest)) e.cheapest = { ...price, host, id }
     const vendor = model.split('/')[0]!
     const pid = owner.get(k)!.provider
     if (pid !== OWN_API[vendor] && reg.vendorSpelling().get(alnum(pid)) !== vendor) continue
@@ -239,6 +249,8 @@ async function main() {
       e.official = { ...price, host, id }
     }
   }
+  // OpenRouter's endpoint prices, for the models priced above.
+  for (const [model, list] of Object.entries(readEndpointPrices())) for (const p of list) if (prices[model] && cheaper(p, prices[model].cheapest)) prices[model].cheapest = p
   writeIfChanged(PRICES_FILE, stableJson(prices, 1))
 
   // What each provider says a model takes and returns, where OpenRouter doesn't say.
