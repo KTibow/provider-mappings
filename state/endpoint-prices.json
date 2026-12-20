@@ -46,11 +46,11 @@
  ],
  "amazon/ergo-1.0": [
   {
-   "cache_read": 0.0257,
-   "host": "api.doubleword.ai",
-   "id": "Amazon-FMR/Ergo",
-   "input": 0.78,
-   "output": 2.34
+   "cache_read": 0.0285,
+   "host": "llm.chutes.ai",
+   "id": "Amazon-FMR/Ergo-TEE",
+   "input": 0.85,
+   "output": 2.65
   }
  ],
  "amazon/nova-2-lite-v1": [
@@ -199,6 +199,22 @@
    "id": "global.anthropic.claude-haiku-5-5",
    "input": 0.1,
    "output": 0.5
+  }
+ ],
+ "anthropic/claude-mythos-5": [
+  {
+   "cache_read": 1,
+   "host": "api.anthropic.com",
+   "id": "claude-mythos-5",
+   "input": 10,
+   "output": 50
+  },
+  {
+   "cache_read": 1,
+   "host": "bedrock-runtime.{region}.amazonaws.com",
+   "id": "global.anthropic.claude-mythos-5",
+   "input": 10,
+   "output": 50
   }
  ],
  "anthropic/claude-mythos-5.1": [
@@ -750,11 +766,11 @@
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.02,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "input": 0.15,
-   "output": 0.2
+   "cache_read": 0.0018,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4.1-flash",
+   "input": 0.09,
+   "output": 0.36
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -1548,6 +1564,14 @@
    "host": "{resource}.cognitiveservices.azure.com",
    "id": "mai-voice-2",
    "input": 22,
+   "output": 0
+  }
+ ],
+ "microsoft/mai-voice-2-flash": [
+  {
+   "host": "{resource}.cognitiveservices.azure.com",
+   "id": "mai-voice-2-flash",
+   "input": 15,
    "output": 0
   }
  ],
@@ -2973,11 +2997,11 @@
  ],
  "qwen/qwen3.5-9b": [
   {
-   "cache_read": 0.039,
+   "cache_read": 0.064,
    "host": "api.pinference.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.043,
-   "output": 0.063
+   "input": 0.071,
+   "output": 0.105
   }
  ],
  "qwen/qwen3.5-flash-02-23": [
@@ -3500,13 +3524,6 @@
    "cache_read": 0.0028,
    "host": "us.api.deepinfra.com",
    "id": "XiaomiMiMo/MiMo-V2.6-Flash",
-   "input": 0.14,
-   "output": 0.28
-  },
-  {
-   "cache_read": 0.0028,
-   "host": "vanchin.streamlake.ai",
-   "id": "mimo-v2.6-flash",
    "input": 0.14,
    "output": 0.28
   }

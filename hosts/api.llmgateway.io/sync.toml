@@ -3,10 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["beam-1.0-501b-a23b"]
-model = "reflection/beam-1.0-501b-a23b"
-pin = "pinned"
-
 ["bge-m3"]
 model = "baai/bge-m3"
 pin = "pinned"
@@ -177,6 +173,10 @@ pin = "pinned"
 
 ["flux-2-klein-4b"]
 model = "black-forest-labs/flux.2-klein-4b"
+pin = "pinned"
+
+["flux-3.1-image"]
+model = "black-forest-labs/flux-3-1-image"
 pin = "pinned"
 
 ["fugu-max"]
@@ -659,6 +659,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
+["intellect-4"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+
 ["jev-1.13.0"]
 model = "typesafe/jev-1.13"
 pin = "pinned"
@@ -899,6 +903,10 @@ pin = "pinned"
 model = "meta/muse-wonder"
 pin = "pinned"
 
+["nemotron-3.5-decision-8b"]
+model = "nvidia/nemotron-3.5-decision-8b"
+pin = "pinned"
+
 ["nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
@@ -921,6 +929,10 @@ pin = "pinned"
 
 ["qwen-audio-3.0-tts-plus"]
 model = "qwen/qwen-audio-3.0-tts-plus"
+pin = "pinned"
+
+["qwen-audio-3.1-asr-flash"]
+model = "qwen/qwen-audio-3.1-asr-flash"
 pin = "pinned"
 
 ["qwen-audio-3.1-tts-flash"]
@@ -981,6 +993,10 @@ pin = "pinned"
 
 ["qwen3-reranker-8b"]
 model = "qwen/qwen3-reranker-8b"
+pin = "pinned"
+
+["qwen3-tts-1.7b"]
+model = "qwen/qwen3-tts-1.7b"
 pin = "pinned"
 
 ["qwen3-vl-235b-a22b-instruct"]
@@ -1117,6 +1133,10 @@ pin = "pinned"
 
 ["seedance-2-5-flash"]
 model = "bytedance/seedance-2.5-flash"
+pin = "pinned"
+
+["seedance-2-6"]
+model = "bytedance/seedance-2.6"
 pin = "pinned"
 
 ["seedream-4-0"]

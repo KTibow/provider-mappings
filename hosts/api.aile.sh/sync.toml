@@ -764,14 +764,6 @@ pin = "pinned"
 model = "elevenlabs/eleven-v3"
 pin = "pinned"
 
-["elevenlabs/eleven_v4"]
-model = "elevenlabs/eleven-v4"
-pin = "pinned"
-
-["elevenlabs/music_v2"]
-model = "elevenlabs/music-v2"
-pin = "pinned"
-
 ["elevenlabs/scribe_v2"]
 model = "elevenlabs/scribe-v2"
 pin = "pinned"
@@ -874,6 +866,34 @@ pin = "pinned"
 
 ["inferhub/claude-opus-5.5"]
 model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["inferhub/claude-sonnet-5.5"]
+model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["inferhub/deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["inferhub/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["inferhub/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["inferhub/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["inferhub/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["inferhub/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["local/claude-fable-5.2"]

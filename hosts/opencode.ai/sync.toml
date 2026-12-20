@@ -309,6 +309,10 @@ pin = "pinned"
 model = "x-ai/grok-voice-tts-1.0"
 pin = "pinned"
 
+["hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+
 ["hy4-flash-free"]
 model = "tencent/hy4-flash"
 pin = "pinned"
@@ -360,6 +364,10 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
 ["mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
@@ -401,6 +409,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 free = true
+
+["nemotron-3.5-super-vl"]
+model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
 
 ["nemotron-3.5-super-vl-free"]
 model = "nvidia/nemotron-3.5-super-vl"

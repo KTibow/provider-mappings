@@ -158,6 +158,10 @@ pin = "pinned"
 model = "microsoft/mai-voice-2"
 pin = "pinned"
 
+["mai-voice-2-flash"]
+model = "microsoft/mai-voice-2-flash"
+pin = "pinned"
+
 ["mai-voice-2.1"]
 model = "microsoft/mai-voice-2.1"
 pin = "pinned"

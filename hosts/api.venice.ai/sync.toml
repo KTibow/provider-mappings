@@ -731,6 +731,10 @@ pin = "pinned"
 model = "venice/mmaudio-v2"
 pin = "pinned"
 
+["muse-glimmer-1-5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
 ["muse-image"]
 model = "meta/muse-image"
 pin = "pinned"

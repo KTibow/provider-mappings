@@ -23,10 +23,6 @@ pin = "pinned"
 model = "amazon/ergo-1.0-uncensored"
 pin = "pinned"
 
-["deepseek-ai/deepseek-v4.1-flash-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
 ["deepseek/deepseek-r1-0528"]
 model = "deepseek/deepseek-r1-0528"
 pin = "pinned"

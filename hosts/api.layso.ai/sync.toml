@@ -100,16 +100,16 @@ pin = "pinned"
 model = "google/gemini-2.5-flash-image"
 pin = "pinned"
 
-["gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
-pin = "pinned"
-
 ["gemini-3-5-flash"]
 model = "google/gemini-3.5-flash"
 pin = "pinned"
 
 ["gemini-3-5-flash-lite"]
 model = "google/gemini-3.5-flash-lite"
+pin = "pinned"
+
+["gemini-3-6-flash"]
+model = "google/gemini-3.6-flash"
 pin = "pinned"
 
 ["gemini-3-flash-preview"]
@@ -146,6 +146,10 @@ pin = "pinned"
 
 ["gemini-4-neon"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["gemini-helium"]
+model = "google/gemini-helium"
 pin = "pinned"
 
 ["glm-5.2"]
@@ -272,10 +276,6 @@ pin = "pinned"
 model = "minimax/hailuo-3-max"
 pin = "pinned"
 
-["minimax-m2.7"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-
 ["minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
@@ -312,8 +312,16 @@ pin = "pinned"
 model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"
 
+["qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
 ["qwen3.8-max-0902"]
 model = "qwen/qwen3.8-max-0902"
+pin = "pinned"
+
+["qwen3.8-omni-flash"]
+model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
 ["seedance_2.0_fast"]

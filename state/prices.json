@@ -549,9 +549,8 @@
  "anthropic/claude-mythos-5": {
   "cheapest": {
    "cache_read": 1,
-   "cache_write": 12.5,
-   "host": "ai-gateway.kilo.ai",
-   "id": "anthropic/claude-mythos-5",
+   "host": "api.anthropic.com",
+   "id": "claude-mythos-5",
    "input": 10,
    "output": 50
   }
@@ -1621,8 +1620,8 @@
   "cheapest": {
    "host": "api.saygm.com",
    "id": "gemini-3.1-flash-image",
-   "input": 0.412,
-   "output": 2.472
+   "input": 0.38625,
+   "output": 2.3175
   },
   "official": {
    "host": "generativelanguage.googleapis.com",
@@ -1641,11 +1640,11 @@
  },
  "google/gemini-3.1-flash-lite": {
   "cheapest": {
-   "cache_read": 0.0206,
+   "cache_read": 0.0193125,
    "host": "api.saygm.com",
    "id": "gemini-3.1-flash-lite",
-   "input": 0.206,
-   "output": 1.236
+   "input": 0.193125,
+   "output": 1.15875
   },
   "official": {
    "cache_read": 0.025,
@@ -1659,8 +1658,8 @@
   "cheapest": {
    "host": "api.saygm.com",
    "id": "gemini-3.1-flash-lite-image",
-   "input": 0.206,
-   "output": 1.236
+   "input": 0.193125,
+   "output": 1.15875
   },
   "official": {
    "host": "generativelanguage.googleapis.com",
@@ -5123,11 +5122,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.039,
+   "cache_read": 0.064,
    "host": "api.pinference.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.043,
-   "output": 0.063
+   "input": 0.071,
+   "output": 0.105
   }
  },
  "qwen/qwen3.5-flash-02-23": {

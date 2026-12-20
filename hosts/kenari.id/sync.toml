@@ -257,6 +257,10 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
+["mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["muse-ember-1-1"]
 model = "meta/muse-ember-1.1"
 pin = "pinned"

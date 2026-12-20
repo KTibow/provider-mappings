@@ -5,4 +5,4 @@
 ["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
-quant = "fp4"
+quant = "fp8"

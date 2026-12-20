@@ -611,6 +611,10 @@ model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 free = true
 
+["nemotron-3.5-super-vl"]
+model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
 ["nemotron-3.5-super-vl-free"]
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
