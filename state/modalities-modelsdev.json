@@ -157,6 +157,10 @@
   "token-plan.maas.qianwenaiapi.com": "image,text>image",
   "token-plan.maas.qwencloudapi.com": "image,text>image"
  },
+ "alibaba/wan-2.7-pro-image": {
+  "token-plan.maas.qianwenaiapi.com": "image,text>image",
+  "token-plan.maas.qwencloudapi.com": "image,text>image"
+ },
  "allenai/molmo3-4b": {
   "api.eu.munito.ai": "image,text>text",
   "api.munito.ai": "image,text>text"
@@ -411,6 +415,15 @@
   "nano-gpt.com": "image,text>text",
   "nokeep.ai": "image,text>text"
  },
+ "deepseek/deepseek-v4.1-flash-1214-uncensored": {
+  "api.entrim.ai": "image,text>text",
+  "api.llmgateway.io": "image,text>text",
+  "api.unrestricted.sh": "image,text>text",
+  "cloud-api.near.ai": "text>text",
+  "inference.phala.com": "image,text>text",
+  "llm.chutes.ai": "image,text>text",
+  "nano-gpt.com": "image,text>text"
+ },
  "deepseek/deepseek-v4.1-flash-uncensored": {
   "api.llmgateway.io": "image,text>text",
   "api.refuseless.com": "text>text",
@@ -649,9 +662,6 @@
  },
  "mindlab/macaron-v1.1-venti": {
   "dashscope-intl.aliyuncs.com": "image,text>text"
- },
- "minimax/MiniMax-H3": {
-  "ai-gateway.vercel.sh": "image,text>video"
  },
  "minimax/MiniMax-H3-Max": {
   "ai-gateway.vercel.sh": "image,text>video"
@@ -1072,6 +1082,19 @@
  "qwen/qwen-image": {
   "api.regolo.ai": "text>image",
   "integrate.api.nvidia.com": "text>image"
+ },
+ "qwen/qwen-image-2": {
+  "token-plan.maas.qianwenaiapi.com": "image,text>image",
+  "token-plan.maas.qwencloudapi.com": "image,text>image"
+ },
+ "qwen/qwen-image-2-pro": {
+  "token-plan.maas.qianwenaiapi.com": "image,text>image",
+  "token-plan.maas.qwencloudapi.com": "image,text>image"
+ },
+ "qwen/qwen3-coder-turbo": {
+  "api.deepinfra.com": "text>text",
+  "api.runcrate.ai": "text>text",
+  "api.venice.ai": "text>text"
  },
  "qwen/qwen3.8-27b-uncensored": {
   "api.unrestricted.sh": "text>text",

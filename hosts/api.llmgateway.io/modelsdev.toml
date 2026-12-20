@@ -942,6 +942,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["deepseek-v4.1-flash-abliterated"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -1940,6 +1944,10 @@ pin = "pinned"
 
 ["morph/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["morph/deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["morph/deepseek-v4.1-flash-abliterated"]

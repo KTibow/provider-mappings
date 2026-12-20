@@ -292,6 +292,10 @@ pin = "pinned"
 model = "meta/muse-spark-1.2"
 pin = "pinned"
 
+["minimax/minimax-h3"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+
 ["minimax/minimax-h3-image"]
 model = "minimax/minimax-h3-image"
 pin = "pinned"

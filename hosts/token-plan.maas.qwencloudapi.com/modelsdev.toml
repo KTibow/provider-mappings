@@ -80,6 +80,14 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["qwen-image-2.0"]
+model = "qwen/qwen-image-2"
+pin = "pinned"
+
+["qwen-image-2.0-pro"]
+model = "qwen/qwen-image-2-pro"
+pin = "pinned"
+
 ["qwen3.6-flash"]
 model = "qwen/qwen3.6-flash"
 pin = "pinned"
@@ -110,4 +118,8 @@ pin = "pinned"
 
 ["wan2.7-image"]
 model = "alibaba/wan-2.7-image"
+pin = "pinned"
+
+["wan2.7-image-pro"]
+model = "alibaba/wan-2.7-pro-image"
 pin = "pinned"

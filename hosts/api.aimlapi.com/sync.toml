@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["aimlapi/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["aimlapi/deepseek-v4.1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -85,12 +89,33 @@ operation = "reference-to-video"
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
+["alibaba/happyhorse-1.0-video-edit"]
+model = "alibaba/happyhorse-1.0"
+pin = "pinned"
+operation = "edit"
+
 ["alibaba/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["alibaba/qwen-image"]
 model = "qwen/qwen-image"
+pin = "pinned"
+
+["alibaba/qwen-image-2-0"]
+model = "qwen/qwen-image-2"
+pin = "pinned"
+
+["alibaba/qwen-image-2-0-pro"]
+model = "qwen/qwen-image-2-pro"
+pin = "pinned"
+
+["alibaba/qwen-image-2.0"]
+model = "qwen/qwen-image-2"
+pin = "pinned"
+
+["alibaba/qwen-image-2.0-pro"]
+model = "qwen/qwen-image-2-pro"
 pin = "pinned"
 
 ["alibaba/qwen-image-3"]
@@ -200,6 +225,10 @@ operation = "image-to-video"
 model = "alibaba/wan-2.7-image"
 pin = "pinned"
 
+["alibaba/wan-2-7-image-pro"]
+model = "alibaba/wan-2.7-pro-image"
+pin = "pinned"
+
 ["alibaba/wan-2-7-r2v"]
 model = "alibaba/wan-2.7"
 pin = "pinned"
@@ -230,6 +259,10 @@ operation = "image-to-video"
 
 ["alibaba/wan2.7-image"]
 model = "alibaba/wan-2.7-image"
+pin = "pinned"
+
+["alibaba/wan2.7-image-pro"]
+model = "alibaba/wan-2.7-pro-image"
 pin = "pinned"
 
 ["alibaba/wan2.7-r2v"]
@@ -974,6 +1007,10 @@ pin = "pinned"
 
 ["meta/muse-wonder"]
 model = "meta/muse-wonder"
+pin = "pinned"
+
+["minimax/h3"]
+model = "minimax/hailuo-3"
 pin = "pinned"
 
 ["minimax/h3-image"]

@@ -38,6 +38,10 @@ pin = "pinned"
 model = "google/gemma-4-31b-it-uncensored"
 pin = "pinned"
 
+["dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["dealignai/GLM-5.3-Flash-UNCENSORED-TEE"]
 model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"

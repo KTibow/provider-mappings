@@ -69,6 +69,11 @@ operation = "reference-to-video"
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
+["happyhorse/happyhorse-1.0-video-edit"]
+model = "alibaba/happyhorse-1.0"
+pin = "pinned"
+operation = "edit"
+
 ["happyhorse/happyhorse-1.1-i2v"]
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
@@ -81,6 +86,10 @@ operation = "reference-to-video"
 
 ["happyhorse/happyhorse-1.1-t2v"]
 model = "alibaba/happyhorse-1.1"
+pin = "pinned"
+
+["minimax/MiniMax-H3"]
+model = "minimax/hailuo-3"
 pin = "pinned"
 
 ["minimax/MiniMax-H3-Image"]

@@ -367,6 +367,10 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
+["kling-ai/kling-v4"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+
 ["kling-ai/kling-video-o1"]
 model = "kwaivgi/kling-video-o1"
 pin = "pinned"
@@ -401,6 +405,10 @@ pin = "pinned"
 
 ["microsoft/phi-4"]
 model = "microsoft/phi-4"
+pin = "pinned"
+
+["minimax/minimax-h3"]
+model = "minimax/hailuo-3"
 pin = "pinned"
 
 ["minimax/minimax-m2.5"]
@@ -767,6 +775,10 @@ pin = "pinned"
 
 ["qwen/qwen3-32b"]
 model = "qwen/qwen3-32b"
+pin = "pinned"
+
+["qwen/qwen3-coder-480b-a35b-instruct-turbo"]
+model = "qwen/qwen3-coder-turbo"
 pin = "pinned"
 
 ["qwen/qwen3-embedding-8b"]

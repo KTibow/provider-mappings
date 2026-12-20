@@ -22,6 +22,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["TEE/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["TEE/deepseek-v4.1-flash-1214:thinking"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
@@ -318,6 +322,14 @@ pin = "pinned"
 model = "cohere/command-a-reasoning-08-2025"
 pin = "pinned"
 
+["dealignai/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["dealignai/deepseek-v4.1-flash-1214-uncensored:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["deepseek-ai/DeepSeek-R1-0528"]
 model = "deepseek/deepseek-r1-0528"
 pin = "pinned"
@@ -428,6 +440,18 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1214-uncensored:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1214:thinking"]
@@ -578,6 +602,10 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["heabsy/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["huihui-ai/Llama-3.3-70B-Instruct-abliterated"]
 model = "meta-llama/llama-3.3-70b-instruct-uncensored"
 pin = "pinned"
@@ -652,6 +680,14 @@ pin = "pinned"
 
 ["longcat-2.0:thinking"]
 model = "meituan/longcat-2.0"
+pin = "pinned"
+
+["lyber/deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["lyber/deepseek-v4.1-flash-1214-abliterated:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["lyber/kimi-k3.1-pro-abliterated"]
@@ -1094,6 +1130,14 @@ pin = "pinned"
 
 ["openai/o1"]
 model = "openai/o1"
+pin = "pinned"
+
+["openuncensored/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["orca/orcacyber-flash-1.0"]

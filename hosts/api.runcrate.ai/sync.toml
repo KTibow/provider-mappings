@@ -37,6 +37,11 @@ model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 quant = "fp8"
 
+["Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo"]
+model = "qwen/qwen3-coder-turbo"
+pin = "pinned"
+quant = "fp4"
+
 ["Qwen/Qwen3-Embedding-4B"]
 model = "qwen/qwen3-embedding-4b"
 pin = "pinned"

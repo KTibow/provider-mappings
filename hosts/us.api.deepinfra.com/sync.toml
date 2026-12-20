@@ -27,6 +27,10 @@ pin = "pinned"
 model = "lightricks/ltx-2.3-fast"
 pin = "pinned"
 
+["Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo"]
+model = "qwen/qwen3-coder-turbo"
+pin = "pinned"
+
 ["Qwen/Qwen3.7-Max"]
 model = "qwen/qwen3.7-max"
 pin = "pinned"

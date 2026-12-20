@@ -1418,6 +1418,11 @@ model = "qwen/qwen3-coder"
 pin = "pinned"
 quant = "fp8"
 
+["deepinfra/Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo"]
+model = "qwen/qwen3-coder-turbo"
+pin = "pinned"
+quant = "fp4"
+
 ["deepinfra/Qwen/Qwen3.5-27B"]
 model = "qwen/qwen3.5-27b"
 pin = "pinned"

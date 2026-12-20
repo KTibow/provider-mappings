@@ -92,6 +92,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek-v4-1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["deepseek-v4-1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -339,6 +343,11 @@ operation = "image-to-video"
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
+["happyhorse-1.0-video-edit"]
+model = "alibaba/happyhorse-1.0"
+pin = "pinned"
+operation = "edit"
+
 ["hy4"]
 model = "tencent/hy4"
 pin = "pinned"
@@ -445,6 +454,15 @@ pin = "pinned"
 
 ["nano-banana-2/edit"]
 model = "google/gemini-3.1-flash-image-preview"
+pin = "pinned"
+operation = "edit"
+
+["nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
+["nano-banana-3-edit"]
+model = "google/gemini-nano-banana-3"
 pin = "pinned"
 operation = "edit"
 

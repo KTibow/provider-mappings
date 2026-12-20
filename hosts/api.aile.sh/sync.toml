@@ -135,11 +135,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["auto/deepseek-v4.1-flash-free"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-free = true
-
 ["auto/ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -433,11 +428,6 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
-["auto/mimo-v2.6-flash-free"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-free = true
-
 ["auto/mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
@@ -481,32 +471,6 @@ pin = "pinned"
 ["auto/muse-glimmer-1.5"]
 model = "meta/muse-glimmer-1.5"
 pin = "pinned"
-
-["auto/muse-spark-1.1"]
-model = "meta/muse-spark-1.1"
-pin = "pinned"
-
-["auto/muse-spark-1.2"]
-model = "meta/muse-spark-1.2"
-pin = "pinned"
-
-["auto/muse-spark-1.2-contributor"]
-model = "meta/muse-spark-1.2-contributor"
-pin = "pinned"
-
-["auto/muse-spark-1.3"]
-model = "meta/muse-spark-1.3"
-pin = "pinned"
-
-["auto/nemotron-3.5-lightning-free"]
-model = "nvidia/nemotron-3.5-lightning"
-pin = "pinned"
-free = true
-
-["auto/nemotron-3.5-super-vl-free"]
-model = "nvidia/nemotron-3.5-super-vl"
-pin = "pinned"
-free = true
 
 ["auto/pixtral-large-2502"]
 model = "mistralai/pixtral-large-2502"
@@ -808,20 +772,8 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["local/claude-fable-5"]
-model = "anthropic/claude-fable-5"
-pin = "pinned"
-
-["local/claude-fable-5.1"]
-model = "anthropic/claude-fable-5.1"
-pin = "pinned"
-
 ["local/claude-fable-5.2"]
 model = "anthropic/claude-fable-5.2"
-pin = "pinned"
-
-["local/claude-haiku-4.5"]
-model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
 ["local/claude-haiku-5.5"]
@@ -866,22 +818,6 @@ pin = "pinned"
 
 ["minimax/MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
-["muse-code/muse-spark-1.1"]
-model = "meta/muse-spark-1.1"
-pin = "pinned"
-
-["muse-code/muse-spark-1.2"]
-model = "meta/muse-spark-1.2"
-pin = "pinned"
-
-["muse-code/muse-spark-1.2-contributor"]
-model = "meta/muse-spark-1.2-contributor"
-pin = "pinned"
-
-["muse-code/muse-spark-1.3"]
-model = "meta/muse-spark-1.3"
 pin = "pinned"
 
 ["opencode-go/claude-haiku-5-5"]
@@ -956,28 +892,8 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
-["opencode/deepseek-v4.1-flash-free"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-free = true
-
 ["opencode/glm-5.3-flash-free"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-free = true
-
-["opencode/mimo-v2.6-flash-free"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-free = true
-
-["opencode/nemotron-3.5-lightning-free"]
-model = "nvidia/nemotron-3.5-lightning"
-pin = "pinned"
-free = true
-
-["opencode/nemotron-3.5-super-vl-free"]
-model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 free = true
 

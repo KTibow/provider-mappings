@@ -263,6 +263,10 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["hunyuan-image-3"]
+model = "tencent/hunyuan-image-3.0"
+pin = "pinned"
+
 ["kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"
@@ -349,6 +353,10 @@ pin = "pinned"
 
 ["nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+
+["nano-banana-3"]
+model = "google/gemini-nano-banana-3"
 pin = "pinned"
 
 ["nano-banana-pro"]

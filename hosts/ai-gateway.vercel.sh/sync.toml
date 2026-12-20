@@ -740,6 +740,10 @@ pin = "pinned"
 model = "microsoft/microsoft-decision-1"
 pin = "pinned"
 
+["minimax/minimax-h3"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+
 ["minimax/minimax-h3-image"]
 model = "minimax/minimax-h3-image"
 pin = "pinned"

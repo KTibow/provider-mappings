@@ -279,14 +279,6 @@ pin = "pinned"
 model = "google/lyria-4"
 pin = "pinned"
 
-["greenpt/deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
-pin = "pinned"
-
-["greenpt/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
 ["greenpt/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
@@ -402,6 +394,10 @@ pin = "pinned"
 
 ["mimo/mimo-v2.6-pro-ultraspeed"]
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
+pin = "pinned"
+
+["minimax/minimax-h3"]
+model = "minimax/hailuo-3"
 pin = "pinned"
 
 ["minimax/minimax-h3-image"]

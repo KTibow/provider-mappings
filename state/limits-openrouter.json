@@ -126,6 +126,7 @@
  },
  "api.bfl.ai": {
   "flux-2-klein-4b": {"context":40960},
+  "flux-2-pro": {"context":46864},
   "flux-3-image-klein": {"context":46864},
   "flux-3.1-image": {"context":46864}
  },
@@ -843,10 +844,12 @@
  },
  "external.api.recraft.ai": {
   "recraftv2": {"context":65536},
+  "recraftv4_1": {"context":65536},
   "recraftv4_1_flash_v2": {"context":65536},
   "recraftv4_1_pro_vector": {"context":65536},
   "recraftv4_1_vector": {"context":65536},
   "recraftv4_styles": {"context":65536},
+  "recraftv4_styles_pro": {"context":65536},
   "recraftv4_styles_pro_vector": {"context":65536}
  },
  "generativelanguage.googleapis.com": {
@@ -993,6 +996,7 @@
  },
  "tokenhub-intl.tencentcloudmaas.com": {
   "hy-image-v3.5-preview": {"context":100000},
+  "hy-mt2-plus": {"context":8192,"max_output":4096},
   "hy-mt2-pro": {"context":8192,"max_output":4096},
   "hy4": {"context":1048576,"max_output":65536},
   "hy4-flash": {"context":1048576,"max_output":65536}
@@ -1207,6 +1211,7 @@
   "gpt-5.1-codex-max": {"context":400000,"max_output":128000},
   "gpt-5.1-codex-mini": {"context":400000,"max_output":128000},
   "gpt-5.2": {"context":400000,"max_output":128000},
+  "gpt-5.2-chat": {"context":128000,"max_output":32000},
   "gpt-5.2-codex": {"context":400000,"max_output":128000},
   "gpt-5.3-codex": {"context":400000,"max_output":128000},
   "gpt-5.4": {"context":1050000,"max_output":128000},

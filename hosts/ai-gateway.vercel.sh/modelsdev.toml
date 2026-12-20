@@ -683,7 +683,7 @@ model = "microsoft/mai-voice-2.1-flash"
 pin = "pinned"
 
 ["minimax/minimax-h3"]
-model = "minimax/MiniMax-H3"
+model = "minimax/hailuo-3"
 pin = "pinned"
 
 ["minimax/minimax-h3-max"]

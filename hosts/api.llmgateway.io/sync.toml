@@ -115,6 +115,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["deepseek-v4.1-flash-abliterated"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -1197,6 +1201,10 @@ pin = "pinned"
 
 ["wan-2-7-image"]
 model = "alibaba/wan-2.7-image"
+pin = "pinned"
+
+["wan-2-7-image-pro"]
+model = "alibaba/wan-2.7-pro-image"
 pin = "pinned"
 
 ["whisper-large-v3-turbo"]

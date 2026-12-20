@@ -97,6 +97,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["deepseek/deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"

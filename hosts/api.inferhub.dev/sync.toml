@@ -7,32 +7,16 @@
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
+["ag/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
-["ag/gemini-4-neon"]
-model = "google/gemini-4-neon"
-pin = "pinned"
-
 ["ag/gemini-helium"]
 model = "google/gemini-helium"
-pin = "pinned"
-
-["ali/deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
-pin = "pinned"
-
-["ali/deepseek-v4-pro-0813"]
-model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
-["ali/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["ali/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["ali/deepseek-v4.1-flash-1214"]
@@ -221,6 +205,10 @@ pin = "pinned"
 
 ["alitp/wan2.7-image"]
 model = "alibaba/wan-2.7-image"
+pin = "pinned"
+
+["alitp/wan2.7-image-pro"]
+model = "alibaba/wan-2.7-pro-image"
 pin = "pinned"
 
 ["ant/claude-fable-5"]
@@ -1840,6 +1828,10 @@ pin = "pinned"
 
 ["wan2.7-image"]
 model = "alibaba/wan-2.7-image"
+pin = "pinned"
+
+["wan2.7-image-pro"]
+model = "alibaba/wan-2.7-pro-image"
 pin = "pinned"
 
 ["wan3.0-video"]

@@ -23,7 +23,7 @@
   "api.venice.ai": "text>audio"
  },
  "alibaba/wan-2.2-a14b": {
-  "fal.run": "image,text>video"
+  "fal.run": "image,text,video>video"
  },
  "alibaba/wan-2.5-preview": {
   "api.venice.ai": "audio,image,text>video",
@@ -42,13 +42,18 @@
   "api.poe.com": "text>image",
   "api.uncensored.com": "text>image",
   "api.venice.ai": "text>image",
-  "api.wavespeed.ai": "text>image"
+  "api.wavespeed.ai": "text>image",
+  "fal.run": "text>image"
  },
  "alibaba/wan-2.7-pro": {
   "api.uncensored.com": "image,text>video"
  },
  "alibaba/wan-2.7-pro-image": {
-  "api.venice.ai": "image,text>image"
+  "api.llmgateway.io": "image,text>image,text",
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image",
+  "fal.run": "image,text>image",
+  "router-api.0g.ai": "image,text>image"
  },
  "alibaba/wan-3.0-prime-pro": {
   "api.venice.ai": "image,text>video"
@@ -133,6 +138,15 @@
   "cloud-api.near.ai": "image,text>text",
   "inference.phala.com": "image,text>text",
   "router-api.0g.ai": "image,text>text"
+ },
+ "deepseek/deepseek-v4.1-flash-1214-uncensored": {
+  "api.impossibl.com": "image,text>text",
+  "api.llmgateway.io": "image,text>text",
+  "api.trustedrouter.com": "image,text>text",
+  "api.uncensored.com": "image,text>text",
+  "cloud-api.near.ai": "image,text>text",
+  "inference.phala.com": "image,text>text",
+  "llm.chutes.ai": "image,text>text"
  },
  "deepseek/deepseek-v4.1-flash-uncensored": {
   "api.aile.sh": "image,text>text",
@@ -242,23 +256,31 @@
   "api.opper.ai": "image,text>video",
   "api.poe.com": "text>video",
   "api.venice.ai": "image,text>video",
-  "api.wavespeed.ai": "image,text>video"
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "kwaivgi/kling-2.6-pro": {
   "api.poe.com": "text>video",
   "api.venice.ai": "image,text>video",
-  "api.wavespeed.ai": "image,text>video"
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "kwaivgi/kling-o3-4k": {
   "api.opper.ai": "image,text,video>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "kwaivgi/kling-o3-pro": {
   "api.opper.ai": "image,text,video>video",
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "kwaivgi/kling-o3-std": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
  },
  "kwaivgi/kling-v3.0-4k": {
   "api.venice.ai": "image,text>video",
@@ -269,7 +291,23 @@
   "api.wavespeed.ai": "image,text>video"
  },
  "kwaivgi/kling-v3.0-turbo-std": {
-  "api.venice.ai": "image,text>video"
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video"
+ },
+ "kwaivgi/kling-v4.0": {
+  "api.venice.ai": "image,text,video>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text,video>video",
+  "go.fastrouter.ai": "audio,image,text,video>video"
+ },
+ "kwaivgi/kling-v4.0-flash": {
+  "api.venice.ai": "image,text,video>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text,video>video"
+ },
+ "kwaivgi/kling-v4.0-image": {
+  "api.venice.ai": "image,text>image",
+  "fal.run": "text>image"
  },
  "lightricks/ltx-2-fast": {
   "api.poe.com": "image,text>video"
@@ -299,6 +337,15 @@
  },
  "meituan/longcat-video-distilled": {
   "api.venice.ai": "image,text>video"
+ },
+ "minimax/hailuo-3-chili": {
+  "api.venice.ai": "audio,image,text>video"
+ },
+ "minimax/hailuo-3-enhanced": {
+  "api.venice.ai": "text>video"
+ },
+ "minimax/hailuo-3-hyper": {
+  "api.venice.ai": "audio,image,text>video"
  },
  "minimax/minimax-m2": {
   "api.cortecs.ai": "text>text",
@@ -461,13 +508,21 @@
   "go.fastrouter.ai": "text>image"
  },
  "qwen/qwen-image-2": {
-  "api.venice.ai": "image,text>image"
+  "api.empiriolabs.ai": "image,text>image",
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image"
  },
  "qwen/qwen-image-2-pro": {
-  "api.venice.ai": "image,text>image"
+  "api.venice.ai": "image,text>image",
+  "api.wavespeed.ai": "image,text>image"
  },
  "qwen/qwen3-coder-turbo": {
-  "api.uberllm.dev": "text>text"
+  "api.opper.ai": "text>text",
+  "api.runcrate.ai": "text>text",
+  "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text",
+  "api.venice.ai": "text>text",
+  "go.fastrouter.ai": "text>text"
  },
  "qwen/qwen3-tts-0.6b": {
   "api.venice.ai": "text>audio"
@@ -486,6 +541,12 @@
   "api.wavespeed.ai": "image,text>video",
   "go.fastrouter.ai": "image,text>video"
  },
+ "sand-ai/magi-2": {
+  "api.trustedrouter.com": "audio,image,text,video>video",
+  "api.venice.ai": "image,text>video",
+  "api.wavespeed.ai": "image,text>video",
+  "fal.run": "image,text>video"
+ },
  "sonilo/music-v1.1": {
   "api.venice.ai": "text>audio"
  },
@@ -503,7 +564,10 @@
   "api.venice.ai": "text>image"
  },
  "tencent/hunyuan-image-3.0": {
+  "api.empiriolabs.ai": "text>image",
+  "api.poe.com": "text>image",
   "api.venice.ai": "text>image",
+  "api.wavespeed.ai": "text>image",
   "fal.run": "text>image"
  },
  "topaz-labs/video-upscale": {

@@ -273,6 +273,25 @@ pin = "pinned"
 model = "google/gemini-helium"
 pin = "pinned"
 
+["gemini-omni-flash-1-1-image-to-video"]
+model = "google/gemini-omni-1.1-flash"
+pin = "pinned"
+operation = "image-to-video"
+
+["gemini-omni-flash-1-1-reference-to-video"]
+model = "google/gemini-omni-1.1-flash"
+pin = "pinned"
+operation = "reference-to-video"
+
+["gemini-omni-flash-1-1-text-to-video"]
+model = "google/gemini-omni-1.1-flash"
+pin = "pinned"
+
+["gemini-omni-flash-1-1-video-to-video"]
+model = "google/gemini-omni-1.1-flash"
+pin = "pinned"
+operation = "edit"
+
 ["gemini-omni-flash-image-to-video"]
 model = "google/gemini-omni-flash"
 pin = "pinned"
@@ -377,6 +396,15 @@ model = "x-ai/grok-imagine-video-1.5"
 pin = "pinned"
 operation = "image-to-video"
 
+["grok-imagine-1-5-lite-image-to-video"]
+model = "x-ai/grok-imagine-video-1.5-lite"
+pin = "pinned"
+operation = "image-to-video"
+
+["grok-imagine-1-5-lite-text-to-video"]
+model = "x-ai/grok-imagine-video-1.5-lite"
+pin = "pinned"
+
 ["grok-imagine-edit"]
 model = "x-ai/grok-imagine-image"
 pin = "pinned"
@@ -409,6 +437,11 @@ operation = "reference-to-video"
 model = "x-ai/grok-imagine-video"
 pin = "pinned"
 
+["grok-imagine-video-to-video-private"]
+model = "x-ai/grok-imagine-video"
+pin = "pinned"
+operation = "edit"
+
 ["happyhorse-1-0-image-to-video"]
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
@@ -422,6 +455,11 @@ operation = "reference-to-video"
 ["happyhorse-1-0-text-to-video"]
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
+
+["happyhorse-1-0-video-to-video"]
+model = "alibaba/happyhorse-1.0"
+pin = "pinned"
+operation = "edit"
 
 ["happyhorse-1-1-image-to-video"]
 model = "alibaba/happyhorse-1.1"
@@ -456,6 +494,11 @@ operation = "reference-to-video"
 model = "alibaba/happywan-prime"
 pin = "pinned"
 
+["happywan-prime-video-to-video"]
+model = "alibaba/happywan-prime"
+pin = "pinned"
+operation = "edit"
+
 ["happywan-reference-to-video"]
 model = "alibaba/happywan"
 pin = "pinned"
@@ -464,6 +507,11 @@ operation = "reference-to-video"
 ["happywan-text-to-video"]
 model = "alibaba/happywan"
 pin = "pinned"
+
+["happywan-video-to-video"]
+model = "alibaba/happywan"
+pin = "pinned"
+operation = "edit"
 
 ["hunyuan-image-v3"]
 model = "tencent/hunyuan-image-3.0"
@@ -607,6 +655,53 @@ model = "kwaivgi/kling-v3.0-turbo-std"
 pin = "pinned"
 operation = "image-to-video"
 
+["kling-v4-flash-image-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+operation = "image-to-video"
+
+["kling-v4-flash-reference-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+operation = "reference-to-video"
+
+["kling-v4-flash-text-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+
+["kling-v4-flash-video-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+operation = "edit"
+
+["kling-v4-image-edit"]
+model = "kwaivgi/kling-v4.0-image"
+pin = "pinned"
+operation = "edit"
+
+["kling-v4-image-to-video"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+operation = "image-to-video"
+
+["kling-v4-reference-to-video"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+operation = "reference-to-video"
+
+["kling-v4-text-to-image"]
+model = "kwaivgi/kling-v4.0-image"
+pin = "pinned"
+
+["kling-v4-text-to-video"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+
+["kling-v4-video-to-video"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+operation = "edit"
+
 ["krea-2-turbo"]
 model = "krea/krea-2-turbo"
 pin = "pinned"
@@ -697,6 +792,20 @@ pin = "pinned"
 model = "google/lyria-3-pro-preview"
 pin = "pinned"
 
+["magi-2-image-to-video"]
+model = "sand-ai/magi-2"
+pin = "pinned"
+operation = "image-to-video"
+
+["magi-2-reference-to-video"]
+model = "sand-ai/magi-2"
+pin = "pinned"
+operation = "reference-to-video"
+
+["magi-2-text-to-video"]
+model = "sand-ai/magi-2"
+pin = "pinned"
+
 ["mai-image-2-7"]
 model = "microsoft/mai-image-2.7"
 pin = "pinned"
@@ -705,14 +814,51 @@ pin = "pinned"
 model = "microsoft/mai-image-2.7-flash"
 pin = "pinned"
 
+["minimax-h3-chili-image-to-video"]
+model = "minimax/hailuo-3-chili"
+pin = "pinned"
+operation = "image-to-video"
+
+["minimax-h3-chili-reference-to-video"]
+model = "minimax/hailuo-3-chili"
+pin = "pinned"
+operation = "reference-to-video"
+
+["minimax-h3-chili-text-to-video"]
+model = "minimax/hailuo-3-chili"
+pin = "pinned"
+
 ["minimax-h3-enhanced-reference-to-video"]
 model = "minimax/hailuo-3"
 pin = "pinned"
 operation = "enhanced-reference-to-video"
 
+["minimax-h3-enhanced-text-to-video"]
+model = "minimax/hailuo-3-enhanced"
+pin = "pinned"
+
+["minimax-h3-hyper-image-to-video"]
+model = "minimax/hailuo-3-hyper"
+pin = "pinned"
+operation = "image-to-video"
+
+["minimax-h3-hyper-reference-to-video"]
+model = "minimax/hailuo-3-hyper"
+pin = "pinned"
+operation = "reference-to-video"
+
+["minimax-h3-hyper-text-to-video"]
+model = "minimax/hailuo-3-hyper"
+pin = "pinned"
+
 ["minimax-h3-image"]
 model = "minimax/minimax-h3-image"
 pin = "pinned"
+
+["minimax-h3-image-edit"]
+model = "minimax/minimax-h3-image"
+pin = "pinned"
+operation = "edit"
 
 ["minimax-h3-image-to-video"]
 model = "minimax/hailuo-3"
@@ -813,6 +959,11 @@ operation = "reference-to-video"
 model = "meta/muse-video-2"
 pin = "pinned"
 
+["muse-video-2-video-to-video"]
+model = "meta/muse-video-2"
+pin = "pinned"
+operation = "edit"
+
 ["muse-wonder"]
 model = "meta/muse-wonder"
 pin = "pinned"
@@ -841,6 +992,15 @@ pin = "pinned"
 
 ["nano-banana-2-lite-edit"]
 model = "google/gemini-3.1-flash-lite-image"
+pin = "pinned"
+operation = "edit"
+
+["nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
+["nano-banana-3-edit"]
+model = "google/gemini-nano-banana-3"
 pin = "pinned"
 operation = "edit"
 
@@ -1121,6 +1281,10 @@ pin = "pinned"
 
 ["qwen3-6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
+pin = "pinned"
+
+["qwen3-coder-480b-a35b-instruct-turbo"]
+model = "qwen/qwen3-coder-turbo"
 pin = "pinned"
 
 ["qwen3-next-80b"]
@@ -1421,6 +1585,11 @@ pin = "pinned"
 ["wan-2-7-text-to-video"]
 model = "alibaba/wan-2.7"
 pin = "pinned"
+
+["wan-2-7-video-to-video"]
+model = "alibaba/wan-2.7"
+pin = "pinned"
+operation = "edit"
 
 ["wan-2.5-preview-image-to-video"]
 model = "alibaba/wan-2.5-preview"

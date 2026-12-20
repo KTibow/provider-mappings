@@ -1399,6 +1399,15 @@
    "output": 0.6
   }
  },
+ "deepseek/deepseek-v4.1-flash-1214-uncensored": {
+  "cheapest": {
+   "cache_read": 0.019,
+   "host": "nano-gpt.com",
+   "id": "openuncensored/deepseek-v4.1-flash-1214-uncensored",
+   "input": 0.12,
+   "output": 0.45
+  }
+ },
  "deepseek/deepseek-v4.1-flash-uncensored": {
   "cheapest": {
    "cache_read": 0.025,
@@ -5008,6 +5017,15 @@
    "output": 0.548
   }
  },
+ "qwen/qwen3-coder-turbo": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "host": "api.deepinfra.com",
+   "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
+   "input": 0.3,
+   "output": 1
+  }
+ },
  "qwen/qwen3-embedding-4b": {
   "cheapest": {
    "host": "router.huggingface.co",
@@ -5131,11 +5149,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.067,
+   "cache_read": 0.063,
    "host": "api.pinference.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.075,
-   "output": 0.11
+   "input": 0.07,
+   "output": 0.104
   }
  },
  "qwen/qwen3.5-flash-02-23": {

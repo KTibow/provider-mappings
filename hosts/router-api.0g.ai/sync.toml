@@ -315,6 +315,11 @@ pin = "pinned"
 model = "minimax/minimax-h3-image"
 pin = "pinned"
 
+["minimax-h3-image-edit"]
+model = "minimax/minimax-h3-image"
+pin = "pinned"
+operation = "edit"
+
 ["minimax-m2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"
@@ -437,6 +442,10 @@ pin = "pinned"
 
 ["step-5-preview"]
 model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["wan2.7-image-pro"]
+model = "alibaba/wan-2.7-pro-image"
 pin = "pinned"
 
 ["wan3.0-video"]

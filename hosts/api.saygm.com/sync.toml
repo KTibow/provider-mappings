@@ -235,6 +235,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["minimax/h3"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+
 ["qwen3.5-27b-tee"]
 model = "qwen/qwen3.5-27b"
 pin = "pinned"

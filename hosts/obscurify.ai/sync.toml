@@ -207,6 +207,14 @@ pin = "pinned"
 model = "cohere/command-a-plus"
 pin = "pinned"
 
+["dealignai/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["dealignai/deepseek-v4.1-flash-1214-uncensored:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["deepseek/deepseek-chat"]
 model = "deepseek/deepseek-chat"
 pin = "pinned"
@@ -301,6 +309,18 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1214-uncensored:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1214:thinking"]
@@ -411,6 +431,10 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["heabsy/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["heygen/heygen-decision-1"]
 model = "heygen/heygen-decision-1"
 pin = "pinned"
@@ -497,6 +521,14 @@ pin = "pinned"
 
 ["liquid/lfm-3-1.7b"]
 model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+
+["lyber/deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["lyber/deepseek-v4.1-flash-1214-abliterated:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["lyber/kimi-k3.1-pro-abliterated"]
@@ -904,6 +936,14 @@ pin = "pinned"
 ["openai/gpt-terra-latest"]
 model = "~openai/gpt-terra-latest"
 pin = "floating"
+
+["openuncensored/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
 
 ["orca/orcacyber-flash-1.0"]
 model = "orcacyber/orcacyber-flash-1.0"

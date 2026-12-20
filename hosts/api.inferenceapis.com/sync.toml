@@ -35,6 +35,10 @@ pin = "pinned"
 model = "qwen/qwen3-coder"
 pin = "pinned"
 
+["Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo"]
+model = "qwen/qwen3-coder-turbo"
+pin = "pinned"
+
 ["Qwen/Qwen3-Coder-Next-FP8"]
 model = "qwen/qwen3-coder-next"
 pin = "pinned"

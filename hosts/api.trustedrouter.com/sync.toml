@@ -123,6 +123,10 @@ pin = "pinned"
 model = "baai/bge-m3"
 pin = "pinned"
 
+["benthecarman/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["black-forest-labs/flux-2-flex"]
 model = "black-forest-labs/flux.2-flex"
 pin = "pinned"
@@ -269,6 +273,10 @@ pin = "pinned"
 
 ["dealignai/deepseek-v4.1-flash-1017-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["dealignai/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["deepseek/deepseek-r1"]
@@ -705,6 +713,10 @@ pin = "pinned"
 
 ["liquid/lfm3-1.7b"]
 model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+
+["lyber/deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["magicpath/juice-1"]
@@ -1423,6 +1435,10 @@ pin = "pinned"
 model = "qwen/qwen3-coder"
 pin = "pinned"
 
+["qwen/qwen3-coder-480b-a35b-instruct-turbo"]
+model = "qwen/qwen3-coder-turbo"
+pin = "pinned"
+
 ["qwen/qwen3-coder-flash"]
 model = "qwen/qwen3-coder-flash"
 pin = "pinned"
@@ -1641,6 +1657,10 @@ pin = "pinned"
 
 ["runway/gen-4.5"]
 model = "runway/gen-4.5"
+pin = "pinned"
+
+["sand-ai/magi-2"]
+model = "sand-ai/magi-2"
 pin = "pinned"
 
 ["sao10k/l3-lunaris-8b"]

@@ -17,6 +17,11 @@ operation = "reference-to-video"
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
+["alibaba/happyhorse-1.0/video-edit"]
+model = "alibaba/happyhorse-1.0"
+pin = "pinned"
+operation = "edit"
+
 ["alibaba/happyhorse-1.1/image-to-video"]
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
@@ -90,6 +95,11 @@ pin = "pinned"
 ["alibaba/wan-2.7/text-to-video"]
 model = "alibaba/wan-2.7"
 pin = "pinned"
+
+["alibaba/wan-2.7/video-edit"]
+model = "alibaba/wan-2.7"
+pin = "pinned"
+operation = "edit"
 
 ["alibaba/wan-3.0-prime/image-to-video"]
 model = "alibaba/wan-3.0-prime"
@@ -228,6 +238,11 @@ operation = "reference-to-video"
 ["bytedance/seedance-2.5/text-to-video"]
 model = "bytedance/seedance-2.5"
 pin = "pinned"
+
+["bytedance/seedance-2.5/video-edit"]
+model = "bytedance/seedance-2.5"
+pin = "pinned"
+operation = "edit"
 
 ["bytedance/seedance-2.6/image-to-video"]
 model = "bytedance/seedance-2.6"
@@ -433,6 +448,15 @@ operation = "edit"
 model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
 
+["google/nano-banana-3/edit"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+operation = "edit"
+
+["google/nano-banana-3/text-to-image"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
 ["google/nano-banana-pro/edit"]
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
@@ -549,6 +573,15 @@ model = "kwaivgi/kling-v3.0-turbo-pro"
 pin = "pinned"
 operation = "image-to-video"
 
+["kwaivgi/kling-v3-turbo-std/image-to-video"]
+model = "kwaivgi/kling-v3.0-turbo-std"
+pin = "pinned"
+operation = "image-to-video"
+
+["kwaivgi/kling-v3-turbo-std/text-to-video"]
+model = "kwaivgi/kling-v3.0-turbo-std"
+pin = "pinned"
+
 ["kwaivgi/kling-v3.0-4k/image-to-video"]
 model = "kwaivgi/kling-v3.0-4k"
 pin = "pinned"
@@ -576,6 +609,34 @@ operation = "image-to-video"
 model = "kwaivgi/kling-v3.0-std"
 pin = "pinned"
 
+["kwaivgi/kling-v4.0-flash/image-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+operation = "image-to-video"
+
+["kwaivgi/kling-v4.0-flash/reference-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+operation = "reference-to-video"
+
+["kwaivgi/kling-v4.0-flash/text-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+
+["kwaivgi/kling-v4.0/image-to-video"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+operation = "image-to-video"
+
+["kwaivgi/kling-v4.0/reference-to-video"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+operation = "reference-to-video"
+
+["kwaivgi/kling-v4.0/text-to-video"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+
 ["kwaivgi/kling-video-o1/image-to-video"]
 model = "kwaivgi/kling-video-o1"
 pin = "pinned"
@@ -588,6 +649,48 @@ operation = "reference-to-video"
 
 ["kwaivgi/kling-video-o1/text-to-video"]
 model = "kwaivgi/kling-video-o1"
+pin = "pinned"
+
+["kwaivgi/kling-video-o3-4k/image-to-video"]
+model = "kwaivgi/kling-o3-4k"
+pin = "pinned"
+operation = "image-to-video"
+
+["kwaivgi/kling-video-o3-4k/reference-to-video"]
+model = "kwaivgi/kling-o3-4k"
+pin = "pinned"
+operation = "reference-to-video"
+
+["kwaivgi/kling-video-o3-4k/text-to-video"]
+model = "kwaivgi/kling-o3-4k"
+pin = "pinned"
+
+["kwaivgi/kling-video-o3-pro/image-to-video"]
+model = "kwaivgi/kling-o3-pro"
+pin = "pinned"
+operation = "image-to-video"
+
+["kwaivgi/kling-video-o3-pro/reference-to-video"]
+model = "kwaivgi/kling-o3-pro"
+pin = "pinned"
+operation = "reference-to-video"
+
+["kwaivgi/kling-video-o3-pro/text-to-video"]
+model = "kwaivgi/kling-o3-pro"
+pin = "pinned"
+
+["kwaivgi/kling-video-o3-std/image-to-video"]
+model = "kwaivgi/kling-o3-std"
+pin = "pinned"
+operation = "image-to-video"
+
+["kwaivgi/kling-video-o3-std/reference-to-video"]
+model = "kwaivgi/kling-o3-std"
+pin = "pinned"
+operation = "reference-to-video"
+
+["kwaivgi/kling-video-o3-std/text-to-video"]
+model = "kwaivgi/kling-o3-std"
 pin = "pinned"
 
 ["lightricks/ltx-2.3/image-to-video"]
@@ -665,6 +768,20 @@ operation = "edit"
 
 ["minimax/h3-image/text-to-image"]
 model = "minimax/minimax-h3-image"
+pin = "pinned"
+
+["minimax/h3/image-to-video"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+operation = "image-to-video"
+
+["minimax/h3/reference-to-video"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+operation = "reference-to-video"
+
+["minimax/h3/text-to-video"]
+model = "minimax/hailuo-3"
 pin = "pinned"
 
 ["minimax/music-2.5"]
@@ -814,6 +931,20 @@ pin = "pinned"
 model = "runway/gen-4-turbo"
 pin = "pinned"
 
+["sand-ai/magi-2/image-to-video"]
+model = "sand-ai/magi-2"
+pin = "pinned"
+operation = "image-to-video"
+
+["sand-ai/magi-2/reference-to-video"]
+model = "sand-ai/magi-2"
+pin = "pinned"
+operation = "reference-to-video"
+
+["sand-ai/magi-2/text-to-video"]
+model = "sand-ai/magi-2"
+pin = "pinned"
+
 ["topaz/video/upscale"]
 model = "topaz-labs/video-upscale"
 pin = "pinned"
@@ -866,6 +997,10 @@ operation = "edit"
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
 
+["wavespeed-ai/hunyuan-image-3"]
+model = "tencent/hunyuan-image-3.0"
+pin = "pinned"
+
 ["wavespeed-ai/krea-v2-large/text-to-image"]
 model = "krea/krea-2-large"
 pin = "pinned"
@@ -887,8 +1022,45 @@ operation = "edit"
 model = "minimax/minimax-h3-image"
 pin = "pinned"
 
+["wavespeed-ai/minimax-h3/image-edit"]
+model = "minimax/minimax-h3-image"
+pin = "pinned"
+operation = "edit"
+
+["wavespeed-ai/minimax-h3/image-to-video"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+operation = "image-to-video"
+
+["wavespeed-ai/minimax-h3/reference-to-video"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+operation = "reference-to-video"
+
+["wavespeed-ai/minimax-h3/text-to-video"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+
 ["wavespeed-ai/mmaudio-v2"]
 model = "venice/mmaudio-v2"
+pin = "pinned"
+
+["wavespeed-ai/qwen-image-2.0-pro/edit"]
+model = "qwen/qwen-image-2-pro"
+pin = "pinned"
+operation = "edit"
+
+["wavespeed-ai/qwen-image-2.0-pro/text-to-image"]
+model = "qwen/qwen-image-2-pro"
+pin = "pinned"
+
+["wavespeed-ai/qwen-image-2.0/edit"]
+model = "qwen/qwen-image-2"
+pin = "pinned"
+operation = "edit"
+
+["wavespeed-ai/qwen-image-2.0/text-to-image"]
+model = "qwen/qwen-image-2"
 pin = "pinned"
 
 ["wavespeed-ai/qwen-image/edit"]
@@ -918,6 +1090,10 @@ model = "x-ai/grok-imagine-image-2.0"
 pin = "pinned"
 operation = "edit"
 
+["x-ai/grok-imagine-image-v2.0/text-to-image"]
+model = "x-ai/grok-imagine-image-2.0"
+pin = "pinned"
+
 ["x-ai/grok-imagine-image/edit"]
 model = "x-ai/grok-imagine-image"
 pin = "pinned"
@@ -925,6 +1101,20 @@ operation = "edit"
 
 ["x-ai/grok-imagine-image/text-to-image"]
 model = "x-ai/grok-imagine-image"
+pin = "pinned"
+
+["x-ai/grok-imagine-video-v1.5/image-to-video"]
+model = "x-ai/grok-imagine-video-1.5"
+pin = "pinned"
+operation = "image-to-video"
+
+["x-ai/grok-imagine-video-v1.5/reference-to-video"]
+model = "x-ai/grok-imagine-video-1.5"
+pin = "pinned"
+operation = "reference-to-video"
+
+["x-ai/grok-imagine-video-v1.5/text-to-video"]
+model = "x-ai/grok-imagine-video-1.5"
 pin = "pinned"
 
 ["x-ai/grok-imagine-video/image-to-video"]

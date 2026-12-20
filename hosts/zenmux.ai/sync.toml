@@ -247,6 +247,10 @@ pin = "pinned"
 model = "meta/muse-wonder"
 pin = "pinned"
 
+["minimax/minimax-h3"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+
 ["minimax/minimax-h3-image"]
 model = "minimax/minimax-h3-image"
 pin = "pinned"

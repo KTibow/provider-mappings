@@ -247,6 +247,14 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
+["kling-v4"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+
+["magi-2"]
+model = "sand-ai/magi-2"
+pin = "pinned"
+
 ["minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"

@@ -177,6 +177,15 @@ operation = "edit"
 model = "bytedance-seed/seedream-5-5"
 pin = "pinned"
 
+["bytedance/seedream/v5/lite/edit"]
+model = "bytedance-seed/seedream-5-0-lite"
+pin = "pinned"
+operation = "edit"
+
+["bytedance/seedream/v5/lite/text-to-image"]
+model = "bytedance-seed/seedream-5-0-lite"
+pin = "pinned"
+
 ["elevenlabs/music/v2"]
 model = "elevenlabs/music-v2"
 pin = "pinned"
@@ -303,6 +312,75 @@ model = "kwaivgi/kling-video-o1"
 pin = "pinned"
 operation = "reference-to-video"
 
+["fal-ai/kling-video/o3/4k/image-to-video"]
+model = "kwaivgi/kling-o3-4k"
+pin = "pinned"
+operation = "image-to-video"
+
+["fal-ai/kling-video/o3/4k/reference-to-video"]
+model = "kwaivgi/kling-o3-4k"
+pin = "pinned"
+operation = "reference-to-video"
+
+["fal-ai/kling-video/o3/4k/text-to-video"]
+model = "kwaivgi/kling-o3-4k"
+pin = "pinned"
+
+["fal-ai/kling-video/o3/pro/image-to-video"]
+model = "kwaivgi/kling-o3-pro"
+pin = "pinned"
+operation = "image-to-video"
+
+["fal-ai/kling-video/o3/pro/reference-to-video"]
+model = "kwaivgi/kling-o3-pro"
+pin = "pinned"
+operation = "reference-to-video"
+
+["fal-ai/kling-video/o3/pro/text-to-video"]
+model = "kwaivgi/kling-o3-pro"
+pin = "pinned"
+
+["fal-ai/kling-video/o3/standard/image-to-video"]
+model = "kwaivgi/kling-o3-std"
+pin = "pinned"
+operation = "image-to-video"
+
+["fal-ai/kling-video/o3/standard/reference-to-video"]
+model = "kwaivgi/kling-o3-std"
+pin = "pinned"
+operation = "reference-to-video"
+
+["fal-ai/kling-video/o3/standard/text-to-video"]
+model = "kwaivgi/kling-o3-std"
+pin = "pinned"
+
+["fal-ai/kling-video/v2.5-turbo/pro/image-to-video"]
+model = "kwaivgi/kling-2.5-turbo-pro"
+pin = "pinned"
+operation = "image-to-video"
+
+["fal-ai/kling-video/v2.5-turbo/pro/text-to-video"]
+model = "kwaivgi/kling-2.5-turbo-pro"
+pin = "pinned"
+
+["fal-ai/kling-video/v2.6/pro/image-to-video"]
+model = "kwaivgi/kling-2.6-pro"
+pin = "pinned"
+operation = "image-to-video"
+
+["fal-ai/kling-video/v2.6/pro/text-to-video"]
+model = "kwaivgi/kling-2.6-pro"
+pin = "pinned"
+
+["fal-ai/kling-video/v3/pro/image-to-video"]
+model = "kwaivgi/kling-v3.0-pro"
+pin = "pinned"
+operation = "image-to-video"
+
+["fal-ai/kling-video/v3/pro/text-to-video"]
+model = "kwaivgi/kling-v3.0-pro"
+pin = "pinned"
+
 ["fal-ai/krea-2/turbo"]
 model = "krea/krea-2-turbo"
 pin = "pinned"
@@ -352,6 +430,10 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
 operation = "edit"
+
+["fal-ai/nano-banana-pro"]
+model = "google/gemini-3-pro-image-preview"
+pin = "pinned"
 
 ["fal-ai/nano-banana-pro/edit"]
 model = "google/gemini-3-pro-image-preview"
@@ -406,6 +488,10 @@ pin = "pinned"
 
 ["fal-ai/recraft/v4.1/text-to-image"]
 model = "recraft/recraft-v4.1"
+pin = "pinned"
+
+["fal-ai/recraft/v4/pro/text-to-image"]
+model = "recraft/recraft-v4-pro"
 pin = "pinned"
 
 ["fal-ai/recraft/v4/text-to-image"]
@@ -489,15 +575,33 @@ operation = "image-to-video"
 model = "alibaba/wan-2.2-a14b"
 pin = "pinned"
 
+["fal-ai/wan/v2.2-a14b/video-to-video"]
+model = "alibaba/wan-2.2-a14b"
+pin = "pinned"
+operation = "edit"
+
 ["fal-ai/wan/v2.7/image-to-video"]
 model = "alibaba/wan-2.7"
 pin = "pinned"
 operation = "image-to-video"
 
+["fal-ai/wan/v2.7/pro/edit"]
+model = "alibaba/wan-2.7-pro-image"
+pin = "pinned"
+operation = "edit"
+
+["fal-ai/wan/v2.7/pro/text-to-image"]
+model = "alibaba/wan-2.7-pro-image"
+pin = "pinned"
+
 ["fal-ai/wan/v2.7/reference-to-video"]
 model = "alibaba/wan-2.7"
 pin = "pinned"
 operation = "reference-to-video"
+
+["fal-ai/wan/v2.7/text-to-image"]
+model = "alibaba/wan-2.7-image"
+pin = "pinned"
 
 ["fal-ai/wan/v2.7/text-to-video"]
 model = "alibaba/wan-2.7"
@@ -529,12 +633,44 @@ model = "google/gemini-omni-flash"
 pin = "pinned"
 operation = "reference-to-video"
 
+["google/gemini-omni-flash/v1.1/image-to-video"]
+model = "google/gemini-omni-1.1-flash"
+pin = "pinned"
+operation = "image-to-video"
+
+["google/gemini-omni-flash/v1.1/reference-to-video"]
+model = "google/gemini-omni-1.1-flash"
+pin = "pinned"
+operation = "reference-to-video"
+
+["google/gemini-omni-flash/v1.1/text-to-video"]
+model = "google/gemini-omni-1.1-flash"
+pin = "pinned"
+
 ["google/nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
 ["google/nano-banana-2.1/edit"]
 model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+operation = "edit"
+
+["google/nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
+["google/nano-banana-3/edit"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+operation = "edit"
+
+["google/nano-banana-lite"]
+model = "google/gemini-3.1-flash-lite-image"
+pin = "pinned"
+
+["google/nano-banana-lite/edit"]
+model = "google/gemini-3.1-flash-lite-image"
 pin = "pinned"
 operation = "edit"
 
@@ -560,6 +696,43 @@ pin = "pinned"
 model = "ideogram/ideogram-v4.5"
 pin = "pinned"
 operation = "edit"
+
+["kling/v4/flash/image-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+operation = "image-to-video"
+
+["kling/v4/flash/reference-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+operation = "reference-to-video"
+
+["kling/v4/flash/text-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+
+["kling/v4/flash/video-to-video"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+operation = "edit"
+
+["kling/v4/image-to-video"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+operation = "image-to-video"
+
+["kling/v4/reference-to-video"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+operation = "reference-to-video"
+
+["kling/v4/text-to-image"]
+model = "kwaivgi/kling-v4.0-image"
+pin = "pinned"
+
+["kling/v4/text-to-video"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
 
 ["krea/v2/large/text-to-image"]
 model = "krea/krea-2-large"
@@ -601,6 +774,11 @@ operation = "reference-to-video"
 model = "meta/muse-video-2"
 pin = "pinned"
 
+["meta/muse-video-2/video-to-video"]
+model = "meta/muse-video-2"
+pin = "pinned"
+operation = "edit"
+
 ["microsoft/mai-image-2.7/edit"]
 model = "microsoft/mai-image-2.7"
 pin = "pinned"
@@ -635,6 +813,20 @@ pin = "pinned"
 
 ["minimax/h3-image/text-to-image"]
 model = "minimax/minimax-h3-image"
+pin = "pinned"
+
+["minimax/h3/image-to-video"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+operation = "image-to-video"
+
+["minimax/h3/reference-to-video"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+operation = "reference-to-video"
+
+["minimax/h3/text-to-video"]
+model = "minimax/hailuo-3"
 pin = "pinned"
 
 ["openai/gpt-image-2"]
@@ -692,6 +884,20 @@ pin = "pinned"
 
 ["recraft/v4.1/flash/v2/text-to-image"]
 model = "recraft/recraft-v4.1-flash-v2"
+pin = "pinned"
+
+["sand-ai/magi-2/image-to-video"]
+model = "sand-ai/magi-2"
+pin = "pinned"
+operation = "image-to-video"
+
+["sand-ai/magi-2/reference-to-video"]
+model = "sand-ai/magi-2"
+pin = "pinned"
+operation = "reference-to-video"
+
+["sand-ai/magi-2/text-to-video"]
+model = "sand-ai/magi-2"
 pin = "pinned"
 
 ["tbc/mischief-1/image-to-video"]
