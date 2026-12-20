@@ -23,7 +23,8 @@
  * dist/unmapped.json.
  *
  * A host whose list stops answering keeps its rows and is recorded in
- * state/health.json. After DEAD_AFTER_DAYS of failing, its rows are dropped. The
+ * state/health.json. A list that shrinks by half counts as failing until it has
+ * stayed shrunk (and non-empty) for SHRINK_BELIEVED_AFTER_DAYS. After DEAD_AFTER_DAYS of failing, its rows are dropped. The
  * run only exits non-zero when a large share of hosts fails at once.
  *
  * Usage: node sync/hosts.ts [host ...]
@@ -45,6 +46,8 @@ import config from './host-config.ts'
 
 const HEALTH_FILE = path.join(STATE_DIR, 'health.json')
 const DEAD_AFTER_DAYS = 14
+/** A list that has stayed shrunk this long is believed: the host really dropped those models. */
+const SHRINK_BELIEVED_AFTER_DAYS = 2
 const FAIL_RUN_SHARE = 0.25
 const CONCURRENCY = 16
 
@@ -336,8 +339,10 @@ async function main() {
     if (result instanceof Error && !wasListed) result = undefined // never answered: not a list host
     if (result && !(result instanceof Error)) {
       // An empty or collapsed list is more likely an outage than real removals.
+      // A non-empty one that stays shrunk is real, though, and is taken as it is.
       const fromList = [...prev.rows.keys()].filter((id) => !servedIds.includes(id)).length
-      if (fromList >= 10 && result.listed.length < fromList * 0.5) result = new Error(`list shrank to ${result.listed.length} entries (had ${fromList} mapped rows)`)
+      const shrunk = result.listed.length && health[host]?.error.startsWith('list shrank') ? (now.getTime() - Date.parse(health[host].failing_since)) / 86_400_000 : 0
+      if (fromList >= 10 && result.listed.length < fromList * 0.5 && shrunk < SHRINK_BELIEVED_AFTER_DAYS) result = new Error(`list shrank to ${result.listed.length} entries (had ${fromList} mapped rows)`)
     }
 
     if (result instanceof Error) {
