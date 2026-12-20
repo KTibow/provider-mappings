@@ -62,14 +62,15 @@ export function splitFree(id: string): string | undefined {
  * The operation a media host's native id names, when it is not the model's
  * default: "seedance-2-0-image-to-video-basic" -> "image-to-video",
  * "gpt-image-2/edit" -> "edit"; also after a space or in parentheses, as in
- * blazeapi's display-name ids ("Wan 2.7 (image-to-video)"). Text-to-video ("-text-to-video", "-t2v") and
+ * blazeapi's display-name ids ("Wan 2.7 (image-to-video)"). Video-to-video
+ * ("kling-v4-video-to-video") is the model's edit. Text-to-video ("-text-to-video", "-t2v") and
  * image generation are the model itself (undefined).
  */
 export function operationOf(nativeId: string): string | undefined {
-  const m = nativeId.trim().match(/[-/\s(]((?:image|reference|enhanced-reference)-to-video|i2v|r2v|transition|edit)(?:-(?:basic|private))?\)?$/i)
+  const m = nativeId.trim().match(/[-/\s(]((?:image|reference|enhanced-reference|video)-to-video|i2v|r2v|transition|edit)(?:-(?:basic|private))?\)?$/i)
   if (!m) return undefined
   const op = m[1]!.toLowerCase()
-  return op === 'i2v' ? 'image-to-video' : op === 'r2v' ? 'reference-to-video' : op
+  return op === 'i2v' ? 'image-to-video' : op === 'r2v' ? 'reference-to-video' : op === 'video-to-video' ? 'edit' : op
 }
 
 /** The operation a row for `nativeId` does (by default the one the id names), unless the model is that operation's own model ("krea/k3-edit"). */
@@ -533,9 +534,9 @@ export const uncensoredWord = (id: string): string => id.replace(/(?<![a-z])(abl
  * Vertex's model-as-a-service suffix ("…-maas"), and the operation a media
  * host sells separately ("seedance-2-0-text-to-video-basic", "wan-2.7-t2v",
  * "mmaudio-v2-text-to-audio"), so it matches its model; the sync then maps a
- * non-default operation to that model, on a row with `operation` (operationFor). Not
- * "-to-image" (Wan's image model is not its video model) or "video-to-video"
- * (sometimes a separate editing model).
+ * non-default operation to that model, on a row with `operation` (operationFor), as
+ * "video-to-video" (the model's edit). Not "-to-image" (Wan's image model is not
+ * its video model).
  */
 export function undecorate(id: string): string {
   const s = uncensoredWord(id)
@@ -546,7 +547,7 @@ export function undecorate(id: string): string {
     .replace(/@[a-z][a-z0-9-]*$/i, '')
     .replace(/-v?\d+:\d+$/, '')
     .replace(/-maas$/i, '')
-    .replace(/\s*[-/\s(](?:(?:text|image|reference|enhanced-reference)-to-video|t2v|i2v|r2v|text-to-audio)(?:-(?:basic|private))?\)?$/i, '')
+    .replace(/\s*[-/\s(](?:(?:text|image|reference|enhanced-reference|video)-to-video|t2v|i2v|r2v|text-to-audio)(?:-(?:basic|private))?\)?$/i, '')
 }
 
 export type MatchVia = 'explicit' | 'exact' | 'normalized'
@@ -604,7 +605,9 @@ export function registryMatcher(reg: Registry): Matcher {
   // An operation's names find its model, and the native id or the host's list then
   // says the operation (operationFor): "runway-gen4-5" is Venice's image-to-video
   // of Runway Gen-4.5, but Poe's "runway-gen-4.5" is the model.
-  for (const [id, d] of reg.declared) for (const n of [id, shortName(id), ...d.aliases, ...d.surplusLegacy]) m.add(n, id)
+  // A deep path ("fal-ai/kling-video/o3/pro") is one host's endpoint spelling: exact
+  // only, since its loose forms ("o3pro") would name other models too.
+  for (const [id, d] of reg.declared) for (const n of [id, shortName(id), ...d.aliases, ...d.surplusLegacy]) (n.split('/').length > 2 ? m.addExact(n, id) : m.add(n, id))
   for (const id of reg.extra) for (const n of [id, shortName(id)]) m.add(n, id)
   return m
 }

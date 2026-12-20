@@ -8,3 +8,8 @@
 ["fal-ai/mmaudio-v2"]
 model = "venice/mmaudio-v2"
 pin = "pinned"
+
+# "wan/v2.6" is Wan 2.6; the sync only drops a version's "v" in deeper paths.
+["wan/v2.6/text-to-video"]
+model = "alibaba/wan-2.6"
+pin = "pinned"

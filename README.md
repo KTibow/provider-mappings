@@ -311,7 +311,8 @@ other than the model's default maps to the model, on a row with `operation`
 Text-to-video and image generation are the default; `image-to-video`,
 `reference-to-video`, `enhanced-reference-to-video`, `transition` and `edit`
 are operations. The operation comes from the id
-("seedance-2-0-image-to-video", "veo3.1/image-to-video", "gpt-image-2/edit") or,
+("seedance-2-0-image-to-video", "veo3.1/image-to-video", "gpt-image-2/edit"; a
+"video-to-video" id is the model's `edit`) or,
 on Venice and uncensored.com, from the list ("seedance-2.0" is "Seedance 2.0
 I2V"). A model that does only one operation is the model itself: name the host's
 id in `model-aliases.toml`.
@@ -347,7 +348,8 @@ Each model id also resolves from these names, case-insensitively:
   or any of its operations, other than the short name (`kling-o3-4k-image-to-video`
   on `kwaivgi/kling-o3-4k`). The catalog sometimes has one id per
   seller for the same offer (`uncensored-seedance-2-0-t2v`); the model lists each;
-- other `aliases`;
+- other `aliases`. One with two or more slashes (`fal-ai/kling-video/o3/pro`) is
+  one host's endpoint path and matches only exactly, never loosely;
 - ids for models OpenRouter doesn't list, in the same `vendor/slug` shape.
 
 Models only models.dev knows use its `canonical_model_id`, which mostly follows

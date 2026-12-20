@@ -309,7 +309,7 @@ name = "ACE-Step 1.5"
 surplus_legacy = ["venice-ace-step-15", "venice-music-gen"]
 
 ["alibaba/happyhorse-1.0"]
-surplus_legacy = ["happyhorse-1-0-text-to-video", "happyhorse-1-0-image-to-video", "happyhorse-1-0-reference-to-video"]
+surplus_legacy = ["happyhorse-1-0-text-to-video", "happyhorse-1-0-image-to-video", "happyhorse-1-0-reference-to-video", "happyhorse-1-0-video-edit"]
 
 ["alibaba/wan-2.1-pro"]
 name = "Wan 2.1 Pro"
@@ -335,14 +335,14 @@ name = "Wan 2.6 Ultra"
 surplus_legacy = ["wan-2-6-ultra-image-to-video"]
 
 ["alibaba/wan-2.7"]
-surplus_legacy = ["uncensored-wan-2-7-t2v", "wan-2-7-text-to-video", "wan-2-7-image-to-video", "wan-2-7-reference-to-video"]
+surplus_legacy = ["uncensored-wan-2-7-t2v", "wan-2-7-text-to-video", "wan-2-7-image-to-video", "wan-2-7-reference-to-video", "wan-2-7-video-edit"]
 
 # Wan 2.7's image model; OpenRouter's alibaba/wan-2.7 is the video model.
 
 ["alibaba/wan-2.7-image"]
 name = "Wan 2.7 (image)"
 surplus_legacy = ["venice-wan-2.7"]
-aliases = ["wan-2-7-text-to-image"]
+aliases = ["wan-2-7-text-to-image", "fal-ai/wan/v2.7/text-to-image"]
 
 ["alibaba/wan-2.7-pro"]
 name = "Wan 2.7 Pro"
@@ -351,7 +351,7 @@ surplus_legacy = ["wan-2-7-pro-image-to-video"]
 ["alibaba/wan-2.7-pro-image"]
 name = "Wan 2.7 Pro (image)"
 surplus_legacy = ["venice-wan-2.7-pro", "wan-2-7-pro-edit"]
-aliases = ["wan-2-7-pro-text-to-image"]
+aliases = ["wan-2-7-pro-text-to-image", "fal-ai/wan/v2.7/pro/text-to-image", "fal-ai/wan/v2.7/pro/edit", "alitp/wan2.7-image-pro"]
 
 ["alibaba/wan-3.0"]
 surplus_legacy = ["venice-wan-3-0-text-to-video", "venice-wan-3-0-image-to-video", "venice-wan-3-0-reference-to-video"]
@@ -421,7 +421,7 @@ aliases = ["seedream-v5.0-flash", "seedream-v5.0-flash-edit"]
 
 ["bytedance-seed/seedream-5-0-lite"]
 surplus_legacy = ["venice-seedream-v5-lite", "seedream-v5-lite-edit"]
-aliases = ["seedream-v5-lite", "seedream-v5.0-lite", "seedream-v5.0-lite-edit"]
+aliases = ["seedream-v5-lite", "seedream-v5.0-lite", "seedream-v5.0-lite-edit", "bytedance/seedream/v5/lite"]
 
 ["bytedance-seed/seedream-5-0-pro"]
 surplus_legacy = ["venice-seedream-v5-pro", "seedream-v5-pro-edit"]
@@ -442,7 +442,10 @@ surplus_legacy = ["seedance-2-0-text-to-video", "uncensored-seedance-2-0-t2v", "
 surplus_legacy = ["uncensored-seedance-2-0-fast-t2v", "venice-seedance-2-fast-t2v", "seedance-2-0-fast-image-to-video", "seedance-2-0-fast-reference-to-video"]
 
 ["bytedance/seedance-2.5"]
-surplus_legacy = ["venice-seedance-2-5-text-to-video-basic", "venice-seedance-2-5-us-text-to-video-private", "venice-seedance-2-5-image-to-video-basic", "venice-seedance-2-5-us-image-to-video-private", "venice-seedance-2-5-reference-to-video-basic", "venice-seedance-2-5-us-reference-to-video-private"]
+surplus_legacy = ["venice-seedance-2-5-text-to-video-basic", "venice-seedance-2-5-us-text-to-video-private", "venice-seedance-2-5-image-to-video-basic", "venice-seedance-2-5-us-image-to-video-private", "venice-seedance-2-5-reference-to-video-basic", "venice-seedance-2-5-us-reference-to-video-private", "seedance-2-5-video-edit"]
+
+["bytedance/seedance-2.5-flash"]
+surplus_legacy = ["venice-seedance-2-5-flash-text-to-video-basic", "venice-seedance-2-5-flash-image-to-video-basic", "venice-seedance-2-5-flash-reference-to-video-basic"]
 
 ["canopylabs/orpheus-3b-0.1-ft"]
 surplus_legacy = ["tts-orpheus"]
@@ -457,6 +460,9 @@ name = "DeepSeek V4 Flash 0731 Fast"
 ["deepseek/deepseek-v4.1-flash-1017-uncensored"]
 name = "DeepSeek V4.1 Flash 1017 Uncensored"
 surplus_legacy = ["deepseek-v4-1-flash-1017-uncensored"]
+
+["deepseek/deepseek-v4.1-flash-1214-uncensored"]
+name = "DeepSeek V4.1 Flash 1214 Uncensored"
 
 ["deepseek/deepseek-v4.1-flash-uncensored"]
 name = "DeepSeek V4.1 Flash Uncensored"
@@ -501,7 +507,7 @@ surplus_legacy = ["elevenlabs-voice-changer"]
 
 ["google/gemini-3-pro-image-preview"]
 surplus_legacy = ["venice-nano-banana-pro", "nano-banana-pro-edit"]
-aliases = ["nano-banana-pro"]
+aliases = ["nano-banana-pro", "fal-ai/nano-banana-pro"]
 
 ["google/gemini-3.1-flash-image-preview"]
 surplus_legacy = ["venice-nano-banana-2", "nano-banana-2-edit"]
@@ -509,7 +515,7 @@ aliases = ["nano-banana-2"]
 
 ["google/gemini-3.1-flash-lite-image"]
 surplus_legacy = ["venice-nano-banana-2-lite", "nano-banana-2-lite-edit"]
-aliases = ["nano-banana-2-lite"]
+aliases = ["nano-banana-2-lite", "google/nano-banana-lite"]
 
 ["google/gemini-3.1-flash-tts-preview"]
 surplus_legacy = ["tts-gemini-3-1-flash"]
@@ -520,6 +526,14 @@ name = "Gemini 3.1 Pro"
 ["google/gemini-nano-banana-2.1"]
 surplus_legacy = ["venice-nano-banana-2-1", "nano-banana-2-1-edit"]
 aliases = ["nano-banana-2-1"]
+
+["google/gemini-nano-banana-3"]
+surplus_legacy = ["venice-nano-banana-3", "venice-nano-banana-3-edit"]
+aliases = ["nano-banana-3", "nano-banana-3-edit"]
+
+["google/gemini-omni-1.1-flash"]
+surplus_legacy = ["venice-gemini-omni-flash-1-1-text-to-video", "venice-gemini-omni-flash-1-1-image-to-video", "venice-gemini-omni-flash-1-1-reference-to-video", "gemini-omni-flash-1-1-video-edit"]
+aliases = ["gemini-omni-flash-1-1"]
 
 ["google/gemini-omni-flash"]
 name = "Gemini Omni Flash"
@@ -584,22 +598,27 @@ surplus_legacy = ["venice-krea-2-turbo"]
 ["kwaivgi/kling-2.5-turbo-pro"]
 name = "Kling 2.5 Turbo Pro"
 surplus_legacy = ["kling-2-5-turbo-pro-text-to-video", "kling-2-5-turbo-pro-image-to-video"]
+aliases = ["fal-ai/kling-video/v2.5-turbo/pro"]
 
 ["kwaivgi/kling-2.6-pro"]
 name = "Kling 2.6 Pro"
 surplus_legacy = ["kling-2-6-pro-text-to-video", "kling-2-6-pro-image-to-video"]
+aliases = ["fal-ai/kling-video/v2.6/pro"]
 
 ["kwaivgi/kling-o3-4k"]
 name = "Kling O3 4K"
 surplus_legacy = ["kling-o3-4k-text-to-video", "kling-o3-4k-image-to-video", "kling-o3-4k-reference-to-video"]
+aliases = ["kwaivgi/kling-video-o3-4k", "fal-ai/kling-video/o3/4k"]
 
 ["kwaivgi/kling-o3-pro"]
 name = "Kling O3 Pro"
 surplus_legacy = ["kling-o3-pro-text-to-video", "kling-o3-pro-image-to-video", "kling-o3-pro-reference-to-video"]
+aliases = ["kwaivgi/kling-video-o3-pro", "fal-ai/kling-video/o3/pro"]
 
 ["kwaivgi/kling-o3-std"]
 name = "Kling O3 Standard"
 surplus_legacy = ["kling-o3-standard-text-to-video", "kling-o3-standard-image-to-video", "kling-o3-standard-reference-to-video"]
+aliases = ["kwaivgi/kling-video-o3-std", "fal-ai/kling-video/o3/standard"]
 
 ["kwaivgi/kling-v3.0-4k"]
 name = "Kling V3 4K"
@@ -607,6 +626,7 @@ surplus_legacy = ["kling-v3-4k-text-to-video", "kling-v3-4k-reference-to-video"]
 
 ["kwaivgi/kling-v3.0-pro"]
 surplus_legacy = ["kling-v3-pro-text-to-video", "kling-v3-pro-image-to-video"]
+aliases = ["fal-ai/kling-video/v3/pro"]
 
 ["kwaivgi/kling-v3.0-std"]
 surplus_legacy = ["kling-v3-standard-text-to-video", "kling-v3-standard-image-to-video"]
@@ -618,6 +638,22 @@ surplus_legacy = ["kling-v3-turbo-pro-image-to-video"]
 ["kwaivgi/kling-v3.0-turbo-std"]
 name = "Kling V3 Turbo Standard"
 surplus_legacy = ["kling-v3-turbo-standard-image-to-video"]
+aliases = ["kwaivgi/kling-v3-turbo-std"]
+
+["kwaivgi/kling-v4.0"]
+name = "Kling V4"
+surplus_legacy = ["venice-kling-v4-text-to-video", "venice-kling-v4-image-to-video", "venice-kling-v4-reference-to-video", "kling-v4-video-edit"]
+aliases = ["kling-v4"]
+
+["kwaivgi/kling-v4.0-flash"]
+name = "Kling V4 Flash"
+surplus_legacy = ["venice-kling-v4-flash-text-to-video", "venice-kling-v4-flash-image-to-video", "venice-kling-v4-flash-reference-to-video", "kling-v4-flash-video-edit"]
+aliases = ["kling-v4-flash"]
+
+["kwaivgi/kling-v4.0-image"]
+name = "Kling Image V4"
+surplus_legacy = ["venice-kling-v4-text-to-image", "venice-kling-v4-image-edit"]
+aliases = ["kling-v4-text-to-image", "kling-v4-image-edit"]
 
 ["lightricks/ltx-2"]
 name = "LTX-2"
@@ -638,6 +674,15 @@ surplus_legacy = ["ltx-2-v2-3-full-text-to-video", "ltx-2-v2-3-full-image-to-vid
 ["lightricks/ltx-2.3-fast"]
 name = "LTX-2.3 Fast"
 surplus_legacy = ["ltx-2-v2-3-fast-text-to-video", "ltx-2-v2-3-fast-image-to-video"]
+
+["liquid/d1-ultra"]
+surplus_legacy = ["liquid-d1-ultra"]
+
+["liquid/d1.2"]
+surplus_legacy = ["liquid-d1.2"]
+
+["liquid/d1.3-ultra"]
+surplus_legacy = ["liquid-d1.3-ultra"]
 
 ["lodestones/chroma"]
 name = "Chroma"
@@ -660,7 +705,33 @@ name = "LongCat Video Distilled"
 surplus_legacy = ["longcat-distilled-text-to-video", "longcat-distilled-image-to-video"]
 
 ["meta/muse-image"]
-surplus_legacy = ["muse-image-edit"]
+surplus_legacy = ["muse-image-edit", "venice-muse-image"]
+
+["minimax/hailuo-3"]
+surplus_legacy = ["venice-minimax-h3-text-to-video", "venice-minimax-h3-image-to-video"]
+aliases = ["minimax/h3"]
+
+["minimax/hailuo-3-chili"]
+name = "MiniMax H3 Chili"
+surplus_legacy = ["venice-minimax-h3-chili-text-to-video", "venice-minimax-h3-chili-image-to-video"]
+aliases = ["minimax-h3-chili"]
+
+["minimax/hailuo-3-enhanced"]
+name = "MiniMax H3 Enhanced"
+surplus_legacy = ["venice-minimax-h3-enhanced-text-to-video"]
+aliases = ["minimax-h3-enhanced"]
+
+["minimax/hailuo-3-hyper"]
+name = "MiniMax H3 Hyper"
+surplus_legacy = ["venice-minimax-h3-hyper-text-to-video", "venice-minimax-h3-hyper-image-to-video"]
+aliases = ["minimax-h3-hyper"]
+
+["minimax/hailuo-3-max"]
+surplus_legacy = ["venice-minimax-h3-max-text-to-video", "venice-minimax-h3-max-image-to-video"]
+
+["minimax/minimax-h3-image"]
+surplus_legacy = ["venice-minimax-h3-image", "venice-minimax-h3-image-edit"]
+aliases = ["minimax-h3-image-edit"]
 
 # Venice kept its launch name; OpenRouter routes minimax/minimax-m3 to it.
 
@@ -796,10 +867,12 @@ surplus_legacy = ["venice-qwen-image"]
 ["qwen/qwen-image-2"]
 name = "Qwen Image 2"
 surplus_legacy = ["venice-qwen-image-2", "qwen-image-2-edit"]
+aliases = ["wavespeed-ai/qwen-image-2.0"]
 
 ["qwen/qwen-image-2-pro"]
 name = "Qwen Image 2 Pro"
 surplus_legacy = ["venice-qwen-image-2-pro", "qwen-image-2-pro-edit"]
+aliases = ["wavespeed-ai/qwen-image-2.0-pro"]
 
 ["qwen/qwen-image-2.1-pro"]
 surplus_legacy = ["venice-qwen-image-2-1-pro"]
@@ -815,7 +888,7 @@ surplus_legacy = ["venice-qwen-image-3-pro"]
 
 ["qwen/qwen3-coder-turbo"]
 name = "Qwen3 Coder 480B Turbo"
-aliases = ["alibaba/qwen3-coder-turbo"]
+aliases = ["alibaba/qwen3-coder-turbo", "qwen3-coder-480b-a35b-instruct-turbo"]
 
 ["qwen/qwen3-tts-0.6b"]
 name = "Qwen3 TTS 0.6B"
@@ -830,10 +903,14 @@ surplus_legacy = ["venice-recraft-v4"]
 
 ["recraft/recraft-v4-pro"]
 surplus_legacy = ["venice-recraft-v4-pro"]
+aliases = ["fal-ai/recraft/v4/pro"]
 
 ["resemble-ai/chatterbox-hd"]
 name = "Chatterbox HD"
 surplus_legacy = ["tts-chatterbox-hd"]
+
+["runway/aleph-2"]
+surplus_legacy = ["runway-aleph-2"]
 
 ["runway/gen-4-aleph"]
 name = "Runway Gen-4 Aleph"
@@ -842,6 +919,10 @@ surplus_legacy = ["runway-gen4-aleph"]
 ["runway/gen-4-turbo"]
 name = "Runway Gen-4 Turbo"
 surplus_legacy = ["runway-gen4-turbo"]
+
+["sand-ai/magi-2"]
+name = "Magi 2"
+surplus_legacy = ["magi-2-text-to-video", "magi-2-image-to-video", "magi-2-reference-to-video"]
 
 ["sonilo/music-v1.1"]
 name = "Sonilo Music v1.1"
@@ -865,7 +946,10 @@ surplus_legacy = ["venice-sd35", "venice-sdxl"]
 ["tencent/hunyuan-image-3.0"]
 name = "Hunyuan Image 3.0"
 surplus_legacy = ["venice-hunyuan-image-v3"]
-aliases = ["hunyuan-image-v3"]
+aliases = ["hunyuan-image-v3", "wavespeed-ai/hunyuan-image-3"]
+
+["tencent/hy-image-v3.5-preview"]
+surplus_legacy = ["hy-image-3.5"]
 
 ["topaz-labs/video-upscale"]
 name = "Topaz Video Upscale"
@@ -1009,14 +1093,19 @@ surplus_legacy = ["venice-grok-imagine", "grok-imagine-edit"]
 
 ["x-ai/grok-imagine-image-2.0"]
 surplus_legacy = ["venice-grok-imagine-pro", "grok-imagine-image-2-0-edit"]
+aliases = ["x-ai/grok-imagine-image-v2.0"]
 
 ["x-ai/grok-imagine-image-quality"]
 name = "Grok Imagine (quality)"
 surplus_legacy = ["venice-grok-imagine-quality", "grok-imagine-quality-edit"]
 
 ["x-ai/grok-imagine-video"]
-surplus_legacy = ["grok-imagine-text-to-video", "grok-imagine-image-to-video-private", "grok-imagine-reference-to-video-private"]
-aliases = ["grok-imagine-text-to-video-private"]
+surplus_legacy = ["grok-imagine-text-to-video", "grok-imagine-image-to-video-private", "grok-imagine-reference-to-video-private", "grok-imagine-video-edit"]
+aliases = ["grok-imagine-text-to-video-private", "grok-imagine-video-to-video-private"]
+
+["x-ai/grok-imagine-video-1.5-lite"]
+surplus_legacy = ["venice-grok-imagine-1-5-lite-text-to-video"]
+aliases = ["grok-imagine-1-5-lite"]
 
 ["x-ai/grok-stt-1.0"]
 surplus_legacy = ["venice-xai-stt-v1"]
@@ -1060,6 +1149,7 @@ name = "Llama 3.3 70B Instruct Uncensored"
 
 ["moonshotai/kimi-k3.1-pro-uncensored"]
 name = "Kimi K3.1 Pro Uncensored"
+surplus_legacy = ["kimi-k3.1-pro-abliterated"]
 
 ["qwen/qwen3.8-27b-uncensored"]
 name = "Qwen3.8 27B Uncensored"
@@ -1089,3 +1179,4 @@ surplus_legacy = ["seedance-2-0-mini-enhanced-reference-to-video", "seedance-2-0
 
 ["x-ai/grok-imagine-video-1.5"]
 surplus_legacy = ["grok-imagine-1-5-image-to-video-private"]
+aliases = ["x-ai/grok-imagine-video-v1.5"]

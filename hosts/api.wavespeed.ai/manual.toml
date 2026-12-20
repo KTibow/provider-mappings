@@ -10,3 +10,14 @@
 model = "bytedance-seed/seedream-4.0"
 pin = "pinned"
 operation = "edit"
+
+# Wan 2.7 Pro's image endpoints sit under the video model's path, with the tier
+# after the operation, so neither the matcher nor the id's operation reads them.
+["alibaba/wan-2.7/text-to-image-pro"]
+model = "alibaba/wan-2.7-pro-image"
+pin = "pinned"
+
+["alibaba/wan-2.7/image-edit-pro"]
+model = "alibaba/wan-2.7-pro-image"
+pin = "pinned"
+operation = "edit"

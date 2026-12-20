@@ -324,6 +324,14 @@ test('routing decorations are not part of the model', () => {
   assert.equal(undecorate('wan-2-7-text-to-image'), 'wan-2-7-text-to-image') // Wan's image model is another model
   assert.equal(undecorate('Wan 2.7 (image-to-video)'), 'Wan 2.7')
   assert.equal(undecorate('Kling O3 Standard Text-to-Video'), 'Kling O3 Standard')
+  assert.equal(undecorate('kling-v4-video-to-video'), 'kling-v4')
+})
+
+test("a deep path alias matches only exactly: its loose forms name other models", () => {
+  const reg = new Registry({ 'openai/o3-pro': { name: 'o3 Pro' } } as never, new Map([['kwaivgi/kling-o3-pro', { aliases: ['fal-ai/kling-video/o3/pro'], surplusLegacy: [] }]]))
+  const m = registryMatcher(reg)
+  assert.equal(m.match(['fal-ai/kling-video/o3/pro/text-to-video'])?.model, 'kwaivgi/kling-o3-pro')
+  assert.equal(m.match(['O3 Pro'])?.model, 'openai/o3-pro')
 })
 
 test('fine-tunes and host variants are not their base model', () => {
@@ -380,6 +388,7 @@ test('a media operation is its model, on a row with operation; reasoning modes a
   assert.equal(operationOf('minimax-h3-enhanced-reference-to-video'), 'enhanced-reference-to-video')
   assert.equal(operationOf('gpt-image-2/edit'), 'edit')
   assert.equal(operationOf('wan-2.7-i2v'), 'image-to-video')
+  assert.equal(operationOf('grok-imagine-video-to-video-private'), 'edit')
   assert.equal(operationOf('seedance-2-0-text-to-video-basic'), undefined)
   assert.equal(operationOf('wan-2.7-t2v'), undefined)
   assert.equal(operationOf('Wan 2.7 (reference-to-video)'), 'reference-to-video') // blazeapi's ids are display names
