@@ -243,6 +243,10 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
 
+["google/gemini-3.1-pro"]
+model = "google/gemini-3.1-pro"
+pin = "pinned"
+
 ["google/gemini-3.1-pro-preview"]
 model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
@@ -986,6 +990,10 @@ pin = "pinned"
 
 ["tencent/hy4-flash"]
 model = "tencent/hy4-flash"
+pin = "pinned"
+
+["tencent/hy4-preview"]
+model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["thinking-machines/inkling"]

@@ -15,12 +15,8 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["TEE/deepseek-v4.1-flash-1214"]
-model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-
-["TEE/deepseek-v4.1-flash-1214:thinking"]
-model = "deepseek/deepseek-v4.1-flash-1214"
+["TEE/ergo-1.0"]
+model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["TEE/gemma-4-26b-a4b-uncensored"]

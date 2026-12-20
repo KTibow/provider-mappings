@@ -359,6 +359,7 @@
   "api.venice.ai": "text>text"
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
+  "api.aile.sh": "image,text>text",
   "api.trustedrouter.com": "text>text",
   "api.uberllm.dev": "image,text>text",
   "api.venice.ai": "image,text>text",
@@ -366,6 +367,7 @@
   "inference.phala.com": "image,text>text"
  },
  "deepseek/deepseek-v4.1-flash-uncensored": {
+  "api.aile.sh": "image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.koscompute.com": "text>text",
   "api.llmgateway.io": "image,text>text",
@@ -386,6 +388,7 @@
  },
  "elevenlabs/music-v2": {
   "ai-gateway.vercel.sh": "text>audio",
+  "api.aile.sh": "text>audio",
   "api.opper.ai": "audio,text>audio",
   "api.poe.com": "text>audio",
   "api.venice.ai": "text>audio",
@@ -432,7 +435,8 @@
   "api.wavespeed.ai": "image,text>image"
  },
  "google/gemini-3.1-pro": {
-  "api.lowrouter.ai": "image,text>text"
+  "api.lowrouter.ai": "image,text>text",
+  "api.uberllm.dev": "image,text>text"
  },
  "google/gemini-nano-banana-2.1:edit": {
   "api.venice.ai": "image,text>image",
@@ -1100,6 +1104,7 @@
   "api.uberllm.dev": "image,text>text"
  },
  "venice/venice-uncensored-role-play": {
+  "api.aile.sh": "image,text>text",
   "api.uberllm.dev": "image,text>text",
   "api.venice.ai": "image,text>text"
  },
@@ -1189,6 +1194,7 @@
  },
  "z-ai/glm-5.3-flash-uncensored": {
   "api.abliteratedllm.dev": "image,text>text",
+  "api.aile.sh": "image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.koscompute.com": "text>text",
   "api.opper.ai": "image,text>text",
@@ -1273,6 +1279,7 @@
  "~google/gemini-flash-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
   "ai.hackclub.com": "audio,file,image,text,video>text",
+  "api.aile.sh": "file,image,text>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.opper.ai": "audio,file,image,text,video>text",
   "api.orbio.so": "audio,file,image,text,video>text",
@@ -1296,6 +1303,7 @@
  "~google/gemini-pro-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
   "ai.hackclub.com": "audio,file,image,text,video>text",
+  "api.aile.sh": "file,image,text>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.llmgateway.io": "audio,image,text>text",
   "api.opper.ai": "audio,file,image,text,video>text",
@@ -1391,6 +1399,7 @@
   "ai-gateway.vercel.sh": "image,text>text",
   "ai.zenifra.com": "image,text,video>text",
   "api.abliteratedllm.dev": "image,text>text",
+  "api.aile.sh": "image,text>text",
   "api.empiriolabs.ai": "image,text,video>text",
   "api.impossibl.com": "image,text>text",
   "api.jiekou.ai": "image,text,video>text",

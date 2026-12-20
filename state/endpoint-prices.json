@@ -791,6 +791,14 @@
    "output": 0
   }
  ],
+ "elevenlabs/scribe-v2-medical": [
+  {
+   "host": "api.elevenlabs.io",
+   "id": "scribe_v2_medical",
+   "input": 61.1111,
+   "output": 0
+  }
+ ],
  "elorian/glimpse": [
   {
    "cache_read": 0.06,
@@ -1436,6 +1444,14 @@
    "id": "meta-models/muse-spark-open",
    "input": 1.25,
    "output": 4.25
+  }
+ ],
+ "meta/muse-voice-transcribe-1.0": [
+  {
+   "host": "api.meta.ai",
+   "id": "muse-voice-transcribe-1.0",
+   "input": 50,
+   "output": 0
   }
  ],
  "meta/muse-wonder": [
@@ -2917,11 +2933,11 @@
  ],
  "qwen/qwen3.5-9b": [
   {
-   "cache_read": 0.054,
-   "host": "api.pinference.ai",
-   "id": "qwen/qwen3.5-9b",
-   "input": 0.06,
-   "output": 0.088
+   "cache_read": 0.04,
+   "host": "api.darkbloom.dev",
+   "id": "Qwen3.5-9B",
+   "input": 0.0764,
+   "output": 0.1117
   }
  ],
  "qwen/qwen3.5-flash-02-23": [

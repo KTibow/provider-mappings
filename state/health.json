@@ -1,8 +1,4 @@
 {
- "api.blazeapi.org": {
-  "error": "list shrank to 98 entries (had 288 mapped rows)",
-  "failing_since": "2026-12-10"
- },
  "api.siliconflow.com": {
   "error": "GET https://api.siliconflow.com/v1/models -> HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"}",
   "failing_since": "2026-12-19"
@@ -12,7 +8,7 @@
   "failing_since": "2026-12-09"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261220020116680643539JDl6ip4o)\",\"type\":\"AgnesAI_error\"}}",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261220042928710788216dkj5u5eH)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-19"
  },
  "gateway.dothoosh.com": {
