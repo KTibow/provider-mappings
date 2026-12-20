@@ -3,8 +3,8 @@
   "groups": {
     "api.inferhub.dev": {
       "ag/gemini-3.8-flash-high": "gemini-3.8-flash",
-      "ag/gemini-4-carbon": "gemini-4-carbon",
       "ag/gemini-4-hydrogen": "gemini-4-hydrogen",
+      "ag/gemini-4-neon": "gemini-4-neon",
       "ag/gemini-helium": "gemini-helium",
       "ali/deepseek-v4.1-flash-1214": "deepseek-v4.1-flash-1214",
       "ali/glm-5.2": "glm-5.2",
@@ -1214,6 +1214,7 @@
     "api.unorouter.com": [
       "deepseek-v4-flash:free",
       "gemma-4-31b-it:free",
+      "glm-4.5-flash:free",
       "nemotron-3-ultra-550b-a55b:free",
       "step-3.7-flash:free"
     ],
@@ -1282,11 +1283,13 @@
     ],
     "nano-gpt.com": [
       "TEE/deepseek-v4.1-flash-1214",
+      "TEE/deepseek-v4.1-flash-1214-uncensored",
       "TEE/deepseek-v4.1-flash-1214:thinking",
       "TEE/ergo-1.0",
       "TEE/glm-5.2",
       "TEE/glm-5.2:thinking",
       "TEE/kimi-k3",
+      "TEE/qwen3.6-27b",
       "TEE/qwen3.8-27b-uncensored-fp8"
     ],
     "nokeep.ai": [
@@ -2511,10 +2514,6 @@
       "alibaba/custom:happyhorse-1.0",
       "alibaba/custom:happyhorse-1.1",
       "alibaba/glm-5.2-fast-preview",
-      "alibaba/qwen-image-2-0",
-      "alibaba/qwen-image-2-0-pro",
-      "alibaba/qwen-image-2.0",
-      "alibaba/qwen-image-2.0-pro",
       "alibaba/qwen-image-3-edit",
       "alibaba/qwen-max",
       "alibaba/qwen-text-embedding-v3",
@@ -2528,7 +2527,6 @@
       "alibaba/text-embedding-v4",
       "alibaba/wan-2-6-image",
       "alibaba/wan-2-6-image-to-video-flash",
-      "alibaba/wan-2-7-image-pro",
       "alibaba/wan-3-0-video",
       "alibaba/wan2.1-t2v-plus",
       "alibaba/wan2.1-t2v-turbo",
@@ -2548,7 +2546,6 @@
       "alibaba/wan2.5-t2v-preview",
       "alibaba/wan2.6-i2v-flash",
       "alibaba/wan2.6-image",
-      "alibaba/wan2.7-image-pro",
       "alibaba/wan3.0-video",
       "alibaba/z-image-turbo-lora",
       "anthropic/voyage-2",
@@ -3476,7 +3473,6 @@
       "gptzero",
       "happyoyster-1-0",
       "hitem3d-2-0",
-      "hunyuan-image-3",
       "hunyuan-video-1-5",
       "hyper3d-gen2",
       "kimi-k2-7-code-highspeed",
@@ -3549,7 +3545,6 @@
       "qwen-audio-3-1-realtime-plus",
       "qwen-audio-3-1-tts",
       "qwen-audio-3-1-understanding",
-      "qwen-image-2-0",
       "qwen-image-2-1",
       "qwen-image-3-0",
       "qwen3-5-4b",
@@ -3937,7 +3932,6 @@
       "minimax-video-h3",
       "mm/DeepSeek-Flash",
       "mm/MiniMax-M3.1-Flash-Preview",
-      "mm/MiniMax-M4-Highspeed",
       "mmcn/DeepSeek-Flash",
       "mmcn/MiniMax-M3.1-Flash-Preview",
       "motion_2.0",
@@ -4205,7 +4199,6 @@
       "veed-fabric-1-0-fast",
       "veo-3.1-fast-generate-preview",
       "veo-3.1-generate-preview",
-      "wan-2-7-image-pro",
       "wan-3-0-video",
       "wan-3-0-video-prime"
     ],
@@ -5771,7 +5764,6 @@
       "hailuo-director-01",
       "hailuo-music-v1.5",
       "happyhorse-1.0-el",
-      "hunyuan-image-3",
       "ideogram-v2",
       "ideogram-v2a",
       "ideogram-v3",
@@ -6194,8 +6186,6 @@
       "qwen-doc-turbo",
       "qwen-flash",
       "qwen-flash-character",
-      "qwen-image-2.0",
-      "qwen-image-2.0-pro",
       "qwen-image-edit-2511",
       "qwen-image-layered",
       "qwen-max",
@@ -6243,7 +6233,6 @@
       "viduq3-turbo",
       "voyage-code-3",
       "wan-2.5",
-      "wan2-7-image-pro",
       "z-image"
     ],
     "api.tokenwatt.io": [
@@ -6887,6 +6876,7 @@
       "cyberrealistic-pony:free",
       "deliberate:free",
       "dreamshaper:free",
+      "embeddinggemma-300m:free",
       "flat-2d-animerge:free",
       "free-auto",
       "fustercluck:free",
@@ -6897,7 +6887,6 @@
       "gemma-4-26b-a4b-it-meromero:free",
       "gemma-4-26b-a4b-it-moonlight:free",
       "gemma-4-26b:free",
-      "glm-4.5-flash:free",
       "glm-4.7-thinking",
       "gpt-6:free",
       "gpt-image-2.5",
@@ -10208,8 +10197,6 @@
       "nsfw-classifier",
       "qwen-audio-3.1-jev",
       "qwen-flash",
-      "qwen-image-2.0",
-      "qwen-image-2.0-pro",
       "qwen-image-2.1-viggle-turbo",
       "qwen-max",
       "qwen-mt-flash",
@@ -10222,8 +10209,7 @@
       "search",
       "tongyi-intent-detect-v3",
       "tongyi-xiaomi-analysis-flash",
-      "tongyi-xiaomi-analysis-pro",
-      "wan2.7-image-pro"
+      "tongyi-xiaomi-analysis-pro"
     ],
     "models.mixlayer.ai": [
       "qwen/qwen3.5-4b-free"
@@ -10672,8 +10658,7 @@
       "vela-2.0-9b",
       "vidu-video-q3-pro",
       "vidu-video-q3-turbo",
-      "vidu-video-q4-preview",
-      "wan2.7-image-pro"
+      "vidu-video-q4-preview"
     ],
     "router.bumo.ai": [
       "gpt-image-2-2026-04-21",
@@ -10966,7 +10951,6 @@
       "hidream-o1-image-dev",
       "holo3-35b-a3b",
       "holo3-35b-a3b:thinking",
-      "hunyuan-image-3",
       "hunyuan-video-1-5",
       "hydra-1-flash",
       "ideogram-v2",
@@ -11034,7 +11018,6 @@
       "qwen-audio-3-1-understanding",
       "qwen-flash",
       "qwen-image-2-1",
-      "qwen-image-2.0",
       "qwen-image-2512",
       "qwen-image-3-0",
       "qwen-image-max",
@@ -11169,8 +11152,6 @@
       "pixverse-v5",
       "pixverse-v6",
       "premium",
-      "qwen-image-2.0",
-      "qwen-image-2.0-pro",
       "qwen3-235b",
       "qwen3-coder-480b",
       "qwen3-embedding-0.6b",

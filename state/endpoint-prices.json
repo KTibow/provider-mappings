@@ -3079,11 +3079,11 @@
  ],
  "qwen/qwen3.5-9b": [
   {
-   "cache_read": 0.067,
-   "host": "api.pinference.ai",
-   "id": "qwen/qwen3.5-9b",
-   "input": 0.075,
-   "output": 0.11
+   "cache_read": 0.04,
+   "host": "api.darkbloom.dev",
+   "id": "Qwen3.5-9B",
+   "input": 0.0764,
+   "output": 0.1117
   }
  ],
  "qwen/qwen3.5-flash-02-23": [

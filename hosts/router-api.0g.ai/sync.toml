@@ -448,6 +448,10 @@ pin = "pinned"
 model = "tencent/hy-image-v3.5-preview"
 pin = "pinned"
 
+["wan2.7-image-pro"]
+model = "alibaba/wan-2.7-pro-image"
+pin = "pinned"
+
 ["wan3.0-video"]
 model = "alibaba/wan-3.0"
 pin = "pinned"

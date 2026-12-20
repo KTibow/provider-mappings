@@ -1052,16 +1052,6 @@
       "mistral-medium-latest@eu",
       "nemotron-lightning-3.5-30b-a3b"
     ],
-    "token-plan.maas.qianwenaiapi.com": [
-      "qwen-image-2.0",
-      "qwen-image-2.0-pro",
-      "wan2.7-image-pro"
-    ],
-    "token-plan.maas.qwencloudapi.com": [
-      "qwen-image-2.0",
-      "qwen-image-2.0-pro",
-      "wan2.7-image-pro"
-    ],
     "token.sensenova.cn": [
       "sensenova-6.8-flash-lite"
     ],

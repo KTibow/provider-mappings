@@ -802,6 +802,10 @@ pin = "pinned"
 model = "nousresearch/hermes-4-405b"
 pin = "pinned"
 
+["hunyuan-image-3"]
+model = "tencent/hunyuan-image-3.0"
+pin = "pinned"
+
 ["hy3"]
 model = "tencent/hy3"
 pin = "pinned"
@@ -1332,6 +1336,10 @@ pin = "pinned"
 
 ["qwen-audio-3-1-tts-plus"]
 model = "qwen/qwen-audio-3.1-tts-plus"
+pin = "pinned"
+
+["qwen-image-2.0"]
+model = "qwen/qwen-image-2"
 pin = "pinned"
 
 ["qwen-plus"]

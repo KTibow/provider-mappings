@@ -9156,9 +9156,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.067,
-   "input": 0.075,
-   "output": 0.11
+   "cache_read": 0.0765,
+   "input": 0.085,
+   "output": 0.125
   }
  },
  "qwen/qwen3.5-flash-02-23": {

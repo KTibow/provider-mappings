@@ -9065,6 +9065,8 @@
   "kimi-k2.6": {"context":262144,"max_output":262144},
   "kimi-k2.7-code": {"context":262144,"max_output":16384},
   "kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
+  "qwen-image-2.0": {"context":8192},
+  "qwen-image-2.0-pro": {"context":8192},
   "qwen3.6-flash": {"context":1000000,"max_output":65536},
   "qwen3.6-plus": {"context":1000000,"max_output":65536},
   "qwen3.7-max": {"context":1000000,"max_output":131072},
@@ -9072,7 +9074,8 @@
   "qwen3.8-flash": {"context":1000000,"max_output":131072},
   "qwen3.8-max": {"context":1000000,"max_output":131072},
   "qwen4-max": {"context":1000000,"max_output":262144},
-  "wan2.7-image": {"context":8192}
+  "wan2.7-image": {"context":8192},
+  "wan2.7-image-pro": {"context":8192}
  },
  "token-plan.maas.qwencloudapi.com": {
   "MiniMax-M2.5": {"context":196608,"max_output":32768},
@@ -9091,6 +9094,8 @@
   "kimi-k2.6": {"context":262144,"max_output":262144},
   "kimi-k2.7-code": {"context":262144,"max_output":16384},
   "kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
+  "qwen-image-2.0": {"context":8192},
+  "qwen-image-2.0-pro": {"context":8192},
   "qwen3.6-flash": {"context":1000000,"max_output":65536},
   "qwen3.6-plus": {"context":1000000,"max_output":65536},
   "qwen3.7-max": {"context":1000000,"max_output":131072},
@@ -9098,7 +9103,8 @@
   "qwen3.8-flash": {"context":1000000,"max_output":131072},
   "qwen3.8-max": {"context":1000000,"max_output":131072},
   "qwen4-max": {"context":1000000,"max_output":262144},
-  "wan2.7-image": {"context":8192}
+  "wan2.7-image": {"context":8192},
+  "wan2.7-image-pro": {"context":8192}
  },
  "token.sensenova.cn": {
   "deepseek-flash": {"context":1048576,"max_output":65536},
