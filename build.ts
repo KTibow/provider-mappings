@@ -1,6 +1,6 @@
 /**
  * Merge every hosts/<host>/<source>.toml into dist/:
- *   model-hosts.json  { "<host>": { "<native id>": { model, pin, current?, quant?, free?, mode?, main? } } }
+ *   model-hosts.json  { "<host>": { "<native id>": { model, pin, current?, quant?, free?, mode?, main?, context?, max_output? } } }
  *   unmapped.json     { "<host>": { "<native id>": ["<source>", ...] } }
  *   conflicts.json    [{ host, id, chosen: { source, model }, others: [...] }]
  *   needs-review.json [{ host, id, model, reason, source }]
@@ -22,10 +22,11 @@ import { allClaims, readLists, readPrices, readReports, readState, type Conflict
 import { decode, modalities, operationModalities, vote, type Modalities } from './lib/modalities.ts'
 import hostConfig from './sync/host-config.ts'
 import { resellers } from './lib/resellers.ts'
+import { mergeLimits, readLimits, type Limits } from './lib/limits.ts'
 import { catalogDates, loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
 
 export interface BuildOutput {
-  modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true; mode?: string; main?: string }>>
+  modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true; mode?: string; main?: string } & Limits>>
   unmapped: Record<string, Record<string, string[]>>
   conflicts: Conflict[]
   needsReview: { host: string; id: string; model: string; reason: string; source: string }[]
@@ -95,6 +96,13 @@ export interface ModelEntry {
    * say which route charges it. Not for media models, which are not priced per token.
    */
   reference_price?: PriceRef & { from: 'official' | 'openrouter' | 'cheapest' }
+  /**
+   * Tokens a request may hold, and a reply may have: what the maker's own API
+   * says (the `official` price's row), else OpenRouter's. Each host's own are
+   * on its rows in model-hosts.json.
+   */
+  context?: number
+  max_output?: number
   /** Hosts with at least one row for it. */
   hosts: number
 }
@@ -158,6 +166,7 @@ export function build(files: HostFiles): BuildOutput {
   const reg = Registry.load(readCatalog(), undefined, used.keys())
   const aliasMap = reg.aliasesOf()
   const prices = readPrices()
+  const limitsOf = mergeLimits((['hosts', 'openrouter', 'modelsdev'] as const).map(readLimits))
   // What a model takes and returns: OpenRouter's word, else what most hosts that
   // serve it say (a host's own list over its models.dev entry). A media operation
   // takes at least what the operation needs and returns what it makes, whatever a
@@ -206,6 +215,11 @@ export function build(files: HostFiles): BuildOutput {
       else if (listed) e.reference_price = { ...listed, host: 'openrouter.ai', id, from: 'openrouter' }
       else if (p?.cheapest) e.reference_price = { ...p.cheapest, from: 'cheapest' }
     }
+    const own = p?.official && limitsOf(p.official.host, p.official.id)
+    const context = own?.context ?? c?.context
+    const maxOutput = own?.max_output ?? c?.max_output
+    if (context) e.context = context
+    if (maxOutput) e.max_output = maxOutput
     // Every catalog id that is this model.
     const legacy = new Set(d?.surplusLegacy ?? [])
     const other = (aliasMap.get(id) ?? []).filter((a) => a !== short && !legacy.has(a))
@@ -216,6 +230,8 @@ export function build(files: HostFiles): BuildOutput {
     }
     models[id] = e
   }
+  // A row's limits, as its host states them.
+  for (const [host, m] of Object.entries(modelHosts)) for (const [id, r] of Object.entries(m)) Object.assign(r, limitsOf(host, id))
 
   // hosts.json: per-host facts, and which hosts just resell another host.
   const lists = readLists()

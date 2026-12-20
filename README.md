@@ -54,6 +54,10 @@ To view it locally, run `pnpm preview`.
   models.dev names one for the same native id. It changes when the host repoints the
   alias. The site lists the row under that checkpoint too, marked "floating, today".
 - **`quant`**: the quantization, when a source reports one.
+- **`context`**, **`max_output`**: the host's limits for this id, in tokens, from
+  the first source that states each: the host's own list, its OpenRouter
+  endpoint, its models.dev entry. Absent when none does (see the model's in
+  `models.json`). Hosts round differently: "1M" is 1000000 on some, 1048576 on others.
 - **`free`**: the host's free tier of the model (`…:free`, `…-free`, `free/…`):
   the same model at no charge, usually with tighter limits or prompt logging. A
   free tier is never a model id of its own, so every way to call a model is
@@ -93,9 +97,16 @@ several are joined by commas.
     "from": "official", "host": "api.moonshot.ai", "id": "kimi-k3",
     "input": 3, "output": 15, "cache_read": 0.3, "cache_write": 3
   },
+  "context": 262144,                           // tokens a request may hold
+  "max_output": 65536,                         // tokens a reply may have
   "hosts": 26
 }
 ```
+
+`context` and `max_output` are what the maker's own API says (the row that
+`official` prices), else OpenRouter's numbers for the model. Max output is often
+a number the host picked, sometimes its whole context, but it is what requests
+are capped at. Each host's own are on its rows.
 
 `reference_price` is what to measure a discount against, in USD per 1M tokens.
 `from` says which price it is, and `host` and `id` which route charges it. It is
@@ -181,6 +192,7 @@ state/health.json             hosts whose list has stopped answering, since when
 state/prices.json             what each model costs on its maker's API (models.dev), and at the cheapest
 state/endpoint-prices.json    each model's cheapest OpenRouter endpoints, with their hosts
 state/modalities-<source>.json what each host's list (hosts) or models.dev entry says a model takes and returns
+state/limits-<source>.json    the context and max output each host's list, OpenRouter endpoint or models.dev entry states per id
 sync/host-config.ts           list URLs discovery can't guess; hosts' quirks
 upstream.lock                 sha256 of the models.dev snapshot in use
 ```

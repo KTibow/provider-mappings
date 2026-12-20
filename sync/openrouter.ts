@@ -23,6 +23,7 @@ import { probeHour } from '../lib/discover.ts'
 import { getJson } from '../lib/http.ts'
 import { HOSTS_DIR, SPEEDS_FILE, STATE_DIR, hostFile } from '../lib/paths.ts'
 import { byKey, cleanQuant, emptyRows, formatRows, guessPin, readRowsFile, stableJson, writeIfChanged, type ReviewRow, type Row, type RowsFile } from '../lib/rows.ts'
+import { limits as toLimits, readLimits, writeLimits, type Limits, type LimitsFile } from '../lib/limits.ts'
 import { ENDPOINT_PRICES_FILE, readEndpointPrices, readState, writeReport, writeState, type Conflict, type Drop, type EndpointPrices, type PriceRef } from '../lib/state.ts'
 
 const OR = 'https://openrouter.ai'
@@ -66,6 +67,8 @@ interface Endpoint {
   is_disabled?: boolean
   is_hidden?: boolean
   pricing?: { prompt?: string; completion?: string; input_cache_read?: string }
+  context_length?: number | null
+  max_completion_tokens?: number | null
   stats?: { p50_throughput?: number | null; p50_latency?: number | null; window_minutes?: number } | null
 }
 
@@ -270,6 +273,9 @@ async function main() {
   const speeds: Record<string, SpeedRow[]> = {}
   /** model -> what each callable, cleanly mapped endpoint charges, for state/endpoint-prices.json. */
   const endpointPrices = new Map<string, PriceRef[]>()
+  /** host -> native id -> the endpoint's context and max output; a plain or quantized endpoint's over a tier's. */
+  const endpointLimits: LimitsFile = {}
+  const plainLimits = new Set<string>()
   let i = 0
   for (const m of selected) {
     const model = canonOf(m)
@@ -333,7 +339,13 @@ async function main() {
       const input = perM(e.pricing?.prompt)
       const output = perM(e.pricing?.completion)
       const tags = e.provider_slug.split('/').slice(1)
-      if (!reason && row.pin === 'pinned' && input !== undefined && output !== undefined && input + output > 0 && tags.every((t) => /^(nv|mx)?(fp|bf|int)\d+$/i.test(t))) {
+      const plain = tags.every((t) => /^(nv|mx)?(fp|bf|int)\d+$/i.test(t))
+      const lim: Limits | undefined = toLimits(e.context_length, e.max_completion_tokens)
+      if (lim && (plain || !endpointLimits[host]?.[nativeId]) && !plainLimits.has(`${host}\0${nativeId}`)) {
+        ;(endpointLimits[host] ??= {})[nativeId] = lim
+        if (plain) plainLimits.add(`${host}\0${nativeId}`)
+      }
+      if (!reason && row.pin === 'pinned' && input !== undefined && output !== undefined && input + output > 0 && plain) {
         const cache = perM(e.pricing?.input_cache_read)
         const list = endpointPrices.get(row.model) ?? []
         list.push({ input, output, ...(cache !== undefined ? { cache_read: cache } : {}), host, id: nativeId })
@@ -457,6 +469,15 @@ async function main() {
     ep[model] = list.filter((p) => blend(p) === min && !seen.has(p.host + '\0' + p.id) && seen.add(p.host + '\0' + p.id)).sort((a, b) => byKey(a.host, b.host) || byKey(a.id, b.id))
   }
   writeIfChanged(ENDPOINT_PRICES_FILE, stableJson(ep, 1))
+  // Endpoint limits likewise: this run's for the (host, id)s it saw, the previous ones
+  // for ids of models it didn't fetch.
+  const seenIds = new Set([...claims.values()].filter((c) => c.list.some((x) => fetched.has(canon(x.model)))).map((c) => `${c.host}\0${c.id}`))
+  const prevLimits = readLimits('openrouter')
+  for (const [h, byId] of Object.entries(prevLimits))
+    for (const [id, l] of Object.entries(byId)) if (!seenIds.has(`${h}\0${id}`)) (endpointLimits[h] ??= {})[id] ??= l
+  // Only for rows that are published.
+  for (const [h, byId] of Object.entries(endpointLimits)) for (const id of Object.keys(byId)) if (!next.get(h)?.rows.has(id)) delete byId[id]
+  writeLimits('openrouter', endpointLimits)
   // Speeds change every few minutes, so they're published but never committed.
   fs.mkdirSync(path.dirname(SPEEDS_FILE), { recursive: true })
   fs.writeFileSync(SPEEDS_FILE, stableJson({ fetched_at: new Date().toISOString(), models: speeds }, 1))

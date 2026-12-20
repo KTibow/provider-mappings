@@ -42,6 +42,7 @@ import { byKey, formatRows, readRowsFile, sameRow, stableJson, writeIfChanged, t
 import { LISTS_FILE, allClaims, readClaims, readLists, readState, writeClaims, writeReport, writeState, type Drop } from '../lib/state.ts'
 import { disjointOutput, encode, listedModalities, publishedOutput, type Claims } from '../lib/modalities.ts'
 import { addRowEvidence, formatServed, loadHostFiles } from '../lib/store.ts'
+import { listedLimits, readLimits, writeLimits, type LimitsFile } from '../lib/limits.ts'
 import config from './host-config.ts'
 
 const HEALTH_FILE = path.join(STATE_DIR, 'health.json')
@@ -253,6 +254,8 @@ async function main() {
   const ctx: MapContext = { reg, matcher, outputOf: (model) => publishedOutput(reg, allClaims(), model) }
   /** What hosts synced this run say models take and return (see lib/modalities.ts). */
   const claims: Claims = {}
+  /** What hosts synced this run say each id's context and max output are (lib/limits.ts). */
+  const limits: LimitsFile = {}
   const claimedHosts = new Set<string>()
 
   // Where each host's list is: its configured URL, else the URL it answered at
@@ -414,6 +417,8 @@ async function main() {
         const row = out.rows.get(id) ?? others?.get('manual')?.rows.get(id) ?? others?.get('openrouter')?.rows.get(id)
         const claim = row && !reg.describes(row.model) ? (def?.modalities ?? listedModalities)(m) : undefined
         if (claim) (claims[row!.model] ??= {})[host] = encode(claim)
+        const lim = row && listedLimits(m)
+        if (lim) (limits[host] ??= {})[id] = lim
       }
     for (const id of prev.rows.keys())
       if (!out.rows.has(id))
@@ -453,6 +458,8 @@ async function main() {
     for (const [h, c] of Object.entries(byHost))
       if (!claimedHosts.has(h) && (only.length || h in lists) && !reg.describes(model)) (claims[model] ??= {})[h] ??= c
   writeClaims('hosts', claims)
+  for (const [h, byId] of Object.entries(readLimits('hosts'))) if (!claimedHosts.has(h) && (only.length || h in lists)) limits[h] ??= byId
+  writeLimits('hosts', limits)
   writeIfChanged(HEALTH_FILE, stableJson(health, 1))
   writeIfChanged(LISTS_FILE, stableJson(Object.fromEntries(Object.entries(lists).sort(([a], [b]) => byKey(a, b))), 1))
   stats.drops = drops.length

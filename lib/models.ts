@@ -21,6 +21,7 @@ import { parse } from 'smol-toml'
 import { getJson } from './http.ts'
 import { ALIASES_TOML, STATE_DIR } from './paths.ts'
 import { MODEL_RE } from './rows.ts'
+import { limits } from './limits.ts'
 
 /**
  * Variants of a model, in OpenRouter's "model:variant" convention, for a host id
@@ -107,6 +108,8 @@ export interface OrModel {
   created?: number
   pricing?: Record<string, unknown>
   architecture?: { input_modalities?: string[]; output_modalities?: string[] }
+  context_length?: number | null
+  top_provider?: { context_length?: number | null; max_completion_tokens?: number | null } | null
 }
 
 export const OR_MODELS_URL = 'https://openrouter.ai/api/v1/models?output_modalities=all'
@@ -186,6 +189,9 @@ export interface CatalogEntry {
   same_as?: string
   /** OpenRouter's listed price for the model (roughly its cheapest endpoint). */
   price?: Price
+  /** OpenRouter's context length for the model, and its top endpoint's max output (lib/limits.ts). */
+  context?: number
+  max_output?: number
 }
 export type Catalog = Record<string, CatalogEntry>
 
@@ -225,6 +231,8 @@ export function toCatalog(models: OrModel[], previous: Catalog = {}, today = new
     if (same && same !== id) e.same_as = same
     const price = id === m.id ? toPrice({ input: m.pricing?.prompt, output: m.pricing?.completion, cache_read: m.pricing?.input_cache_read, cache_write: m.pricing?.input_cache_write }, 1e6) : undefined
     if (price) e.price = price
+    const lim = limits(m.context_length, m.top_provider?.max_completion_tokens)
+    if (lim) Object.assign(e, lim)
     out[id] = e
   }
   // Floating aliases too: "~recursive/flint-latest:free" is a tier of "~recursive/flint-latest".

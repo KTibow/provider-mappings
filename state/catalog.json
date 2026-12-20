@@ -1,8 +1,10 @@
 {
  "aion-labs/aion-2.0": {
+  "context": 131072,
   "input": [
    "text"
   ],
+  "max_output": 32768,
   "name": "AionLabs: Aion-2.0",
   "output": [
    "text"
@@ -15,9 +17,11 @@
   }
  },
  "aion-labs/aion-3.0": {
+  "context": 131072,
   "input": [
    "text"
   ],
+  "max_output": 32768,
   "name": "AionLabs: Aion-3.0",
   "output": [
    "text"
@@ -30,9 +34,11 @@
   }
  },
  "aion-labs/aion-3.0-mini": {
+  "context": 131072,
   "input": [
    "text"
   ],
+  "max_output": 32768,
   "name": "AionLabs: Aion-3.0-Mini",
   "output": [
    "text"
@@ -45,9 +51,11 @@
   }
  },
  "aion-labs/aion-3.5": {
+  "context": 262144,
   "input": [
    "text"
   ],
+  "max_output": 32768,
   "name": "AionLabs: Aion 3.5",
   "output": [
    "text"
@@ -60,9 +68,11 @@
   }
  },
  "aion-labs/aion-3.5-mini": {
+  "context": 262144,
   "input": [
    "text"
   ],
+  "max_output": 32768,
   "name": "AionLabs: Aion 3.5 Mini",
   "output": [
    "text"
@@ -75,10 +85,12 @@
   }
  },
  "aion-labs/aion-rp-llama-3.1-8b": {
+  "context": 32768,
   "hf": "aion-labs/Aion-RP-Llama-3.1-8B",
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "AionLabs: Aion-RP 1.0 (8B)",
   "output": [
    "text"
@@ -188,10 +200,12 @@
   "permaslug": "alibaba/wan-3.0-prime-20260827"
  },
  "amazon/ergo-1.0": {
+  "context": 1048576,
   "hf": "Amazon-FMR/Ergo",
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Amazon Ergo",
   "output": [
    "text"
@@ -204,12 +218,14 @@
   }
  },
  "amazon/nova-2-lite-v1": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text",
    "video"
   ],
+  "max_output": 65535,
   "name": "Amazon: Nova 2 Lite",
   "output": [
    "text"
@@ -221,10 +237,12 @@
   }
  },
  "amazon/nova-lite-v1": {
+  "context": 300000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 5120,
   "name": "Amazon: Nova Lite 1.0",
   "output": [
    "text"
@@ -236,9 +254,11 @@
   }
  },
  "amazon/nova-micro-v1": {
+  "context": 128000,
   "input": [
    "text"
   ],
+  "max_output": 5120,
   "name": "Amazon: Nova Micro 1.0",
   "output": [
    "text"
@@ -267,10 +287,12 @@
   }
  },
  "amazon/nova-pro-v1": {
+  "context": 300000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 5120,
   "name": "Amazon: Nova Pro 1.0",
   "output": [
    "text"
@@ -282,9 +304,11 @@
   }
  },
  "amazon/rerank-v1": {
+  "context": 512,
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Amazon: Rerank 1.0",
   "output": [
    "rerank"
@@ -292,10 +316,12 @@
   "permaslug": "amazon/rerank-v1-20261203"
  },
  "amazon/titan-embed-image-v1": {
+  "context": 128,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 115,
   "name": "Amazon: Titan Multimodal Embeddings G1",
   "output": [
    "embeddings"
@@ -307,9 +333,11 @@
   }
  },
  "amazon/titan-embed-text-v1": {
+  "context": 8192,
   "input": [
    "text"
   ],
+  "max_output": 7372,
   "name": "Amazon: Titan Embeddings G1 - Text",
   "output": [
    "embeddings"
@@ -321,9 +349,11 @@
   }
  },
  "amazon/titan-embed-text-v2": {
+  "context": 8192,
   "input": [
    "text"
   ],
+  "max_output": 7372,
   "name": "Amazon: Titan Text Embeddings V2",
   "output": [
    "embeddings"
@@ -335,6 +365,7 @@
   }
  },
  "antdigital/lingdt-decision-fast-1.0": {
+  "context": 32768,
   "formerly": [
    "antdigital/lingdt-decision-fast-1.0:free"
   ],
@@ -342,6 +373,7 @@
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Ant Digital: LingDT Decision Fast 1.0",
   "output": [
    "decisions"
@@ -366,11 +398,13 @@
   }
  },
  "anthropic/claude-fable-5": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Fable 5",
   "output": [
    "text"
@@ -384,11 +418,13 @@
   }
  },
  "anthropic/claude-fable-5.1": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Fable 5.1",
   "output": [
    "text"
@@ -402,11 +438,13 @@
   }
  },
  "anthropic/claude-fable-5.2": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Fable 5.2",
   "output": [
    "text"
@@ -420,11 +458,13 @@
   }
  },
  "anthropic/claude-haiku-4.5": {
+  "context": 200000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 64000,
   "name": "Anthropic: Claude Haiku 4.5",
   "output": [
    "text"
@@ -438,11 +478,13 @@
   }
  },
  "anthropic/claude-haiku-5.5": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Haiku 5.5",
   "output": [
    "text"
@@ -456,11 +498,13 @@
   }
  },
  "anthropic/claude-mythos-5": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Mythos 5",
   "output": [
    "text"
@@ -474,11 +518,13 @@
   }
  },
  "anthropic/claude-mythos-5.1": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Mythos 5.1",
   "output": [
    "text"
@@ -492,11 +538,13 @@
   }
  },
  "anthropic/claude-mythos-5.2": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Mythos 5.2",
   "output": [
    "text"
@@ -510,11 +558,13 @@
   }
  },
  "anthropic/claude-opus-4.1": {
+  "context": 200000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 32000,
   "name": "Anthropic: Claude Opus 4.1",
   "output": [
    "text"
@@ -528,11 +578,13 @@
   }
  },
  "anthropic/claude-opus-4.5": {
+  "context": 200000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 64000,
   "name": "Anthropic: Claude Opus 4.5",
   "output": [
    "text"
@@ -546,11 +598,13 @@
   }
  },
  "anthropic/claude-opus-4.6": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Opus 4.6",
   "output": [
    "text"
@@ -564,11 +618,13 @@
   }
  },
  "anthropic/claude-opus-4.7": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Opus 4.7",
   "output": [
    "text"
@@ -582,11 +638,13 @@
   }
  },
  "anthropic/claude-opus-4.8": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Opus 4.8",
   "output": [
    "text"
@@ -600,11 +658,13 @@
   }
  },
  "anthropic/claude-opus-5": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Opus 5",
   "output": [
    "text"
@@ -618,11 +678,13 @@
   }
  },
  "anthropic/claude-opus-5.5": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Opus 5.5",
   "output": [
    "text"
@@ -636,11 +698,13 @@
   }
  },
  "anthropic/claude-sonnet-4.5": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 64000,
   "name": "Anthropic: Claude Sonnet 4.5",
   "output": [
    "text"
@@ -654,11 +718,13 @@
   }
  },
  "anthropic/claude-sonnet-4.6": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Sonnet 4.6",
   "output": [
    "text"
@@ -672,11 +738,13 @@
   }
  },
  "anthropic/claude-sonnet-5": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Sonnet 5",
   "output": [
    "text"
@@ -690,11 +758,13 @@
   }
  },
  "anthropic/claude-sonnet-5.5": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Anthropic: Claude Sonnet 5.5",
   "output": [
    "text"
@@ -778,10 +848,12 @@
   }
  },
  "baai/bge-base-en-v1.5": {
+  "context": 512,
   "hf": "BAAI/bge-base-en-v1.5",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "BAAI: bge-base-en-v1.5",
   "output": [
    "embeddings"
@@ -793,10 +865,12 @@
   }
  },
  "baai/bge-large-en-v1.5": {
+  "context": 512,
   "hf": "BAAI/bge-large-en-v1.5",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "BAAI: bge-large-en-v1.5",
   "output": [
    "embeddings"
@@ -808,10 +882,12 @@
   }
  },
  "baai/bge-m3": {
+  "context": 8194,
   "hf": "BAAI/bge-m3",
   "input": [
    "text"
   ],
+  "max_output": 7372,
   "name": "BAAI: bge-m3",
   "output": [
    "embeddings"
@@ -823,6 +899,7 @@
   }
  },
  "baidu/ernie-5.5-flash-preview": {
+  "context": 1024000,
   "formerly": [
    "baidu/ernie-5.5-flash-preview:free"
   ],
@@ -830,6 +907,7 @@
   "input": [
    "text"
   ],
+  "max_output": 921600,
   "name": "Baidu: ERNIE-5.5-Flash-Preview",
   "output": [
    "text"
@@ -842,9 +920,11 @@
   }
  },
  "baidu/ernie-light-dt-1.0-intl": {
+  "context": 1024000,
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Baidu: ERNIE-Light-DT-1.0",
   "output": [
    "text"
@@ -857,11 +937,13 @@
   }
  },
  "baseten/bison-1": {
+  "context": 135168,
   "hf": "baselabs/bison-1",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 121651,
   "name": "Baseten: Bison 1",
   "output": [
    "decisions"
@@ -873,11 +955,13 @@
   }
  },
  "baseten/elephant-1": {
+  "context": 16384,
   "hf": "baselabs/elephant-1",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 14745,
   "name": "Baseten: Elephant 1",
   "output": [
    "decisions"
@@ -889,11 +973,13 @@
   }
  },
  "baseten/groundhog-1": {
+  "context": 131072,
   "hf": "baselabs/groundhog-1",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 117964,
   "name": "Baseten: Groundhog 1",
   "output": [
    "decisions"
@@ -905,11 +991,13 @@
   }
  },
  "baseten/joey-1": {
+  "context": 16384,
   "hf": "baselabs/joey-1",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 14745,
   "name": "Baseten: Joey 1",
   "output": [
    "decisions"
@@ -921,11 +1009,13 @@
   }
  },
  "baseten/mammoth-1": {
+  "context": 16384,
   "hf": "baselabs/mammoth-1",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 14745,
   "name": "Baseten: Mammoth 1",
   "output": [
    "decisions"
@@ -937,10 +1027,12 @@
   }
  },
  "black-forest-labs/flux-3-1-image": {
+  "context": 46864,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 42177,
   "name": "Black Forest Labs: FLUX 3.1 Image",
   "output": [
    "image"
@@ -961,10 +1053,12 @@
   "permaslug": "black-forest-labs/flux-3-1-video-20261209"
  },
  "black-forest-labs/flux-3-image": {
+  "context": 46864,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 42177,
   "name": "Black Forest Labs: FLUX 3 Image",
   "output": [
    "image"
@@ -972,10 +1066,12 @@
   "permaslug": "black-forest-labs/flux-3-image-20261001"
  },
  "black-forest-labs/flux-3-image-klein": {
+  "context": 46864,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 42177,
   "name": "Black Forest Labs: FLUX 3 Image Klein",
   "output": [
    "image"
@@ -1017,10 +1113,12 @@
   "permaslug": "black-forest-labs/flux-video-upscale-20260819"
  },
  "black-forest-labs/flux.2-flex": {
+  "context": 67344,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 60609,
   "name": "Black Forest Labs: FLUX.2 Flex",
   "output": [
    "image"
@@ -1028,11 +1126,13 @@
   "permaslug": "black-forest-labs/flux.2-flex"
  },
  "black-forest-labs/flux.2-klein-4b": {
+  "context": 40960,
   "hf": "black-forest-labs/FLUX.2-klein-4B",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 36864,
   "name": "Black Forest Labs: FLUX.2 Klein 4B",
   "output": [
    "image"
@@ -1040,10 +1140,12 @@
   "permaslug": "black-forest-labs/flux.2-klein-4b"
  },
  "black-forest-labs/flux.2-max": {
+  "context": 46864,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 42177,
   "name": "Black Forest Labs: FLUX.2 Max",
   "output": [
    "image"
@@ -1051,10 +1153,12 @@
   "permaslug": "black-forest-labs/flux.2-max"
  },
  "black-forest-labs/flux.2-pro": {
+  "context": 46864,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 42177,
   "name": "Black Forest Labs: FLUX.2 Pro",
   "output": [
    "image"
@@ -1062,11 +1166,13 @@
   "permaslug": "black-forest-labs/flux.2-pro"
  },
  "bytedance-seed/seed-2-1-turbo": {
+  "context": 262144,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 235929,
   "name": "ByteDance Seed: Seed 2.1 Turbo",
   "output": [
    "text"
@@ -1078,11 +1184,13 @@
   }
  },
  "bytedance-seed/seed-2.0-lite": {
+  "context": 262144,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "ByteDance Seed: Seed-2.0-Lite",
   "output": [
    "text"
@@ -1094,11 +1202,13 @@
   }
  },
  "bytedance-seed/seed-2.0-mini": {
+  "context": 262144,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "ByteDance Seed: Seed-2.0-Mini",
   "output": [
    "text"
@@ -1155,10 +1265,12 @@
   }
  },
  "bytedance-seed/seedream-4.5": {
+  "context": 4096,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 3686,
   "name": "ByteDance Seed: Seedream 4.5",
   "output": [
    "image"
@@ -1288,11 +1400,13 @@
   "permaslug": "bytedance/seedance-2.6-20261218"
  },
  "bytedance/ui-tars-1.5-7b": {
+  "context": 128000,
   "hf": "ByteDance-Seed/UI-TARS-1.5-7B",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 2048,
   "name": "ByteDance: UI-TARS 7B ",
   "output": [
    "text"
@@ -1305,9 +1419,11 @@
   }
  },
  "canopylabs/orpheus-3b-0.1-ft": {
+  "context": 4096,
   "input": [
    "text"
   ],
+  "max_output": 3686,
   "name": "Canopy Labs: Orpheus 3B",
   "output": [
    "speech"
@@ -1319,9 +1435,11 @@
   }
  },
  "celeris/celeris-1.1-decision": {
+  "context": 131072,
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "Celeris: Celeris 1.1 Decision",
   "output": [
    "decisions"
@@ -1333,11 +1451,13 @@
   }
  },
  "cloudflare/clairic": {
+  "context": 65536,
   "hf": "Cloudflare/clairic",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Cloudflare: Clairic",
   "output": [
    "decisions"
@@ -1349,11 +1469,13 @@
   }
  },
  "cloudflare/clef": {
+  "context": 65537,
   "hf": "Cloudflare/clef",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58983,
   "name": "Cloudflare: Clef",
   "output": [
    "decisions"
@@ -1365,11 +1487,13 @@
   }
  },
  "cloudflare/clef-2": {
+  "context": 65536,
   "hf": "cloudflare/clef-2",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Cloudflare: Clef 2",
   "output": [
    "decisions"
@@ -1381,11 +1505,13 @@
   }
  },
  "cloudflare/clef-flash": {
+  "context": 24576,
   "hf": "Cloudflare/clef-flash",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 22118,
   "name": "Cloudflare: Clef Flash",
   "output": [
    "decisions"
@@ -1397,6 +1523,7 @@
   }
  },
  "cloudflare/clef-omni": {
+  "context": 65536,
   "hf": "Cloudflare/clef-omni",
   "input": [
    "audio",
@@ -1404,6 +1531,7 @@
    "text",
    "video"
   ],
+  "max_output": 58982,
   "name": "Cloudflare: Clef Omni",
   "output": [
    "decisions"
@@ -1415,10 +1543,12 @@
   }
  },
  "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
+  "context": 128000,
   "hf": "cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
   "input": [
    "text"
   ],
+  "max_output": 8192,
   "name": "Venice: Uncensored",
   "output": [
    "text"
@@ -1430,10 +1560,12 @@
   }
  },
  "cohere/command-a": {
+  "context": 256000,
   "hf": "CohereForAI/c4ai-command-a-03-2025",
   "input": [
    "text"
   ],
+  "max_output": 8192,
   "name": "Cohere: Command A",
   "output": [
    "text"
@@ -1445,11 +1577,13 @@
   }
  },
  "cohere/command-a-plus": {
+  "context": 192000,
   "hf": "CohereLabs/command-a-plus-05-2026-bf16",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 64000,
   "name": "Cohere: Command A+",
   "output": [
    "text"
@@ -1462,10 +1596,12 @@
   }
  },
  "cohere/command-r-08-2024": {
+  "context": 128000,
   "hf": "CohereLabs/c4ai-command-r-08-2024",
   "input": [
    "text"
   ],
+  "max_output": 4000,
   "name": "Cohere: Command R (08-2024)",
   "output": [
    "text"
@@ -1477,10 +1613,12 @@
   }
  },
  "cohere/command-r-plus-08-2024": {
+  "context": 128000,
   "hf": "CohereLabs/c4ai-command-r-plus-08-2024",
   "input": [
    "text"
   ],
+  "max_output": 4000,
   "name": "Cohere: Command R+ (08-2024)",
   "output": [
    "text"
@@ -1492,10 +1630,12 @@
   }
  },
  "cohere/command-r7b-12-2024": {
+  "context": 128000,
   "hf": "CohereLabs/c4ai-command-r7b-12-2024",
   "input": [
    "text"
   ],
+  "max_output": 4000,
   "name": "Cohere: Command R7B (12-2024)",
   "output": [
    "text"
@@ -1507,10 +1647,12 @@
   }
  },
  "cohere/embed-5-fast": {
+  "context": 128000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 115200,
   "name": "Cohere: Embed 5 Fast",
   "output": [
    "embeddings"
@@ -1522,10 +1664,12 @@
   }
  },
  "cohere/embed-5-pro": {
+  "context": 128000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 115200,
   "name": "Cohere: Embed 5 Pro",
   "output": [
    "embeddings"
@@ -1537,9 +1681,11 @@
   }
  },
  "cohere/embed-english-v3.0": {
+  "context": 512,
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Cohere: Embed English v3",
   "output": [
    "embeddings"
@@ -1551,9 +1697,11 @@
   }
  },
  "cohere/embed-multilingual-v3.0": {
+  "context": 512,
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Cohere: Embed Multilingual v3",
   "output": [
    "embeddings"
@@ -1565,10 +1713,12 @@
   }
  },
  "cohere/embed-v4": {
+  "context": 128000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 115200,
   "name": "Cohere: Embed v4",
   "output": [
    "embeddings"
@@ -1595,9 +1745,11 @@
   "permaslug": "cohere/north-mini-code-20260617"
  },
  "cohere/rerank-4-fast": {
+  "context": 32768,
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Cohere: Rerank 4 Fast",
   "output": [
    "rerank"
@@ -1605,9 +1757,11 @@
   "permaslug": "cohere/rerank-4-fast"
  },
  "cohere/rerank-4-pro": {
+  "context": 32768,
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Cohere: Rerank 4 Pro",
   "output": [
    "rerank"
@@ -1615,9 +1769,11 @@
   "permaslug": "cohere/rerank-4-pro"
  },
  "cohere/rerank-5-fast": {
+  "context": 32768,
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Cohere: Rerank 5 Fast",
   "output": [
    "rerank"
@@ -1629,9 +1785,11 @@
   }
  },
  "cohere/rerank-5-pro": {
+  "context": 32768,
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Cohere: Rerank 5 Pro",
   "output": [
    "rerank"
@@ -1643,9 +1801,11 @@
   }
  },
  "cohere/rerank-v3.5": {
+  "context": 4096,
   "input": [
    "text"
   ],
+  "max_output": 3686,
   "name": "Cohere: Rerank v3.5",
   "output": [
    "rerank"
@@ -1723,10 +1883,12 @@
   }
  },
  "deepseek/deepseek-chat": {
+  "context": 163840,
   "hf": "deepseek-ai/DeepSeek-V3",
   "input": [
    "text"
   ],
+  "max_output": 16000,
   "name": "DeepSeek: DeepSeek V3",
   "output": [
    "text"
@@ -1738,10 +1900,12 @@
   }
  },
  "deepseek/deepseek-chat-v3-0324": {
+  "context": 163840,
   "hf": "deepseek-ai/DeepSeek-V3-0324",
   "input": [
    "text"
   ],
+  "max_output": 147456,
   "name": "DeepSeek: DeepSeek V3 0324",
   "output": [
    "text"
@@ -1753,10 +1917,12 @@
   }
  },
  "deepseek/deepseek-chat-v3.1": {
+  "context": 163840,
   "hf": "deepseek-ai/DeepSeek-V3.1",
   "input": [
    "text"
   ],
+  "max_output": 147456,
   "name": "DeepSeek: DeepSeek V3.1",
   "output": [
    "text"
@@ -1769,10 +1935,12 @@
   }
  },
  "deepseek/deepseek-r1-0528": {
+  "context": 163840,
   "hf": "deepseek-ai/DeepSeek-R1-0528",
   "input": [
    "text"
   ],
+  "max_output": 32768,
   "name": "DeepSeek: R1 0528",
   "output": [
    "text"
@@ -1785,10 +1953,12 @@
   }
  },
  "deepseek/deepseek-v3.1-terminus": {
+  "context": 163840,
   "hf": "deepseek-ai/DeepSeek-V3.1-Terminus",
   "input": [
    "text"
   ],
+  "max_output": 147456,
   "name": "DeepSeek: DeepSeek V3.1 Terminus",
   "output": [
    "text"
@@ -1800,10 +1970,12 @@
   }
  },
  "deepseek/deepseek-v3.2": {
+  "context": 163840,
   "hf": "deepseek-ai/DeepSeek-V3.2",
   "input": [
    "text"
   ],
+  "max_output": 147456,
   "name": "DeepSeek: DeepSeek V3.2",
   "output": [
    "text"
@@ -1816,10 +1988,12 @@
   }
  },
  "deepseek/deepseek-v3.2-exp": {
+  "context": 163840,
   "hf": "deepseek-ai/DeepSeek-V3.2-Exp",
   "input": [
    "text"
   ],
+  "max_output": 147456,
   "name": "DeepSeek: DeepSeek V3.2 Exp",
   "output": [
    "text"
@@ -1831,10 +2005,12 @@
   }
  },
  "deepseek/deepseek-v4-flash": {
+  "context": 1048576,
   "hf": "deepseek-ai/DeepSeek-V4-Flash",
   "input": [
    "text"
   ],
+  "max_output": 393216,
   "name": "DeepSeek: DeepSeek V4 Flash 0423",
   "output": [
    "text"
@@ -1847,10 +2023,12 @@
   }
  },
  "deepseek/deepseek-v4-flash-0731": {
+  "context": 1048576,
   "hf": "deepseek-ai/DeepSeek-V4-Flash-0731",
   "input": [
    "text"
   ],
+  "max_output": 384000,
   "name": "DeepSeek: DeepSeek V4 Flash 0731",
   "output": [
    "text"
@@ -1863,11 +2041,13 @@
   }
  },
  "deepseek/deepseek-v4-flash-vision-exp": {
+  "context": 1048576,
   "hf": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 262144,
   "name": "DeepSeek: DeepSeek V4 Flash Vision Exp",
   "output": [
    "text"
@@ -1880,10 +2060,12 @@
   }
  },
  "deepseek/deepseek-v4-pro": {
+  "context": 1048576,
   "hf": "deepseek-ai/DeepSeek-V4-Pro",
   "input": [
    "text"
   ],
+  "max_output": 393216,
   "name": "DeepSeek: DeepSeek V4 Pro 0423",
   "output": [
    "text"
@@ -1896,10 +2078,12 @@
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
+  "context": 1048576,
   "hf": "deepseek-ai/DeepSeek-V4-Pro-0813",
   "input": [
    "text"
   ],
+  "max_output": 393216,
   "name": "DeepSeek: DeepSeek V4 Pro 0813",
   "output": [
    "text"
@@ -1912,11 +2096,13 @@
   }
  },
  "deepseek/deepseek-v4.1-flash": {
+  "context": 1048576,
   "hf": "deepseek-ai/DeepSeek-V4.1-Flash",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 943718,
   "name": "DeepSeek: DeepSeek V4.1 Flash",
   "output": [
    "text"
@@ -1929,11 +2115,13 @@
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
+  "context": 1048576,
   "hf": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 393216,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "output": [
    "text"
@@ -1946,11 +2134,13 @@
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {
+  "context": 1048576,
   "hf": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 943718,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "output": [
    "text"
@@ -2133,11 +2323,13 @@
   }
  },
  "elorian/glimpse": {
+  "context": 262144,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 256000,
   "name": "Elorian: Glimpse",
   "output": [
    "text"
@@ -2150,10 +2342,12 @@
   }
  },
  "fireworks/ember-1": {
+  "context": 1048576,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 943718,
   "name": "Fireworks: Ember-1",
   "output": [
    "text"
@@ -2328,10 +2522,12 @@
   }
  },
  "google/gemini-2.5-flash-image": {
+  "context": 32768,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 8192,
   "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
   "output": [
    "image",
@@ -2346,6 +2542,7 @@
   }
  },
  "google/gemini-2.5-flash-lite": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2353,6 +2550,7 @@
    "text",
    "video"
   ],
+  "max_output": 65535,
   "name": "Google: Gemini 2.5 Flash Lite",
   "output": [
    "text"
@@ -2366,9 +2564,11 @@
   }
  },
  "google/gemini-2.5-flash-tts": {
+  "context": 8192,
   "input": [
    "text"
   ],
+  "max_output": 7372,
   "name": "Google: Gemini 2.5 Flash TTS",
   "output": [
    "speech"
@@ -2401,12 +2601,14 @@
   }
  },
  "google/gemini-2.5-pro-preview": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
    "image",
    "text"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 2.5 Pro Preview 06-05",
   "output": [
    "text"
@@ -2420,9 +2622,11 @@
   }
  },
  "google/gemini-2.5-pro-tts": {
+  "context": 8192,
   "input": [
    "text"
   ],
+  "max_output": 7372,
   "name": "Google: Gemini 2.5 Pro TTS",
   "output": [
    "speech"
@@ -2434,6 +2638,7 @@
   }
  },
  "google/gemini-3-flash-preview": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2441,6 +2646,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 3 Flash Preview",
   "output": [
    "text"
@@ -2454,10 +2660,12 @@
   }
  },
  "google/gemini-3-pro-image": {
+  "context": 131072,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 32768,
   "name": "Google: Nano Banana Pro (Gemini 3 Pro Image)",
   "output": [
    "image",
@@ -2472,10 +2680,12 @@
   }
  },
  "google/gemini-3-pro-image-preview": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 32768,
   "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
   "output": [
    "image",
@@ -2490,10 +2700,12 @@
   }
  },
  "google/gemini-3.1-flash-image": {
+  "context": 131072,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 32768,
   "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
   "output": [
    "image",
@@ -2506,10 +2718,12 @@
   }
  },
  "google/gemini-3.1-flash-image-preview": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
   "output": [
    "image",
@@ -2522,6 +2736,7 @@
   }
  },
  "google/gemini-3.1-flash-lite": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2529,6 +2744,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 3.1 Flash Lite",
   "output": [
    "text"
@@ -2542,10 +2758,12 @@
   }
  },
  "google/gemini-3.1-flash-lite-image": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
   "output": [
    "image",
@@ -2558,6 +2776,7 @@
   }
  },
  "google/gemini-3.1-flash-lite-preview": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2565,6 +2784,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 3.1 Flash Lite Preview",
   "output": [
    "text"
@@ -2578,9 +2798,11 @@
   }
  },
  "google/gemini-3.1-flash-tts-preview": {
+  "context": 32768,
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "Google: Gemini 3.1 Flash TTS Preview",
   "output": [
    "speech"
@@ -2592,6 +2814,7 @@
   }
  },
  "google/gemini-3.1-pro-preview": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2599,6 +2822,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 3.1 Pro Preview",
   "output": [
    "text"
@@ -2612,6 +2836,7 @@
   }
  },
  "google/gemini-3.1-pro-preview-customtools": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2619,6 +2844,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 3.1 Pro Preview Custom Tools",
   "output": [
    "text"
@@ -2632,6 +2858,7 @@
   }
  },
  "google/gemini-3.5-flash": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2639,6 +2866,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 3.5 Flash",
   "output": [
    "text"
@@ -2652,6 +2880,7 @@
   }
  },
  "google/gemini-3.5-flash-lite": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2659,6 +2888,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 3.5 Flash Lite",
   "output": [
    "text"
@@ -2672,9 +2902,11 @@
   }
  },
  "google/gemini-3.5-transcribe": {
+  "context": 98304,
   "input": [
    "audio"
   ],
+  "max_output": 32768,
   "name": "Google: Gemini 3.5 Transcribe",
   "output": [
    "transcription"
@@ -2686,6 +2918,7 @@
   }
  },
  "google/gemini-3.6-flash": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2693,6 +2926,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 3.6 Flash",
   "output": [
    "text"
@@ -2706,6 +2940,7 @@
   }
  },
  "google/gemini-3.7-flash": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2713,6 +2948,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 3.7 Flash",
   "output": [
    "text"
@@ -2726,6 +2962,7 @@
   }
  },
  "google/gemini-3.8-flash": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2733,6 +2970,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini 3.8 Flash",
   "output": [
    "text"
@@ -2746,9 +2984,11 @@
   }
  },
  "google/gemini-3.8-flash-lite-tts": {
+  "context": 32768,
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "Google: Gemini 3.8 Flash Lite TTS",
   "output": [
    "speech"
@@ -2760,9 +3000,11 @@
   }
  },
  "google/gemini-3.8-flash-tts": {
+  "context": 32768,
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "Google: Gemini 3.8 Flash TTS",
   "output": [
    "speech"
@@ -2774,6 +3016,7 @@
   }
  },
  "google/gemini-4-argon": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2781,6 +3024,7 @@
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Google: Gemini 4 Argon",
   "output": [
    "text"
@@ -2793,6 +3037,7 @@
   }
  },
  "google/gemini-4-carbon": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2800,6 +3045,7 @@
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Google: Gemini 4 Carbon",
   "output": [
    "text"
@@ -2812,6 +3058,7 @@
   }
  },
  "google/gemini-4-hydrogen": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2819,6 +3066,7 @@
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Google: Gemini 4 Hydrogen",
   "output": [
    "text"
@@ -2831,6 +3079,7 @@
   }
  },
  "google/gemini-4-neon": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2838,6 +3087,7 @@
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Google: Gemini 4 Neon",
   "output": [
    "text"
@@ -2850,6 +3100,7 @@
   }
  },
  "google/gemini-decision-1": {
+  "context": 262144,
   "input": [
    "audio",
    "file",
@@ -2857,6 +3108,7 @@
    "text",
    "video"
   ],
+  "max_output": 235929,
   "name": "Google: Gemini Decision 1",
   "output": [
    "decisions"
@@ -2868,6 +3120,7 @@
   }
  },
  "google/gemini-decision-2": {
+  "context": 262144,
   "input": [
    "audio",
    "file",
@@ -2875,6 +3128,7 @@
    "text",
    "video"
   ],
+  "max_output": 235929,
   "name": "Google: Gemini Decision 2",
   "output": [
    "decisions"
@@ -2886,9 +3140,11 @@
   }
  },
  "google/gemini-embedding-001": {
+  "context": 20000,
   "input": [
    "text"
   ],
+  "max_output": 18000,
   "name": "Google: Gemini Embedding 001",
   "output": [
    "embeddings"
@@ -2900,6 +3156,7 @@
   }
  },
  "google/gemini-embedding-2": {
+  "context": 8192,
   "input": [
    "audio",
    "file",
@@ -2907,6 +3164,7 @@
    "text",
    "video"
   ],
+  "max_output": 7372,
   "name": "Google: Gemini Embedding 2",
   "output": [
    "embeddings"
@@ -2918,6 +3176,7 @@
   }
  },
  "google/gemini-embedding-2-preview": {
+  "context": 8192,
   "input": [
    "audio",
    "file",
@@ -2925,6 +3184,7 @@
    "text",
    "video"
   ],
+  "max_output": 7372,
   "name": "Google: Gemini Embedding 2 Preview",
   "output": [
    "embeddings"
@@ -2936,6 +3196,7 @@
   }
  },
  "google/gemini-helium": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -2943,6 +3204,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini Helium",
   "output": [
    "text"
@@ -2955,10 +3217,12 @@
   }
  },
  "google/gemini-nano-banana-2.1": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Google: Nano Banana 2.1",
   "output": [
    "image",
@@ -2971,10 +3235,12 @@
   }
  },
  "google/gemini-nano-banana-3": {
+  "context": 131072,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 65536,
   "name": "Google: Nano Banana 3",
   "output": [
    "image",
@@ -2987,11 +3253,13 @@
   }
  },
  "google/gemini-omni-1.1-flash": {
+  "context": 131072,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini Omni 1.1 Flash",
   "output": [
    "text",
@@ -3004,11 +3272,13 @@
   }
  },
  "google/gemini-omni-1.2-flash": {
+  "context": 131072,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Google: Gemini Omni 1.2 Flash",
   "output": [
    "text",
@@ -3021,10 +3291,12 @@
   }
  },
  "google/gemma-2-27b-it": {
+  "context": 8192,
   "hf": "google/gemma-2-27b-it",
   "input": [
    "text"
   ],
+  "max_output": 2048,
   "name": "Google: Gemma 2 27B",
   "output": [
    "text"
@@ -3036,11 +3308,13 @@
   }
  },
  "google/gemma-3-12b-it": {
+  "context": 131072,
   "hf": "google/gemma-3-12b-it",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "Google: Gemma 3 12B",
   "output": [
    "text"
@@ -3052,11 +3326,13 @@
   }
  },
  "google/gemma-3-27b-it": {
+  "context": 131072,
   "hf": "google/gemma-3-27b-it",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 117964,
   "name": "Google: Gemma 3 27B",
   "output": [
    "text"
@@ -3069,11 +3345,13 @@
   }
  },
  "google/gemma-3-4b-it": {
+  "context": 131072,
   "hf": "google/gemma-3-4b-it",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "Google: Gemma 3 4B",
   "output": [
    "text"
@@ -3085,12 +3363,14 @@
   }
  },
  "google/gemma-4-26b-a4b-it": {
+  "context": 262144,
   "hf": "google/gemma-4-26B-A4B-it",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 235929,
   "name": "Google: Gemma 4 26B A4B ",
   "output": [
    "text"
@@ -3103,12 +3383,14 @@
   }
  },
  "google/gemma-4-31b-it": {
+  "context": 262144,
   "hf": "google/gemma-4-31B-it",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 16384,
   "name": "Google: Gemma 4 31B",
   "output": [
    "text"
@@ -3120,10 +3402,12 @@
   }
  },
  "google/lyria-3-clip-preview": {
+  "context": 1048576,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 65536,
   "name": "Google: Lyria 3 Clip Preview",
   "output": [
    "audio",
@@ -3132,10 +3416,12 @@
   "permaslug": "google/lyria-3-clip-preview-20260330"
  },
  "google/lyria-3-pro-preview": {
+  "context": 1048576,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 65536,
   "name": "Google: Lyria 3 Pro Preview",
   "output": [
    "audio",
@@ -3144,10 +3430,12 @@
   "permaslug": "google/lyria-3-pro-preview-20260330"
  },
  "google/lyria-4": {
+  "context": 1048576,
   "input": [
    "audio",
    "text"
   ],
+  "max_output": 65536,
   "name": "Google: Lyria 4",
   "output": [
    "audio",
@@ -3189,10 +3477,12 @@
   "permaslug": "google/veo-3.1-lite-20260331"
  },
  "gryphe/mythomax-l2-13b": {
+  "context": 4096,
   "hf": "Gryphe/MythoMax-L2-13b",
   "input": [
    "text"
   ],
+  "max_output": 3686,
   "name": "MythoMax 13B",
   "output": [
    "text"
@@ -3204,9 +3494,11 @@
   }
  },
  "hexgrad/kokoro-82m": {
+  "context": 4096,
   "input": [
    "text"
   ],
+  "max_output": 3686,
   "name": "hexgrad: Kokoro 82M",
   "output": [
    "speech"
@@ -3256,12 +3548,14 @@
   "permaslug": "heygen/heygen-avatar-6-turbo-20261117"
  },
  "heygen/heygen-decision-1": {
+  "context": 262144,
   "input": [
    "audio",
    "image",
    "text",
    "video"
   ],
+  "max_output": 235929,
   "name": "HeyGen: HeyGen Decision 1",
   "output": [
    "decisions"
@@ -3273,12 +3567,14 @@
   }
  },
  "heygen/heygen-decision-1-turbo": {
+  "context": 262144,
   "input": [
    "audio",
    "image",
    "text",
    "video"
   ],
+  "max_output": 235929,
   "name": "HeyGen: HeyGen Decision 1 Turbo",
   "output": [
    "decisions"
@@ -3331,10 +3627,12 @@
   }
  },
  "ibm-granite/granite-4.2-8b": {
+  "context": 131072,
   "hf": "ibm-granite/granite-4.2-8b",
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "IBM: Granite 4.2 8B",
   "output": [
    "text"
@@ -3347,10 +3645,12 @@
   }
  },
  "inclusionai/ling-3.0-flash": {
+  "context": 262144,
   "hf": "inclusionAI/Ling-3.0-flash",
   "input": [
    "text"
   ],
+  "max_output": 32768,
   "name": "inclusionAI: Ling 3.0 Flash",
   "output": [
    "text"
@@ -3421,10 +3721,12 @@
   }
  },
  "inclusionai/ling-3.1-flash": {
+  "context": 1048576,
   "hf": "inclusionAI/Ling-3.1-flash",
   "input": [
    "text"
   ],
+  "max_output": 262144,
   "name": "inclusionAI: Ling 3.1 Flash",
   "output": [
    "text"
@@ -3437,11 +3739,13 @@
   }
  },
  "inclusionai/ling-3.2-air": {
+  "context": 262144,
   "hf": "inclusionAI/Ling-3.2-air",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 32768,
   "name": "inclusionAI: Ling 3.2 Air",
   "output": [
    "text"
@@ -3454,6 +3758,7 @@
   }
  },
  "inclusionai/ling-3.2-flash": {
+  "context": 262144,
   "formerly": [
    "inclusionai/ling-3.2-flash:free"
   ],
@@ -3462,6 +3767,7 @@
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "inclusionAI: Ling 3.2 Flash",
   "output": [
    "text"
@@ -3474,11 +3780,13 @@
   }
  },
  "inclusionai/lingsante-3.1-air-vl": {
+  "context": 131072,
   "hf": "inclusionAI/LingSante-3.1-air-VL",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 32768,
   "name": "inclusionAI: LingSante 3.1 Air VL",
   "output": [
    "text"
@@ -3491,10 +3799,12 @@
   }
  },
  "inference-net/schematron-v2-small": {
+  "context": 128000,
   "hf": "inference-net/schematron-v2-llama-3.2-3b",
   "input": [
    "text"
   ],
+  "max_output": 8192,
   "name": "Inference.net: Schematron V2 Small",
   "output": [
    "text"
@@ -3507,10 +3817,12 @@
   }
  },
  "inference-net/schematron-v2-turbo": {
+  "context": 128000,
   "hf": "inference-net/schematron-v2-granite-4.0-h-micro",
   "input": [
    "text"
   ],
+  "max_output": 8192,
   "name": "Inference.net: Schematron V2 Turbo",
   "output": [
    "text"
@@ -3523,10 +3835,12 @@
   }
  },
  "intfloat/e5-base-v2": {
+  "context": 512,
   "hf": "intfloat/e5-base-v2",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Intfloat: E5-Base-v2",
   "output": [
    "embeddings"
@@ -3538,10 +3852,12 @@
   }
  },
  "intfloat/e5-large-v2": {
+  "context": 512,
   "hf": "intfloat/e5-large-v2",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Intfloat: E5-Large-v2",
   "output": [
    "embeddings"
@@ -3553,10 +3869,12 @@
   }
  },
  "intfloat/multilingual-e5-large": {
+  "context": 512,
   "hf": "intfloat/multilingual-e5-large",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Intfloat: Multilingual-E5-Large",
   "output": [
    "embeddings"
@@ -3568,10 +3886,12 @@
   }
  },
  "jaredpalmer/kev-4b": {
+  "context": 8192,
   "hf": "jaredpalmer/kev-4b",
   "input": [
    "text"
   ],
+  "max_output": 7372,
   "name": "Jared Palmer: Kev 4B",
   "output": [
    "decisions"
@@ -3583,10 +3903,12 @@
   }
  },
  "juice/juice-1": {
+  "context": 32000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 28800,
   "name": "MagicPath: Juice 1",
   "output": [
    "text"
@@ -3598,10 +3920,12 @@
   }
  },
  "krea/k3-edit": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Krea: K3 Edit",
   "output": [
    "image"
@@ -3609,10 +3933,12 @@
   "permaslug": "krea/k3-edit-20260914"
  },
  "krea/krea-2-large": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Krea: Krea 2 Large",
   "output": [
    "image"
@@ -3620,10 +3946,12 @@
   "permaslug": "krea/krea-2-large-20260720"
  },
  "krea/krea-2-medium": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Krea: Krea 2 Medium",
   "output": [
    "image"
@@ -3631,10 +3959,12 @@
   "permaslug": "krea/krea-2-medium-20260720"
  },
  "krea/krea-2-medium-turbo": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Krea: Krea 2 Medium Turbo",
   "output": [
    "image"
@@ -3642,9 +3972,11 @@
   "permaslug": "krea/krea-2-medium-turbo-20260720"
  },
  "kt/midm-k-3.0-pro": {
+  "context": 261795,
   "input": [
    "text"
   ],
+  "max_output": 235615,
   "name": "KT: Mi:dm K 3.0 Pro",
   "output": [
    "text"
@@ -3693,12 +4025,14 @@
   "permaslug": "kwaivgi/kling-video-o1-20260420"
  },
  "langchain/raven-1": {
+  "context": 5000000,
   "formerly": [
    "langchain/raven-1:free"
   ],
   "input": [
    "text"
   ],
+  "max_output": 4500000,
   "name": "LangChain: raven-1",
   "output": [
    "decisions"
@@ -3706,9 +4040,11 @@
   "permaslug": "langchain/raven-1-20261208"
  },
  "levanto/sage2": {
+  "context": 32768,
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Levanto: Sage2",
   "output": [
    "decisions"
@@ -3732,10 +4068,12 @@
   "permaslug": "liquid/d1-20260930"
  },
  "liquid/d1-ultra": {
+  "context": 32768,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 29491,
   "name": "LiquidAI: d1-ultra",
   "output": [
    "decisions"
@@ -3760,10 +4098,12 @@
   "permaslug": "liquid/d1.1-20261027"
  },
  "liquid/d1.2": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "LiquidAI: d1.2",
   "output": [
    "decisions"
@@ -3791,10 +4131,12 @@
   }
  },
  "liquid/d1.3": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "LiquidAI: d1.3",
   "output": [
    "decisions"
@@ -3806,10 +4148,12 @@
   }
  },
  "liquid/d1.3-ultra": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "LiquidAI: d1.3-ultra",
   "output": [
    "decisions"
@@ -3833,10 +4177,12 @@
   "permaslug": "liquid/lfm-2.5-2.6b-20260811"
  },
  "liquid/lfm-2.5-24b-a2b": {
+  "context": 128000,
   "hf": "LiquidAI/LFM2.5-24B-A2B",
   "input": [
    "text"
   ],
+  "max_output": 8192,
   "name": "LiquidAI: LFM2.5-24B-A2B",
   "output": [
    "text"
@@ -3864,10 +4210,12 @@
   "permaslug": "liquid/lfm-2.5-embedding-350m-20260818"
  },
  "liquid/lfm-3-1.7b": {
+  "context": 262144,
   "hf": "LiquidAI/LFM3-1.7B",
   "input": [
    "text"
   ],
+  "max_output": 8192,
   "name": "LiquidAI: LFM3-1.7B",
   "output": [
    "text"
@@ -3908,10 +4256,12 @@
   "permaslug": "meituan/longcat-2.0-20260720"
  },
  "meta-llama/llama-3.1-70b-instruct": {
+  "context": 131072,
   "hf": "meta-llama/Meta-Llama-3.1-70B-Instruct",
   "input": [
    "text"
   ],
+  "max_output": 8192,
   "name": "Meta: Llama 3.1 70B Instruct",
   "output": [
    "text"
@@ -3923,10 +4273,12 @@
   }
  },
  "meta-llama/llama-3.1-8b-instruct": {
+  "context": 131072,
   "hf": "meta-llama/Meta-Llama-3.1-8B-Instruct",
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "Meta: Llama 3.1 8B Instruct",
   "output": [
    "text"
@@ -3951,10 +4303,12 @@
   "permaslug": "meta-llama/llama-3.2-1b-instruct"
  },
  "meta-llama/llama-3.2-3b-instruct": {
+  "context": 131072,
   "hf": "meta-llama/Llama-3.2-3B-Instruct",
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "Meta: Llama 3.2 3B Instruct",
   "output": [
    "text"
@@ -3966,10 +4320,12 @@
   }
  },
  "meta-llama/llama-3.3-70b-instruct": {
+  "context": 131072,
   "hf": "meta-llama/Llama-3.3-70B-Instruct",
   "input": [
    "text"
   ],
+  "max_output": 32768,
   "name": "Meta: Llama 3.3 70B Instruct",
   "output": [
    "text"
@@ -3982,11 +4338,13 @@
   }
  },
  "meta-llama/llama-4-maverick": {
+  "context": 524288,
   "hf": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 32768,
   "name": "Meta: Llama 4 Maverick",
   "output": [
    "text"
@@ -3999,11 +4357,13 @@
   }
  },
  "meta-llama/llama-4-scout": {
+  "context": 1310720,
   "hf": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "Meta: Llama 4 Scout",
   "output": [
    "text"
@@ -4015,11 +4375,13 @@
   }
  },
  "meta-llama/llama-guard-4-12b": {
+  "context": 163840,
   "hf": "meta-llama/Llama-Guard-4-12B",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "Meta: Llama Guard 4 12B",
   "output": [
    "text"
@@ -4031,6 +4393,7 @@
   }
  },
  "meta/muse-ember": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -4038,6 +4401,7 @@
    "text",
    "video"
   ],
+  "max_output": 524288,
   "name": "Meta: Muse Ember",
   "output": [
    "text"
@@ -4050,6 +4414,7 @@
   }
  },
  "meta/muse-ember-1.1": {
+  "context": 1048576,
   "formerly": [
    "meta/muse-ember-1.1:free"
   ],
@@ -4060,6 +4425,7 @@
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Meta: Muse Ember 1.1",
   "output": [
    "text"
@@ -4072,12 +4438,14 @@
   }
  },
  "meta/muse-glimmer-1.5": {
+  "context": 1048576,
   "hf": "meta-models/Muse-Glimmer-1.5-30B",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Meta: Muse Glimmer 1.5",
   "output": [
    "text"
@@ -4090,11 +4458,13 @@
   }
  },
  "meta/muse-glimmer-30b": {
+  "context": 131072,
   "hf": "meta-models/Muse-Glimmer-30B",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "Meta: Muse Glimmer 30B",
   "output": [
    "text"
@@ -4107,10 +4477,12 @@
   }
  },
  "meta/muse-image": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Meta: Muse Image",
   "output": [
    "image"
@@ -4118,10 +4490,12 @@
   "permaslug": "meta/muse-image-1.0-eval-20260824"
  },
  "meta/muse-image-2": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Meta: Muse Image 2",
   "output": [
    "image"
@@ -4129,12 +4503,14 @@
   "permaslug": "meta/muse-image-2-20261216"
  },
  "meta/muse-spark-1.1": {
+  "context": 1048576,
   "input": [
    "file",
    "image",
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Meta: Muse Spark 1.1",
   "output": [
    "text"
@@ -4147,12 +4523,14 @@
   }
  },
  "meta/muse-spark-1.2": {
+  "context": 1048576,
   "input": [
    "file",
    "image",
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Meta: Muse Spark 1.2",
   "output": [
    "text"
@@ -4184,12 +4562,14 @@
   }
  },
  "meta/muse-spark-1.3": {
+  "context": 1048576,
   "input": [
    "file",
    "image",
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Meta: Muse Spark 1.3",
   "output": [
    "text"
@@ -4221,6 +4601,7 @@
   }
  },
  "meta/muse-spark-open": {
+  "context": 1048576,
   "hf": "meta-models/Muse-Spark-Open-816B-A42B",
   "input": [
    "audio",
@@ -4229,6 +4610,7 @@
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Meta: Muse Spark Open",
   "output": [
    "text"
@@ -4268,6 +4650,7 @@
   }
  },
  "meta/muse-wonder": {
+  "context": 1048576,
   "input": [
    "audio",
    "file",
@@ -4275,6 +4658,7 @@
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Meta: Muse Wonder",
   "output": [
    "text"
@@ -4325,10 +4709,12 @@
   "permaslug": "microsoft/mai-image-2.5-pro-20260723"
  },
  "microsoft/mai-image-2.6": {
+  "context": 4096,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 1024,
   "name": "Microsoft AI: MAI-Image-2.6",
   "output": [
    "image"
@@ -4340,10 +4726,12 @@
   }
  },
  "microsoft/mai-image-2.6-flash": {
+  "context": 4096,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 1024,
   "name": "Microsoft AI: MAI-Image-2.6 Flash",
   "output": [
    "image"
@@ -4355,10 +4743,12 @@
   }
  },
  "microsoft/mai-image-2.7": {
+  "context": 4096,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 1024,
   "name": "Microsoft AI: MAI-Image-2.7",
   "output": [
    "image"
@@ -4370,10 +4760,12 @@
   }
  },
  "microsoft/mai-image-2.7-flash": {
+  "context": 4096,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 1024,
   "name": "Microsoft AI: MAI-Image-2.7 Flash",
   "output": [
    "image"
@@ -4483,9 +4875,11 @@
   }
  },
  "microsoft/microsoft-decision-1": {
+  "context": 32768,
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Microsoft: Microsoft-Decision-1",
   "output": [
    "decisions"
@@ -4497,10 +4891,12 @@
   }
  },
  "microsoft/microsoft-decision-1.1": {
+  "context": 32768,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 29491,
   "name": "Microsoft: Microsoft-Decision-1.1",
   "output": [
    "decisions"
@@ -4512,10 +4908,12 @@
   }
  },
  "microsoft/phi-4": {
+  "context": 16384,
   "hf": "microsoft/phi-4",
   "input": [
    "text"
   ],
+  "max_output": 14745,
   "name": "Microsoft: Phi 4",
   "output": [
    "text"
@@ -4562,11 +4960,13 @@
   "permaslug": "minimax/hailuo-3-max-20260901"
  },
  "minimax/minimax-h3-image": {
+  "context": 4096,
   "hf": "MiniMaxAI/MiniMax-H3-Image",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 3686,
   "name": "MiniMax: MiniMax H3 Image",
   "output": [
    "image"
@@ -4578,10 +4978,12 @@
   }
  },
  "minimax/minimax-h3-image-highspeed": {
+  "context": 4096,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 3686,
   "name": "MiniMax: MiniMax H3 Image Highspeed",
   "output": [
    "image"
@@ -4593,10 +4995,12 @@
   }
  },
  "minimax/minimax-m2.5": {
+  "context": 65536,
   "hf": "MiniMaxAI/MiniMax-M2.5",
   "input": [
    "text"
   ],
+  "max_output": 58982,
   "name": "MiniMax: MiniMax M2.5",
   "output": [
    "text"
@@ -4609,10 +5013,12 @@
   }
  },
  "minimax/minimax-m2.7": {
+  "context": 196608,
   "hf": "MiniMaxAI/MiniMax-M2.7",
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "MiniMax: MiniMax M2.7",
   "output": [
    "text"
@@ -4624,12 +5030,14 @@
   }
  },
  "minimax/minimax-m3": {
+  "context": 1048576,
   "hf": "MiniMaxAI/Minimax-M3",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 512000,
   "name": "MiniMax: MiniMax M3",
   "output": [
    "text"
@@ -4642,12 +5050,14 @@
   }
  },
  "minimax/minimax-m3.1-flash": {
+  "context": 1048576,
   "hf": "MiniMaxAI/MiniMax-M3.1-Flash",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 524288,
   "name": "MiniMax: MiniMax M3.1 Flash",
   "output": [
    "text"
@@ -4660,11 +5070,13 @@
   }
  },
  "minimax/minimax-m4": {
+  "context": 1048576,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 524288,
   "name": "MiniMax: MiniMax M4",
   "output": [
    "text"
@@ -4705,10 +5117,12 @@
   }
  },
  "mistralai/codestral-2508": {
+  "context": 256000,
   "input": [
    "file",
    "text"
   ],
+  "max_output": 204800,
   "name": "Mistral: Codestral 2508",
   "output": [
    "text"
@@ -4721,9 +5135,11 @@
   }
  },
  "mistralai/codestral-embed-2505": {
+  "context": 8192,
   "input": [
    "text"
   ],
+  "max_output": 6553,
   "name": "Mistral: Codestral Embed 2505",
   "output": [
    "embeddings"
@@ -4753,11 +5169,13 @@
   }
  },
  "mistralai/ministral-14b-2512": {
+  "context": 262144,
   "hf": "mistralai/Ministral-3-14B-Instruct-2512",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 209715,
   "name": "Mistral: Ministral 3 14B 2512",
   "output": [
    "text"
@@ -4770,11 +5188,13 @@
   }
  },
  "mistralai/ministral-3b-2512": {
+  "context": 131072,
   "hf": "mistralai/Ministral-3-3B-Instruct-2512",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 104857,
   "name": "Mistral: Ministral 3 3B 2512",
   "output": [
    "text"
@@ -4787,11 +5207,13 @@
   }
  },
  "mistralai/ministral-8b-2512": {
+  "context": 262144,
   "hf": "mistralai/Ministral-3-8B-Instruct-2512",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 209715,
   "name": "Mistral: Ministral 3 8B 2512",
   "output": [
    "text"
@@ -4804,11 +5226,13 @@
   }
  },
  "mistralai/mistral-5-flash": {
+  "context": 1048576,
   "hf": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 262144,
   "name": "Mistral: Mistral 5 Flash",
   "output": [
    "text"
@@ -4821,11 +5245,13 @@
   }
  },
  "mistralai/mistral-5-nano": {
+  "context": 1048576,
   "hf": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 262144,
   "name": "Mistral: Mistral 5 Nano",
   "output": [
    "text"
@@ -4838,9 +5264,11 @@
   }
  },
  "mistralai/mistral-embed-2312": {
+  "context": 8192,
   "input": [
    "text"
   ],
+  "max_output": 6553,
   "name": "Mistral: Mistral Embed 2312",
   "output": [
    "embeddings"
@@ -4887,12 +5315,14 @@
   }
  },
  "mistralai/mistral-large-2512": {
+  "context": 262144,
   "hf": "mistralai/Mistral-Large-3-675B-Instruct-2512",
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 209715,
   "name": "Mistral: Mistral Large 3 2512",
   "output": [
    "text"
@@ -4905,11 +5335,13 @@
   }
  },
  "mistralai/mistral-large-4-0": {
+  "context": 1048576,
   "hf": "mistralai/Mistral-Large-4-1T-A52B",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 262144,
   "name": "Mistral: Mistral Large 4",
   "output": [
    "text"
@@ -4935,12 +5367,14 @@
   "permaslug": "mistralai/mistral-medium-3"
  },
  "mistralai/mistral-medium-3-5": {
+  "context": 262144,
   "hf": "mistralai/Mistral-Medium-3.5-128B",
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 209715,
   "name": "Mistral: Mistral Medium 3.5",
   "output": [
    "text"
@@ -4965,10 +5399,12 @@
   "permaslug": "mistralai/mistral-medium-3.1"
  },
  "mistralai/mistral-nemo": {
+  "context": 131072,
   "hf": "mistralai/Mistral-Nemo-Instruct-2407",
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "Mistral: Mistral Nemo",
   "output": [
    "text"
@@ -4997,10 +5433,12 @@
   }
  },
  "mistralai/mistral-small-24b-instruct-2501": {
+  "context": 32768,
   "hf": "mistralai/Mistral-Small-24B-Instruct-2501",
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "Mistral: Mistral Small 3",
   "output": [
    "text"
@@ -5012,11 +5450,13 @@
   }
  },
  "mistralai/mistral-small-2603": {
+  "context": 262144,
   "hf": "mistralai/Mistral-Small-4-119B-2603",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 209715,
   "name": "Mistral: Mistral Small 4",
   "output": [
    "text"
@@ -5029,11 +5469,13 @@
   }
  },
  "mistralai/mistral-small-3.1-24b-instruct": {
+  "context": 128000,
   "hf": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 102400,
   "name": "Mistral: Mistral Small 3.1 24B",
   "output": [
    "text"
@@ -5045,11 +5487,13 @@
   }
  },
  "mistralai/mistral-small-3.2-24b-instruct": {
+  "context": 131072,
   "hf": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "Mistral: Mistral Small 3.2 24B",
   "output": [
    "text"
@@ -5079,10 +5523,12 @@
   }
  },
  "mistralai/pixtral-large-2502": {
+  "context": 128000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 102400,
   "name": "Mistral: Pixtral Large 2502",
   "output": [
    "text"
@@ -5109,9 +5555,11 @@
   }
  },
  "mistralai/voxtral-mini-transcribe": {
+  "context": 16384,
   "input": [
    "audio"
   ],
+  "max_output": 13107,
   "name": "Mistral: Voxtral Mini Transcribe",
   "output": [
    "transcription"
@@ -5123,9 +5571,11 @@
   }
  },
  "mistralai/voxtral-mini-transcribe-3-0": {
+  "context": 65536,
   "input": [
    "audio"
   ],
+  "max_output": 52428,
   "name": "Mistral: Voxtral Mini Transcribe 3",
   "output": [
    "transcription"
@@ -5137,9 +5587,11 @@
   }
  },
  "mistralai/voxtral-mini-tts-2603": {
+  "context": 4096,
   "input": [
    "text"
   ],
+  "max_output": 3276,
   "name": "Mistral: Voxtral Mini TTS",
   "output": [
    "speech"
@@ -5151,9 +5603,11 @@
   }
  },
  "mistralai/voxtral-mini-tts-3-0": {
+  "context": 4096,
   "input": [
    "text"
   ],
+  "max_output": 3276,
   "name": "Mistral: Voxtral TTS 3",
   "output": [
    "speech"
@@ -5165,12 +5619,14 @@
   }
  },
  "mistralai/voxtral-small-24b-2507": {
+  "context": 32768,
   "hf": "mistralai/Voxtral-Small-24B-2507",
   "input": [
    "audio",
    "file",
    "text"
   ],
+  "max_output": 26214,
   "name": "Mistral: Voxtral Small 24B 2507",
   "output": [
    "text"
@@ -5198,9 +5654,11 @@
   }
  },
  "mistralai/voxtral-small-transcribe-3-0": {
+  "context": 65536,
   "input": [
    "audio"
   ],
+  "max_output": 52428,
   "name": "Mistral: Voxtral Small Transcribe 3",
   "output": [
    "transcription"
@@ -5212,9 +5670,11 @@
   }
  },
  "mongodb/rerank-2.5": {
+  "context": 32000,
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "VoyageAI by MongoDB: rerank-2.5",
   "output": [
    "rerank"
@@ -5226,9 +5686,11 @@
   }
  },
  "mongodb/rerank-2.5-lite": {
+  "context": 32000,
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "VoyageAI by MongoDB: rerank-2.5-lite",
   "output": [
    "rerank"
@@ -5240,9 +5702,11 @@
   }
  },
  "mongodb/rerank-3": {
+  "context": 32000,
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "VoyageAI by MongoDB: rerank-3",
   "output": [
    "rerank"
@@ -5254,9 +5718,11 @@
   }
  },
  "mongodb/rerank-3-lite": {
+  "context": 32000,
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "VoyageAI by MongoDB: rerank-3-lite",
   "output": [
    "rerank"
@@ -5268,9 +5734,11 @@
   }
  },
  "mongodb/voyage-4": {
+  "context": 32000,
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "VoyageAI by MongoDB: voyage-4",
   "output": [
    "embeddings"
@@ -5282,9 +5750,11 @@
   }
  },
  "mongodb/voyage-4-large": {
+  "context": 32000,
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "VoyageAI by MongoDB: voyage-4-large",
   "output": [
    "embeddings"
@@ -5296,9 +5766,11 @@
   }
  },
  "mongodb/voyage-4-lite": {
+  "context": 32000,
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "VoyageAI by MongoDB: voyage-4-lite",
   "output": [
    "embeddings"
@@ -5310,9 +5782,11 @@
   }
  },
  "mongodb/voyage-code-4": {
+  "context": 32000,
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "VoyageAI by MongoDB: voyage-code-4",
   "output": [
    "embeddings"
@@ -5324,10 +5798,12 @@
   }
  },
  "mongodb/voyage-multimodal-3.5": {
+  "context": 32000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 28800,
   "name": "VoyageAI by MongoDB: voyage-multimodal-3.5",
   "output": [
    "embeddings"
@@ -5432,11 +5908,13 @@
   "permaslug": "moonshotai/kimi-k2-thinking-20251106"
  },
  "moonshotai/kimi-k2.5": {
+  "context": 262144,
   "hf": "moonshotai/Kimi-K2.5",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 131072,
   "name": "MoonshotAI: Kimi K2.5",
   "output": [
    "text"
@@ -5448,11 +5926,13 @@
   }
  },
  "moonshotai/kimi-k2.6": {
+  "context": 262144,
   "hf": "moonshotai/Kimi-K2.6",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "MoonshotAI: Kimi K2.6",
   "output": [
    "text"
@@ -5465,11 +5945,13 @@
   }
  },
  "moonshotai/kimi-k2.7-code": {
+  "context": 262144,
   "hf": "moonshotai/Kimi-K2.7-Code",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "MoonshotAI: Kimi K2.7 Code",
   "output": [
    "text"
@@ -5482,12 +5964,14 @@
   }
  },
  "moonshotai/kimi-k3": {
+  "context": 1048576,
   "hf": "moonshotai/Kimi-K3",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "MoonshotAI: Kimi K3",
   "output": [
    "text"
@@ -5500,12 +5984,14 @@
   }
  },
  "moonshotai/kimi-k3.1-pro": {
+  "context": 1048576,
   "hf": "moonshotai/Kimi-K3.1-Pro",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 693000,
   "name": "MoonshotAI: Kimi K3.1 Pro",
   "output": [
    "text"
@@ -5518,9 +6004,11 @@
   }
  },
  "morph/morph-v3-fast": {
+  "context": 262144,
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Morph: Morph V3 Fast",
   "output": [
    "text"
@@ -5532,9 +6020,11 @@
   }
  },
  "morph/morph-v3-large": {
+  "context": 262144,
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Morph: Morph V3 Large",
   "output": [
    "text"
@@ -5546,9 +6036,11 @@
   }
  },
  "morph/prism": {
+  "context": 16384,
   "input": [
    "text"
   ],
+  "max_output": 14745,
   "name": "Morph: Prism",
   "output": [
    "decisions"
@@ -5560,10 +6052,12 @@
   }
  },
  "morph/reflex": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Morph: Reflex",
   "output": [
    "decisions"
@@ -5576,10 +6070,12 @@
   }
  },
  "motif-technologies/motif-3": {
+  "context": 262144,
   "hf": "Motif-Technologies/Motif-3",
   "input": [
    "text"
   ],
+  "max_output": 235929,
   "name": "Motif Technologies: Motif 3",
   "output": [
    "text"
@@ -5626,10 +6122,12 @@
   }
  },
  "nace-ai/drex-max-v2": {
+  "context": 262144,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "Nace.AI: Drex Max v2",
   "output": [
    "decisions"
@@ -5673,11 +6171,13 @@
   }
  },
  "nex-agi/nex-ic": {
+  "context": 262144,
   "hf": "nex-agi/Nex-IC",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "Nex AGI: Nex-IC",
   "output": [
    "text"
@@ -5744,10 +6244,12 @@
   }
  },
  "nousresearch/hermes-4-405b": {
+  "context": 131072,
   "hf": "NousResearch/Hermes-4-405B",
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "Nous: Hermes 4 405B",
   "output": [
    "text"
@@ -5805,10 +6307,12 @@
   "permaslug": "nvidia/nemotron-3-embed-1b-20260716"
  },
  "nvidia/nemotron-3-nano-30b-a3b": {
+  "context": 262144,
   "hf": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
   "input": [
    "text"
   ],
+  "max_output": 235929,
   "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
   "output": [
    "text"
@@ -5821,6 +6325,7 @@
   }
  },
  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "context": 256000,
   "formerly": [
    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
   ],
@@ -5831,6 +6336,7 @@
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "NVIDIA: Nemotron 3 Nano Omni",
   "output": [
    "text"
@@ -5838,10 +6344,12 @@
   "permaslug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428"
  },
  "nvidia/nemotron-3-super-120b-a12b": {
+  "context": 262144,
   "hf": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "NVIDIA: Nemotron 3 Super",
   "output": [
    "text"
@@ -5853,10 +6361,12 @@
   }
  },
  "nvidia/nemotron-3-ultra-550b-a55b": {
+  "context": 262144,
   "hf": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
   "input": [
    "text"
   ],
+  "max_output": 235929,
   "name": "NVIDIA: Nemotron 3 Ultra",
   "output": [
    "text"
@@ -5901,10 +6411,12 @@
   }
  },
  "nvidia/nemotron-3.5-decision-8b": {
+  "context": 131072,
   "hf": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "NVIDIA: Nemotron 3.5 Decision 8B",
   "output": [
    "decisions"
@@ -5916,6 +6428,7 @@
   }
  },
  "nvidia/nemotron-3.5-embed-1b": {
+  "context": 32768,
   "formerly": [
    "nvidia/nemotron-3.5-embed-1b:free"
   ],
@@ -5923,6 +6436,7 @@
    "image",
    "text"
   ],
+  "max_output": 29491,
   "name": "NVIDIA: Nemotron 3.5 Embed 1B",
   "output": [
    "embeddings"
@@ -5934,6 +6448,7 @@
   }
  },
  "nvidia/nemotron-3.5-embed-8b": {
+  "context": 32768,
   "formerly": [
    "nvidia/nemotron-3.5-embed-8b:free"
   ],
@@ -5941,6 +6456,7 @@
    "image",
    "text"
   ],
+  "max_output": 29491,
   "name": "NVIDIA: Nemotron 3.5 Embed 8B",
   "output": [
    "embeddings"
@@ -5948,10 +6464,12 @@
   "permaslug": "nvidia/nemotron-3.5-embed-8b-20261021"
  },
  "nvidia/nemotron-3.5-lightning": {
+  "context": 262144,
   "hf": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
   "input": [
    "text"
   ],
+  "max_output": 65536,
   "name": "NVIDIA: Nemotron 3.5 Lightning",
   "output": [
    "text"
@@ -5964,6 +6482,7 @@
   }
  },
  "nvidia/nemotron-3.5-rerank-8b": {
+  "context": 32768,
   "formerly": [
    "nvidia/nemotron-3.5-rerank-8b:free"
   ],
@@ -5971,6 +6490,7 @@
    "image",
    "text"
   ],
+  "max_output": 29491,
   "name": "NVIDIA: Nemotron 3.5 Rerank 8B",
   "output": [
    "rerank"
@@ -5982,12 +6502,14 @@
   }
  },
  "nvidia/nemotron-3.5-super-vl": {
+  "context": 1048576,
   "hf": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "NVIDIA: Nemotron 3.5 Super VL",
   "output": [
    "text"
@@ -6029,6 +6551,7 @@
   }
  },
  "nvidia/switchyard": {
+  "context": 1000000,
   "input": [
    "text"
   ],
@@ -6099,11 +6622,13 @@
   "permaslug": "openai/gpt-4-turbo"
  },
  "openai/gpt-4.1": {
+  "context": 1047576,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 32768,
   "name": "OpenAI: GPT-4.1",
   "output": [
    "text"
@@ -6116,11 +6641,13 @@
   }
  },
  "openai/gpt-4.1-mini": {
+  "context": 1047576,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 32768,
   "name": "OpenAI: GPT-4.1 Mini",
   "output": [
    "text"
@@ -6133,11 +6660,13 @@
   }
  },
  "openai/gpt-4.1-nano": {
+  "context": 1047576,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 942818,
   "name": "OpenAI: GPT-4.1 Nano",
   "output": [
    "text"
@@ -6150,11 +6679,13 @@
   }
  },
  "openai/gpt-4o": {
+  "context": 128000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "OpenAI: GPT-4o",
   "output": [
    "text"
@@ -6167,11 +6698,13 @@
   }
  },
  "openai/gpt-4o-2024-05-13": {
+  "context": 128000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 4096,
   "name": "OpenAI: GPT-4o (2024-05-13)",
   "output": [
    "text"
@@ -6183,11 +6716,13 @@
   }
  },
  "openai/gpt-4o-2024-08-06": {
+  "context": 128000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "OpenAI: GPT-4o (2024-08-06)",
   "output": [
    "text"
@@ -6200,11 +6735,13 @@
   }
  },
  "openai/gpt-4o-2024-11-20": {
+  "context": 128000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "OpenAI: GPT-4o (2024-11-20)",
   "output": [
    "text"
@@ -6217,11 +6754,13 @@
   }
  },
  "openai/gpt-4o-mini": {
+  "context": 128000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "OpenAI: GPT-4o-mini",
   "output": [
    "text"
@@ -6234,11 +6773,13 @@
   }
  },
  "openai/gpt-4o-mini-2024-07-18": {
+  "context": 128000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "OpenAI: GPT-4o-mini (2024-07-18)",
   "output": [
    "text"
@@ -6251,9 +6792,11 @@
   }
  },
  "openai/gpt-4o-mini-transcribe": {
+  "context": 128000,
   "input": [
    "audio"
   ],
+  "max_output": 115200,
   "name": "OpenAI: GPT-4o Mini Transcribe",
   "output": [
    "transcription"
@@ -6265,9 +6808,11 @@
   }
  },
  "openai/gpt-4o-transcribe": {
+  "context": 128000,
   "input": [
    "audio"
   ],
+  "max_output": 115200,
   "name": "OpenAI: GPT-4o Transcribe",
   "output": [
    "transcription"
@@ -6279,11 +6824,13 @@
   }
  },
  "openai/gpt-5": {
+  "context": 400000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5",
   "output": [
    "text"
@@ -6334,11 +6881,13 @@
   }
  },
  "openai/gpt-5-mini": {
+  "context": 400000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 360000,
   "name": "OpenAI: GPT-5 Mini",
   "output": [
    "text"
@@ -6351,11 +6900,13 @@
   }
  },
  "openai/gpt-5-nano": {
+  "context": 400000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 360000,
   "name": "OpenAI: GPT-5 Nano",
   "output": [
    "text"
@@ -6385,11 +6936,13 @@
   }
  },
  "openai/gpt-5.1": {
+  "context": 400000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.1",
   "output": [
    "text"
@@ -6402,10 +6955,12 @@
   }
  },
  "openai/gpt-5.1-codex": {
+  "context": 400000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.1-Codex",
   "output": [
    "text"
@@ -6418,10 +6973,12 @@
   }
  },
  "openai/gpt-5.1-codex-max": {
+  "context": 400000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.1-Codex-Max",
   "output": [
    "text"
@@ -6434,10 +6991,12 @@
   }
  },
  "openai/gpt-5.1-codex-mini": {
+  "context": 400000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.1-Codex-Mini",
   "output": [
    "text"
@@ -6450,11 +7009,13 @@
   }
  },
  "openai/gpt-5.2": {
+  "context": 400000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.2",
   "output": [
    "text"
@@ -6467,11 +7028,13 @@
   }
  },
  "openai/gpt-5.2-chat": {
+  "context": 128000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 32000,
   "name": "OpenAI: GPT-5.2 Chat",
   "output": [
    "text"
@@ -6484,10 +7047,12 @@
   }
  },
  "openai/gpt-5.2-codex": {
+  "context": 400000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.2-Codex",
   "output": [
    "text"
@@ -6500,11 +7065,13 @@
   }
  },
  "openai/gpt-5.2-pro": {
+  "context": 400000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.2 Pro",
   "output": [
    "text"
@@ -6516,11 +7083,13 @@
   }
  },
  "openai/gpt-5.3-codex": {
+  "context": 400000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.3-Codex",
   "output": [
    "text"
@@ -6533,11 +7102,13 @@
   }
  },
  "openai/gpt-5.4": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.4",
   "output": [
    "text"
@@ -6550,11 +7121,13 @@
   }
  },
  "openai/gpt-5.4-image-2": {
+  "context": 272000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.4 Image 2",
   "output": [
    "image",
@@ -6568,11 +7141,13 @@
   }
  },
  "openai/gpt-5.4-mini": {
+  "context": 400000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.4 Mini",
   "output": [
    "text"
@@ -6585,11 +7160,13 @@
   }
  },
  "openai/gpt-5.4-nano": {
+  "context": 400000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.4 Nano",
   "output": [
    "text"
@@ -6602,11 +7179,13 @@
   }
  },
  "openai/gpt-5.4-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.4 Pro",
   "output": [
    "text"
@@ -6618,11 +7197,13 @@
   }
  },
  "openai/gpt-5.5": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.5",
   "output": [
    "text"
@@ -6635,11 +7216,13 @@
   }
  },
  "openai/gpt-5.5-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.5 Pro",
   "output": [
    "text"
@@ -6651,10 +7234,12 @@
   }
  },
  "openai/gpt-5.6-cyber": {
+  "context": 400000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.6 Cyber",
   "output": [
    "text"
@@ -6668,11 +7253,13 @@
   }
  },
  "openai/gpt-5.6-luna": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.6 Luna",
   "output": [
    "text"
@@ -6686,11 +7273,13 @@
   }
  },
  "openai/gpt-5.6-luna-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.6 Luna Pro",
   "output": [
    "text"
@@ -6705,11 +7294,13 @@
   "same_as": "openai/gpt-5.6-luna"
  },
  "openai/gpt-5.6-sol": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.6 Sol",
   "output": [
    "text"
@@ -6723,11 +7314,13 @@
   }
  },
  "openai/gpt-5.6-sol-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.6 Sol Pro",
   "output": [
    "text"
@@ -6742,11 +7335,13 @@
   "same_as": "openai/gpt-5.6-sol"
  },
  "openai/gpt-5.6-terra": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.6 Terra",
   "output": [
    "text"
@@ -6760,11 +7355,13 @@
   }
  },
  "openai/gpt-5.6-terra-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-5.6 Terra Pro",
   "output": [
    "text"
@@ -6779,11 +7376,13 @@
   "same_as": "openai/gpt-5.6-terra"
  },
  "openai/gpt-6-astra": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6 Astra",
   "output": [
    "text"
@@ -6797,11 +7396,13 @@
   }
  },
  "openai/gpt-6-astra-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6 Astra Pro",
   "output": [
    "text"
@@ -6816,11 +7417,13 @@
   "same_as": "openai/gpt-6-astra"
  },
  "openai/gpt-6-luna": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6 Luna",
   "output": [
    "text"
@@ -6834,10 +7437,12 @@
   }
  },
  "openai/gpt-6-luna-decisions": {
+  "context": 1050000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 945000,
   "name": "OpenAI: GPT-6 Luna Decisions",
   "output": [
    "decisions"
@@ -6849,11 +7454,13 @@
   }
  },
  "openai/gpt-6-luna-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6 Luna Pro",
   "output": [
    "text"
@@ -6868,11 +7475,13 @@
   "same_as": "openai/gpt-6-luna"
  },
  "openai/gpt-6-sol": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6 Sol",
   "output": [
    "text"
@@ -6886,11 +7495,13 @@
   }
  },
  "openai/gpt-6-sol-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6 Sol Pro",
   "output": [
    "text"
@@ -6905,11 +7516,13 @@
   "same_as": "openai/gpt-6-sol"
  },
  "openai/gpt-6.1-sol": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6.1 Sol",
   "output": [
    "text"
@@ -6923,11 +7536,13 @@
   }
  },
  "openai/gpt-6.1-sol-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6.1 Sol Pro",
   "output": [
    "text"
@@ -6942,11 +7557,13 @@
   "same_as": "openai/gpt-6.1-sol"
  },
  "openai/gpt-6.1-terra": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6.1 Terra",
   "output": [
    "text"
@@ -6960,11 +7577,13 @@
   }
  },
  "openai/gpt-6.1-terra-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6.1 Terra Pro",
   "output": [
    "text"
@@ -6979,11 +7598,13 @@
   "same_as": "openai/gpt-6.1-terra"
  },
  "openai/gpt-6.2-astra": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6.2 Astra",
   "output": [
    "text"
@@ -6997,11 +7618,13 @@
   }
  },
  "openai/gpt-6.2-astra-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6.2 Astra Pro",
   "output": [
    "text"
@@ -7016,11 +7639,13 @@
   "same_as": "openai/gpt-6.2-astra"
  },
  "openai/gpt-6.2-sol": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6.2 Sol",
   "output": [
    "text"
@@ -7034,11 +7659,13 @@
   }
  },
  "openai/gpt-6.2-sol-pro": {
+  "context": 1050000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6.2 Sol Pro",
   "output": [
    "text"
@@ -7053,12 +7680,14 @@
   "same_as": "openai/gpt-6.2-sol"
  },
  "openai/gpt-6.3-astra": {
+  "context": 1050000,
   "input": [
    "audio",
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT-6.3 Astra",
   "output": [
    "text"
@@ -7072,10 +7701,12 @@
   }
  },
  "openai/gpt-audio": {
+  "context": 128000,
   "input": [
    "audio",
    "text"
   ],
+  "max_output": 16384,
   "name": "OpenAI: GPT Audio",
   "output": [
    "audio",
@@ -7088,10 +7719,12 @@
   }
  },
  "openai/gpt-audio-mini": {
+  "context": 128000,
   "input": [
    "audio",
    "text"
   ],
+  "max_output": 16384,
   "name": "OpenAI: GPT Audio Mini",
   "output": [
    "audio",
@@ -7104,11 +7737,13 @@
   }
  },
  "openai/gpt-chat-latest": {
+  "context": 400000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "OpenAI: GPT Chat Latest",
   "output": [
    "text"
@@ -7155,10 +7790,12 @@
   }
  },
  "openai/gpt-image-2": {
+  "context": 400000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 360000,
   "name": "OpenAI: GPT Image 2",
   "output": [
    "image"
@@ -7171,10 +7808,12 @@
   }
  },
  "openai/gpt-image-2.5-flare": {
+  "context": 400000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 360000,
   "name": "OpenAI: GPT Image 2.5 Flare",
   "output": [
    "image"
@@ -7187,10 +7826,12 @@
   }
  },
  "openai/gpt-image-2.5-sunburst": {
+  "context": 400000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 360000,
   "name": "OpenAI: GPT Image 2.5 Sunburst",
   "output": [
    "image"
@@ -7203,10 +7844,12 @@
   }
  },
  "openai/gpt-image-2.6-flare": {
+  "context": 400000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 360000,
   "name": "OpenAI: GPT Image 2.6 Flare",
   "output": [
    "image"
@@ -7220,10 +7863,12 @@
   }
  },
  "openai/gpt-image-2.6-sunburst": {
+  "context": 400000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 360000,
   "name": "OpenAI: GPT Image 2.6 Sunburst",
   "output": [
    "image"
@@ -7237,10 +7882,12 @@
   }
  },
  "openai/gpt-oss-120b": {
+  "context": 131072,
   "hf": "openai/gpt-oss-120b",
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "OpenAI: gpt-oss-120b",
   "output": [
    "text"
@@ -7253,10 +7900,12 @@
   }
  },
  "openai/gpt-oss-20b": {
+  "context": 131072,
   "hf": "openai/gpt-oss-20b",
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "OpenAI: gpt-oss-20b",
   "output": [
    "text"
@@ -7269,10 +7918,12 @@
   }
  },
  "openai/gpt-oss-safeguard-20b": {
+  "context": 131072,
   "hf": "openai/gpt-oss-safeguard-20b",
   "input": [
    "text"
   ],
+  "max_output": 65536,
   "name": "OpenAI: gpt-oss-safeguard-20b",
   "output": [
    "text"
@@ -7365,9 +8016,11 @@
   "permaslug": "openai/o4-mini-2025-04-16"
  },
  "openai/text-embedding-3-large": {
+  "context": 8192,
   "input": [
    "text"
   ],
+  "max_output": 7372,
   "name": "OpenAI: Text Embedding 3 Large",
   "output": [
    "embeddings"
@@ -7379,9 +8032,11 @@
   }
  },
  "openai/text-embedding-3-small": {
+  "context": 8192,
   "input": [
    "text"
   ],
+  "max_output": 7372,
   "name": "OpenAI: Text Embedding 3 Small",
   "output": [
    "embeddings"
@@ -7393,9 +8048,11 @@
   }
  },
  "openai/text-embedding-ada-002": {
+  "context": 8192,
   "input": [
    "text"
   ],
+  "max_output": 7372,
   "name": "OpenAI: Text Embedding Ada 002",
   "output": [
    "embeddings"
@@ -7451,12 +8108,14 @@
   }
  },
  "parallel/decisions-fast": {
+  "context": 32000,
   "formerly": [
    "parallel/decisions-fast:free"
   ],
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "Parallel: Decisions Fast",
   "output": [
    "decisions"
@@ -7464,10 +8123,12 @@
   "permaslug": "parallel/decisions-fast-20261106"
  },
  "particle-ai/particle-1": {
+  "context": 1048576,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 943718,
   "name": "Particle AI: Particle-1",
   "output": [
    "text"
@@ -7480,11 +8141,13 @@
   }
  },
  "perceptron/perceptron-mk1": {
+  "context": 32768,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 8192,
   "name": "Perceptron: Perceptron Mk1",
   "output": [
    "text"
@@ -7496,12 +8159,14 @@
   }
  },
  "perceptron/perceptron-mk1.5": {
+  "context": 36864,
   "input": [
    "audio",
    "image",
    "text",
    "video"
   ],
+  "max_output": 8192,
   "name": "Perceptron: Perceptron Mk1.5",
   "output": [
    "text"
@@ -7513,10 +8178,12 @@
   }
  },
  "perplexity/guardian-1-decider": {
+  "context": 262144,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "Perplexity: Guardian 1 Decider",
   "output": [
    "decisions"
@@ -7528,11 +8195,13 @@
   }
  },
  "perplexity/pplx-decider-flash-v1.2": {
+  "context": 262144,
   "hf": "perplexity-ai/pplx-decider-flash-v1.2",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "Perplexity: Decider Flash V1.2",
   "output": [
    "decisions"
@@ -7544,6 +8213,7 @@
   }
  },
  "perplexity/pplx-decider-flash-v1.3": {
+  "context": 262144,
   "formerly": [
    "perplexity/pplx-decider-flash-v1.3:free"
   ],
@@ -7551,6 +8221,7 @@
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "Perplexity: Decider Flash V1.3",
   "output": [
    "decisions"
@@ -7558,11 +8229,13 @@
   "permaslug": "perplexity/pplx-decider-flash-v1.3-20261112"
  },
  "perplexity/pplx-decider-v1.2": {
+  "context": 262144,
   "hf": "perplexity-ai/pplx-decider-v1.2",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "Perplexity: Decider V1.2",
   "output": [
    "decisions"
@@ -7574,6 +8247,7 @@
   }
  },
  "perplexity/pplx-decider-v1.3": {
+  "context": 262144,
   "formerly": [
    "perplexity/pplx-decider-v1.3:free"
   ],
@@ -7581,6 +8255,7 @@
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "Perplexity: Decider V1.3",
   "output": [
    "decisions"
@@ -7588,10 +8263,12 @@
   "permaslug": "perplexity/pplx-decider-v1.3-20261112"
  },
  "perplexity/pplx-embed-v1-0.6b": {
+  "context": 32000,
   "hf": "perplexity-ai/pplx-embed-v1-0.6b",
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "Perplexity: Embed V1 0.6B",
   "output": [
    "embeddings"
@@ -7603,10 +8280,12 @@
   }
  },
  "perplexity/pplx-embed-v1-4b": {
+  "context": 32000,
   "hf": "perplexity-ai/pplx-embed-v1-4b",
   "input": [
    "text"
   ],
+  "max_output": 28800,
   "name": "Perplexity: Embed V1 4B",
   "output": [
    "embeddings"
@@ -7618,11 +8297,13 @@
   }
  },
  "perplexity/pplx-embed-v2-context-0.6b": {
+  "context": 32000,
   "hf": "perplexity-ai/pplx-embed-v2-context-0.6b",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 28800,
   "name": "Perplexity: Embed V2 Context 0.6B",
   "output": [
    "embeddings"
@@ -7634,11 +8315,13 @@
   }
  },
  "perplexity/pplx-embed-v2-context-9b": {
+  "context": 32000,
   "hf": "perplexity-ai/pplx-embed-v2-context-9b",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 28800,
   "name": "Perplexity: Embed V2 Context 9B",
   "output": [
    "embeddings"
@@ -7650,10 +8333,12 @@
   }
  },
  "perplexity/sonar": {
+  "context": 127072,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 114364,
   "name": "Perplexity: Sonar",
   "output": [
    "text"
@@ -7665,9 +8350,11 @@
   }
  },
  "perplexity/sonar-deep-research": {
+  "context": 128000,
   "input": [
    "text"
   ],
+  "max_output": 115200,
   "name": "Perplexity: Sonar Deep Research",
   "output": [
    "text"
@@ -7679,10 +8366,12 @@
   }
  },
  "perplexity/sonar-pro": {
+  "context": 200000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 8000,
   "name": "Perplexity: Sonar Pro",
   "output": [
    "text"
@@ -7694,10 +8383,12 @@
   }
  },
  "perplexity/sonar-pro-search": {
+  "context": 200000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 8000,
   "name": "Perplexity: Sonar Pro Search",
   "output": [
    "text"
@@ -7709,10 +8400,12 @@
   }
  },
  "perplexity/sonar-reasoning-pro": {
+  "context": 128000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 115200,
   "name": "Perplexity: Sonar Reasoning Pro",
   "output": [
    "text"
@@ -7724,10 +8417,12 @@
   }
  },
  "prime-intellect/intellect-4": {
+  "context": 1048576,
   "hf": "PrimeIntellect/INTELLECT-4",
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Prime Intellect: INTELLECT-4",
   "output": [
    "text"
@@ -7740,11 +8435,13 @@
   }
  },
  "prism-ml/ternary-bonsai-2-27b": {
+  "context": 262144,
   "hf": "prism-ml/Ternary-Bonsai-2-27B-gguf",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 32768,
   "name": "PrismML: Ternary Bonsai 2 27B",
   "output": [
    "text"
@@ -7757,11 +8454,13 @@
   }
  },
  "prism-ml/ternary-bonsai-2-9b": {
+  "context": 262144,
   "hf": "prism-ml/Ternary-Bonsai-2-9B-gguf",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 65536,
   "name": "PrismML: Ternary Bonsai 2 9B",
   "output": [
    "text"
@@ -7774,10 +8473,12 @@
   }
  },
  "qwen/qwen-2.5-72b-instruct": {
+  "context": 32768,
   "hf": "Qwen/Qwen2.5-72B-Instruct",
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "Qwen2.5 72B Instruct",
   "output": [
    "text"
@@ -7789,10 +8490,12 @@
   }
  },
  "qwen/qwen-2.5-coder-32b-instruct": {
+  "context": 32768,
   "hf": "Qwen/Qwen2.5-Coder-32B-Instruct",
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Qwen2.5 Coder 32B Instruct",
   "output": [
    "text"
@@ -7902,10 +8605,12 @@
   }
  },
  "qwen/qwen-image-2.1-pro": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Qwen: Qwen Image 2.1 Pro",
   "output": [
    "image"
@@ -7913,10 +8618,12 @@
   "permaslug": "qwen/qwen-image-2.1-pro-20261016"
  },
  "qwen/qwen-image-2.1-turbo": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Qwen: Qwen Image 2.1 Turbo",
   "output": [
    "image"
@@ -7924,10 +8631,12 @@
   "permaslug": "qwen/qwen-image-2.1-turbo-20261016"
  },
  "qwen/qwen-image-3": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Qwen: Qwen Image 3",
   "output": [
    "image"
@@ -7935,10 +8644,12 @@
   "permaslug": "qwen/qwen-image-3-20260805"
  },
  "qwen/qwen-image-3-pro": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Qwen: Qwen Image 3 Pro",
   "output": [
    "image"
@@ -7946,9 +8657,11 @@
   "permaslug": "qwen/qwen-image-3-pro-20260805"
  },
  "qwen/qwen-plus": {
+  "context": 1000000,
   "input": [
    "text"
   ],
+  "max_output": 32768,
   "name": "Qwen: Qwen-Plus",
   "output": [
    "text"
@@ -7962,11 +8675,13 @@
   }
  },
  "qwen/qwen2.5-vl-72b-instruct": {
+  "context": 128000,
   "hf": "Qwen/Qwen2.5-VL-72B-Instruct",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 115200,
   "name": "Qwen: Qwen2.5 VL 72B Instruct",
   "output": [
    "text"
@@ -7979,10 +8694,12 @@
   }
  },
  "qwen/qwen3-14b": {
+  "context": 40960,
   "hf": "Qwen/Qwen3-14B",
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "Qwen: Qwen3 14B",
   "output": [
    "text"
@@ -7994,10 +8711,12 @@
   }
  },
  "qwen/qwen3-235b-a22b-2507": {
+  "context": 262144,
   "hf": "Qwen/Qwen3-235B-A22B-Instruct-2507",
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "Qwen: Qwen3 235B A22B Instruct 2507",
   "output": [
    "text"
@@ -8021,10 +8740,12 @@
   "permaslug": "qwen/qwen3-235b-a22b-thinking-2507"
  },
  "qwen/qwen3-30b-a3b": {
+  "context": 40960,
   "hf": "Qwen/Qwen3-30B-A3B",
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "Qwen: Qwen3 30B A3B",
   "output": [
    "text"
@@ -8036,10 +8757,12 @@
   }
  },
  "qwen/qwen3-30b-a3b-instruct-2507": {
+  "context": 262144,
   "hf": "Qwen/Qwen3-30B-A3B-Instruct-2507",
   "input": [
    "text"
   ],
+  "max_output": 235929,
   "name": "Qwen: Qwen3 30B A3B Instruct 2507",
   "output": [
    "text"
@@ -8052,10 +8775,12 @@
   }
  },
  "qwen/qwen3-32b": {
+  "context": 131072,
   "hf": "Qwen/Qwen3-32B",
   "input": [
    "text"
   ],
+  "max_output": 16384,
   "name": "Qwen: Qwen3 32B",
   "output": [
    "text"
@@ -8097,10 +8822,12 @@
   }
  },
  "qwen/qwen3-coder": {
+  "context": 262144,
   "hf": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
   "input": [
    "text"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen3 Coder 480B A35B",
   "output": [
    "text"
@@ -8113,10 +8840,12 @@
   }
  },
  "qwen/qwen3-coder-30b-a3b-instruct": {
+  "context": 262144,
   "hf": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
   "input": [
    "text"
   ],
+  "max_output": 235929,
   "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
   "output": [
    "text"
@@ -8128,9 +8857,11 @@
   }
  },
  "qwen/qwen3-coder-flash": {
+  "context": 1000000,
   "input": [
    "text"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen3 Coder Flash",
   "output": [
    "text"
@@ -8144,10 +8875,12 @@
   }
  },
  "qwen/qwen3-coder-next": {
+  "context": 262144,
   "hf": "Qwen/Qwen3-Coder-Next",
   "input": [
    "text"
   ],
+  "max_output": 235929,
   "name": "Qwen: Qwen3 Coder Next",
   "output": [
    "text"
@@ -8160,10 +8893,12 @@
   }
  },
  "qwen/qwen3-embedding-4b": {
+  "context": 32768,
   "hf": "Qwen/Qwen3-Embedding-4B",
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Qwen: Qwen3 Embedding 4B",
   "output": [
    "embeddings"
@@ -8175,10 +8910,12 @@
   }
  },
  "qwen/qwen3-embedding-8b": {
+  "context": 40960,
   "hf": "Qwen/Qwen3-Embedding-8B",
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Qwen: Qwen3 Embedding 8B",
   "output": [
    "embeddings"
@@ -8190,10 +8927,12 @@
   }
  },
  "qwen/qwen3-next-80b-a3b-instruct": {
+  "context": 262144,
   "hf": "Qwen/Qwen3-Next-80B-A3B-Instruct",
   "input": [
    "text"
   ],
+  "max_output": 235929,
   "name": "Qwen: Qwen3 Next 80B A3B Instruct",
   "output": [
    "text"
@@ -8206,6 +8945,7 @@
   }
  },
  "qwen/qwen3-reranker-0.6b": {
+  "context": 32768,
   "hf": "Qwen/Qwen3-Reranker-0.6B",
   "input": [
    "text"
@@ -8221,6 +8961,7 @@
   }
  },
  "qwen/qwen3-reranker-8b": {
+  "context": 40960,
   "hf": "Qwen/Qwen3-Reranker-8B",
   "input": [
    "text"
@@ -8236,9 +8977,11 @@
   }
  },
  "qwen/qwen3-tts-1.7b": {
+  "context": 4096,
   "input": [
    "text"
   ],
+  "max_output": 3686,
   "name": "Qwen: Qwen3 TTS 1.7B",
   "output": [
    "speech"
@@ -8250,11 +8993,13 @@
   }
  },
  "qwen/qwen3-vl-235b-a22b-instruct": {
+  "context": 262144,
   "hf": "Qwen/Qwen3-VL-235B-A22B-Instruct",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "Qwen: Qwen3 VL 235B A22B Instruct",
   "output": [
    "text"
@@ -8267,11 +9012,13 @@
   }
  },
  "qwen/qwen3-vl-30b-a3b-instruct": {
+  "context": 262144,
   "hf": "Qwen/Qwen3-VL-30B-A3B-Instruct",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 16384,
   "name": "Qwen: Qwen3 VL 30B A3B Instruct",
   "output": [
    "text"
@@ -8296,11 +9043,13 @@
   "permaslug": "qwen/qwen3-vl-30b-a3b-thinking"
  },
  "qwen/qwen3-vl-8b-instruct": {
+  "context": 262144,
   "hf": "Qwen/Qwen3-VL-8B-Instruct",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "Qwen: Qwen3 VL 8B Instruct",
   "output": [
    "text"
@@ -8313,12 +9062,14 @@
   }
  },
  "qwen/qwen3.5-122b-a10b": {
+  "context": 262144,
   "hf": "Qwen/Qwen3.5-122B-A10B",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen3.5-122B-A10B",
   "output": [
    "text"
@@ -8330,12 +9081,14 @@
   }
  },
  "qwen/qwen3.5-27b": {
+  "context": 262144,
   "hf": "Qwen/Qwen3.5-27B",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 81920,
   "name": "Qwen: Qwen3.5-27B",
   "output": [
    "text"
@@ -8347,12 +9100,14 @@
   }
  },
  "qwen/qwen3.5-35b-a3b": {
+  "context": 262144,
   "hf": "Qwen/Qwen3.5-35B-A3B",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 235929,
   "name": "Qwen: Qwen3.5-35B-A3B",
   "output": [
    "text"
@@ -8365,12 +9120,14 @@
   }
  },
  "qwen/qwen3.5-397b-a17b": {
+  "context": 262144,
   "hf": "Qwen/Qwen3.5-397B-A17B",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 81920,
   "name": "Qwen: Qwen3.5 397B A17B",
   "output": [
    "text"
@@ -8383,12 +9140,14 @@
   }
  },
  "qwen/qwen3.5-9b": {
+  "context": 262144,
   "hf": "Qwen/Qwen3.5-9B",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 40960,
   "name": "Qwen: Qwen3.5-9B",
   "output": [
    "text"
@@ -8401,11 +9160,13 @@
   }
  },
  "qwen/qwen3.5-flash-02-23": {
+  "context": 1000000,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen3.5-Flash",
   "output": [
    "text"
@@ -8417,11 +9178,13 @@
   }
  },
  "qwen/qwen3.5-plus-02-15": {
+  "context": 1000000,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen3.5 Plus 2026-02-15",
   "output": [
    "text"
@@ -8433,11 +9196,13 @@
   }
  },
  "qwen/qwen3.5-plus-20260420": {
+  "context": 1000000,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen3.5 Plus 2026-04-20",
   "output": [
    "text"
@@ -8450,12 +9215,14 @@
   }
  },
  "qwen/qwen3.6-27b": {
+  "context": 262144,
   "hf": "Qwen/Qwen3.6-27B",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 32768,
   "name": "Qwen: Qwen3.6 27B",
   "output": [
    "text"
@@ -8468,12 +9235,14 @@
   }
  },
  "qwen/qwen3.6-35b-a3b": {
+  "context": 262144,
   "hf": "Qwen/Qwen3.6-35B-A3B",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen3.6 35B A3B",
   "output": [
    "text"
@@ -8486,11 +9255,13 @@
   }
  },
  "qwen/qwen3.6-flash": {
+  "context": 1000000,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen3.6 Flash",
   "output": [
    "text"
@@ -8503,11 +9274,13 @@
   }
  },
  "qwen/qwen3.6-plus": {
+  "context": 1000000,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen3.6 Plus",
   "output": [
    "text"
@@ -8520,11 +9293,13 @@
   }
  },
  "qwen/qwen3.7-flash": {
+  "context": 1000000,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen3.7 Flash",
   "output": [
    "text"
@@ -8538,9 +9313,11 @@
   }
  },
  "qwen/qwen3.7-max": {
+  "context": 1000000,
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Qwen: Qwen3.7 Max",
   "output": [
    "text"
@@ -8554,10 +9331,12 @@
   }
  },
  "qwen/qwen3.7-plus": {
+  "context": 1000000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 131072,
   "name": "Qwen: Qwen3.7 Plus",
   "output": [
    "text"
@@ -8571,10 +9350,12 @@
   }
  },
  "qwen/qwen3.8-2.4t-a95b": {
+  "context": 1000000,
   "hf": "Qwen/Qwen3.8-2.4T-A95B",
   "input": [
    "text"
   ],
+  "max_output": 900000,
   "name": "Qwen: Qwen3.8 2.4T A95B",
   "output": [
    "text"
@@ -8587,12 +9368,14 @@
   }
  },
  "qwen/qwen3.8-27b": {
+  "context": 1024000,
   "hf": "Qwen/Qwen3.8-27B",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 235929,
   "name": "Qwen: Qwen3.8 27B",
   "output": [
    "text"
@@ -8605,11 +9388,13 @@
   }
  },
  "qwen/qwen3.8-flash": {
+  "context": 1000000,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Qwen: Qwen3.8 Flash",
   "output": [
    "text"
@@ -8642,11 +9427,13 @@
   }
  },
  "qwen/qwen3.8-max-0902": {
+  "context": 1000000,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Qwen: Qwen3.8 Max (0902)",
   "output": [
    "text"
@@ -8660,11 +9447,13 @@
   }
  },
  "qwen/qwen3.8-max-prime": {
+  "context": 1000000,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Qwen: Qwen3.8 Max Prime",
   "output": [
    "text"
@@ -8677,12 +9466,14 @@
   }
  },
  "qwen/qwen3.8-omni-flash": {
+  "context": 1000000,
   "input": [
    "audio",
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Qwen: Qwen3.8 Omni Flash",
   "output": [
    "text"
@@ -8695,12 +9486,14 @@
   }
  },
  "qwen/qwen4-35b-a3b": {
+  "context": 1048576,
   "hf": "Qwen/Qwen4-35B-A3B",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 65536,
   "name": "Qwen: Qwen4 35B A3B",
   "output": [
    "text"
@@ -8712,11 +9505,13 @@
   }
  },
  "qwen/qwen4-max": {
+  "context": 1000000,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Qwen: Qwen4 Max",
   "output": [
    "text"
@@ -8730,11 +9525,13 @@
   }
  },
  "radixark/daisyrose-27b": {
+  "context": 262144,
   "hf": "RadixArk/DaisyRose-27B",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "RadixArk: DaisyRose 27B",
   "output": [
    "text"
@@ -8747,9 +9544,11 @@
   }
  },
  "recraft/recraft-v2": {
+  "context": 65536,
   "input": [
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V2",
   "output": [
    "image"
@@ -8757,10 +9556,12 @@
   "permaslug": "recraft/recraft-v2-20261203"
  },
  "recraft/recraft-v3": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V3",
   "output": [
    "image"
@@ -8768,10 +9569,12 @@
   "permaslug": "recraft/recraft-v3-20260413"
  },
  "recraft/recraft-v4": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4",
   "output": [
    "image"
@@ -8779,10 +9582,12 @@
   "permaslug": "recraft/recraft-v4-20260413"
  },
  "recraft/recraft-v4-pro": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4 Pro",
   "output": [
    "image"
@@ -8790,10 +9595,12 @@
   "permaslug": "recraft/recraft-v4-pro-20260413"
  },
  "recraft/recraft-v4-pro-vector": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4 Pro Vector",
   "output": [
    "image"
@@ -8801,10 +9608,12 @@
   "permaslug": "recraft/recraft-v4-pro-vector-20260514"
  },
  "recraft/recraft-v4-styles": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4 Styles",
   "output": [
    "image"
@@ -8812,10 +9621,12 @@
   "permaslug": "recraft/recraft-v4-styles-20260826"
  },
  "recraft/recraft-v4-styles-pro": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4 Styles Pro",
   "output": [
    "image"
@@ -8823,10 +9634,12 @@
   "permaslug": "recraft/recraft-v4-styles-pro-20260826"
  },
  "recraft/recraft-v4-styles-pro-vector": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4 Styles Pro Vector",
   "output": [
    "image"
@@ -8834,10 +9647,12 @@
   "permaslug": "recraft/recraft-v4-styles-pro-vector-20260826"
  },
  "recraft/recraft-v4-styles-vector": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4 Styles Vector",
   "output": [
    "image"
@@ -8845,10 +9660,12 @@
   "permaslug": "recraft/recraft-v4-styles-vector-20260826"
  },
  "recraft/recraft-v4-vector": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4 Vector",
   "output": [
    "image"
@@ -8856,10 +9673,12 @@
   "permaslug": "recraft/recraft-v4-vector-20260514"
  },
  "recraft/recraft-v4.1": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4.1",
   "output": [
    "image"
@@ -8867,9 +9686,11 @@
   "permaslug": "recraft/recraft-v4.1-20260514"
  },
  "recraft/recraft-v4.1-flash": {
+  "context": 65536,
   "input": [
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4.1 Flash",
   "output": [
    "image"
@@ -8877,9 +9698,11 @@
   "permaslug": "recraft/recraft-v4.1-flash-20260923"
  },
  "recraft/recraft-v4.1-flash-v2": {
+  "context": 65536,
   "input": [
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4.1 Flash V2",
   "output": [
    "image"
@@ -8887,10 +9710,12 @@
   "permaslug": "recraft/recraft-v4.1-flash-v2-20261113"
  },
  "recraft/recraft-v4.1-pro": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4.1 Pro",
   "output": [
    "image"
@@ -8898,10 +9723,12 @@
   "permaslug": "recraft/recraft-v4.1-pro-20260514"
  },
  "recraft/recraft-v4.1-pro-vector": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4.1 Pro Vector",
   "output": [
    "image"
@@ -8909,10 +9736,12 @@
   "permaslug": "recraft/recraft-v4.1-pro-vector-20260514"
  },
  "recraft/recraft-v4.1-utility": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4.1 Utility",
   "output": [
    "image"
@@ -8920,10 +9749,12 @@
   "permaslug": "recraft/recraft-v4.1-utility-20260514"
  },
  "recraft/recraft-v4.1-utility-pro": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4.1 Utility Pro",
   "output": [
    "image"
@@ -8931,10 +9762,12 @@
   "permaslug": "recraft/recraft-v4.1-utility-pro-20260514"
  },
  "recraft/recraft-v4.1-vector": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "Recraft: Recraft V4.1 Vector",
   "output": [
    "image"
@@ -8967,6 +9800,7 @@
   "permaslug": "recursive/flint-v1.0-20261021"
  },
  "recursive/flint-v1.1": {
+  "context": 262144,
   "formerly": [
    "recursive/flint-v1.1:free"
   ],
@@ -8974,6 +9808,7 @@
   "input": [
    "text"
   ],
+  "max_output": 235929,
   "name": "Recursive: Flint 1.1",
   "output": [
    "text"
@@ -8981,10 +9816,12 @@
   "permaslug": "recursive/flint-v1.1-20261202"
  },
  "reflection/beam-1.0-501b-a23b": {
+  "context": 1048576,
   "hf": "reflection/Beam-1.0-501B-A23B",
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Reflection: Beam 1.0 501B A23B",
   "output": [
    "text"
@@ -8997,12 +9834,14 @@
   }
  },
  "rekaai/reka-edge": {
+  "context": 16384,
   "hf": "RekaAI/reka-edge-2603",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 14745,
   "name": "Reka Edge",
   "output": [
    "text"
@@ -9014,10 +9853,12 @@
   }
  },
  "rekaai/reka-flash-3": {
+  "context": 65536,
   "hf": "RekaAI/reka-flash-3",
   "input": [
    "text"
   ],
+  "max_output": 58982,
   "name": "Reka Flash 3",
   "output": [
    "text"
@@ -9029,9 +9870,11 @@
   }
  },
  "relace/relace-apply-3": {
+  "context": 256000,
   "input": [
    "text"
   ],
+  "max_output": 128000,
   "name": "Relace: Relace Apply 3",
   "output": [
    "text"
@@ -9043,9 +9886,11 @@
   }
  },
  "relace/relace-search": {
+  "context": 256000,
   "input": [
    "text"
   ],
+  "max_output": 128000,
   "name": "Relace: Relace Search",
   "output": [
    "text"
@@ -9081,10 +9926,12 @@
   "permaslug": "respan/span-01-lite-20260925"
  },
  "respan/span-02": {
+  "context": 131072,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 117964,
   "name": "Respan: Span-02",
   "output": [
    "decisions"
@@ -9096,10 +9943,12 @@
   }
  },
  "ricursiveai/ripple-65b-preview": {
+  "context": 131072,
   "hf": "ricursiveAI/Ripple-65B-Preview",
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "Ricursive: Ripple 65B Preview",
   "output": [
    "text"
@@ -9135,11 +9984,13 @@
   "permaslug": "runway/gen-4.5-20260729"
  },
  "sakana/fugu-max": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Sakana: Fugu Max",
   "output": [
    "text"
@@ -9152,10 +10003,12 @@
   }
  },
  "sakana/fugu-ultra": {
+  "context": 1000000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Sakana: Fugu Ultra",
   "output": [
    "text"
@@ -9168,11 +10021,13 @@
   }
  },
  "sakana/fugu-ultra-v2": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 128000,
   "name": "Sakana: Fugu Ultra v2",
   "output": [
    "text"
@@ -9185,11 +10040,13 @@
   }
  },
  "sakana/sakana-namazu": {
+  "context": 262144,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 65536,
   "name": "Sakana: Sakana Namazu",
   "output": [
    "text"
@@ -9202,10 +10059,12 @@
   }
  },
  "sao10k/l3-lunaris-8b": {
+  "context": 8192,
   "hf": "Sao10K/L3-8B-Lunaris-v1",
   "input": [
    "text"
   ],
+  "max_output": 7372,
   "name": "Sao10K: Llama 3 8B Lunaris",
   "output": [
    "text"
@@ -9233,11 +10092,13 @@
   }
  },
  "scaledown/classify-1": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 900000,
   "name": "ScaleDown: Classify-1",
   "output": [
    "decisions"
@@ -9249,11 +10110,13 @@
   }
  },
  "scaledown/extract": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 900000,
   "name": "ScaleDown: Extract",
   "output": [
    "text"
@@ -9265,11 +10128,13 @@
   }
  },
  "scaledown/summarize": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 4000,
   "name": "ScaleDown: Summarize",
   "output": [
    "text"
@@ -9281,12 +10146,14 @@
   }
  },
  "scaledown/toolcall": {
+  "context": 1000000,
   "formerly": [
    "scaledown/toolcall:free"
   ],
   "input": [
    "text"
   ],
+  "max_output": 900000,
   "name": "ScaleDown: Toolcall",
   "output": [
    "text"
@@ -9294,12 +10161,14 @@
   "permaslug": "scaledown/toolcall-20261201"
  },
  "scaledown/toolcall-fast": {
+  "context": 100000,
   "formerly": [
    "scaledown/toolcall-fast:free"
   ],
   "input": [
    "text"
   ],
+  "max_output": 90000,
   "name": "ScaleDown: Toolcall Fast",
   "output": [
    "text"
@@ -9307,10 +10176,12 @@
   "permaslug": "scaledown/toolcall-fast-20261215"
  },
  "sentence-transformers/all-minilm-l12-v2": {
+  "context": 512,
   "hf": "sentence-transformers/all-MiniLM-L12-v2",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Sentence Transformers: all-MiniLM-L12-v2",
   "output": [
    "embeddings"
@@ -9322,10 +10193,12 @@
   }
  },
  "sentence-transformers/all-minilm-l6-v2": {
+  "context": 512,
   "hf": "sentence-transformers/all-MiniLM-L6-v2",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Sentence Transformers: all-MiniLM-L6-v2",
   "output": [
    "embeddings"
@@ -9337,10 +10210,12 @@
   }
  },
  "sentence-transformers/all-mpnet-base-v2": {
+  "context": 512,
   "hf": "sentence-transformers/all-mpnet-base-v2",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Sentence Transformers: all-mpnet-base-v2",
   "output": [
    "embeddings"
@@ -9352,10 +10227,12 @@
   }
  },
  "sentence-transformers/multi-qa-mpnet-base-dot-v1": {
+  "context": 512,
   "hf": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Sentence Transformers: multi-qa-mpnet-base-dot-v1",
   "output": [
    "embeddings"
@@ -9367,10 +10244,12 @@
   }
  },
  "sentence-transformers/paraphrase-minilm-l6-v2": {
+  "context": 512,
   "hf": "sentence-transformers/paraphrase-MiniLM-L6-v2",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Sentence Transformers: paraphrase-MiniLM-L6-v2",
   "output": [
    "embeddings"
@@ -9382,9 +10261,11 @@
   }
  },
  "sesame/csm-1b": {
+  "context": 4096,
   "input": [
    "text"
   ],
+  "max_output": 3686,
   "name": "Sesame: CSM 1B",
   "output": [
    "speech"
@@ -9396,10 +10277,12 @@
   }
  },
  "sourceful/riverflow-v2-fast": {
+  "context": 8192,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 7372,
   "name": "Sourceful: Riverflow V2 Fast",
   "output": [
    "image"
@@ -9407,10 +10290,12 @@
   "permaslug": "sourceful/riverflow-v2-fast-20260130"
  },
  "sourceful/riverflow-v2-pro": {
+  "context": 8192,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 7372,
   "name": "Sourceful: Riverflow V2 Pro",
   "output": [
    "image"
@@ -9418,10 +10303,12 @@
   "permaslug": "sourceful/riverflow-v2-pro-20260130"
  },
  "sourceful/riverflow-v2.5-fast": {
+  "context": 32768,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 29491,
   "name": "Sourceful: Riverflow V2.5 Fast",
   "output": [
    "image"
@@ -9429,10 +10316,12 @@
   "permaslug": "sourceful/riverflow-v2.5-fast-20260605"
  },
  "sourceful/riverflow-v2.5-pro": {
+  "context": 32768,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 29491,
   "name": "Sourceful: Riverflow V2.5 Pro",
   "output": [
    "image"
@@ -9440,10 +10329,12 @@
   "permaslug": "sourceful/riverflow-v2.5-pro-20260605"
  },
  "sourceful/riverflow-v2.6-pro": {
+  "context": 32768,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 29491,
   "name": "Sourceful: Riverflow V2.6 Pro",
   "output": [
    "image"
@@ -9492,12 +10383,14 @@
   "permaslug": "stepfun/step-3.5-flash"
  },
  "stepfun/step-3.7-flash": {
+  "context": 256000,
   "hf": "stepfun-ai/Step-3.7-Flash",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 230400,
   "name": "StepFun: Step 3.7 Flash",
   "output": [
    "text"
@@ -9510,12 +10403,14 @@
   }
  },
  "stepfun/step-5": {
+  "context": 1048576,
   "hf": "stepfun-ai/Step-5",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 64000,
   "name": "StepFun: Step 5",
   "output": [
    "text"
@@ -9598,10 +10493,12 @@
   "permaslug": "tencent/hunyuan-a13b-instruct"
  },
  "tencent/hy-image-v3.5-preview": {
+  "context": 100000,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 90000,
   "name": "Tencent: Hy Image 3.5 Preview",
   "output": [
    "image"
@@ -9609,10 +10506,12 @@
   "permaslug": "tencent/hy-image-v3.5-preview-20260922"
  },
  "tencent/hy-mt2-1.8b": {
+  "context": 8192,
   "hf": "tencent/Hy-MT2-1.8B",
   "input": [
    "text"
   ],
+  "max_output": 4096,
   "name": "Tencent: Hy-MT2-1.8B",
   "output": [
    "text"
@@ -9624,10 +10523,12 @@
   }
  },
  "tencent/hy-mt2-30b-a3b": {
+  "context": 8192,
   "hf": "tencent/Hy-MT2-30B-A3B",
   "input": [
    "text"
   ],
+  "max_output": 4096,
   "name": "Tencent: Hy-MT2-30B-A3B",
   "output": [
    "text"
@@ -9639,10 +10540,12 @@
   }
  },
  "tencent/hy-mt2-7b": {
+  "context": 8192,
   "hf": "tencent/Hy-MT2-7B",
   "input": [
    "text"
   ],
+  "max_output": 4096,
   "name": "Tencent: Hy-MT2-7B",
   "output": [
    "text"
@@ -9654,9 +10557,11 @@
   }
  },
  "tencent/hy-world-2.1-panorama": {
+  "context": 4096,
   "input": [
    "text"
   ],
+  "max_output": 3686,
   "name": "Tencent: HY-World 2.1 Panorama",
   "output": [
    "image"
@@ -9693,11 +10598,13 @@
   "permaslug": "tencent/hy3-preview-20260421"
  },
  "tencent/hy4": {
+  "context": 1048576,
   "hf": "tencent/Hy4",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 65536,
   "name": "Tencent: Hy4",
   "output": [
    "text"
@@ -9710,11 +10617,13 @@
   }
  },
  "tencent/hy4-flash": {
+  "context": 1048576,
   "hf": "tencent/Hy4-flash",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 65536,
   "name": "Tencent: Hy4 flash",
   "output": [
    "text"
@@ -9744,10 +10653,12 @@
   }
  },
  "thedrummer/cydonia-24b-v4.1": {
+  "context": 131072,
   "hf": "thedrummer/cydonia-24b-v4.1",
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "TheDrummer: Cydonia 24B V4.1",
   "output": [
    "text"
@@ -9760,10 +10671,12 @@
   }
  },
  "thedrummer/skyfall-36b-v2": {
+  "context": 32768,
   "hf": "TheDrummer/Skyfall-36B-v2",
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "TheDrummer: Skyfall 36B V2",
   "output": [
    "text"
@@ -9776,10 +10689,12 @@
   }
  },
  "thedrummer/unslopnemo-12b": {
+  "context": 1024000,
   "hf": "TheDrummer/UnslopNemo-12B-v4.1",
   "input": [
    "text"
   ],
+  "max_output": 819200,
   "name": "TheDrummer: UnslopNemo 12B",
   "output": [
    "text"
@@ -9791,10 +10706,12 @@
   }
  },
  "thenlper/gte-base": {
+  "context": 512,
   "hf": "thenlper/gte-base",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Thenlper: GTE-Base",
   "output": [
    "embeddings"
@@ -9806,10 +10723,12 @@
   }
  },
  "thenlper/gte-large": {
+  "context": 512,
   "hf": "thenlper/gte-large",
   "input": [
    "text"
   ],
+  "max_output": 460,
   "name": "Thenlper: GTE-Large",
   "output": [
    "embeddings"
@@ -9821,12 +10740,14 @@
   }
  },
  "thinkingmachines/inkling": {
+  "context": 1048576,
   "hf": "thinkingmachines/Inkling",
   "input": [
    "audio",
    "image",
    "text"
   ],
+  "max_output": 262144,
   "name": "Thinking Machines: Inkling",
   "output": [
    "text"
@@ -9839,11 +10760,13 @@
   }
  },
  "thinkingmachines/inkling-2-mini": {
+  "context": 1048576,
   "hf": "thinkingmachines/Inkling-2-Mini",
   "input": [
    "image",
    "text"
   ],
+  "max_output": 65536,
   "name": "Thinking Machines: Inkling 2 Mini",
   "output": [
    "text"
@@ -9856,6 +10779,7 @@
   }
  },
  "thinkingmachines/inkling-2-small": {
+  "context": 1048576,
   "formerly": [
    "thinkingmachines/inkling-2-small:free"
   ],
@@ -9864,6 +10788,7 @@
    "image",
    "text"
   ],
+  "max_output": 943718,
   "name": "Thinking Machines: Inkling 2 Small",
   "output": [
    "text"
@@ -9876,12 +10801,14 @@
   }
  },
  "thinkingmachines/inkling-small": {
+  "context": 524288,
   "hf": "thinkingmachines/Inkling-Small",
   "input": [
    "audio",
    "image",
    "text"
   ],
+  "max_output": 262144,
   "name": "Thinking Machines: Inkling Small",
   "output": [
    "text"
@@ -9894,10 +10821,12 @@
   }
  },
  "tngtech/deepseek-r1t2-chimera": {
+  "context": 131072,
   "hf": "tngtech/DeepSeek-TNG-R1T2-Chimera",
   "input": [
    "text"
   ],
+  "max_output": 32768,
   "name": "TNG: DeepSeek R1T2 Chimera",
   "output": [
    "text"
@@ -9910,10 +10839,12 @@
   }
  },
  "togethercomputer/tev1-4b-experimental": {
+  "context": 32768,
   "hf": "togethercomputer/Tev1-4B-experimental",
   "input": [
    "text"
   ],
+  "max_output": 8,
   "name": "Together: Tev1 4B Experimental",
   "output": [
    "decisions"
@@ -9925,10 +10856,12 @@
   }
  },
  "typesafe/jev-1.13": {
+  "context": 262144,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "TypeSafe: Jev 1.13",
   "output": [
    "decisions"
@@ -9940,10 +10873,12 @@
   }
  },
  "typesafe/jev-1.14": {
+  "context": 262144,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "TypeSafe: Jev 1.14",
   "output": [
    "decisions"
@@ -9955,10 +10890,12 @@
   }
  },
  "typesafe/jev-1.16": {
+  "context": 262144,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 235929,
   "name": "TypeSafe: Jev 1.16",
   "output": [
    "decisions"
@@ -10023,9 +10960,11 @@
   }
  },
  "upstage/solar-decide": {
+  "context": 524288,
   "input": [
    "text"
   ],
+  "max_output": 471859,
   "name": "Upstage: Solar Decide",
   "output": [
    "decisions"
@@ -10038,9 +10977,11 @@
   }
  },
  "upstage/solar-decide-flash": {
+  "context": 524288,
   "input": [
    "text"
   ],
+  "max_output": 471859,
   "name": "Upstage: Solar Decide Flash",
   "output": [
    "decisions"
@@ -10053,9 +10994,11 @@
   }
  },
  "upstage/solar-mini-4-5": {
+  "context": 524288,
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Upstage: Solar Mini 4.5",
   "output": [
    "text"
@@ -10084,9 +11027,11 @@
   }
  },
  "upstage/solar-pro-4-contributor": {
+  "context": 524288,
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Upstage: Solar Pro 4 Contributor",
   "output": [
    "text"
@@ -10099,9 +11044,11 @@
   }
  },
  "upstage/solar-pro4": {
+  "context": 524288,
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Upstage: Solar Pro 4",
   "output": [
    "text"
@@ -10114,9 +11061,11 @@
   }
  },
  "writer/palmyra-x5": {
+  "context": 1040000,
   "input": [
    "text"
   ],
+  "max_output": 8192,
   "name": "Writer: Palmyra X5",
   "output": [
    "text"
@@ -10128,11 +11077,13 @@
   }
  },
  "x-ai/grok-4.20": {
+  "context": 2000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 1800000,
   "name": "SpaceXSI: Grok 4.20",
   "output": [
    "text"
@@ -10145,11 +11096,13 @@
   }
  },
  "x-ai/grok-4.20-multi-agent": {
+  "context": 2000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 1800000,
   "name": "SpaceXSI: Grok 4.20 Multi-Agent",
   "output": [
    "text"
@@ -10162,11 +11115,13 @@
   }
  },
  "x-ai/grok-4.3": {
+  "context": 1000000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 900000,
   "name": "SpaceXSI: Grok 4.3",
   "output": [
    "text"
@@ -10179,11 +11134,13 @@
   }
  },
  "x-ai/grok-4.5": {
+  "context": 500000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 450000,
   "name": "SpaceXSI: Grok 4.5",
   "output": [
    "text"
@@ -10196,11 +11153,13 @@
   }
  },
  "x-ai/grok-4.6": {
+  "context": 500000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 450000,
   "name": "SpaceXSI: Grok 4.6",
   "output": [
    "text"
@@ -10213,11 +11172,13 @@
   }
  },
  "x-ai/grok-4.7": {
+  "context": 500000,
   "input": [
    "file",
    "image",
    "text"
   ],
+  "max_output": 450000,
   "name": "SpaceXSI: Grok 4.7",
   "output": [
    "text"
@@ -10243,10 +11204,12 @@
   "permaslug": "x-ai/grok-build-0.1-20260520"
  },
  "x-ai/grok-imagine-image-2.0": {
+  "context": 65536,
   "input": [
    "image",
    "text"
   ],
+  "max_output": 58982,
   "name": "xAI: Grok Imagine Image 2.0",
   "output": [
    "image"
@@ -10313,9 +11276,11 @@
   }
  },
  "x-ai/grok-voice-tts-1.0": {
+  "context": 15000,
   "input": [
    "text"
   ],
+  "max_output": 13500,
   "name": "SpaceXSI: Grok Voice TTS 1.0",
   "output": [
    "speech"
@@ -10354,6 +11319,7 @@
   "permaslug": "xiaomi/mimo-v2.5-pro-20260422"
  },
  "xiaomi/mimo-v2.6-flash": {
+  "context": 1048576,
   "hf": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
   "input": [
    "audio",
@@ -10361,6 +11327,7 @@
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Xiaomi: MiMo-V2.6-Flash",
   "output": [
    "text"
@@ -10373,6 +11340,7 @@
   }
  },
  "xiaomi/mimo-v2.6-flash-mopd": {
+  "context": 1048576,
   "hf": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
   "input": [
    "audio",
@@ -10380,6 +11348,7 @@
    "text",
    "video"
   ],
+  "max_output": 32768,
   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
   "output": [
    "text"
@@ -10392,6 +11361,7 @@
   }
  },
  "xiaomi/mimo-v2.6-pro": {
+  "context": 1048576,
   "hf": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
   "input": [
    "audio",
@@ -10399,6 +11369,7 @@
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Xiaomi: MiMo-V2.6-Pro",
   "output": [
    "text"
@@ -10411,12 +11382,14 @@
   }
  },
  "xiaomi/mimo-v2.6-pro-ultraspeed": {
+  "context": 1048576,
   "input": [
    "audio",
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
   "output": [
    "text"
@@ -10446,10 +11419,12 @@
   }
  },
  "z-ai/glm-4.5-air": {
+  "context": 131072,
   "hf": "zai-org/GLM-4.5-Air",
   "input": [
    "text"
   ],
+  "max_output": 98304,
   "name": "Z.ai: GLM 4.5 Air",
   "output": [
    "text"
@@ -10480,10 +11455,12 @@
   }
  },
  "z-ai/glm-4.6": {
+  "context": 202752,
   "hf": "zai-org/GLM-4.6",
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Z.ai: GLM 4.6",
   "output": [
    "text"
@@ -10496,12 +11473,14 @@
   }
  },
  "z-ai/glm-4.6v": {
+  "context": 131072,
   "hf": "zai-org/GLM-4.6V",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 32768,
   "name": "Z.ai: GLM 4.6V",
   "output": [
    "text"
@@ -10514,10 +11493,12 @@
   }
  },
  "z-ai/glm-4.7": {
+  "context": 202752,
   "hf": "zai-org/GLM-4.7",
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Z.ai: GLM 4.7",
   "output": [
    "text"
@@ -10530,10 +11511,12 @@
   }
  },
  "z-ai/glm-4.7-flash": {
+  "context": 131072,
   "hf": "zai-org/GLM-4.7-Flash",
   "input": [
    "text"
   ],
+  "max_output": 117964,
   "name": "Z.ai: GLM 4.7 Flash",
   "output": [
    "text"
@@ -10545,10 +11528,12 @@
   }
  },
  "z-ai/glm-5": {
+  "context": 204800,
   "hf": "zai-org/GLM-5",
   "input": [
    "text"
   ],
+  "max_output": 128000,
   "name": "Z.ai: GLM 5",
   "output": [
    "text"
@@ -10577,10 +11562,12 @@
   }
  },
  "z-ai/glm-5.1": {
+  "context": 204800,
   "hf": "zai-org/GLM-5.1",
   "input": [
    "text"
   ],
+  "max_output": 65535,
   "name": "Z.ai: GLM 5.1",
   "output": [
    "text"
@@ -10593,10 +11580,12 @@
   }
  },
  "z-ai/glm-5.2": {
+  "context": 1048576,
   "hf": "zai-org/GLM-5.2",
   "input": [
    "text"
   ],
+  "max_output": 943718,
   "name": "Z.ai: GLM 5.2",
   "output": [
    "text"
@@ -10609,10 +11598,12 @@
   }
  },
  "z-ai/glm-5.3": {
+  "context": 1048576,
   "hf": "zai-org/GLM-5.3",
   "input": [
    "text"
   ],
+  "max_output": 943718,
   "name": "Z.ai: GLM 5.3",
   "output": [
    "text"
@@ -10625,12 +11616,14 @@
   }
  },
  "z-ai/glm-5.3-flash": {
+  "context": 1048576,
   "hf": "zai-org/GLM-5.3-Flash",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Z.ai: GLM 5.3 Flash",
   "output": [
    "text"
@@ -10643,11 +11636,13 @@
   }
  },
  "z-ai/glm-5.3-flashx": {
+  "context": 1048576,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Z.ai: GLM 5.3 FlashX",
   "output": [
    "text"
@@ -10660,11 +11655,13 @@
   }
  },
  "z-ai/glm-5.3-flashx-legal": {
+  "context": 1048576,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Z.ai: GLM 5.3 FlashX Legal",
   "output": [
    "text"
@@ -10677,9 +11674,11 @@
   }
  },
  "z-ai/glm-5.3-prime": {
+  "context": 1000000,
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Z.ai: GLM 5.3 Prime",
   "output": [
    "text"
@@ -10692,12 +11691,14 @@
   }
  },
  "z-ai/glm-5.4": {
+  "context": 1048576,
   "hf": "zai-org/GLM-5.4",
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 943718,
   "name": "Z.ai: GLM 5.4",
   "output": [
    "text"
@@ -10710,11 +11711,13 @@
   }
  },
  "z-ai/glm-5v-turbo": {
+  "context": 202752,
   "input": [
    "image",
    "text",
    "video"
   ],
+  "max_output": 131072,
   "name": "Z.ai: GLM 5V Turbo",
   "output": [
    "text"

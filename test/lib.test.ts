@@ -9,6 +9,7 @@ import { catalogDates, formatServed, mainIds, merge, readServedText, undatedAlia
 import { mapEntries } from '../sync/hosts.ts'
 import type { Source } from '../lib/paths.ts'
 import { resellers } from '../lib/resellers.ts'
+import { listedLimits, mergeLimits } from '../lib/limits.ts'
 
 test('short names and the registry', () => {
   assert.equal(shortName('moonshotai/Kimi-K3'), 'kimi-k3')
@@ -486,4 +487,14 @@ test('resellers: closed-weight models from two labs, or declared', () => {
     ['router', ['deepseek/open-x']],
   ])
   assert.deepEqual([...resellers(hosts, catalog, (h) => h === 'router')].sort(), ['gateway', 'router'])
+})
+
+test('limits: a host list entry, and sources merged field by field', () => {
+  assert.deepEqual(listedLimits({ id: 'a', context_length: 131072, max_output_tokens: '8192' }), { context: 131072, max_output: 8192 })
+  assert.deepEqual(listedLimits({ id: 'b', top_provider: { context_length: 65536, max_completion_tokens: null } }), { context: 65536 })
+  assert.deepEqual(listedLimits({ id: 'c', model_spec: { availableContextTokens: 32768 } }), { context: 32768 })
+  assert.equal(listedLimits({ id: 'd', context_length: 0, max_tokens: 'lots' }), undefined)
+  const of = mergeLimits([{ h: { x: { max_output: 4096 } } }, { h: { x: { context: 8192, max_output: 2048 } } }])
+  assert.deepEqual(of('h', 'x'), { context: 8192, max_output: 4096 })
+  assert.equal(of('h', 'y'), undefined)
 })

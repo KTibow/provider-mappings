@@ -21,6 +21,7 @@ import { PRICES_FILE, readEndpointPrices, writeClaims, writeReport, writeState, 
 import { encode, modalities, type Claims, type Modalities } from '../lib/modalities.ts'
 import { addRowEvidence, loadHostFiles } from '../lib/store.ts'
 import { resellers } from '../lib/resellers.ts'
+import { limits, writeLimits, type Limits, type LimitsFile } from '../lib/limits.ts'
 import hostConfig from './host-config.ts'
 
 /** A run that would remove more than this share of rows writes nothing. */
@@ -47,6 +48,7 @@ interface MdModel {
   cost?: { input?: unknown; output?: unknown; cache_read?: unknown; cache_write?: unknown }
   provider?: { api?: string }
   modalities?: { input?: unknown; output?: unknown }
+  limit?: { context?: unknown; output?: unknown }
 }
 interface MdProvider {
   id: string
@@ -99,6 +101,7 @@ async function main() {
   const priced = new Map<string, Price>()
   /** host\0id -> what the provider that wrote the row says the id takes and returns. */
   const claimed = new Map<string, Modalities>()
+  const limited = new Map<string, Limits>()
   const conflicts = new Map<string, Conflict>()
   const skipped = new Map<string, string>()
 
@@ -177,6 +180,7 @@ async function main() {
       const row: Row = { ...settled, ...(isFree(nativeId) ? { free: true as const } : {}), ...(mode ? { mode } : {}) }
       const price = row.pin === 'pinned' && !row.free && !row.mode ? toPrice(m.cost) : undefined
       const claim = modalities(m.modalities?.input, m.modalities?.output)
+      const lim = limits(m.limit?.context, m.limit?.output)
       if (!next.has(host)) next.set(host, emptyRows())
       const f = next.get(host)!
       const k = `${host}\0${nativeId}`
@@ -191,6 +195,7 @@ async function main() {
           owner.set(k, { provider: pid, declared })
           price ? priced.set(k, price) : priced.delete(k)
           claim ? claimed.set(k, claim) : claimed.delete(k)
+          lim ? limited.set(k, lim) : limited.delete(k)
         } else c.others.push({ source: 'modelsdev', model, note: pid })
         conflicts.set(k, c)
         continue
@@ -200,6 +205,7 @@ async function main() {
         owner.set(k, { provider: pid, declared })
         if (price) priced.set(k, price)
         if (claim) claimed.set(k, claim)
+        if (lim) limited.set(k, lim)
       }
     }
   }
@@ -262,6 +268,12 @@ async function main() {
     ;(claims[model] ??= {})[host] = encode(claim)
   }
   writeClaims('modelsdev', claims)
+  const lims: LimitsFile = {}
+  for (const [k, l] of limited) {
+    const [host, id] = k.split('\0') as [string, string]
+    ;(lims[host] ??= {})[id] = l
+  }
+  writeLimits('modelsdev', lims)
 
   // Only move the lock when the content changed, so an unchanged upstream makes no commit.
   const lock = readLock()
