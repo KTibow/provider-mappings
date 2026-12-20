@@ -108,6 +108,7 @@
   table.ids .num { text-align: right; white-space: nowrap; padding-right: 8px; }
   .id { font-family: var(--mono); font-size: 12.5px; border: 0; background: none; padding: 0; margin: 0; text-align: left; cursor: copy; overflow-wrap: anywhere; white-space: normal; display: inline; }
   .id:hover { color: var(--accent); }
+  .charges { font-size: 12px; line-height: 1.5; }
   .q { font-family: var(--mono); font-size: 11px; color: var(--faint); margin-left: 8px; }
   .also { display: flex; flex-wrap: wrap; gap: 4px 5px; align-items: baseline; padding-top: 1px; }
   .also .g { font-size: 11px; color: var(--faint); margin: 0 1px 0 6px; }
@@ -238,9 +239,9 @@ function chargesNote(charges) {
   const label = [...by].map(([u, cs]) => {
     const v = cs.map((c) => c.usd), lo = Math.min(...v), hi = Math.max(...v)
     return (cs.every((c) => c.minimum) ? 'from ' : '') + usd(lo) + (hi > lo ? '–' + usd(hi).slice(1) : '') + '/' + UNIT_LABEL[u]
-  }).join(' · ')
+  })
   const line = (c) => `${usd(c.usd)}/${UNIT_LABEL[c.unit]}${c.when ? ' when ' + Object.entries(c.when).map(([k, v]) => `${k}=${v}`).join(', ') : ''}${c.included ? `, first ${c.included} free` : ''}${c.minimum ? ' (at least)' : ''}${c.maximum ? ' (at most)' : ''}`
-  return el('span', { class: 'q', title: 'What the host charges, in USD (from its own list or OpenRouter)\n' + charges.map(line).join('\n') }, label)
+  return el('div', { class: 'charges', title: 'What the host charges, in USD (from its own list or OpenRouter)\n' + charges.map(line).join('\n') }, label.map((l) => el('div', {}, l)))
 }
 const idButton = (native) => el('button', { class: 'id', title: 'Copy', onclick: () => copy(native) }, marked(native))
 
@@ -369,11 +370,10 @@ function idsTable(groups, heads, lead, tail) {
     return el('tr', {}, lead(key, s),
       el('td', {}, idButton(p.native),
         p.quant ? el('span', { class: 'q', title: 'Quantization' }, p.quant) : null,
-        chargesNote(p.charges),
         p.free ? el('span', { class: 'chip free static', title: 'This host only has the free tier of the model', style: 'margin-left:8px' }, 'free') : null,
         p.mode ? el('span', { class: 'chip mode static', title: 'This host only has the model fixed to this reasoning mode', style: 'margin-left:8px' }, p.mode + ' mode') : null,
         p.pin === 'floating' ? el('span', { class: 'chip moving static', title: p.via ? `Moving alias (${p.via}); serves this checkpoint today, may move` : 'Moving alias; the host may repoint it', style: 'margin-left:8px' }, p.via ? 'floating, today' : 'floating') : null),
-      alsoCell(s), tail?.(key))
+      alsoCell(s), tail?.(key, s))
   }))
   const total = groups.reduce((n, [, items]) => n + items.length, 0)
   return [
@@ -383,8 +383,8 @@ function idsTable(groups, heads, lead, tail) {
         total > groups.length ? el('div', { class: 'seg' }, el('button', { 'aria-pressed': String(state.full), title: 'Write every id out in full, one per line', onclick: () => { state.full = !state.full; renderMain(true) } }, 'Full ids')) : null,
         groups.length > 8 || state.find ? el('input', { type: 'search', id: 'find', placeholder: heads[3], value: state.find, 'aria-label': heads[3], oninput: (e) => { state.find = e.target.value.trim().toLowerCase(); renderMain(true); const f = $('find'); f.focus(); f.setSelectionRange(f.value.length, f.value.length) } }) : null)),
     el('table', { class: 'ids' + (state.full ? ' full' : '') },
-      el('colgroup', {}, el('col', { style: tail ? 'width:27%' : 'width:30%' }), el('col', { style: tail ? 'width:27%' : 'width:31%' }), el('col', {}), tail ? el('col', { style: 'width:118px' }) : null),
-      el('thead', {}, el('tr', {}, heads.slice(0, 3).map((h) => el('th', { scope: 'col' }, h)), tail ? el('th', { scope: 'col', class: 'num', title: heads[4] }, 'Reference') : null)), tbody),
+      el('colgroup', {}, el('col', { style: tail ? 'width:27%' : 'width:30%' }), el('col', { style: tail ? 'width:27%' : 'width:31%' }), el('col', {}), tail ? el('col', { style: 'width:150px' }) : null),
+      el('thead', {}, el('tr', {}, heads.slice(0, 3).map((h) => el('th', { scope: 'col' }, h)), tail ? el('th', { scope: 'col', class: 'num', title: heads[4] }, 'Price') : null)), tbody),
     shown.length ? null : el('div', { class: 'empty-rows' }, 'Nothing matches.'),
   ]
 }
@@ -414,8 +414,9 @@ function modelPage(m) {
         ' Measure a discount against this.')] : null,
 
     el('h2', {}, 'Served by', el('span', { class: 'n' }, rows.length ? `${plural(hosts.length, 'host')} · ${plural(rows.length, 'id')}` : 'no host yet')),
-    rows.length ? idsTable(hosts, ['Host', 'Send as model', 'Also on this host', 'Filter hosts and ids'], (host) =>
-      el('td', { class: 'who' }, el('a', { class: 'mono', href: '#h=' + encodeURIComponent(host) }, marked(host)), p?.from === 'official' && host === p.host ? el('span', { class: 'tag' }, 'maker\'s API') : null)) : null)
+    rows.length ? idsTable(hosts, ['Host', 'Send as model', 'Also on this host', 'Filter hosts and ids', 'What this host charges for the model, in USD'], (host) =>
+      el('td', { class: 'who' }, el('a', { class: 'mono', href: '#h=' + encodeURIComponent(host) }, marked(host)), p?.from === 'official' && host === p.host ? el('span', { class: 'tag' }, 'maker\'s API') : null),
+      rows.some((r) => r.charges) ? (host, s) => el('td', { class: 'num mono' }, chargesNote(s.primary.charges)) : undefined) : null)
 }
 
 function hostPage(h) {
@@ -432,10 +433,11 @@ function hostPage(h) {
       info.not_listed?.length && el('span', { title: 'Claimed by another source, but missing from the host\'s own list: often dead routes' }, `${plural(info.not_listed.length, 'id')} not in its own list`),
     ].filter(Boolean).map((x, i) => [i ? el('span', { class: 'sep' }, '·') : null, x])),
     el('h2', {}, 'Serves', el('span', { class: 'n' }, `${plural(h.models, 'model')} · ${plural(rows.length, 'id')}`)),
-    idsTable(groupBy(rows, 'model'), ['Model', 'Send as model', 'Also here', 'Filter models and ids', 'The model\'s reference price per 1M tokens, input / output'], (model, s) =>
+    idsTable(groupBy(rows, 'model'), ['Model', 'Send as model', 'Also here', 'Filter models and ids', 'What the host charges for the model in USD, or for a text model its reference price per 1M tokens, input / output'], (model, s) =>
       el('td', { class: 'who' }, el('a', { class: 'mono', href: '#m=' + encodeURIComponent(model) }, marked(model)),
         s.primary.current ? el('div', { class: 'now' }, 'serves ', el('a', { class: 'mono', href: '#m=' + encodeURIComponent(s.primary.current) }, s.primary.current), ' today') : null),
-      (model) => { const p = modelById.get(model)?.reference_price
+      (model, s) => { const p = modelById.get(model)?.reference_price
+        if (s.primary.charges) return el('td', { class: 'num mono' }, chargesNote(s.primary.charges))
         return el('td', { class: 'num mono' + (p?.from === 'official' ? '' : ' muted'), title: p ? SOURCES[p.from][0] : null }, p ? money(p.input) + ' / ' + money(p.output) : '') }))
 }
 
