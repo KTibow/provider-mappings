@@ -1940,9 +1940,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.002,
-   "input": 0.1,
-   "output": 0.4
+   "cache_read": 0.00294,
+   "input": 0.098,
+   "output": 0.294
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {
@@ -3063,8 +3063,9 @@
   ],
   "permaslug": "google/gemma-3-27b-it",
   "price": {
+   "cache_read": 0.04,
    "input": 0.08,
-   "output": 0.16
+   "output": 0.45
   }
  },
  "google/gemma-3-4b-it": {
@@ -4653,9 +4654,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -5442,9 +5443,8 @@
   ],
   "permaslug": "moonshotai/kimi-k2.5-0127",
   "price": {
-   "cache_read": 0.15,
-   "input": 0.5,
-   "output": 2.5
+   "input": 0.6,
+   "output": 3
   }
  },
  "moonshotai/kimi-k2.6": {
@@ -8359,9 +8359,9 @@
   ],
   "permaslug": "qwen/qwen3.5-35b-a3b-20260224",
   "price": {
-   "cache_read": 0.0325,
-   "input": 0.065,
-   "output": 0.75
+   "cache_read": 0.05,
+   "input": 0.15,
+   "output": 1
   }
  },
  "qwen/qwen3.5-397b-a17b": {

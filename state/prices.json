@@ -1379,11 +1379,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.0006,
+   "cache_read": 0.001,
    "host": "router.huggingface.co",
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "input": 0.019,
-   "output": 0.095
+   "input": 0.035,
+   "output": 0.22
   },
   "official": {
    "cache_read": 0.003,
@@ -2044,7 +2044,7 @@
  },
  "google/gemma-3-27b-it": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
+   "host": "api.deepinfra.com",
    "id": "google/gemma-3-27b-it",
    "input": 0.08,
    "output": 0.16
@@ -2052,10 +2052,11 @@
  },
  "google/gemma-3-4b-it": {
   "cheapest": {
-   "host": "api-gateway.merge.dev",
+   "cache_read": 0.02,
+   "host": "router.huggingface.co",
    "id": "google/gemma-3-4b-it",
    "input": 0.04,
-   "output": 0.08
+   "output": 0.05
   }
  },
  "google/gemma-4-12b-it": {
@@ -3951,11 +3952,11 @@
  },
  "openai/gpt-5.4-mini": {
   "cheapest": {
-   "cache_read": 0.0375,
-   "host": "www.xpersona.co",
+   "cache_read": 0.038625,
+   "host": "api.saygm.com",
    "id": "gpt-5.4-mini",
-   "input": 0.375,
-   "output": 4
+   "input": 0.38625,
+   "output": 2.3175
   },
   "official": {
    "cache_read": 0.075,
@@ -3967,11 +3968,11 @@
  },
  "openai/gpt-5.4-nano": {
   "cheapest": {
-   "cache_read": 0.017,
-   "host": "api.ofox.ai",
-   "id": "openai/gpt-5.4-nano",
-   "input": 0.17,
-   "output": 1.0625
+   "cache_read": 0.0103,
+   "host": "api.saygm.com",
+   "id": "gpt-5.4-nano",
+   "input": 0.103,
+   "output": 0.64375
   },
   "official": {
    "cache_read": 0.02,
@@ -4014,8 +4015,8 @@
   "cheapest": {
    "host": "api.saygm.com",
    "id": "gpt-5.5-pro",
-   "input": 27.192,
-   "output": 163.152
+   "input": 15.45,
+   "output": 92.7
   },
   "official": {
    "host": "api.openai.com",
@@ -4316,12 +4317,12 @@
  },
  "openai/gpt-6.3-astra": {
   "cheapest": {
-   "cache_read": 0.36256,
-   "cache_write": 9.064,
+   "cache_read": 0.3296,
+   "cache_write": 8.24,
    "host": "api.saygm.com",
    "id": "gpt-6.3-astra",
-   "input": 7.2512,
-   "output": 36.256
+   "input": 6.592,
+   "output": 32.96
   },
   "official": {
    "cache_read": 0.4,
@@ -5126,11 +5127,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.047,
-   "host": "nano-gpt.com",
+   "cache_read": 0.054,
+   "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.052,
-   "output": 0.076
+   "input": 0.06,
+   "output": 0.088
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5752,7 +5753,7 @@
    "host": "api.cortecs.ai",
    "id": "orion-plus-27.1",
    "input": 0.055,
-   "output": 0.332
+   "output": 0.333
   }
  },
  "substrate-ai/orion-pro": {
@@ -5761,7 +5762,7 @@
    "host": "api.cortecs.ai",
    "id": "orion-pro",
    "input": 0.147,
-   "output": 1.529
+   "output": 1.53
   }
  },
  "swiss-ai/apertus-70b": {
