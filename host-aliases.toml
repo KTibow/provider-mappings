@@ -4,6 +4,8 @@
 #   "<host sellers configure>" = ["<other hostname>", ...]
 
 "api.together.xyz" = ["api-inference.together.ai"]
+# fal's queue API takes the same model ids, as the path after the hostname.
+"fal.run" = ["queue.fal.run"]
 "ai-gateway.kilo.ai" = ["api.kilo.ai"]
 
 # Jatevo pivoted (2026-11): jatevo.ai now serves the same API and list as Oyenza.

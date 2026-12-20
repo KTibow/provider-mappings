@@ -104,7 +104,9 @@ several are joined by commas.
 ```
 
 `context` and `max_output` are what the maker's own API says (the row that
-`official` prices), else OpenRouter's numbers for the model. Max output is often
+`official` prices), else OpenRouter's numbers for the model, else, for a model
+that returns no media, what most hosts that serve it say (each host once; the
+max output only from hosts that state that context; the smaller on a tie). Max output is often
 a number the host picked, sometimes its whole context, but it is what requests
 are capped at. Each host's own are on its rows.
 

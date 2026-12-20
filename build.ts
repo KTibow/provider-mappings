@@ -22,7 +22,7 @@ import { allClaims, readLists, readPrices, readReports, readState, type Conflict
 import { decode, modalities, operationModalities, vote, type Modalities } from './lib/modalities.ts'
 import hostConfig from './sync/host-config.ts'
 import { resellers } from './lib/resellers.ts'
-import { mergeLimits, readLimits, type Limits } from './lib/limits.ts'
+import { mergeLimits, readLimits, voteLimits, type Limits } from './lib/limits.ts'
 import { catalogDates, loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
 
 export interface BuildOutput {
@@ -181,6 +181,17 @@ export function build(files: HostFiles): BuildOutput {
     if (!op) return voted
     return { input: [...new Set([...op.input, ...(voted?.input ?? [])])].sort(), output: op.output }
   }
+  // Each host's limits for each model it serves, for models whose maker's API and
+  // OpenRouter state none.
+  const hostLimits = new Map<string, Map<string, Limits>>()
+  for (const [host, m] of Object.entries(modelHosts))
+    for (const [id, r] of Object.entries(m)) {
+      const l = limitsOf(host, id)
+      if (!l) continue
+      if (!hostLimits.has(r.model)) hostLimits.set(r.model, new Map())
+      const per = hostLimits.get(r.model)!
+      per.set(host, { ...l, ...per.get(host) })
+    }
   const models: Record<string, ModelEntry> = {}
   const surplusLegacy: Record<string, string> = {}
   // "ByteDance: Seedance 2.0 (image-to-video)": a variant is named after its model.
@@ -216,8 +227,10 @@ export function build(files: HostFiles): BuildOutput {
       else if (p?.cheapest) e.reference_price = { ...p.cheapest, from: 'cheapest' }
     }
     const own = p?.official && limitsOf(p.official.host, p.official.id)
-    const context = own?.context ?? c?.context
-    const maxOutput = own?.max_output ?? c?.max_output
+    const media = io?.output.some((o) => ['image', 'video', 'audio'].includes(o))
+    const voted = media ? undefined : voteLimits([...(hostLimits.get(id)?.values() ?? [])])
+    const context = own?.context ?? c?.context ?? voted?.context
+    const maxOutput = own?.max_output ?? c?.max_output ?? voted?.max_output
     if (context) e.context = context
     if (maxOutput) e.max_output = maxOutput
     // Every catalog id that is this model.

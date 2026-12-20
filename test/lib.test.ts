@@ -9,7 +9,7 @@ import { catalogDates, formatServed, mainIds, merge, readServedText, undatedAlia
 import { mapEntries } from '../sync/hosts.ts'
 import type { Source } from '../lib/paths.ts'
 import { resellers } from '../lib/resellers.ts'
-import { listedLimits, mergeLimits } from '../lib/limits.ts'
+import { listedLimits, mergeLimits, voteLimits } from '../lib/limits.ts'
 
 test('short names and the registry', () => {
   assert.equal(shortName('moonshotai/Kimi-K3'), 'kimi-k3')
@@ -497,4 +497,12 @@ test('limits: a host list entry, and sources merged field by field', () => {
   const of = mergeLimits([{ h: { x: { max_output: 4096 } } }, { h: { x: { context: 8192, max_output: 2048 } } }])
   assert.deepEqual(of('h', 'x'), { context: 8192, max_output: 4096 })
   assert.equal(of('h', 'y'), undefined)
+})
+
+test('limits: what most hosts say, max output from the hosts that agree on context', () => {
+  const big = { context: 1048576, max_output: 943718 }
+  const small = { context: 262144, max_output: 81920 }
+  assert.deepEqual(voteLimits([big, big, small, small, { context: 262144 }]), small)
+  assert.deepEqual(voteLimits([{ context: 32768 }, { context: 60000, max_output: 60000 }]), { context: 32768 })
+  assert.equal(voteLimits([]), undefined)
 })

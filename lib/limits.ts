@@ -66,3 +66,21 @@ export function mergeLimits(files: LimitsFile[]): (host: string, id: string) => 
     return out
   }
 }
+
+/**
+ * What most hosts say, each host once: the context the most hosts state, then
+ * the max output the most of those hosts state (a host that states another
+ * context, or none, is describing another build). The smaller value wins a tie: a request
+ * that fits it fits on more of those hosts.
+ */
+export function voteLimits(claims: Limits[]): Limits | undefined {
+  const pick = (vs: (number | undefined)[]) => {
+    const count = new Map<number, number>()
+    for (const v of vs) if (v) count.set(v, (count.get(v) ?? 0) + 1)
+    let best: number | undefined
+    for (const [v, n] of count) if (best === undefined || n > count.get(best)! || (n === count.get(best) && v < best)) best = v
+    return best
+  }
+  const context = pick(claims.map((c) => c.context))
+  return limits(context, pick(claims.filter((c) => c.context === context).map((c) => c.max_output)))
+}
