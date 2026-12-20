@@ -11,16 +11,56 @@ pin = "pinned"
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
+["ag/gemini-4-neon"]
+model = "google/gemini-4-neon"
+pin = "pinned"
+
 ["ag/gemini-helium"]
 model = "google/gemini-helium"
+pin = "pinned"
+
+["ali/deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
+pin = "pinned"
+
+["ali/deepseek-v4-pro-0813"]
+model = "deepseek/deepseek-v4-pro-0813"
+pin = "pinned"
+
+["ali/deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["ali/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["ali/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["ali/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["ali/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
 ["ali/glm-5.4"]
 model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["ali/kimi-k2.7-code"]
+model = "moonshotai/kimi-k2.7-code"
+pin = "pinned"
+
+["ali/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["ali/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["ali/qwen3.8-2.4t-a95b"]
@@ -29,6 +69,22 @@ pin = "pinned"
 
 ["ali/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["ali/qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["ali/qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+
+["ali/qwen3.8-max-0902"]
+model = "qwen/qwen3.8-max-0902"
+pin = "pinned"
+
+["ali/qwen3.8-omni-flash"]
+model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
 ["ali/qwen4-max"]
@@ -734,10 +790,6 @@ pin = "pinned"
 
 ["cmc/zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
-pin = "pinned"
-
-["cp/zai/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["cx/gpt-5.6-luna"]

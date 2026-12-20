@@ -37,14 +37,6 @@
   "inference.hetzner.com": "text>text",
   "nano-gpt.com": "text>text"
  },
- "alibaba/happyhorse-1.1:image-to-video": {
-  "token-plan.maas.qianwenaiapi.com": "image,text>video",
-  "token-plan.maas.qwencloudapi.com": "image,text>video"
- },
- "alibaba/happyhorse-1.1:reference-to-video": {
-  "token-plan.maas.qianwenaiapi.com": "image,text>video",
-  "token-plan.maas.qwencloudapi.com": "image,text>video"
- },
  "alibaba/qwen-flash": {
   "api-gateway.merge.dev": "text>text",
   "api.concentrate.ai": "file,text>text",
@@ -258,7 +250,7 @@
   "api.ofox.ai": "image,text,video>text",
   "api.qnaigc.com": "image,text,video>text",
   "ark.ap-southeast.bytepluses.com": "image,text,video>text",
-  "nano-gpt.com": "text>text",
+  "nano-gpt.com": "image,text>text",
   "router.requesty.ai": "image,text,video>text",
   "zenmux.ai": "image,text,video>text"
  },
@@ -276,12 +268,12 @@
   "zenmux.ai": "image,text,video>text"
  },
  "bytedance-seed/seed-2.1-lite": {
-  "ark.cn-beijing.volces.com": "audio,image,text,video>text"
+  "ark.cn-beijing.volces.com": "audio,file,image,text,video>text"
  },
  "bytedance-seed/seed-2.1-pro": {
   "adzukiai.com": "image,text,video>text",
   "api.ofox.ai": "image,text,video>text",
-  "ark.cn-beijing.volces.com": "image,text,video>text"
+  "ark.cn-beijing.volces.com": "file,image,text,video>text"
  },
  "bytedance-seed/seed-2.2-turbo": {
   "ark.cn-beijing.volces.com": "audio,file,image,text,video>text"
@@ -656,7 +648,7 @@
   "api.novita.ai": "text>text"
  },
  "mindlab/macaron-v1.1-venti": {
-  "dashscope-intl.aliyuncs.com": "text>text"
+  "dashscope-intl.aliyuncs.com": "image,text>text"
  },
  "minimax/MiniMax-H3": {
   "ai-gateway.vercel.sh": "image,text>video"
@@ -1256,7 +1248,7 @@
   "opencode.ai": "text>text"
  },
  "xiaomi/mimo-v2.6-flash-uncensored": {
-  "nano-gpt.com": "text>text"
+  "nano-gpt.com": "image,text>text"
  },
  "xiaomi/mimo-v2.6-pro-mopd": {
   "api.neuralwatt.com": "audio,image,text>text"
@@ -1297,7 +1289,7 @@
   "api.abliteratedllm.dev": "image,text>text",
   "api.entrim.ai": "image,text,video>text",
   "api.refuseless.com": "image,text>text",
-  "api.unrestricted.sh": "text>text",
+  "api.unrestricted.sh": "image,text>text",
   "api.venice.ai": "image,text>text",
   "llm.chutes.ai": "text>text",
   "nano-gpt.com": "image,text>text",

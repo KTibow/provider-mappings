@@ -1151,6 +1151,7 @@ pin = "pinned"
 ["runway-gen4-turbo"]
 model = "runway/gen-4-turbo"
 pin = "pinned"
+operation = "image-to-video"
 
 ["seed-2-1-turbo"]
 model = "bytedance-seed/seed-2-1-turbo"

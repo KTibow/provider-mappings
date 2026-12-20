@@ -820,6 +820,10 @@ pin = "pinned"
 model = "anthropic/claude-fable-5.2"
 pin = "pinned"
 
+["local/claude-haiku-4.5"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
 ["local/claude-haiku-5.5"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"

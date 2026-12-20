@@ -46,7 +46,7 @@
   "gemini-3.8-flash-lite-tts": {"context":32768,"max_output":16384},
   "gemini-3.8-flash-tts": {"context":32768,"max_output":16384},
   "gemini-4-argon": {"context":1048576,"max_output":1048576},
-  "gemini-4-carbon": {"context":1048576,"max_output":65536},
+  "gemini-4-carbon": {"context":1048576,"max_output":1048576},
   "gemini-4-hydrogen": {"context":1048576,"max_output":1048576},
   "gemini-4-neon": {"context":1048576,"max_output":1048576},
   "gemini-decision-2": {"context":262144},

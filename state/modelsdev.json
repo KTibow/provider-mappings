@@ -664,6 +664,10 @@
     "api.trustedtokens.eu": [
       "auto"
     ],
+    "api.unrestricted.sh": [
+      "deepseek-v4.1-flash-1214-uncensored",
+      "qwen4-35b-a3b-uncensored"
+    ],
     "api.venice.ai": [
       "abliteration-abliterated-model-large-flash-v2",
       "claude-opus-5-5-fast",

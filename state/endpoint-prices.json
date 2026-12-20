@@ -3070,11 +3070,11 @@
  ],
  "qwen/qwen3.5-9b": [
   {
-   "cache_read": 0.064,
+   "cache_read": 0.067,
    "host": "api.pinference.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.071,
-   "output": 0.105
+   "input": 0.075,
+   "output": 0.11
   }
  ],
  "qwen/qwen3.5-flash-02-23": [

@@ -6,3 +6,7 @@
 ["gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
+
+["qwen3.5:9b"]
+model = "qwen/qwen3.5-9b"
+pin = "pinned"

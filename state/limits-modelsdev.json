@@ -3309,15 +3309,10 @@
   "kimi-for-coding-highspeed": {"context":262144,"max_output":32768}
  },
  "api.kitani.ai": {
-  "deepseek/deepseek-v4-pro-0813": {"context":1000000,"max_output":384000},
-  "deepseek/deepseek-v4.1-flash-1017": {"context":1000000,"max_output":384000},
-  "deepseek/deepseek-v4.1-flash-1017-thinking": {"context":1000000,"max_output":384000},
   "google/gemma-4-12b-it": {"context":8192,"max_output":4096},
   "meta-llama/llama-3.1-8b-instruct": {"context":8192,"max_output":4096},
   "mistralai/ministral-8b-2512": {"context":8192,"max_output":4096},
-  "mistralai/mistral-nemo-instruct-2407": {"context":8192,"max_output":4096},
-  "z-ai/glm-5.3": {"context":1000000,"max_output":131072},
-  "z-ai/glm-5.3-flash": {"context":1000000,"max_output":131072}
+  "mistralai/mistral-nemo-instruct-2407": {"context":8192,"max_output":4096}
  },
  "api.klavo.ru": {
   "deepseek/deepseek-v4-flash-0731": {"context":1048576,"max_output":128000},
@@ -5745,6 +5740,7 @@
   "step-3.7-flash:free": {"context":256000,"max_output":256000}
  },
  "api.unrestricted.sh": {
+  "deepseek-v4.1-flash-1017": {"context":1048576,"max_output":65536},
   "deepseek-v4.1-flash-uncensored": {"context":1048576,"max_output":65536},
   "glm-5.3-flash-uncensored": {"context":1048576,"max_output":32768},
   "qwen3.8-27b-uncensored": {"context":262144,"max_output":32768}
@@ -8461,9 +8457,10 @@
   "GLM-5.2": {"context":1048576,"max_output":131072},
   "GLM-5.3": {"context":1048576,"max_output":131072},
   "GLM-5.3-Flash": {"context":1048576,"max_output":196608},
-  "Kimi-K3": {"context":1048576,"max_output":1048576},
-  "Kimi-K3.1-Pro": {"context":1048576,"max_output":1048576},
-  "Qwen3.8-27B": {"context":262144,"max_output":131072}
+  "Kimi-K3": {"context":1048576,"max_output":131072},
+  "Kimi-K3.1-Pro": {"context":770000,"max_output":131072},
+  "Kimi-K3.1-Pro-US": {"context":770000,"max_output":131072},
+  "Qwen3.8-27B": {"context":262144,"max_output":120000}
  },
  "proxystacks.com": {
   "claude-fable-5": {"context":1000000,"max_output":128000},
