@@ -519,10 +519,6 @@ pin = "pinned"
 model = "z-ai/glm-5"
 pin = "pinned"
 
-["glm-5-turbo"]
-model = "z-ai/glm-5-turbo"
-pin = "pinned"
-
 ["glm-5.1"]
 model = "z-ai/glm-5.1"
 pin = "pinned"
@@ -587,11 +583,11 @@ pin = "floating"
 model = "openai/gpt-4.1"
 pin = "pinned"
 
-["gpt-4.1-2025-04-14"]
-model = "openai/gpt-4.1"
+["gpt-4.1-mini"]
+model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
-["gpt-4.1-mini"]
+["gpt-4.1-mini-2025-04-14"]
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 

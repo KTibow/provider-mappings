@@ -178,14 +178,6 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["inclusionAI/Ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
-["inclusionAI/Ling-3.0-flash-VL"]
-model = "inclusionai/ling-3.0-flash-vl"
-pin = "pinned"
-
 ["inclusionAI/Ling-3.2-flash"]
 model = "inclusionai/ling-3.2-flash"
 pin = "pinned"

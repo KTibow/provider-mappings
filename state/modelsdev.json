@@ -1174,6 +1174,7 @@
     ],
     "{workspace}.cloud.databricks.com": [
       "databricks-deepseek-v4-1-flash-1017-fast",
+      "databricks-deepseek-v4-1-flash-1214-fast",
       "databricks-kimi-k3-1-pro-fast"
     ]
   }

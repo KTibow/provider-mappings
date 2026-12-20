@@ -66,6 +66,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["databricks-deepseek-v4-1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["databricks-gemini-3-1-flash-lite"]
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
@@ -248,4 +252,8 @@ pin = "pinned"
 
 ["system.ai.gpt-6-2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["system.ai.gpt-6-3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"

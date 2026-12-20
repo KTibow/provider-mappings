@@ -2248,11 +2248,11 @@
  },
  "inclusionai/ling-3.0-flash-vl": {
   "cheapest": {
-   "cache_read": 0.012,
-   "host": "api.deepinfra.com",
-   "id": "inclusionAI/Ling-3.0-flash-VL",
-   "input": 0.06,
-   "output": 0.18
+   "cache_read": 0.015,
+   "host": "ai-gateway.kilo.ai",
+   "id": "inclusionai/ling-3.0-flash-vl",
+   "input": 0.075,
+   "output": 0.22
   },
   "official": {
    "cache_read": 0.015,
@@ -4831,8 +4831,8 @@
  "prism-ml/ternary-bonsai-2-9b": {
   "cheapest": {
    "cache_read": 0.04,
-   "host": "ai-gateway.kilo.ai",
-   "id": "prism-ml/ternary-bonsai-2-9b",
+   "host": "api.darkbloom.dev",
+   "id": "EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit",
    "input": 0.08,
    "output": 0.13
   }
@@ -5003,7 +5003,7 @@
   "cheapest": {
    "host": "router.huggingface.co",
    "id": "Qwen/Qwen3-Embedding-4B",
-   "input": 0.01,
+   "input": 0.02,
    "output": 0
   }
  },
@@ -5122,11 +5122,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.064,
-   "host": "api.pinference.ai",
-   "id": "qwen/qwen3.5-9b",
-   "input": 0.071,
-   "output": 0.105
+   "cache_read": 0.04,
+   "host": "api.darkbloom.dev",
+   "id": "Qwen3.5-9B",
+   "input": 0.0764,
+   "output": 0.1117
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5432,8 +5432,8 @@
  },
  "rekaai/reka-edge": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
-   "id": "rekaai/reka-edge",
+   "host": "api.reka.ai",
+   "id": "reka-edge-2603",
    "input": 0.1,
    "output": 0.1
   }
@@ -5456,8 +5456,8 @@
  },
  "relace/relace-search": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
-   "id": "relace/relace-search",
+   "host": "models.relace.ai",
+   "id": "relace-search",
    "input": 1,
    "output": 3
   }
@@ -5939,8 +5939,9 @@
  "thinkingmachines/inkling-2-small": {
   "cheapest": {
    "cache_read": 0.03,
-   "host": "api.cloudflare.com",
-   "id": "@cf/thinkingmachines/inkling-2-small",
+   "cache_write": 0.15,
+   "host": "api.pinference.ai",
+   "id": "thinkingmachines/inkling-2-small",
    "input": 0.15,
    "output": 0.5
   },

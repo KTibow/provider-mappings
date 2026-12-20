@@ -873,6 +873,14 @@
    "output": 0
   }
  ],
+ "fish-audio/s1": [
+  {
+   "host": "api.fish.audio",
+   "id": "s1",
+   "input": 15,
+   "output": 0
+  }
+ ],
  "fish-audio/s2.1-pro": [
   {
    "host": "api.fish.audio",
@@ -1543,6 +1551,14 @@
    "output": 0
   }
  ],
+ "microsoft/mai-transcribe-1.5": [
+  {
+   "host": "{resource}.cognitiveservices.azure.com",
+   "id": "mai-transcribe-1.5",
+   "input": 360000,
+   "output": 0
+  }
+ ],
  "microsoft/mai-transcribe-2": [
   {
    "host": "{resource}.cognitiveservices.azure.com",
@@ -1651,11 +1667,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0098,
-   "host": "api.venice.ai",
-   "id": "minimax-m3-1-flash",
-   "input": 0.0975,
-   "output": 0.39
+   "cache_read": 0.0075,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3.1-Flash",
+   "input": 0.075,
+   "output": 0.3
   }
  ],
  "minimax/minimax-m4": [
@@ -1949,6 +1965,14 @@
    "id": "nvidia/nemotron-3-ultra-550b-a55b",
    "input": 0.25,
    "output": 2
+  }
+ ],
+ "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b": [
+  {
+   "host": "us.api.morphllm.com",
+   "id": "morph-transcribe-live",
+   "input": 3.325,
+   "output": 0
   }
  ],
  "nvidia/nemotron-3.5-decision-8b": [
@@ -2728,6 +2752,15 @@
    "output": 0.4
   }
  ],
+ "prism-ml/ternary-bonsai-2-9b": [
+  {
+   "cache_read": 0.04,
+   "host": "api.darkbloom.dev",
+   "id": "EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit",
+   "input": 0.08,
+   "output": 0.13
+  }
+ ],
  "qwen/qwen-2.5-72b-instruct": [
   {
    "host": "us.api.deepinfra.com",
@@ -2848,6 +2881,14 @@
    "id": "Qwen/Qwen3-32B",
    "input": 0.08,
    "output": 0.28
+  }
+ ],
+ "qwen/qwen3-asr-0.6b": [
+  {
+   "host": "api.pinference.ai",
+   "id": "qwen/qwen3-asr-0.6b",
+   "input": 3.33,
+   "output": 0
   }
  ],
  "qwen/qwen3-coder-30b-a3b-instruct": [
@@ -2997,11 +3038,11 @@
  ],
  "qwen/qwen3.5-9b": [
   {
-   "cache_read": 0.064,
-   "host": "api.pinference.ai",
-   "id": "qwen/qwen3.5-9b",
-   "input": 0.071,
-   "output": 0.105
+   "cache_read": 0.04,
+   "host": "api.darkbloom.dev",
+   "id": "Qwen3.5-9B",
+   "input": 0.0764,
+   "output": 0.1117
   }
  ],
  "qwen/qwen3.5-flash-02-23": [
@@ -3178,12 +3219,28 @@
    "output": 0.4
   }
  ],
+ "rekaai/reka-edge": [
+  {
+   "host": "api.reka.ai",
+   "id": "reka-edge-2603",
+   "input": 0.1,
+   "output": 0.1
+  }
+ ],
  "rekaai/reka-flash-3": [
   {
    "host": "api.reka.ai",
    "id": "reka-flash-3",
    "input": 0.1,
    "output": 0.2
+  }
+ ],
+ "relace/relace-search": [
+  {
+   "host": "models.relace.ai",
+   "id": "relace-search",
+   "input": 1,
+   "output": 3
   }
  ],
  "respan/span-02": [
@@ -3358,13 +3415,6 @@
   }
  ],
  "thinkingmachines/inkling-2-small": [
-  {
-   "cache_read": 0.03,
-   "host": "api.cloudflare.com",
-   "id": "@cf/thinkingmachines/inkling-2-small",
-   "input": 0.15,
-   "output": 0.5
-  },
   {
    "cache_read": 0.03,
    "host": "api.pinference.ai",
@@ -3609,11 +3659,11 @@
  ],
  "z-ai/glm-5.1": [
   {
-   "cache_read": 0.1701,
-   "host": "llm.chutes.ai",
-   "id": "zai-org/GLM-5.1-TEE",
-   "input": 0.94,
-   "output": 2.95
+   "cache_read": 0.1794,
+   "host": "vanchin.streamlake.ai",
+   "id": "glm-5.1",
+   "input": 0.966,
+   "output": 3.036
   }
  ],
  "z-ai/glm-5.2": [

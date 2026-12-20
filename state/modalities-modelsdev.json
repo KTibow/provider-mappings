@@ -1481,7 +1481,7 @@
  "~z-ai/glm-flash-latest": {
   "ai-gateway.kilo.ai": "image,text,video>text",
   "api.edenai.run": "image,text,video>text",
-  "api.fireworks.ai": "image,text>text",
+  "api.fireworks.ai": "image,text,video>text",
   "openrouter.ai": "image,text,video>text"
  },
  "~z-ai/glm-latest": {

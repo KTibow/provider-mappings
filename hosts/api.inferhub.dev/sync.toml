@@ -3,8 +3,8 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["ag/claude-sonnet-5-5"]
-model = "anthropic/claude-sonnet-5.5"
+["ag/gemini-3.8-flash-high"]
+model = "google/gemini-3.8-flash"
 pin = "pinned"
 
 ["ag/gemini-4-carbon"]
@@ -13,10 +13,6 @@ pin = "pinned"
 
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
-pin = "pinned"
-
-["ag/gemini-4-neon"]
-model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["ag/gemini-helium"]
@@ -157,6 +153,10 @@ pin = "pinned"
 
 ["alitp/glm-5.4"]
 model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["alitp/qwen-image-3.0-pro"]
+model = "qwen/qwen-image-3-pro"
 pin = "pinned"
 
 ["alitp/qwen3.6-flash"]
@@ -468,6 +468,10 @@ model = "tencent/hy4-flash"
 pin = "pinned"
 free = true
 
+["cbcn/hy4std"]
+model = "tencent/hy4"
+pin = "pinned"
+
 ["cbcn/kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -522,14 +526,6 @@ pin = "pinned"
 
 ["cc/claude-fable-5-2"]
 model = "anthropic/claude-fable-5.2"
-pin = "pinned"
-
-["cc/claude-haiku-4-5"]
-model = "anthropic/claude-haiku-4.5"
-pin = "pinned"
-
-["cc/claude-haiku-5-5"]
-model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
 ["cc/claude-opus-4-5"]
@@ -824,6 +820,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["ds/deepseek-flash"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
 ["ds/deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -840,16 +840,44 @@ pin = "pinned"
 model = "black-forest-labs/flux-3-video"
 pin = "pinned"
 
+["fw/deepseek-v4p1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["fw/deepseek-v4p1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["fw/deepseek-v4p1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["fw/ember-1"]
 model = "fireworks/ember-1"
+pin = "pinned"
+
+["fw/glm-5p3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["fw/glm-5p3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["fw/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
+["fw/kimi-k3p1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["fw/minimax-m3"]
 model = "minimax/minimax-m3"
+pin = "pinned"
+
+["fw/minimax-m3p1-flash"]
+model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["fw/muse-spark-open"]
@@ -1128,6 +1156,30 @@ pin = "pinned"
 model = "tencent/hy4-preview"
 pin = "pinned"
 
+["kc/k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["kc/k3-256k"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["kc/k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["kcai/k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["kcai/k3-256k"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["kcai/k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
 ["kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -1244,8 +1296,16 @@ pin = "pinned"
 model = "meituan/longcat-2.0"
 pin = "pinned"
 
+["mai/muse-ember-1.0"]
+model = "meta/muse-ember"
+pin = "pinned"
+
 ["mai/muse-ember-1.1"]
 model = "meta/muse-ember-1.1"
+pin = "pinned"
+
+["mai/muse-image-1.0"]
+model = "meta/muse-image"
 pin = "pinned"
 
 ["mai/muse-spark-1.1"]
@@ -1258,6 +1318,18 @@ pin = "pinned"
 
 ["mai/muse-spark-1.3"]
 model = "meta/muse-spark-1.3"
+pin = "pinned"
+
+["mai/muse-spark-1.3-contributor"]
+model = "meta/muse-spark-1.3-contributor"
+pin = "pinned"
+
+["mai/muse-video-2.0"]
+model = "meta/muse-video-2"
+pin = "pinned"
+
+["mai/muse-wonder-1.0"]
+model = "meta/muse-wonder"
 pin = "pinned"
 
 ["mimo-v2.5"]
@@ -1344,6 +1416,10 @@ pin = "pinned"
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
 
+["mm/DeepSeek-Flash"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
 ["mm/MiniMax-H3-Image"]
 model = "minimax/minimax-h3-image"
 pin = "pinned"
@@ -1378,6 +1454,10 @@ pin = "pinned"
 
 ["mm/MiniMax-M4"]
 model = "minimax/minimax-m4"
+pin = "pinned"
+
+["mmcn/DeepSeek-Flash"]
+model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["mmcn/MiniMax-H3-Image"]
@@ -1462,6 +1542,14 @@ pin = "pinned"
 
 ["mv/deepseek-v4-1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["mv/mistral-5-0-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mv/mistral-5-0-nano"]
+model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
 ["mv/mistral-large-4"]

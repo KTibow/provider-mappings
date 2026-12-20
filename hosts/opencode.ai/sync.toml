@@ -352,6 +352,10 @@ model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 free = true
 
+["minimax-h3-image"]
+model = "minimax/minimax-h3-image"
+pin = "pinned"
+
 ["minimax-m2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"

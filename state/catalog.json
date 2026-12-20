@@ -3351,15 +3351,16 @@
    "image",
    "text"
   ],
-  "max_output": 16384,
+  "max_output": 117964,
   "name": "Google: Gemma 3 4B",
   "output": [
    "text"
   ],
   "permaslug": "google/gemma-3-4b-it",
   "price": {
-   "input": 0.05,
-   "output": 0.1
+   "cache_read": 0.02,
+   "input": 0.04,
+   "output": 0.05
   }
  },
  "google/gemma-4-26b-a4b-it": {
@@ -5064,9 +5065,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -9155,9 +9156,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.064,
-   "input": 0.071,
-   "output": 0.105
+   "cache_read": 0.0765,
+   "input": 0.085,
+   "output": 0.125
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -9250,9 +9251,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.105,
-   "input": 0.117,
-   "output": 0.878
+   "cache_read": 0.108,
+   "input": 0.12,
+   "output": 0.9
   }
  },
  "qwen/qwen3.6-flash": {
@@ -11568,16 +11569,16 @@
   "input": [
    "text"
   ],
-  "max_output": 65535,
+  "max_output": 128000,
   "name": "Z.ai: GLM 5.1",
   "output": [
    "text"
   ],
   "permaslug": "z-ai/glm-5.1-20260406",
   "price": {
-   "cache_read": 0.17014,
-   "input": 0.94,
-   "output": 2.95
+   "cache_read": 0.1794,
+   "input": 0.966,
+   "output": 3.036
   }
  },
  "z-ai/glm-5.2": {

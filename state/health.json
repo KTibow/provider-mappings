@@ -1,8 +1,4 @@
 {
- "api.abliteratedllm.dev": {
-  "error": "GET https://api.abliteratedllm.dev/v1/models -> HTTP 522: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-522/\",\"title\":\"Error 522: Con",
-  "failing_since": "2026-12-20"
- },
  "api.siliconflow.com": {
   "error": "GET https://api.siliconflow.com/v1/models -> HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"}",
   "failing_since": "2026-12-19"
@@ -11,16 +7,12 @@
   "error": "GET https://api.tryaiflow.io/v1/models -> HTTP 403: Forbidden",
   "failing_since": "2026-12-09"
  },
- "llm.agent-zero.ai": {
+ "gateway.dothoosh.com": {
   "error": "fetch failed",
   "failing_since": "2026-12-20"
  },
  "llms.krea.ai": {
   "error": "no list at https://llms.krea.ai/v1/models, https://llms.krea.ai/v1/models",
   "failing_since": "2026-12-19"
- },
- "llmtr.com": {
-  "error": "fetch failed",
-  "failing_since": "2026-12-20"
  }
 }
