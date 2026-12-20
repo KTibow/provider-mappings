@@ -41,7 +41,7 @@ import { HOSTS_DIR, STATE_DIR, hostFile, isMain, servedFile, type Source } from 
 import { byKey, formatRows, readRowsFile, sameRow, stableJson, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
 import { LISTS_FILE, allClaims, readClaims, readLists, readState, writeClaims, writeReport, writeState, type Drop } from '../lib/state.ts'
 import { disjointOutput, encode, listedModalities, publishedOutput, type Claims } from '../lib/modalities.ts'
-import { addRowEvidence, formatServed, loadHostFiles } from '../lib/store.ts'
+import { addRowEvidence, formatServed, loadHostFiles, undatedAlias } from '../lib/store.ts'
 import { listedLimits, readLimits, writeLimits, type LimitsFile } from '../lib/limits.ts'
 import config from './host-config.ts'
 
@@ -131,6 +131,8 @@ export interface Mapped {
   rows: Map<string, Row>
   unmapped: string[]
   via: Record<MatchVia | 'mirror', number>
+  /** Native id -> the host's own id it is filed under (`group`), when both map to the same model. */
+  groups: Map<string, string>
 }
 
 /**
@@ -231,7 +233,9 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     const id = String(m.id).trim()
     const g = def!.group!(m)
     const row = g && unmapped.includes(id) ? (rows.get(g) ?? others?.get('manual')?.rows.get(g) ?? others?.get('openrouter')?.rows.get(g)) : undefined
-    if (!row || row.model.startsWith('~') || reg.tierMismatch(id, row.model)) continue
+    // An undated id filed under a checkpoint ("deepseek-flash" under "…-1017") moves
+    // when the maker ships the next one, and the host's filing lags behind.
+    if (!row || row.model.startsWith('~') || reg.tierMismatch(id, row.model) || undatedAlias(id, row.model)) continue
     const quant = (def?.quant ?? defaults.quant)(m)
     rows.set(id, { model: row.model, pin: row.pin, ...(quant ? { quant } : {}), ...(isFree(id) ? { free: true as const } : {}), ...(row.mode ? { mode: row.mode } : {}) })
     unmapped.splice(unmapped.indexOf(id), 1)
@@ -249,7 +253,13 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     also.set(id, prev === undefined || (prev && sameRow(prev, r)) ? r : null)
   }
   for (const [id, r] of also) if (r) rows.set(id, r)
-  return { rows, unmapped, via }
+  const groups = new Map<string, string>()
+  for (const m of def?.group ? entries : []) {
+    const id = String(m.id).trim()
+    const g = def!.group!(m)
+    if (g && g !== id && rows.has(id) && rows.get(g)?.model === rows.get(id)!.model) groups.set(id, g)
+  }
+  return { rows, unmapped, via, groups }
 }
 
 async function main() {
@@ -447,6 +457,8 @@ async function main() {
       'manual.toml next to it, which takes precedence. Ids this sync could not map',
       'are listed in state/hosts.json.',
     ], { rows: out.rows, review: new Map() }) : null)
+    if (out.groups.size) (state.groups ??= {})[host] = Object.fromEntries([...out.groups].sort(([a], [b]) => byKey(a, b)))
+    else if (state.groups) delete state.groups[host]
     const report = def?.reportUnmapped ?? listed.length <= BIG_LIST
     state.unmapped[host] = report ? out.unmapped : []
     stats.hosts++
@@ -465,6 +477,7 @@ async function main() {
     }
     for (const h of Object.keys(state.unmapped)) if (!synced.has(h)) delete state.unmapped[h]
     for (const h of Object.keys(state.unlisted ?? {})) if (!(h in lists)) delete state.unlisted![h]
+    for (const h of Object.keys(state.groups ?? {})) if (!synced.has(h)) delete state.groups![h]
     for (const h of Object.keys(health)) if (!(h in lists) && !served.has(h)) delete health[h]
   }
   writeState('hosts', state)

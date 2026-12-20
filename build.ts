@@ -124,10 +124,11 @@ export function build(files: HostFiles): BuildOutput {
     }
 
   const modelHosts: BuildOutput['modelHosts'] = {}
+  const groups = readState('hosts').groups ?? {}
   for (const [host, m] of rows) {
     const out: BuildOutput['modelHosts'][string] = {}
     // Which ids are variants of another id the host has for the same model.
-    const main = mainIds(m, current)
+    const main = mainIds(m, current, groups[host])
     for (const [id, r] of m) out[id] = { model: r.model, pin: r.pin, ...(r.current ? { current: r.current } : {}), ...(r.quant ? { quant: r.quant } : {}), ...(r.free ? { free: true as const } : {}), ...(r.mode ? { mode: r.mode } : {}), ...(main.has(id) ? { main: main.get(id)! } : {}) }
     modelHosts[host] = out
   }

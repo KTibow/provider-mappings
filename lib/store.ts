@@ -216,8 +216,12 @@ export function merge(files: HostFiles, dateOf?: DateOf): Merged {
  *
  * Ids left out are main. A model has several when the host has no id of its own
  * for it, only one per upstream ("orcarouter/…", "vercel-ai-gateway/…").
+ *
+ * `filed` is what the host itself says: native id -> its own id that one is filed
+ * under ("ds/deepseek-flash" under "deepseek-v4.1-flash"). It counts for an id the
+ * words leave main, when the id it names is there for the same model, free tier and mode.
  */
-export function mainIds(rows: Map<string, Row>, reg: Registry): Map<string, string> {
+export function mainIds(rows: Map<string, Row>, reg: Registry, filed: Record<string, string> = {}): Map<string, string> {
   // The model's own vendor in front is no filter ("deepseek/deepseek-v3.2" is
   // "deepseek-v3.2"), and neither is lowrouter's "auto/…" (any upstream).
   // An id's words, and whether it switches reasoning on ("…:thinking",
@@ -252,6 +256,11 @@ export function mainIds(rows: Map<string, Row>, reg: Registry): Map<string, stri
       const main = ids.filter((m) => inside(m.words, x.words)).sort(plainer)[0]!
       if (main.id !== x.id) out.set(x.id, main.id)
     }
+  const key = (r: Row) => `${r.model}\0${r.free ? 1 : 0}\0${r.mode ?? ''}`
+  for (const [id, g] of Object.entries(filed)) {
+    const r = rows.get(id), gr = rows.get(g)
+    if (r && gr && id !== g && !out.has(id) && key(r) === key(gr)) { const to = out.get(g) ?? g; if (to !== id) out.set(id, to) }
+  }
   return out
 }
 

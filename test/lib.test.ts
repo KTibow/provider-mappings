@@ -169,18 +169,24 @@ test('an id a host accepts without listing it gets the row of the ids it stands 
 })
 
 test("an id nothing maps takes the row of the host's own id it is filed under", () => {
-  const reg = new Registry({ 'deepseek/deepseek-v4.1-flash-1017': {}, 'deepseek/deepseek-v4-flash': {}, 'deepseek/deepseek-v4-flash-0731': {} })
+  const reg = new Registry({ 'deepseek/deepseek-v4.1-flash-1017': {}, 'deepseek/deepseek-v4-flash': {}, 'deepseek/deepseek-v4-flash-0731': {}, 'moonshotai/kimi-k3': {} })
   const def = { group: (m: Record<string, unknown>) => m.group as string | undefined }
   const out = mapEntries({ reg, matcher: registryMatcher(reg) }, def, [
-    { id: 'deepseek-v4.1-flash-1017' }, { id: 'deepseek-v4-flash' },
-    { id: 'mm/DeepSeek-Flash', group: 'deepseek-v4.1-flash-1017' },
+    { id: 'deepseek-v4.1-flash-1017' }, { id: 'deepseek-v4-flash' }, { id: 'kimi-k3' },
+    { id: 'kc/k3', group: 'kimi-k3' },
+    { id: 'fw/deepseek-v4p1-flash-1017', group: 'deepseek-v4.1-flash-1017' },
+    { id: 'mm/DeepSeek-Flash', group: 'deepseek-v4.1-flash-1017' }, // undated: may serve a later checkpoint by now
     { id: 'ali/deepseek-v4-flash-0731', group: 'deepseek-v4-flash' }, // its own id says more than the group
     { id: 'cmc/deepseek-v4-flash-fast', group: 'deepseek-v4-flash' }, // a tier the model lacks
     { id: 'x/unknown', group: 'nothing-maps-this' },
   ])
-  assert.equal(out.rows.get('mm/DeepSeek-Flash')?.model, 'deepseek/deepseek-v4.1-flash-1017')
+  assert.equal(out.rows.get('kc/k3')?.model, 'moonshotai/kimi-k3')
+  assert.equal(out.rows.get('fw/deepseek-v4p1-flash-1017')?.model, 'deepseek/deepseek-v4.1-flash-1017')
   assert.equal(out.rows.get('ali/deepseek-v4-flash-0731')?.model, 'deepseek/deepseek-v4-flash-0731')
-  assert.deepEqual(out.unmapped, ['cmc/deepseek-v4-flash-fast', 'x/unknown'])
+  assert.deepEqual(out.unmapped, ['mm/DeepSeek-Flash', 'cmc/deepseek-v4-flash-fast', 'x/unknown'])
+  // Filed under an id of the same model: that id is its main one, even when the words don't show it.
+  assert.deepEqual([...out.groups], [['kc/k3', 'kimi-k3'], ['fw/deepseek-v4p1-flash-1017', 'deepseek-v4.1-flash-1017']])
+  assert.deepEqual([...mainIds(out.rows, reg, Object.fromEntries(out.groups))].filter(([id]) => id.includes('/')), [['kc/k3', 'kimi-k3'], ['fw/deepseek-v4p1-flash-1017', 'deepseek-v4.1-flash-1017']])
 })
 
 test("InferHub's aliases, from the data its pricing page embeds", () => {

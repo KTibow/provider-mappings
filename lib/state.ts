@@ -24,6 +24,8 @@ export interface SourceState {
   conflicts: Conflict[]
   /** host -> ids people or served.txt map on a host whose own list doesn't have them (hosts sync only). */
   unlisted?: Record<string, string[]>
+  /** host -> native id -> the host's own id it files that one under (`group` in sync/host-config.ts; hosts sync only). */
+  groups?: Record<string, Record<string, string>>
   /** model -> since when OpenRouter has listed it with no endpoints at all (OpenRouter sync only). */
   empty?: Record<string, string>
 }
@@ -81,7 +83,7 @@ export function readState(source: string): SourceState {
   const f = stateFile(source)
   if (!fs.existsSync(f)) return { unmapped: {}, conflicts: [] }
   const s = JSON.parse(fs.readFileSync(f, 'utf8')) as Partial<SourceState>
-  return { unmapped: s.unmapped ?? {}, conflicts: s.conflicts ?? [], ...(s.unlisted ? { unlisted: s.unlisted } : {}), ...(s.empty ? { empty: s.empty } : {}) }
+  return { unmapped: s.unmapped ?? {}, conflicts: s.conflicts ?? [], ...(s.unlisted ? { unlisted: s.unlisted } : {}), ...(s.empty ? { empty: s.empty } : {}), ...(s.groups ? { groups: s.groups } : {}) }
 }
 
 export function writeState(source: string, s: SourceState) {
@@ -91,7 +93,8 @@ export function writeState(source: string, s: SourceState) {
   const unlisted: Record<string, string[]> = {}
   for (const h of Object.keys(s.unlisted ?? {}).sort(byKey)) if (s.unlisted![h]!.length) unlisted[h] = [...new Set(s.unlisted![h])].sort(byKey)
   const empty = Object.fromEntries(Object.entries(s.empty ?? {}).sort(([a], [b]) => byKey(a, b)))
-  writeIfChanged(stateFile(source), stableJson({ unmapped, conflicts, ...(s.unlisted ? { unlisted } : {}), ...(Object.keys(empty).length ? { empty } : {}) }, 2))
+  const groups = Object.fromEntries(Object.entries(s.groups ?? {}).filter(([, g]) => Object.keys(g).length).sort(([a], [b]) => byKey(a, b)))
+  writeIfChanged(stateFile(source), stableJson({ unmapped, conflicts, ...(s.unlisted ? { unlisted } : {}), ...(Object.keys(empty).length ? { empty } : {}), ...(Object.keys(groups).length ? { groups } : {}) }, 2))
 }
 
 /** A row a sync removed, and why. validate.ts checks every removed row has one. */
