@@ -28,7 +28,7 @@ export interface HostDef {
   name?: (m: Listed) => string | undefined
   /**
    * The operation the entry is, when the list says so and the id doesn't
-   * ("seedance-2.0" is "Seedance 2.0 I2V"): a variant name like "image-to-video"
+   * ("seedance-2.0" is "Seedance 2.0 I2V"): an operation like "image-to-video"
    * (see operationOf in lib/models.ts), or undefined for the model's default.
    */
   operation?: (m: Listed) => string | undefined
@@ -43,6 +43,12 @@ export interface HostDef {
   quant?: (m: Listed) => string | undefined
   /** What the entry costs per image, second, character or request, when the list says (lib/charges.ts). */
   charges?: (m: Listed) => Charge[] | undefined
+  /**
+   * What the entry costs, from a quote the host gives on request where its list
+   * states no price (Venice's video quotes). `prev` is the last result; return it
+   * to keep it (the quote is not due, or failed), undefined to drop it.
+   */
+  quote?: (m: Listed, prev: Charge[] | undefined) => Promise<Charge[] | undefined>
   /**
    * The URL of the next page of a list that is paginated, or undefined after
    * the last one. `res` is the page just fetched, at `url`; see `nextCursor`

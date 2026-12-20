@@ -68,8 +68,9 @@ model = "nvidia/cosmos-predict"
 pin = "pinned"
 
 ["cosmos-predict-i2v"]
-model = "nvidia/cosmos-predict:image-to-video"
+model = "nvidia/cosmos-predict"
 pin = "pinned"
+operation = "image-to-video"
 
 ["deepseek-r1-0528"]
 model = "deepseek/deepseek-r1-0528"
@@ -160,8 +161,9 @@ model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["gemini-omni-1-2-flash"]
-model = "google/gemini-omni-1.2-flash:image-to-video"
+model = "google/gemini-omni-1.2-flash"
 pin = "pinned"
+operation = "image-to-video"
 
 ["gemma-3-27b-it"]
 model = "google/gemma-3-27b-it"
@@ -324,12 +326,14 @@ model = "openai/gpt-image-2"
 pin = "pinned"
 
 ["gpt-image-2/edit"]
-model = "openai/gpt-image-2:edit"
+model = "openai/gpt-image-2"
 pin = "pinned"
+operation = "edit"
 
 ["happyhorse-1.0"]
-model = "alibaba/happyhorse-1.0:image-to-video"
+model = "alibaba/happyhorse-1.0"
 pin = "pinned"
+operation = "image-to-video"
 
 ["happyhorse-1.0-t2v"]
 model = "alibaba/happyhorse-1.0"
@@ -440,8 +444,9 @@ model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
 
 ["nano-banana-2/edit"]
-model = "google/gemini-3.1-flash-image-preview:edit"
+model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
+operation = "edit"
 
 ["nano-banana-pro"]
 model = "google/gemini-3-pro-image-preview"
@@ -512,12 +517,14 @@ model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
 ["seedance-2.0"]
-model = "bytedance/seedance-2.0:image-to-video"
+model = "bytedance/seedance-2.0"
 pin = "pinned"
+operation = "image-to-video"
 
 ["seedance-2.0-fast"]
-model = "bytedance/seedance-2.0-fast:image-to-video"
+model = "bytedance/seedance-2.0-fast"
 pin = "pinned"
+operation = "image-to-video"
 
 ["seedance-2.0-fast-t2v"]
 model = "bytedance/seedance-2.0-fast"
@@ -528,12 +535,14 @@ model = "bytedance/seedance-2.0"
 pin = "pinned"
 
 ["seedance-2.5"]
-model = "bytedance/seedance-2.5:image-to-video"
+model = "bytedance/seedance-2.5"
 pin = "pinned"
+operation = "image-to-video"
 
 ["seedance-2.5-flash"]
-model = "bytedance/seedance-2.5-flash:image-to-video"
+model = "bytedance/seedance-2.5-flash"
 pin = "pinned"
+operation = "image-to-video"
 
 ["seedance-2.5-flash-t2v"]
 model = "bytedance/seedance-2.5-flash"
@@ -552,28 +561,34 @@ model = "bytedance-seed/seedream-5-5"
 pin = "pinned"
 
 ["seedream-v5.5/edit"]
-model = "bytedance-seed/seedream-5-5:edit"
+model = "bytedance-seed/seedream-5-5"
 pin = "pinned"
+operation = "edit"
 
 ["wan-2.6"]
-model = "alibaba/wan-2.6:image-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "image-to-video"
 
 ["wan-2.6-flash"]
-model = "alibaba/wan-2.6-flash:image-to-video"
+model = "alibaba/wan-2.6-flash"
 pin = "pinned"
+operation = "image-to-video"
 
 ["wan-2.6-ultra"]
-model = "alibaba/wan-2.6-ultra:image-to-video"
+model = "alibaba/wan-2.6-ultra"
 pin = "pinned"
+operation = "image-to-video"
 
 ["wan-2.7"]
-model = "alibaba/wan-2.7:image-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "image-to-video"
 
 ["wan-2.7-pro"]
-model = "alibaba/wan-2.7-pro:image-to-video"
+model = "alibaba/wan-2.7-pro"
 pin = "pinned"
+operation = "image-to-video"
 
 ["wan-2.7-t2v"]
 model = "alibaba/wan-2.7"

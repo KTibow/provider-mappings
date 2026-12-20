@@ -72,12 +72,14 @@ model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
 ["alibaba/happyhorse-1.0-i2v"]
-model = "alibaba/happyhorse-1.0:image-to-video"
+model = "alibaba/happyhorse-1.0"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba/happyhorse-1.0-r2v"]
-model = "alibaba/happyhorse-1.0:reference-to-video"
+model = "alibaba/happyhorse-1.0"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba/happyhorse-1.0-t2v"]
 model = "alibaba/happyhorse-1.0"
@@ -176,56 +178,64 @@ model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["alibaba/wan-2-6-i2v"]
-model = "alibaba/wan-2.6:image-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba/wan-2-6-r2v"]
-model = "alibaba/wan-2.6:reference-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba/wan-2-6-t2v"]
 model = "alibaba/wan-2.6"
 pin = "pinned"
 
 ["alibaba/wan-2-7-i2v"]
-model = "alibaba/wan-2.7:image-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba/wan-2-7-image"]
 model = "alibaba/wan-2.7-image"
 pin = "pinned"
 
 ["alibaba/wan-2-7-r2v"]
-model = "alibaba/wan-2.7:reference-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba/wan-2-7-t2v"]
 model = "alibaba/wan-2.7"
 pin = "pinned"
 
 ["alibaba/wan2.6-i2v"]
-model = "alibaba/wan-2.6:image-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba/wan2.6-r2v"]
-model = "alibaba/wan-2.6:reference-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba/wan2.6-t2v"]
 model = "alibaba/wan-2.6"
 pin = "pinned"
 
 ["alibaba/wan2.7-i2v"]
-model = "alibaba/wan-2.7:image-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba/wan2.7-image"]
 model = "alibaba/wan-2.7-image"
 pin = "pinned"
 
 ["alibaba/wan2.7-r2v"]
-model = "alibaba/wan-2.7:reference-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba/wan2.7-t2v"]
 model = "alibaba/wan-2.7"
@@ -392,16 +402,18 @@ model = "black-forest-labs/flux.2-max"
 pin = "pinned"
 
 ["blackforestlabs/flux-2-max-edit"]
-model = "black-forest-labs/flux.2-max:edit"
+model = "black-forest-labs/flux.2-max"
 pin = "pinned"
+operation = "edit"
 
 ["blackforestlabs/flux-2-pro"]
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
 
 ["blackforestlabs/flux-3-video-i2v"]
-model = "black-forest-labs/flux-3-video:image-to-video"
+model = "black-forest-labs/flux-3-video"
 pin = "pinned"
+operation = "image-to-video"
 
 ["blackforestlabs/flux-3-video-t2v"]
 model = "black-forest-labs/flux-3-video"
@@ -456,12 +468,14 @@ model = "bytedance-seed/seedream-5-0-pro"
 pin = "pinned"
 
 ["bytedance/seedream-v4-edit"]
-model = "bytedance-seed/seedream-4.5:edit"
+model = "bytedance-seed/seedream-4.5"
 pin = "pinned"
+operation = "edit"
 
 ["bytedance/seedream/v4/edit"]
-model = "bytedance-seed/seedream-4.0:edit"
+model = "bytedance-seed/seedream-4.0"
 pin = "pinned"
+operation = "edit"
 
 ["bytedance/seedream/v4/text-to-image"]
 model = "bytedance-seed/seedream-4.0"
@@ -564,24 +578,28 @@ model = "black-forest-labs/flux.2-max"
 pin = "pinned"
 
 ["flux-2-max/edit"]
-model = "black-forest-labs/flux.2-max:edit"
+model = "black-forest-labs/flux.2-max"
 pin = "pinned"
+operation = "edit"
 
 ["flux-2-pro/edit"]
-model = "black-forest-labs/flux.2-pro:edit"
+model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
+operation = "edit"
 
 ["gemini-25-flash-image"]
 model = "google/gemini-2.5-flash-image"
 pin = "pinned"
 
 ["gemini-25-flash-image/edit"]
-model = "google/gemini-2.5-flash-image:edit"
+model = "google/gemini-2.5-flash-image"
 pin = "pinned"
+operation = "edit"
 
 ["gemini-3-pro-image-preview/edit"]
-model = "google/gemini-3-pro-image-preview:edit"
+model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
+operation = "edit"
 
 ["google/gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
@@ -776,12 +794,14 @@ model = "google/lyria-4"
 pin = "pinned"
 
 ["google/veo-3.1-i2v"]
-model = "google/veo-3.1:image-to-video"
+model = "google/veo-3.1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["google/veo-3.1-reference-to-video"]
-model = "google/veo-3.1:reference-to-video"
+model = "google/veo-3.1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["google/veo-3.1-t2v"]
 model = "google/veo-3.1"
@@ -812,12 +832,14 @@ model = "heygen/heygen-decision-1-turbo"
 pin = "pinned"
 
 ["heygen/video-1-image-to-video"]
-model = "heygen/heygen-video-1:image-to-video"
+model = "heygen/heygen-video-1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["heygen/video-1-reference-to-video"]
-model = "heygen/heygen-video-1:reference-to-video"
+model = "heygen/heygen-video-1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["heygen/video-1-text-to-video"]
 model = "heygen/heygen-video-1"
@@ -872,12 +894,14 @@ model = "juice/juice-1"
 pin = "pinned"
 
 ["kling-video/o1/image-to-video"]
-model = "kwaivgi/kling-video-o1:image-to-video"
+model = "kwaivgi/kling-video-o1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["kling-video/o1/reference-to-video"]
-model = "kwaivgi/kling-video-o1:reference-to-video"
+model = "kwaivgi/kling-video-o1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["liquid/d1-ultra"]
 model = "liquid/d1-ultra"
@@ -928,8 +952,9 @@ model = "meta/muse-image"
 pin = "pinned"
 
 ["meta/muse-image-edit"]
-model = "meta/muse-image:edit"
+model = "meta/muse-image"
 pin = "pinned"
+operation = "edit"
 
 ["meta/muse-spark-1.1"]
 model = "meta/muse-spark-1.1"
@@ -1580,24 +1605,28 @@ model = "google/veo-3.1-fast"
 pin = "pinned"
 
 ["veo3.1/fast/image-to-video"]
-model = "google/veo-3.1-fast:image-to-video"
+model = "google/veo-3.1-fast"
 pin = "pinned"
+operation = "image-to-video"
 
 ["veo3.1/image-to-video"]
-model = "google/veo-3.1:image-to-video"
+model = "google/veo-3.1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["veo3.1/lite"]
 model = "google/veo-3.1-lite"
 pin = "pinned"
 
 ["veo3.1/lite/image-to-video"]
-model = "google/veo-3.1-lite:image-to-video"
+model = "google/veo-3.1-lite"
 pin = "pinned"
+operation = "image-to-video"
 
 ["veo3.1/reference-to-video"]
-model = "google/veo-3.1:reference-to-video"
+model = "google/veo-3.1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["writer/palmyra-x5"]
 model = "writer/palmyra-x5"

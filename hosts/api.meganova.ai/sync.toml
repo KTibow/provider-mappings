@@ -4,12 +4,14 @@
 # are listed in state/hosts.json.
 
 ["Alibaba/wan2.6-i2v"]
-model = "alibaba/wan-2.6:image-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "image-to-video"
 
 ["Alibaba/wan2.6-r2v"]
-model = "alibaba/wan-2.6:reference-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["Alibaba/wan2.6-t2v"]
 model = "alibaba/wan-2.6"
@@ -28,12 +30,14 @@ model = "google/veo-3.1-fast"
 pin = "pinned"
 
 ["Google/veo-3.1-fast-i2v"]
-model = "google/veo-3.1-fast:image-to-video"
+model = "google/veo-3.1-fast"
 pin = "pinned"
+operation = "image-to-video"
 
 ["Google/veo-3.1-i2v"]
-model = "google/veo-3.1:image-to-video"
+model = "google/veo-3.1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["MiniMaxAI/MiniMax-M2.1"]
 model = "minimax/minimax-m2.1"

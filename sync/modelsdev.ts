@@ -11,14 +11,14 @@
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import { parse } from 'smol-toml'
-import { isFree, loadRegistry, reasoningOff, shortName, splitFree, registryMatcher, settlePin, splitVariant, toPrice, withOperation, type Price } from '../lib/models.ts'
+import { isFree, loadRegistry, reasoningOff, shortName, splitFree, registryMatcher, settlePin, splitVariant, toPrice, operationFor, operationOf, type Price } from '../lib/models.ts'
 import { loadAliases, parseBaseUrl, resolveHost } from '../lib/host.ts'
 import { NO_HOST, SDK_DEFAULT_BASE, fillHostVariables } from '../lib/sdk-hosts.ts'
 import { getText } from '../lib/http.ts'
 import { HOSTS_DIR, LOCK_FILE, hostFile } from '../lib/paths.ts'
 import { byKey, emptyRows, formatRows, guessPin, readRowsFile, stableJson, tomlString, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
 import { PRICES_FILE, readEndpointPrices, writeClaims, writeReport, writeState, type Conflict, type Drop, type PriceRef, type Prices } from '../lib/state.ts'
-import { encode, modalities, type Claims, type Modalities } from '../lib/modalities.ts'
+import { addClaim, modalities, type Claims, type Modalities } from '../lib/modalities.ts'
 import { addRowEvidence, loadHostFiles } from '../lib/store.ts'
 import { resellers } from '../lib/resellers.ts'
 import { limits, writeLimits, type Limits, type LimitsFile } from '../lib/limits.ts'
@@ -165,11 +165,10 @@ async function main() {
         continue
       }
 
-      // "x:edit": models.dev files the operation under its model; it is that model's variant.
+      // "x:edit": models.dev files the operation under its model; it is that model, doing it.
       // ("x:free" is the model itself, free.)
       const variant = reg.explicit(nativeId) ? undefined : splitVariant(nativeId)
-      if (variant && !splitVariant(model)) model = `${model}:${variant[1]}`
-      model = withOperation(nativeId, model)
+      const operation = operationFor(nativeId, model, variant?.[1] ?? operationOf(nativeId))
       const settled = settlePin(reg, nativeId, model, guessPin(nativeId))
       if (!settled) {
         ;(unmapped[host] ??= []).push(nativeId) // a moving alias with no "~" model id to sit under
@@ -177,7 +176,7 @@ async function main() {
       }
       model = settled.model
       const mode = reg.modeOf(nativeId, model)
-      const row: Row = { ...settled, ...(isFree(nativeId) ? { free: true as const } : {}), ...(mode ? { mode } : {}) }
+      const row: Row = { ...settled, ...(isFree(nativeId) ? { free: true as const } : {}), ...(mode ? { mode } : {}), ...(operation ? { operation } : {}) }
       const price = row.pin === 'pinned' && !row.free && !row.mode ? toPrice(m.cost) : undefined
       const claim = modalities(m.modalities?.input, m.modalities?.output)
       const lim = limits(m.limit?.context, m.limit?.output)
@@ -265,7 +264,7 @@ async function main() {
     const [host, id] = k.split('\0') as [string, string]
     const model = next.get(host)!.rows.get(id)!.model
     if (reg.describes(model)) continue
-    ;(claims[model] ??= {})[host] = encode(claim)
+    ;(claims[model] ??= {})[host] = addClaim(claims[model]![host], claim)
   }
   writeClaims('modelsdev', claims)
   const lims: LimitsFile = {}

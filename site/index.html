@@ -108,7 +108,6 @@
   table.ids .num { text-align: right; white-space: nowrap; padding-right: 8px; }
   .id { font-family: var(--mono); font-size: 12.5px; border: 0; background: none; padding: 0; margin: 0; text-align: left; cursor: copy; overflow-wrap: anywhere; white-space: normal; display: inline; }
   .id:hover { color: var(--accent); }
-  .charges { font-size: 12px; line-height: 1.5; }
   .q { font-family: var(--mono); font-size: 11px; color: var(--faint); margin-left: 8px; }
   .also { display: flex; flex-wrap: wrap; gap: 4px 5px; align-items: baseline; padding-top: 1px; }
   .also .g { font-size: 11px; color: var(--faint); margin: 0 1px 0 6px; }
@@ -206,6 +205,17 @@ const SOURCES = {
   openrouter: ['OpenRouter\'s listed price', 'no price from the maker\'s own API is known'],
   cheapest: ['Cheapest listed price', 'neither the maker\'s own API nor OpenRouter prices it'],
 }
+// A media model's reference price: one route's whole price list, and what one set request costs under it.
+const MEDIA_SOURCES = { openrouter: 'OpenRouter\'s price', vercel: 'Vercel AI Gateway\'s price', venice: 'Venice\'s price' }
+const PER = { image: 'image', second: 's', '1k characters': '1k chars', minute: 'min', request: 'request' }
+const isMedia = (p) => p && p.per !== undefined
+const atText = (at) => Object.entries(at || {}).map(([k, v]) => k === 'duration' ? `${v} s clip` : k === 'audio' ? (v ? 'with audio' : 'no audio') : String(v)).join(', ')
+const priceText = (p) => isMedia(p) ? money(p.usd) + ' / ' + PER[p.per] : money(p.input) + ' / ' + money(p.output)
+const priceTitle = (p) => isMedia(p) ? `${MEDIA_SOURCES[p.from]} per ${p.per}${p.at ? ' (' + atText(p.at) + ')' : ''}${p.estimated ? ', estimated' : ''}` : `${SOURCES[p.from][0]} per 1M tokens, input / output`
+const UNIT = { output_image: 'image', input_image: 'input image', output_megapixel: 'megapixel', input_megapixel: 'input megapixel', output_second: 'second', input_second: 'input second', request: 'request',
+  input_character: '1M characters', input_token: '1M input tokens', output_token: '1M output tokens', input_image_token: '1M input image tokens', output_image_token: '1M image tokens', output_video_token: '1M video tokens' }
+const chargeText = (c) => `${money(c.usd)} per ${UNIT[c.unit] || c.unit}` +
+  (c.when ? ' · ' + Object.entries(c.when).map(([k, v]) => `${k.replace(/_/g, ' ')} ${v}`).join(', ') : '') + (c.included ? ` · first ${c.included} included` : '') + (c.minimum ? ' · at least' : '')
 
 // `sel`: the open model id or host. `seg`, `find`, `full` belong to the open page.
 const state = { view: 'models', q: '', sel: null, sort: { models: 'hosts', hosts: 'models' }, seg: 'all', find: '', full: false }
@@ -229,20 +239,6 @@ function marked(text) {
   return hit ? [text.slice(0, hit[0]), el('mark', {}, text.slice(hit[0], hit[0] + hit[1])), text.slice(hit[0] + hit[1])] : text
 }
 const found = (text) => [state.q, state.find].some((t) => t && text.toLowerCase().includes(t))
-/** A row's media prices as one short label per unit ("$0.03–0.12/image"), every charge in the title. */
-const UNIT_LABEL = { output_image: 'image', input_image: 'input image', output_megapixel: 'MP', input_megapixel: 'input MP', output_second: 's', input_second: 'input s', input_character: '1M chars', input_token: '1M in', output_token: '1M out', input_image_token: '1M image in', output_image_token: '1M image out', output_video_token: '1M video', request: 'request' }
-const usd = (n) => '$' + (n >= 1 ? +n.toFixed(2) : +n.toPrecision(2))
-function chargesNote(charges) {
-  if (!charges?.length) return null
-  const by = new Map()
-  for (const c of charges) by.set(c.unit, [...(by.get(c.unit) ?? []), c])
-  const label = [...by].map(([u, cs]) => {
-    const v = cs.map((c) => c.usd), lo = Math.min(...v), hi = Math.max(...v)
-    return (cs.every((c) => c.minimum) ? 'from ' : '') + usd(lo) + (hi > lo ? '–' + usd(hi).slice(1) : '') + '/' + UNIT_LABEL[u]
-  })
-  const line = (c) => `${usd(c.usd)}/${UNIT_LABEL[c.unit]}${c.when ? ' when ' + Object.entries(c.when).map(([k, v]) => `${k}=${v}`).join(', ') : ''}${c.included ? `, first ${c.included} free` : ''}${c.minimum ? ' (at least)' : ''}${c.maximum ? ' (at most)' : ''}`
-  return el('div', { class: 'charges', title: 'What the host charges, in USD (from its own list or OpenRouter)\n' + charges.map(line).join('\n') }, label.map((l) => el('div', {}, l)))
-}
 const idButton = (native) => el('button', { class: 'id', title: 'Copy', onclick: () => copy(native) }, marked(native))
 
 async function load() {
@@ -280,8 +276,8 @@ async function load() {
 // The others are that model narrowed (to one upstream, region, snapshot or
 // reasoning switch; `main` names the id they narrow), its free tier, a reasoning
 // mode, or a moving alias that serves this checkpoint today.
-const kindOf = (x) => (x.via ? 'moving' : x.free ? 'free' : x.mode ? 'mode' : 'plain')
-const RANK = { plain: 0, mode: 1, free: 2, moving: 3 }
+const kindOf = (x) => (x.via ? 'moving' : x.free ? 'free' : x.mode ? 'mode' : x.operation ? 'op' : 'plain')
+const RANK = { plain: 0, op: 1, mode: 2, free: 3, moving: 4 }
 const words = (id) => id.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean)
 /**
  * The words `id` has beyond `base`: "alibaba", "eu", "2025-08-07"; "" for another
@@ -317,10 +313,11 @@ function shape(items) {
   const narrows = (x) => (x.main && ids.has(x.main) ? x.main : null)
   const sorted = items.slice().sort((a, b) => RANK[kindOf(a)] - RANK[kindOf(b)] || !!narrows(a) - !!narrows(b) || a.native.length - b.native.length || a.native.localeCompare(b.native))
   const primary = sorted[0], kind = kindOf(primary)
-  const s = { primary, peers: [], narrowed: [], spelled: [], plain: [], mode: [], free: [], moving: [] }
+  const s = { primary, peers: [], narrowed: [], spelled: [], plain: [], op: [], mode: [], free: [], moving: [] }
   for (const x of sorted.slice(1)) {
     const k = kindOf(x)
-    if (k !== kind) {
+    if (k === 'op' && kind !== 'op') s.op.push({ x, label: x.operation + ' · ' + x.native, what: `the model as ${x.operation}, sold as its own id` })
+    else if (k !== kind) {
       const word = k === 'free' ? 'free' : k === 'mode' ? x.mode : ''
       const rest = added(x.native, primary.native, x.model, [word])
       const related = words(x.native).some((w) => words(primary.native).includes(w))
@@ -345,6 +342,7 @@ function alsoCell(s) {
     s.narrowed.length && [el('span', { class: 'g', title: 'The same model through one upstream, region, snapshot or reasoning switch' }, 'narrowed'), chips(s.narrowed, '')],
     s.spelled.length && [el('span', { class: 'g', title: 'The same id, spelled another way' }, 'also'), chips(s.spelled, 'peer')],
     s.plain.length && [el('span', { class: 'g', title: 'The id without its reasoning switch. Models reason by default, so the switched-on id is the main one; this one may run with reasoning off' }, 'no switch'), chips(s.plain, 'peer')],
+    s.op.length && [el('span', { class: 'g', title: 'The same model doing another operation, which this host sells as its own id' }, 'operations'), chips(s.op, 'peer')],
     s.mode.length && chips(s.mode, 'mode'),
     s.free.length && chips(s.free, 'free'),
     s.moving.length && chips(s.moving, 'moving'),
@@ -360,6 +358,7 @@ function idsTable(groups, heads, lead, tail) {
     ['narrowed', 'With narrowed ids', ({ s }) => s.narrowed.length],
     ['free', 'Free tier', ({ s, items }) => items.some((x) => x.free && !x.via)],
     ['mode', 'Reasoning mode', ({ s, items }) => items.some((x) => x.mode && !x.via)],
+    ['op', 'Operations', ({ s, items }) => items.some((x) => x.operation && !x.via)],
     ['peers', 'No single id', ({ s }) => s.peers.length],
   ].map(([k, label, test]) => [k, label, shapes.filter(test)]).filter(([k, , list]) => k === 'all' || list.length)
   if (!segs.some(([k]) => k === state.seg)) state.seg = 'all'
@@ -372,8 +371,9 @@ function idsTable(groups, heads, lead, tail) {
         p.quant ? el('span', { class: 'q', title: 'Quantization' }, p.quant) : null,
         p.free ? el('span', { class: 'chip free static', title: 'This host only has the free tier of the model', style: 'margin-left:8px' }, 'free') : null,
         p.mode ? el('span', { class: 'chip mode static', title: 'This host only has the model fixed to this reasoning mode', style: 'margin-left:8px' }, p.mode + ' mode') : null,
+        p.operation ? el('span', { class: 'chip static', title: 'This host only sells the model doing this operation', style: 'margin-left:8px' }, p.operation) : null,
         p.pin === 'floating' ? el('span', { class: 'chip moving static', title: p.via ? `Moving alias (${p.via}); serves this checkpoint today, may move` : 'Moving alias; the host may repoint it', style: 'margin-left:8px' }, p.via ? 'floating, today' : 'floating') : null),
-      alsoCell(s), tail?.(key, s))
+      alsoCell(s), tail?.(key))
   }))
   const total = groups.reduce((n, [, items]) => n + items.length, 0)
   return [
@@ -383,8 +383,8 @@ function idsTable(groups, heads, lead, tail) {
         total > groups.length ? el('div', { class: 'seg' }, el('button', { 'aria-pressed': String(state.full), title: 'Write every id out in full, one per line', onclick: () => { state.full = !state.full; renderMain(true) } }, 'Full ids')) : null,
         groups.length > 8 || state.find ? el('input', { type: 'search', id: 'find', placeholder: heads[3], value: state.find, 'aria-label': heads[3], oninput: (e) => { state.find = e.target.value.trim().toLowerCase(); renderMain(true); const f = $('find'); f.focus(); f.setSelectionRange(f.value.length, f.value.length) } }) : null)),
     el('table', { class: 'ids' + (state.full ? ' full' : '') },
-      el('colgroup', {}, el('col', { style: tail ? 'width:27%' : 'width:30%' }), el('col', { style: tail ? 'width:27%' : 'width:31%' }), el('col', {}), tail ? el('col', { style: 'width:150px' }) : null),
-      el('thead', {}, el('tr', {}, heads.slice(0, 3).map((h) => el('th', { scope: 'col' }, h)), tail ? el('th', { scope: 'col', class: 'num', title: heads[4] }, 'Price') : null)), tbody),
+      el('colgroup', {}, el('col', { style: tail ? 'width:27%' : 'width:30%' }), el('col', { style: tail ? 'width:27%' : 'width:31%' }), el('col', {}), tail ? el('col', { style: 'width:118px' }) : null),
+      el('thead', {}, el('tr', {}, heads.slice(0, 3).map((h) => el('th', { scope: 'col' }, h)), tail ? el('th', { scope: 'col', class: 'num', title: heads[4] }, 'Reference') : null)), tbody),
     shown.length ? null : el('div', { class: 'empty-rows' }, 'Nothing matches.'),
   ]
 }
@@ -403,20 +403,23 @@ function modelPage(m) {
     el('a', { class: 'back', href: '#' }, '← All models'),
     el('h1', {}, m.name || m.id),
     el('p', { class: 'meta' }, idButton(m.id),
-      [modalities(m), m.permaslug && m.permaslug !== m.id && ['checkpoint ', el('span', { class: 'mono' }, m.permaslug)], m.variant_of && ['variant of ', el('a', { class: 'mono', href: '#m=' + encodeURIComponent(m.variant_of) }, m.variant_of)],
+      [modalities(m), m.permaslug && m.permaslug !== m.id && ['checkpoint ', el('span', { class: 'mono' }, m.permaslug)], 
         m.floating && 'moving alias', m.delisted && `delisted by OpenRouter on ${m.delisted}`, m.source !== 'openrouter' && `id from ${m.source}`].filter(Boolean).map((x) => [el('span', { class: 'sep' }, '·'), x])),
     names.length ? el('p', { class: 'names' }, 'Also resolves from ', names.map((n, i) => [i ? ', ' : '', el('span', { class: 'mono' }, n)])) : null,
 
-    p ? [el('h2', {}, 'Reference price', el('span', { class: 'n' }, 'USD per 1M tokens')),
+    isMedia(p) ? [el('h2', {}, 'Reference price', el('span', { class: 'n' }, 'USD')),
+      el('div', { class: 'stats' }, el('div', { class: 'stat' }, el('b', {}, money(p.usd)), el('span', {}, `per ${p.per}${p.at ? ', ' + atText(p.at) : ''}${p.estimated ? ' (estimated)' : ''}`))),
+      el('p', { class: 'from' }, el('b', {}, MEDIA_SOURCES[p.from]), ', on ', el('a', { class: 'mono', href: '#h=' + encodeURIComponent(p.host) }, p.host), ' as ', el('span', { class: 'mono' }, p.id), '. Its whole price list:'),
+      el('ul', { class: 'from' }, p.charges.map((c) => el('li', { class: 'mono' }, chargeText(c))))]
+    : p ? [el('h2', {}, 'Reference price', el('span', { class: 'n' }, 'USD per 1M tokens')),
       el('div', { class: 'stats' }, stat(p.input, 'input'), stat(p.output, 'output'), stat(p.cache_read, 'cache read', 'minor'), stat(p.cache_write, 'cache write', 'minor')),
       el('p', { class: 'from' }, el('b', {}, SOURCES[p.from][0]), ': ', SOURCES[p.from][1],
         p.from === 'openrouter' ? '.' : [', on ', el('a', { class: 'mono', href: '#h=' + encodeURIComponent(p.host) }, p.host), ' as ', el('span', { class: 'mono' }, p.id), '.'],
         ' Measure a discount against this.')] : null,
 
     el('h2', {}, 'Served by', el('span', { class: 'n' }, rows.length ? `${plural(hosts.length, 'host')} · ${plural(rows.length, 'id')}` : 'no host yet')),
-    rows.length ? idsTable(hosts, ['Host', 'Send as model', 'Also on this host', 'Filter hosts and ids', 'What this host charges for the model, in USD'], (host) =>
-      el('td', { class: 'who' }, el('a', { class: 'mono', href: '#h=' + encodeURIComponent(host) }, marked(host)), p?.from === 'official' && host === p.host ? el('span', { class: 'tag' }, 'maker\'s API') : null),
-      rows.some((r) => r.charges) ? (host, s) => el('td', { class: 'num mono' }, chargesNote(s.primary.charges)) : undefined) : null)
+    rows.length ? idsTable(hosts, ['Host', 'Send as model', 'Also on this host', 'Filter hosts and ids'], (host) =>
+      el('td', { class: 'who' }, el('a', { class: 'mono', href: '#h=' + encodeURIComponent(host) }, marked(host)), p?.from === 'official' && host === p.host ? el('span', { class: 'tag' }, 'maker\'s API') : null)) : null)
 }
 
 function hostPage(h) {
@@ -433,12 +436,11 @@ function hostPage(h) {
       info.not_listed?.length && el('span', { title: 'Claimed by another source, but missing from the host\'s own list: often dead routes' }, `${plural(info.not_listed.length, 'id')} not in its own list`),
     ].filter(Boolean).map((x, i) => [i ? el('span', { class: 'sep' }, '·') : null, x])),
     el('h2', {}, 'Serves', el('span', { class: 'n' }, `${plural(h.models, 'model')} · ${plural(rows.length, 'id')}`)),
-    idsTable(groupBy(rows, 'model'), ['Model', 'Send as model', 'Also here', 'Filter models and ids', 'What the host charges for the model in USD, or for a text model its reference price per 1M tokens, input / output'], (model, s) =>
+    idsTable(groupBy(rows, 'model'), ['Model', 'Send as model', 'Also here', 'Filter models and ids', 'The model\'s reference price: per 1M tokens, input / output, or per image, second, 1k characters or minute'], (model, s) =>
       el('td', { class: 'who' }, el('a', { class: 'mono', href: '#m=' + encodeURIComponent(model) }, marked(model)),
         s.primary.current ? el('div', { class: 'now' }, 'serves ', el('a', { class: 'mono', href: '#m=' + encodeURIComponent(s.primary.current) }, s.primary.current), ' today') : null),
-      (model, s) => { const p = modelById.get(model)?.reference_price
-        if (s.primary.charges) return el('td', { class: 'num mono' }, chargesNote(s.primary.charges))
-        return el('td', { class: 'num mono' + (p?.from === 'official' ? '' : ' muted'), title: p ? SOURCES[p.from][0] : null }, p ? money(p.input) + ' / ' + money(p.output) : '') }))
+      (model) => { const p = modelById.get(model)?.reference_price
+        return el('td', { class: 'num mono' + (p?.from === 'official' ? '' : ' muted'), title: p ? priceTitle(p) : null }, p ? priceText(p) : '') }))
 }
 
 function overview() {
@@ -489,7 +491,7 @@ function renderMain(keep) {
 const matches = (q, ...fields) => !q || fields.some((f) => f && String(f).toLowerCase().includes(q))
 const SORTS = {
   models: { hosts: ['Most hosts', (a, b) => b.hosts - a.hosts], name: ['Name', (a, b) => (a.name || a.id).localeCompare(b.name || b.id)],
-    price: ['Price', (a, b) => !a.reference_price - !b.reference_price || (a.reference_price?.input ?? 0) - (b.reference_price?.input ?? 0) || (a.reference_price?.output ?? 0) - (b.reference_price?.output ?? 0)] },
+    price: ['Price', (a, b) => !a.reference_price - !b.reference_price || isMedia(a.reference_price) - isMedia(b.reference_price) || (a.reference_price?.per ?? '').localeCompare(b.reference_price?.per ?? '') || (a.reference_price?.input ?? a.reference_price?.usd ?? 0) - (b.reference_price?.input ?? b.reference_price?.usd ?? 0) || (a.reference_price?.output ?? 0) - (b.reference_price?.output ?? 0)] },
   hosts: { models: ['Most models', (a, b) => b.models - a.models], host: ['Name', (a, b) => a.host.localeCompare(b.host)] },
 }
 function renderList() {
@@ -506,7 +508,7 @@ function renderList() {
   $('list').replaceChildren(...(all.length ? all.map((r) => models
     ? item(r.id, '',
         el('span', { class: 't' }, r.name || r.id, r.delisted ? el('span', { class: 'tag', title: 'OpenRouter stopped listing it on ' + r.delisted }, 'delisted') : null, r.floating ? el('span', { class: 'tag moving' }, 'floating') : null),
-        r.reference_price ? el('span', { class: 'r price' + (r.reference_price.from === 'official' ? '' : ' est'), title: `${SOURCES[r.reference_price.from][0]} per 1M tokens, input / output` }, money(r.reference_price.input) + ' / ' + money(r.reference_price.output)) : el('span', { class: 'r' }),
+        r.reference_price ? el('span', { class: 'r price' + (r.reference_price.from === 'official' ? '' : ' est'), title: priceTitle(r.reference_price) }, priceText(r.reference_price)) : el('span', { class: 'r' }),
         el('span', { class: 's mono' }, r.id),
         el('span', { class: 'r sub' }, r.hosts ? plural(r.hosts, 'host') : 'no host'))
     : item(r.host, 'host',

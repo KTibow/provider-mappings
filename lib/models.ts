@@ -20,32 +20,27 @@ import path from 'node:path'
 import { parse } from 'smol-toml'
 import { getJson } from './http.ts'
 import { ALIASES_TOML, STATE_DIR } from './paths.ts'
-import { MODEL_RE } from './rows.ts'
+import { MODEL_RE, OPERATIONS } from './rows.ts'
 import { limits } from './limits.ts'
 
 /**
- * Variants of a model, in OpenRouter's "model:variant" convention, for a host id
- * that is an operation of a media model other than its default (see operationOf).
- * A free tier is not a variant: "gemma-4-31b-it:free" is the model itself, on a
- * row marked `free` (see isFree). A reasoning mode is not a variant either:
- * ":thinking" is the model itself (see undecorate), and an id with reasoning
- * switched off ("-non-thinking") is not the model at all. Service tiers (":batch",
- * ":flex", ":priority") and a host's web-search offers (":web") are left unmapped, and OpenRouter's ":online" is a
- * request option, not something a host lists.
+ * A native id in OpenRouter's "model:variant" convention that names a media
+ * operation ("seedance-2.0:edit"): the operation of that model, on a row with
+ * `operation` (see operationOf). It is never a model id of its own, any more than
+ * a free tier ("gemma-4-31b-it:free" is the model itself, on a row marked `free`;
+ * see isFree) or a reasoning mode (":thinking" is the model itself, see
+ * undecorate; an id with reasoning switched off, "-non-thinking", is not the model
+ * at all). Service tiers (":batch", ":flex", ":priority") and a host's web-search
+ * offers (":web") are left unmapped, and OpenRouter's ":online" is a request
+ * option, not something a host lists.
  */
-export const OPERATIONS = ['image-to-video', 'reference-to-video', 'enhanced-reference-to-video', 'transition', 'edit'] as const
+export { OPERATIONS }
 const VARIANT_RE = new RegExp(`^(.+):(${OPERATIONS.join('|')})$`, 'i')
 
-/** "bytedance/seedance-2.0:edit" -> ["bytedance/seedance-2.0", "edit"]; undefined for an id without a variant. */
+/** "seedance-2.0:edit" -> ["seedance-2.0", "edit"]; undefined for an id without an operation. */
 export function splitVariant(id: string): [string, string] | undefined {
   const m = id.trim().match(VARIANT_RE)
   return m && m[1]!.includes('/') === id.includes('/') ? [m[1]!, m[2]!.toLowerCase()] : undefined
-}
-
-/** The model a variant is of, through any nesting ("bytedance/seedance-2.0:image-to-video" -> "bytedance/seedance-2.0"). */
-export function variantRoot(id: string): string {
-  const v = splitVariant(id)
-  return v ? variantRoot(v[0]) : id
 }
 
 /**
@@ -77,16 +72,9 @@ export function operationOf(nativeId: string): string | undefined {
   return op === 'i2v' ? 'image-to-video' : op === 'r2v' ? 'reference-to-video' : op
 }
 
-/** `model` as operation `op` ("bytedance/seedance-2.0:image-to-video"; by default the one `nativeId` names), unless the model id already is it. */
-export function withOperation(nativeId: string, model: string, op = operationOf(nativeId)): string {
-  if (!op || model.startsWith('~') || splitVariant(model) || shortName(model).endsWith(op)) return model
-  return `${model}:${op}`
-}
-
-/** A variant's short name keeps its variant ("seedance-2.0:edit"), apart from its model's. */
-function shortKey(id: string): string {
-  const v = splitVariant(id)
-  return v ? `${shortKey(v[0])}:${v[1]}` : shortName(id)
+/** The operation a row for `nativeId` does (by default the one the id names), unless the model is that operation's own model ("krea/k3-edit"). */
+export function operationFor(nativeId: string, model: string, op = operationOf(nativeId)): string | undefined {
+  return !op || model.startsWith('~') || shortName(model).endsWith(op) ? undefined : op
 }
 
 /** "moonshotai/Kimi-K3:free" -> "kimi-k3"; "~typesafe/jev-latest" -> "jev-latest". */
@@ -326,13 +314,13 @@ export class Registry {
       for (const n of [e.permaslug, ...(e.formerly ?? [])]) if (n && !this.exact.has(n.toLowerCase())) this.exact.set(n.toLowerCase(), this.exact.get(id.toLowerCase())!)
     for (const id of all) {
       if (id.startsWith('~')) {
-        const s = shortKey(id)
+        const s = shortName(id)
         const prev = this.floatingShort.get(s)
         this.floatingShort.set(s, prev === undefined || prev === id ? id : null)
         continue
       }
       const target = this.exact.get(id.toLowerCase())!
-      const s = shortKey(id)
+      const s = shortName(id)
       const prev = this.short.get(s)
       this.short.set(s, prev === undefined || prev === target ? target : null)
     }
@@ -351,6 +339,7 @@ export class Registry {
       for (const [id, v] of Object.entries(doc)) {
         const d = v as { name?: unknown; aliases?: unknown; surplus_legacy?: unknown }
         if (!MODEL_RE.test(id)) problems?.push(`model-aliases.toml: [${JSON.stringify(id)}] is not a well-formed model id ("vendor/slug")`)
+        else if (splitVariant(id)) problems?.push(`model-aliases.toml: [${JSON.stringify(id)}] names an operation; an operation is the model itself, so list its names under ${JSON.stringify(splitVariant(id)![0])}`)
         else if (typeof d !== 'object' || d === null || Object.keys(d).some((k) => !['name', 'aliases', 'surplus_legacy'].includes(k))) problems?.push(`model-aliases.toml: [${JSON.stringify(id)}] may only have "name", "aliases" and "surplus_legacy"`)
         else if (d.name !== undefined && typeof d.name !== 'string') problems?.push(`model-aliases.toml: [${JSON.stringify(id)}] name must be a string`)
         else declared.set(id, { ...(typeof d.name === 'string' ? { name: d.name } : {}), aliases: list(id, d.aliases, 'aliases'), surplusLegacy: list(id, d.surplus_legacy, 'surplus_legacy') })
@@ -359,12 +348,9 @@ export class Registry {
     return new Registry(catalog, declared, problems, extra)
   }
 
-  /**
-   * True when OpenRouter says what the model takes and returns. A variant is never
-   * described: OpenRouter's modalities for its model cover every operation at once.
-   */
+  /** True when OpenRouter says what the model takes and returns. */
   describes(id: string): boolean {
-    return !splitVariant(id) && !!this.catalog[id]?.input
+    return !!this.catalog[id]?.input
   }
 
   /** Exact names only: model ids, permaslugs, former ids, declared aliases and legacy ids. */
@@ -430,7 +416,7 @@ export class Registry {
    * ("moonshotai/kimi-k3" -> "kimi-k3"), or undefined if another model shares it.
    */
   shortOf(id: string): string | undefined {
-    const s = shortKey(id)
+    const s = shortName(id)
     if (id.startsWith('~')) return this.floatingShort.get(s) === id ? s : undefined
     return this.short.get(s) === this.explicit(id) ? s : undefined
   }
@@ -547,7 +533,7 @@ export const uncensoredWord = (id: string): string => id.replace(/(?<![a-z])(abl
  * Vertex's model-as-a-service suffix ("…-maas"), and the operation a media
  * host sells separately ("seedance-2-0-text-to-video-basic", "wan-2.7-t2v",
  * "mmaudio-v2-text-to-audio"), so it matches its model; the sync then maps a
- * non-default operation to that model's variant (withOperation). Not
+ * non-default operation to that model, on a row with `operation` (operationFor). Not
  * "-to-image" (Wan's image model is not its video model) or "video-to-video"
  * (sometimes a separate editing model).
  */
@@ -615,16 +601,11 @@ export function registryMatcher(reg: Registry): Matcher {
     const c = reg.ofOpenRouter(id)
     for (const n of [id, shortName(id), e.permaslug, e.hf, ...(e.formerly ?? [])]) m.add(n, c)
   }
-  // A variant ("bytedance/seedance-2.0:edit") is matched only by its own names: its short name
-  // without the variant is the model's. An operation's names find its model, and the
-  // native id then says the operation (withOperation): "runway-gen4-5" is Venice's
-  // image-to-video, but Poe's "runway-gen-4.5" is the model.
-  for (const [id, d] of reg.declared) {
-    const v = splitVariant(id)
-    const target = v && (OPERATIONS as readonly string[]).includes(v[1]) ? variantRoot(id) : id
-    for (const n of [...(v ? [] : [id, shortName(id)]), ...d.aliases, ...d.surplusLegacy]) m.add(n, target)
-  }
-  for (const id of reg.extra) if (!splitVariant(id)) for (const n of [id, shortName(id)]) m.add(n, id)
+  // An operation's names find its model, and the native id or the host's list then
+  // says the operation (operationFor): "runway-gen4-5" is Venice's image-to-video
+  // of Runway Gen-4.5, but Poe's "runway-gen-4.5" is the model.
+  for (const [id, d] of reg.declared) for (const n of [id, shortName(id), ...d.aliases, ...d.surplusLegacy]) m.add(n, id)
+  for (const id of reg.extra) for (const n of [id, shortName(id)]) m.add(n, id)
   return m
 }
 

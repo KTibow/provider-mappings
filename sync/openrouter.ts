@@ -24,7 +24,7 @@ import { getJson } from '../lib/http.ts'
 import { HOSTS_DIR, SPEEDS_FILE, STATE_DIR, hostFile } from '../lib/paths.ts'
 import { byKey, cleanQuant, emptyRows, formatRows, guessPin, readRowsFile, stableJson, writeIfChanged, type ReviewRow, type Row, type RowsFile } from '../lib/rows.ts'
 import { limits as toLimits, readLimits, writeLimits, type Limits, type LimitsFile } from '../lib/limits.ts'
-import { openrouterImageCharges, openrouterVideoCharges, readCharges, writeCharges, type Charge } from '../lib/charges.ts'
+import { openrouterCatalogCharges, openrouterImageCharges, openrouterVideoCharges, readCharges, writeCharges, type Charge } from '../lib/charges.ts'
 import { ENDPOINT_PRICES_FILE, readEndpointPrices, readState, writeReport, writeState, type Conflict, type Drop, type EndpointPrices, type PriceRef } from '../lib/state.ts'
 
 const OR = 'https://openrouter.ai'
@@ -209,7 +209,7 @@ function readPrevious() {
  * endpoints agree on, else the first-listed endpoint's, leaving out service tiers.
  * A list that fails keeps the previous prices.
  */
-async function mediaCharges(hour: number, failures: string[]): Promise<Record<string, Charge[]>> {
+async function mediaCharges(hour: number, failures: string[], models: OrModel[]): Promise<Record<string, Charge[]>> {
   const prev = readCharges('openrouter')['openrouter.ai'] ?? {}
   const out: Record<string, Charge[]> = {}
   const list = async (kind: string) => {
@@ -251,6 +251,8 @@ async function mediaCharges(hour: number, failures: string[]): Promise<Record<st
     }
   }
   if (failed) for (const [id, c] of Object.entries(prev)) out[id] ??= c
+  // Speech and per-request models are priced in the catalog itself.
+  for (const m of models) if (!out[m.id] && !m.id.endsWith(':free')) { const c = openrouterCatalogCharges(m); if (c) out[m.id] = c }
   return out
 }
 
@@ -532,7 +534,7 @@ async function main() {
   // Only for rows that are published.
   for (const [h, byId] of Object.entries(endpointLimits)) for (const id of Object.keys(byId)) if (!next.get(h)?.rows.has(id)) delete byId[id]
   writeLimits('openrouter', endpointLimits)
-  writeCharges('openrouter', { 'openrouter.ai': await mediaCharges(hour, failures) })
+  writeCharges('openrouter', { 'openrouter.ai': await mediaCharges(hour, failures, models) })
   // Speeds change every few minutes, so they're published but never committed.
   fs.mkdirSync(path.dirname(SPEEDS_FILE), { recursive: true })
   fs.writeFileSync(SPEEDS_FILE, stableJson({ fetched_at: new Date().toISOString(), models: speeds }, 1))

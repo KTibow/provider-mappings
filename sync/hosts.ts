@@ -36,11 +36,11 @@ import { candidates, listIds } from '../lib/discover.ts'
 import { loadAliases, resolveHost } from '../lib/host.ts'
 import { BIG_LIST, defaults, ShapeError, type HostDef, type Listed } from '../lib/hostsync.ts'
 import { getJson } from '../lib/http.ts'
-import { isFree, loadRegistry, registryMatcher, operationOf, settlePin, splitFree, splitVariant, withOperation, type MatchVia, type Matcher, type Registry } from '../lib/models.ts'
+import { isFree, loadRegistry, registryMatcher, operationFor, operationOf, settlePin, splitFree, splitVariant, type MatchVia, type Matcher, type Registry } from '../lib/models.ts'
 import { HOSTS_DIR, STATE_DIR, hostFile, isMain, servedFile, type Source } from '../lib/paths.ts'
 import { byKey, formatRows, readRowsFile, sameRow, stableJson, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
 import { LISTS_FILE, allClaims, readClaims, readLists, readState, writeClaims, writeReport, writeState, type Drop } from '../lib/state.ts'
-import { disjointOutput, encode, listedModalities, publishedOutput, type Claims } from '../lib/modalities.ts'
+import { addClaim, disjointOutput, listedModalities, publishedOutput, type Claims } from '../lib/modalities.ts'
 import { addRowEvidence, formatServed, loadHostFiles, undatedAlias } from '../lib/store.ts'
 import { listedLimits, readLimits, writeLimits, type LimitsFile } from '../lib/limits.ts'
 import { readCharges, writeCharges, type ChargesFile } from '../lib/charges.ts'
@@ -153,7 +153,7 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     const id = (m.id as string).trim()
     // Already mapped by a person or by OpenRouter on this host: theirs to publish.
     if (others?.get('manual')?.rows.has(id) || others?.get('openrouter')?.rows.has(id)) continue
-    // "x:edit": the model x maps to, as that operation; "x:free": the model x maps
+    // "x:edit": the model x maps to, doing that operation; "x:free": the model x maps
     // to, free. (Not when the id itself names a model: a model OpenRouter lists
     // only as ":free" is that model, and its row is free too.)
     const moded = (model: string, known?: string) => { const mode = known ?? reg.modeOf(id, model); return mode ? { mode } : {} }
@@ -164,7 +164,7 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
       if (base && (v === 'free' || !base.model.startsWith('~'))) {
         via.exact++
         const quant = (def?.quant ?? defaults.quant)(m)
-        rows.set(id, { model: v === 'free' ? base.model : `${base.model}:${v}`, pin: base.pin, ...(quant ? { quant } : {}), ...(v === 'free' || base.free ? { free: true as const } : {}), ...moded(base.model, base.mode) })
+        rows.set(id, { model: base.model, pin: base.pin, ...(quant ? { quant } : {}), ...(v === 'free' || base.free ? { free: true as const } : {}), ...moded(base.model, base.mode), ...(v !== 'free' ? { operation: v } : base.operation ? { operation: base.operation } : {}) })
       } else unmapped.push(id)
       continue
     }
@@ -221,12 +221,10 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     via[how]++
     if (process.env.VERBOSE && how !== 'exact') console.log(`    ${how}: ${id} -> ${settled.model}`)
     const quant = (def?.quant ?? defaults.quant)(m)
-    // "seedance-2-0-image-to-video": that operation of the model it matched. An
-    // operation only the list states ("seedance-2.0" is "Seedance 2.0 I2V") counts
-    // unless model-aliases.toml names the id ("runway-gen4-turbo": its model only
-    // does image-to-video).
-    const op = operationOf(id) ?? (how === 'explicit' ? undefined : def?.operation?.(m))
-    rows.set(id, { ...settled, model: withOperation(id, settled.model, op), ...(quant ? { quant } : {}), ...free, ...moded(settled.model) })
+    // "seedance-2-0-image-to-video": the model it matched, doing that operation, as
+    // the id or the host's list says ("seedance-2.0" is "Seedance 2.0 I2V").
+    const op = operationFor(id, settled.model, operationOf(id) ?? def?.operation?.(m))
+    rows.set(id, { ...settled, ...(quant ? { quant } : {}), ...free, ...moded(settled.model), ...(op ? { operation: op } : {}) })
   }
   // An entry nothing mapped, filed by the host under its own id for a model
   // (`group`): that id's row, unless the entry has a tier word the model lacks.
@@ -302,6 +300,7 @@ async function main() {
   const pick = (hs: Iterable<string>) => [...hs].filter((h) => !only.length || only.includes(h))
   const probing = pick(urlsOf).sort(byKey)
   const failures: string[] = []
+  const prevCharges = readCharges('hosts')
   const drops: Drop[] = []
   const stats = { hosts: 0, rows: 0, unmapped: 0, found: 0, failing: 0, dead: 0, drops: 0, probed: probing.length, servedPruned: 0, dnsFailing: 0 }
   const now = new Date()
@@ -445,7 +444,7 @@ async function main() {
         const id = String(m.id).trim()
         const row = out.rows.get(id) ?? others?.get('manual')?.rows.get(id) ?? others?.get('openrouter')?.rows.get(id)
         const claim = row && !reg.describes(row.model) ? (def?.modalities ?? listedModalities)(m) : undefined
-        if (claim) (claims[row!.model] ??= {})[host] = encode(claim)
+        if (claim) (claims[row!.model] ??= {})[host] = addClaim(claims[row!.model]![host], claim)
         const lim = row && listedLimits(m)
         if (lim) (limits[host] ??= {})[id] = lim
       }
@@ -456,6 +455,16 @@ async function main() {
         const ch = (out.rows.has(id) || others?.get('manual')?.rows.has(id)) && def.charges(m)
         if (ch) (charges[host] ??= {})[id] = ch
       }
+    if (def?.quote) {
+      const was = prevCharges[host] ?? {}
+      const todo = listed.filter((m) => out.rows.has(String(m.id).trim()) || others?.get('manual')?.rows.has(String(m.id).trim()))
+      for (let i = 0; i < todo.length; i += 8)
+        await Promise.all(todo.slice(i, i + 8).map(async (m) => {
+          const id = String(m.id).trim()
+          const ch = charges[host]?.[id] ? undefined : await def.quote!(m, was[id])
+          if (ch) (charges[host] ??= {})[id] = ch
+        }))
+    }
     for (const id of prev.rows.keys())
       if (!out.rows.has(id))
         drops.push({ host, id, reason: others?.get('manual')?.rows.has(id) || others?.get('openrouter')?.rows.has(id) ? 'now mapped by manual.toml or openrouter.toml'

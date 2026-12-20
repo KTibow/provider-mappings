@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { chargeProblems, openrouterImageCharges, openrouterVideoCharges, veniceCharges, vercelCharges, wavespeedCharges } from '../lib/charges.ts'
+import { chargeProblems, openrouterImageCharges, openrouterVideoCharges, veniceCharges, vercelCharges } from '../lib/charges.ts'
 
 test('chargeProblems', () => {
   assert.deepEqual(chargeProblems({ unit: 'output_image', usd: 0.04, when: { resolution: '2K' }, included: 1 }), [])
@@ -11,7 +11,6 @@ test('chargeProblems', () => {
   assert.equal(chargeProblems({ unit: 'request', usd: 1, when: { audio: 'yes' } }).length, 1)
   assert.equal(chargeProblems({ unit: 'request', usd: 1, when: {} }).length, 1)
   assert.equal(chargeProblems({ unit: 'request', usd: 1, extra: 1 }).length, 1)
-  assert.equal(chargeProblems({ unit: 'request', usd: 1, minimum: true, maximum: true }).length, 1)
 })
 
 test('veniceCharges', () => {
@@ -27,10 +26,6 @@ test('veniceCharges', () => {
   assert.deepEqual(p({ per_audio_second: { usd: 0.0001 } }, 'asr'), [{ unit: 'input_second', usd: 0.0001 }])
   assert.deepEqual(p({ per_thousand_characters: { usd: 0.03 } }, 'music'), [{ unit: 'input_character', usd: 30 }])
   assert.deepEqual(p({ durations: { 60: { usd: 0.03, min_seconds: 60, max_seconds: 60 } } }, 'music'), [{ unit: 'request', usd: 0.03, when: { duration: 60 } }])
-  assert.deepEqual(p({ per_video_second: { usd: 0.18 }, per_video_second_max: { usd: 0.51 } }, 'image-to-video'), [{ unit: 'output_second', usd: 0.18, minimum: true }, { unit: 'output_second', usd: 0.51, maximum: true }])
-  assert.deepEqual(p({ per_video_second: { usd: 0.1 } }, 'video'), [{ unit: 'output_second', usd: 0.1 }])
-  assert.deepEqual(p({ per_audio_minute: { usd: 0.18 } }, 'text-to-audio'), [{ unit: 'output_second', usd: 0.003 }])
-  assert.deepEqual(p({ generation: { usd: 1 }, tiers: { high: { usd: 1.5 } } }, '3d'), [{ unit: 'request', usd: 1 }, { unit: 'request', usd: 1.5, when: { mode: 'high' } }])
   assert.equal(p({ input: { usd: 1 } }, 'text'), undefined)
   assert.equal(p({ input: { usd: 1 } }, 'embedding'), undefined)
   assert.equal(veniceCharges({ id: 'v', type: 'video', model_spec: { pricing: null } }), undefined)
@@ -54,13 +49,6 @@ test('vercelCharges', () => {
   assert.deepEqual(vercelCharges({ id: 'd', type: 'speech', pricing: { speech_input_character_cost: '0.000015' } }), [{ unit: 'input_character', usd: 15 }])
   assert.equal(vercelCharges({ id: 'e', type: 'language', pricing: { input: '0.000001' } }), undefined)
   assert.equal(vercelCharges({ id: 'f', type: 'image', pricing: {} }), undefined)
-})
-
-test('wavespeedCharges', () => {
-  assert.deepEqual(wavespeedCharges({ id: 'a', min_price: 28000, base_price: 28000, discount_rate: 95, price_unit: 'run' }), [{ unit: 'request', usd: 0.0266, minimum: true }])
-  assert.deepEqual(wavespeedCharges({ id: 'b', min_price: 50000, discount_rate: 90, price_unit: 'second' }), [{ unit: 'output_second', usd: 0.045, minimum: true }])
-  assert.deepEqual(wavespeedCharges({ id: 'd', min_price: 1000, price_unit: 'second', type: 'speech-to-text' }), [{ unit: 'input_second', usd: 0.001, minimum: true }])
-  assert.equal(wavespeedCharges({ id: 'c', min_price: 1, price_unit: 'token' }), undefined)
 })
 
 test('openrouterVideoCharges', () => {

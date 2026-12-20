@@ -246,7 +246,7 @@ export function mainIds(rows: Map<string, Row>, reg: Registry, filed: Record<str
   const plainer = (a: Id, b: Id) => a.words.length - b.words.length || Number(b.on) - Number(a.on) || a.id.length - b.id.length || named(a.id) - named(b.id) || byKey(a.id, b.id)
   const groups = new Map<string, Id[]>()
   for (const [id, r] of rows) {
-    const k = `${r.model}\0${r.free ? 1 : 0}\0${r.mode ?? ''}`
+    const k = `${r.model}\0${r.free ? 1 : 0}\0${r.mode ?? ''}\0${r.operation ?? ''}`
     if (!groups.has(k)) groups.set(k, [])
     groups.get(k)!.push(read(id, r.model))
   }
@@ -256,7 +256,7 @@ export function mainIds(rows: Map<string, Row>, reg: Registry, filed: Record<str
       const main = ids.filter((m) => inside(m.words, x.words)).sort(plainer)[0]!
       if (main.id !== x.id) out.set(x.id, main.id)
     }
-  const key = (r: Row) => `${r.model}\0${r.free ? 1 : 0}\0${r.mode ?? ''}`
+  const key = (r: Row) => `${r.model}\0${r.free ? 1 : 0}\0${r.mode ?? ''}\0${r.operation ?? ''}`
   for (const [id, g] of Object.entries(filed)) {
     const r = rows.get(id), gr = rows.get(g)
     if (r && gr && id !== g && !out.has(id) && key(r) === key(gr)) { const to = out.get(g) ?? g; if (to !== id) out.set(id, to) }

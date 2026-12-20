@@ -58,10 +58,10 @@ To view it locally, run `pnpm preview`.
   the first source that states each: the host's own list, its OpenRouter
   endpoint, its models.dev entry. Absent when none does (see the model's in
   `models.json`). Hosts round differently: "1M" is 1000000 on some, 1048576 on others.
-- **`charges`**: on a media id (image, video, speech, music, transcription), what
-  the host charges, as a list of charges that add up. From the host's own list
-  (Venice, Mordiem, Vercel's AI Gateway, WaveSpeed), else OpenRouter's image and video
-  listings; absent when neither prices the id. See [Media prices](#media-prices).
+- **`operation`**: on a media id that does something other than the model's
+  default (text-to-video, or image generation), what it does:
+  `image-to-video`, `reference-to-video`, `enhanced-reference-to-video`,
+  `transition` or `edit`. Same model, sold as its own id. See [Model ids](#model-ids).
 - **`free`**: the host's free tier of the model (`…:free`, `…-free`, `free/…`):
   the same model at no charge, usually with tighter limits or prompt logging. A
   free tier is never a model id of its own, so every way to call a model is
@@ -87,8 +87,7 @@ To view it locally, run `pnpm preview`.
 other sources know. `source` says where an id comes from: `openrouter`,
 `model-aliases.toml` (declared here), `modelsdev` (made from models.dev's
 `canonical_model_id`; a few of these name a model OpenRouter lists under another
-id), or `sync` (a variant only a host's own list shows, like `bytedance/seedance-2.0:edit`);
-several are joined by commas.
+id), or `sync` (a model only a host's own list shows); several are joined by commas.
 
 ```jsonc
 "moonshotai/kimi-k3": {
@@ -126,7 +125,8 @@ the first of these that exists:
   charges on OpenRouter (counting 3 input tokens per output token). At the same
   price, a host that serves the model wins over one that `resells` (`hosts.json`).
 
-Media models have none: they are not priced per token. Nor do floating `~…` ids.
+Floating `~…` ids have none. A media model's is one route's whole price list
+plus one number for one set request; see [Media prices](#media-prices).
 
 `input` and `output` say what a model takes and returns, as media types: in,
 `text`, `image`, `video`, `audio`, `file`; out, `text`, `image`, `video`, `audio`,
@@ -144,10 +144,8 @@ these that says:
   describes its endpoint, which may not pass everything through (one host's
   Kimi K3 takes no video), so this never overrides OpenRouter.
 
-A media operation (`:image-to-video`, `:edit`) takes at least what the operation
-needs (an image and a prompt; for an edit, what the model makes) and returns what
-it makes. OpenRouter's modalities for the model cover all its operations at once,
-so they are not the variant's.
+A model's `input` also counts what its hosts' `operation` ids take (an image for
+`image-to-video`, what the model makes for an `edit`).
 
 A model OpenRouter stops listing stays in `models.json` with a `delisted` date, its
 rows stay published, and the syncs keep matching other hosts' ids to it, because
@@ -240,15 +238,38 @@ into `manual.toml`.
 
 ## Media prices
 
-A charge is `{ unit, usd, when?, included?, minimum?, maximum? }`, in USD:
+A media model's `reference_price` (image, video, speech, music) is one route's
+price list and what one set request costs under it:
 
 ```jsonc
-"charges": [
-  { "unit": "output_image", "usd": 0.03, "when": { "resolution": "1K" } },
-  { "unit": "output_image", "usd": 0.06, "when": { "resolution": "2K" } },
-  { "unit": "input_image",  "usd": 0.01, "included": 1 }
-]
+"reference_price": {
+  "from": "openrouter", "host": "openrouter.ai", "id": "some/video-model",
+  "usd": 0.1, "per": "second", "at": { "resolution": "720p", "duration": 5 },
+  "charges": [
+    { "unit": "output_second", "usd": 0.1, "when": { "resolution": "720p" } },
+    { "unit": "output_second", "usd": 0.2, "when": { "resolution": "1080p" } },
+    { "unit": "request", "usd": 0.3, "minimum": true }
+  ]
+}
 ```
+
+`usd` per `per` is the set request, the number to sort and compare by:
+- image: one 1K (1024x1024) image, medium quality where quality changes the price;
+- video: per second of a 5 s clip at 720p with audio, or the nearest length and
+  resolution offered;
+- speech: per 1,000 characters;
+- music: per minute, or per request when that's all a source says.
+
+`at` is the request priced, when the charges depend on it; `estimated` is set
+when the number rests on an estimate (how long 1,000 characters take to say).
+`from` is the first source that can price that request: `openrouter` (its image
+and video listings and catalog prices), `vercel` (Vercel's AI Gateway list),
+`venice` (Venice's list; its video by quote). It is always the model's default
+operation, never an `operation` id. A source that bills by the token counts only
+where the maker publishes the tokens a request makes (gpt-image, Gemini,
+Seedance); else the model has no reference price.
+
+A charge is `{ unit, usd, when?, included?, minimum? }`, in USD:
 
 - **`unit`**: `output_image`, `input_image`, `output_megapixel`, `input_megapixel`,
   `output_second`, `input_second`, `input_character`, `input_token`,
@@ -265,17 +286,17 @@ A charge is `{ unit, usd, when?, included?, minimum?, maximum? }`, in USD:
 - **`included`**: the first that many are free (an edit's first input image).
 - **`minimum`**: a lower bound, not a price to add: on `request`, the whole
   request costs at least that (OpenRouter's minimum per video); elsewhere the
-  lowest the unit costs, from a host that lists nothing more (WaveSpeed's list
-  gives each model's cheapest settings only).
-- **`maximum`**: the most the unit costs, at the host's priciest settings,
-  when a host gives a range and not what sets it (Mordiem's video).
+  lowest the unit costs.
 
 A request pays, for each unit it uses, the charge whose `when` it matches with
-the most params. Venice prices its video only per request (a quote), so its
-video ids have none. The host lists are read every hour, OpenRouter's video
-list every hour and each image model's endpoints when the model is new and
-then once a day. When its endpoints disagree, openrouter.ai gets the price
-of the endpoint OpenRouter lists first.
+the most params. Venice prices video only by quote, per request, and the quote
+isn't always linear in length, so its video charges are whole jobs at the
+length nearest 5 s, for each resolution (and with and without audio where
+that's a choice). Each Venice video id is quoted when it's new and then once a
+day (`VENICE_QUOTES=all` requotes all). The host lists are read every hour,
+OpenRouter's video list every hour and each image model's endpoints when the
+model is new and then once a day. When its endpoints disagree, openrouter.ai
+gets the price of the endpoint OpenRouter lists first.
 
 ## Model ids
 
@@ -284,17 +305,18 @@ A model id is an **OpenRouter model id**, exactly as OpenRouter writes it:
 routers, such as `~typesafe/jev-latest`, are model ids too. When OpenRouter tracks a
 checkpoint separately, it gets its own id: `deepseek/deepseek-v4-pro-0813`.
 
-A host id for a media operation other than the model's default maps to that
-model's variant id, in OpenRouter's `model:variant` form; `models.json` lists it
-with `variant_of`. Text-to-video and image generation are the model itself;
-`:image-to-video`, `:reference-to-video`, `:enhanced-reference-to-video`,
-`:transition` and `:edit` are variants. The operation comes from the id
+A model id names a model, never an operation. A host id for a media operation
+other than the model's default maps to the model, on a row with `operation`
+(OpenRouter does the same: one id, the operation a request param).
+Text-to-video and image generation are the default; `image-to-video`,
+`reference-to-video`, `enhanced-reference-to-video`, `transition` and `edit`
+are operations. The operation comes from the id
 ("seedance-2-0-image-to-video", "veo3.1/image-to-video", "gpt-image-2/edit") or,
 on Venice and uncensored.com, from the list ("seedance-2.0" is "Seedance 2.0
 I2V"). A model that does only one operation is the model itself: name the host's
 id in `model-aliases.toml`.
 
-A free tier is not a variant: it is the model, on a row marked `free`. Service
+A free tier isn't its own model either: it is the model, on a row marked `free`. Service
 tiers (`:batch`, `:flex`, `:priority`) and a host's web-search offers (`:web`)
 are not mapped. A reasoning mode is not a variant: models reason by
 default, so "claude-opus-4-5:thinking" is `anthropic/claude-opus-4.5`, and an id
@@ -322,8 +344,8 @@ Each model id also resolves from these names, case-insensitively:
 
 `model-aliases.toml` holds only:
 - `surplus_legacy`: every older Surplus Intelligence catalog id that is this model
-  or variant, other than the short name (`kling-o3-4k-image-to-video` on
-  `kwaivgi/kling-o3-4k:image-to-video`). The catalog sometimes has one id per
+  or any of its operations, other than the short name (`kling-o3-4k-image-to-video`
+  on `kwaivgi/kling-o3-4k`). The catalog sometimes has one id per
   seller for the same offer (`uncensored-seedance-2-0-t2v`); the model lists each;
 - other `aliases`;
 - ids for models OpenRouter doesn't list, in the same `vendor/slug` shape.

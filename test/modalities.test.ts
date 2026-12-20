@@ -65,11 +65,9 @@ test("what the list says an entry returns, against what the model returns", () =
 })
 
 test('what a model returns: OpenRouter, else what hosts say', () => {
-  const reg = new Registry({ 'openai/gpt-image-2': { input: ['text'], output: ['image'] }, 'google/gemini-2.5-flash-tts': { input: ['text'], output: ['speech'] } }, new Map([['venice/mmaudio-v2', { aliases: [], surplusLegacy: [] }], ['venice/mmaudio-v2:edit', { aliases: [], surplusLegacy: [] }]]))
+  const reg = new Registry({ 'openai/gpt-image-2': { input: ['text'], output: ['image'] }, 'google/gemini-2.5-flash-tts': { input: ['text'], output: ['speech'] } }, new Map([['venice/mmaudio-v2', { aliases: [], surplusLegacy: [] }]]))
   assert.deepEqual(publishedOutput(reg, {}, 'openai/gpt-image-2'), ['image'])
   assert.deepEqual(publishedOutput(reg, {}, 'google/gemini-2.5-flash-tts'), ['audio'])
   assert.equal(publishedOutput(reg, {}, 'venice/mmaudio-v2'), undefined)
   assert.deepEqual(publishedOutput(reg, { 'venice/mmaudio-v2': { 'api.venice.ai': 'text>audio', fal: 'text>audio', other: 'text>video' } }, 'venice/mmaudio-v2'), ['audio'])
-  // A variant is described by its model.
-  assert.deepEqual(publishedOutput(reg, { 'venice/mmaudio-v2': { fal: 'text>audio' } }, 'venice/mmaudio-v2:edit'), ['audio'])
 })

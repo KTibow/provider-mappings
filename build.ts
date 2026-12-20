@@ -1,6 +1,6 @@
 /**
  * Merge every hosts/<host>/<source>.toml into dist/:
- *   model-hosts.json  { "<host>": { "<native id>": { model, pin, current?, quant?, free?, mode?, main?, context?, max_output?, charges? } } }
+ *   model-hosts.json  { "<host>": { "<native id>": { model, pin, current?, quant?, free?, mode?, operation?, main?, context?, max_output? } } }
  *   unmapped.json     { "<host>": { "<native id>": ["<source>", ...] } }
  *   conflicts.json    [{ host, id, chosen: { source, model }, others: [...] }]
  *   needs-review.json [{ host, id, model, reason, source }]
@@ -14,7 +14,7 @@ import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { gzipSync } from 'node:zlib'
-import { Registry, readCatalogFile, splitVariant, variantRoot, type Catalog } from './lib/models.ts'
+import { Registry, readCatalogFile, type Catalog } from './lib/models.ts'
 import { loadAliases, resolveHost } from './lib/host.ts'
 import { DIST_DIR, ROOT, SOURCES, SPEEDS_FILE, STATE_DIR, isMain } from './lib/paths.ts'
 import { byKey, readRowsFile, stableJson } from './lib/rows.ts'
@@ -24,10 +24,11 @@ import hostConfig from './sync/host-config.ts'
 import { resellers } from './lib/resellers.ts'
 import { mergeLimits, readLimits, voteLimits, type Limits } from './lib/limits.ts'
 import { readCharges, type Charge } from './lib/charges.ts'
+import { mediaReference, type MediaReference } from './lib/reference.ts'
 import { catalogDates, loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
 
 export interface BuildOutput {
-  modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true; mode?: string; main?: string; charges?: Charge[] } & Limits>>
+  modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true; mode?: string; operation?: string; main?: string } & Limits>>
   unmapped: Record<string, Record<string, string[]>>
   conflicts: Conflict[]
   needsReview: { host: string; id: string; model: string; reason: string; source: string }[]
@@ -37,6 +38,8 @@ export interface BuildOutput {
   shortCollisions: string[]
   hosts: Record<string, HostEntry>
 }
+
+export type MediaPriceRef = MediaReference & { charges: Charge[]; from: 'openrouter' | 'vercel' | 'venice'; host: string; id: string }
 
 export interface HostEntry {
   rows: number
@@ -73,8 +76,6 @@ export interface ModelEntry {
   /** The id without its vendor ("kimi-k3"): what a catalog that drops the vendor lists it as. Absent if two models share it. */
   short?: string
   name?: string
-  /** For a variant id ("bytedance/seedance-2.0:image-to-video": an operation other than the model's default), the model it is a variant of. */
-  variant_of?: string
   /** OpenRouter's permaslug: the checkpoint currently behind this id. */
   permaslug?: string
   /** Date OpenRouter stopped listing it; the model is still served elsewhere. */
@@ -91,12 +92,15 @@ export interface ModelEntry {
   input?: string[]
   output?: string[]
   /**
-   * What to measure a discount against, in USD per 1M tokens: the price on the
-   * maker's own API ("official"), else OpenRouter's listed price ("openrouter"),
-   * else the lowest any models.dev provider lists ("cheapest"). `host` and `id`
-   * say which route charges it. Not for media models, which are not priced per token.
+   * What to measure a discount against. A text model's is in USD per 1M tokens:
+   * the price on the maker's own API ("official"), else OpenRouter's listed price
+   * ("openrouter"), else the lowest any models.dev provider lists ("cheapest").
+   * A media model's (one with `per`) is one route's whole price list (`charges`,
+   * see lib/charges.ts), OpenRouter's, else Vercel AI Gateway's, else Venice's,
+   * for the model's default operation, with what the reference request costs under
+   * it (`usd` per `per`; lib/reference.ts). `host` and `id` say which route charges it.
    */
-  reference_price?: PriceRef & { from: 'official' | 'openrouter' | 'cheapest' }
+  reference_price?: (PriceRef & { from: 'official' | 'openrouter' | 'cheapest' }) | MediaPriceRef
   /**
    * Tokens a request may hold, and a reply may have: what the maker's own API
    * says (the `official` price's row), else OpenRouter's. Each host's own are
@@ -130,7 +134,7 @@ export function build(files: HostFiles): BuildOutput {
     const out: BuildOutput['modelHosts'][string] = {}
     // Which ids are variants of another id the host has for the same model.
     const main = mainIds(m, current, groups[host])
-    for (const [id, r] of m) out[id] = { model: r.model, pin: r.pin, ...(r.current ? { current: r.current } : {}), ...(r.quant ? { quant: r.quant } : {}), ...(r.free ? { free: true as const } : {}), ...(r.mode ? { mode: r.mode } : {}), ...(main.has(id) ? { main: main.get(id)! } : {}) }
+    for (const [id, r] of m) out[id] = { model: r.model, pin: r.pin, ...(r.current ? { current: r.current } : {}), ...(r.quant ? { quant: r.quant } : {}), ...(r.free ? { free: true as const } : {}), ...(r.mode ? { mode: r.mode } : {}), ...(r.operation ? { operation: r.operation } : {}), ...(main.has(id) ? { main: main.get(id)! } : {}) }
     modelHosts[host] = out
   }
 
@@ -170,18 +174,19 @@ export function build(files: HostFiles): BuildOutput {
   const prices = readPrices()
   const limitsOf = mergeLimits((['hosts', 'openrouter', 'modelsdev'] as const).map(readLimits))
   // What a model takes and returns: OpenRouter's word, else what most hosts that
-  // serve it say (a host's own list over its models.dev entry). A media operation
-  // takes at least what the operation needs and returns what it makes, whatever a
-  // host's list says ("text>video" for an image-to-video id is a list's default).
+  // serve it say (a host's own list over its models.dev entry). A host's ids for
+  // the model's operations add what those take: image-to-video takes an image,
+  // whatever a host's list says ("text>video" is a list's default).
   const claims = allClaims()
+  const ops = new Map<string, Set<string>>()
+  for (const m of rows.values()) for (const r of m.values()) if (r.operation) ops.set(r.model, new Set([...(ops.get(r.model) ?? []), r.operation]))
   const modalitiesOf = (id: string): Modalities | undefined => {
     const c = reg.catalog[id]
     if (reg.describes(id)) return modalities(c!.input, c!.output ?? []) ?? { input: c!.input!, output: [] }
     const voted = vote(Object.values(claims[id] ?? {}).map(decode))
-    const v = splitVariant(id)
-    const op = v && operationModalities(v[1], modalitiesOf(v[0])?.output)
-    if (!op) return voted
-    return { input: [...new Set([...op.input, ...(voted?.input ?? [])])].sort(), output: op.output }
+    if (!voted) return undefined
+    const input = [...voted.input, ...[...(ops.get(id) ?? [])].flatMap((op) => operationModalities(op, voted.output)?.input ?? [])]
+    return { input: [...new Set(input)].sort(), output: voted.output }
   }
   // Each host's limits for each model it serves, for models whose maker's API and
   // OpenRouter state none.
@@ -194,28 +199,40 @@ export function build(files: HostFiles): BuildOutput {
       const per = hostLimits.get(r.model)!
       per.set(host, { ...l, ...per.get(host) })
     }
+  // A media model's reference price: the first source whose route for the model's
+  // default operation (a row with no `operation`, unless the model has no such row
+  // anywhere) can price the reference request. Each host's plain id first.
+  const charges = { ...readCharges('hosts'), ...readCharges('openrouter') }
+  const MEDIA_SOURCES = [['openrouter', 'openrouter.ai'], ['vercel', 'ai-gateway.vercel.sh'], ['venice', 'api.venice.ai']] as const
+  const routesOf = new Map<string, [string, string, (typeof modelHosts)[string][string]][]>()
+  for (const [host, m] of Object.entries(modelHosts)) for (const [nid, r] of Object.entries(m)) if (!r.free && !r.mode) {
+    if (!routesOf.has(r.model)) routesOf.set(r.model, [])
+    routesOf.get(r.model)!.push([host, nid, r])
+  }
+  const mediaPriceOf = (id: string, output: string[]): MediaPriceRef | undefined => {
+    if (!output.some((o) => ['image', 'video', 'audio'].includes(o))) return undefined
+    const routes = routesOf.get(id) ?? []
+    const plain = routes.some(([, , r]) => !r.operation)
+    for (const [from, host] of MEDIA_SOURCES)
+      for (const [, nid, r] of routes.filter(([h, , r]) => h === host && !!r.operation !== plain).sort(([, a, x], [, b, y]) => Number(!!x.main) - Number(!!y.main) || byKey(a, b))) {
+        const cs = charges[host]?.[nid]
+        const ref = cs && mediaReference(id, output, cs)
+        if (ref) return { ...ref, charges: cs, from, host, id: nid }
+      }
+    return undefined
+  }
   const models: Record<string, ModelEntry> = {}
   const surplusLegacy: Record<string, string> = {}
-  // "ByteDance: Seedance 2.0 (image-to-video)": a variant is named after its model.
-  const nameOf = (id: string): string | undefined => {
-    const v = splitVariant(id)
-    const own = reg.declared.get(id)?.name ?? (v ? undefined : reg.catalog[id]?.name)
-    if (own || !v) return own
-    const base = nameOf(v[0])
-    return base && `${base} (${v[1]})`
-  }
+  const nameOf = (id: string): string | undefined => reg.declared.get(id)?.name ?? reg.catalog[id]?.name
   for (const id of reg.ids()) {
-    const variant = splitVariant(id)
-    // A variant ("bytedance/seedance-2.0:edit") is described by its model; its names are its own.
-    const c = reg.catalog[id] ?? (variant ? reg.catalog[variantRoot(id)] : undefined)
+    const c = reg.catalog[id]
     const d = reg.declared.get(id)
     const e: ModelEntry = { source: reg.catalog[id] ? 'openrouter' : reg.declared.has(id) ? 'model-aliases.toml' : [...(usedBy.get(id) ?? [])].sort().join(','), hosts: used.get(id)?.size ?? 0 }
-    if (variant) e.variant_of = variant[0]
     const short = reg.shortOf(id)
     if (short) e.short = short
     const name = nameOf(id)
     if (name) e.name = name
-    if (c?.permaslug && !variant) e.permaslug = c.permaslug
+    if (c?.permaslug) e.permaslug = c.permaslug
     if (c?.delisted) e.delisted = c.delisted
     if (c?.floating || id.startsWith('~')) e.floating = true
     const io = modalitiesOf(id)
@@ -223,7 +240,9 @@ export function build(files: HostFiles): BuildOutput {
     if (io?.output.length) e.output = io.output
     const p = prices[id]
     const listed = reg.catalog[id]?.price
-    if (!c?.output?.some((o) => ['image', 'video', 'audio'].includes(o))) {
+    const mediaRef = io && mediaPriceOf(id, io.output)
+    if (mediaRef) e.reference_price = mediaRef
+    else if (!c?.output?.some((o) => ['image', 'video', 'audio'].includes(o))) {
       if (p?.official) e.reference_price = { ...p.official, from: 'official' }
       else if (listed) e.reference_price = { ...listed, host: 'openrouter.ai', id, from: 'openrouter' }
       else if (p?.cheapest) e.reference_price = { ...p.cheapest, from: 'cheapest' }
@@ -247,12 +266,6 @@ export function build(files: HostFiles): BuildOutput {
   }
   // A row's limits, as its host states them.
   for (const [host, m] of Object.entries(modelHosts)) for (const [id, r] of Object.entries(m)) Object.assign(r, limitsOf(host, id))
-  // What a media id costs: the host's own list, else its OpenRouter listing.
-  const charges = (['hosts', 'openrouter'] as const).map(readCharges)
-  for (const [host, m] of Object.entries(modelHosts)) for (const [id, r] of Object.entries(m)) {
-    const c = charges.find((f) => f[host]?.[id])?.[host]?.[id]
-    if (c) r.charges = c
-  }
 
   // hosts.json: per-host facts, and which hosts just resell another host.
   const lists = readLists()

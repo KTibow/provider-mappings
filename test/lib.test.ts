@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { Matcher, Registry, isFree, normalizedForms, operationOf, registryMatcher, settlePin, shortName, splitVariant, tierMismatch, toCatalog, toPrice, undecorate, variantRoot, withOperation } from '../lib/models.ts'
+import { Matcher, Registry, isFree, normalizedForms, operationOf, registryMatcher, settlePin, shortName, splitVariant, tierMismatch, toCatalog, toPrice, undecorate, operationFor } from '../lib/models.ts'
 import { nextCursor, nextPage, ShapeError } from '../lib/hostsync.ts'
 import { inferhubAliases } from '../sync/host-config.ts'
 import { categoryModalities } from '../lib/modalities.ts'
@@ -374,7 +374,7 @@ test('web-search offers and service tiers stay unmapped', () => {
   assert.deepEqual(out.unmapped, ['glm-5.1:web', 'glm-5.1:batch', 'glm-5.1:free:web'])
 })
 
-test('media operations are variants of their model; reasoning modes are not', () => {
+test('a media operation is its model, on a row with operation; reasoning modes are the model too', () => {
   // The id names the operation; text-to-video and generation are the model itself.
   assert.equal(operationOf('seedance-2-0-image-to-video-basic'), 'image-to-video')
   assert.equal(operationOf('minimax-h3-enhanced-reference-to-video'), 'enhanced-reference-to-video')
@@ -385,13 +385,9 @@ test('media operations are variants of their model; reasoning modes are not', ()
   assert.equal(operationOf('Wan 2.7 (reference-to-video)'), 'reference-to-video') // blazeapi's ids are display names
   assert.equal(operationOf('Wan 2.6 Flash Image-to-Video'), 'image-to-video')
   assert.equal(operationOf('Kling O3 Standard Text-to-Video'), undefined)
-  assert.equal(withOperation('nano-banana-pro-edit', 'google/gemini-3-pro-image-preview'), 'google/gemini-3-pro-image-preview:edit')
-  assert.equal(withOperation('k3-edit', 'krea/k3-edit'), 'krea/k3-edit') // the model is the edit model
-  assert.equal(withOperation('x-edit', 'a/x:edit'), 'a/x:edit')
-  // Variants keep their own short names.
-  assert.equal(variantRoot('bytedance/seedance-2.0:image-to-video'), 'bytedance/seedance-2.0')
-  const reg = new Registry({ 'z-ai/glm-5.1': {}, 'bytedance/seedance-2.0': {} }, new Map([['bytedance/seedance-2.0:image-to-video', { aliases: [], surplusLegacy: [] }]]))
-  assert.equal(reg.shortOf('bytedance/seedance-2.0:image-to-video'), 'seedance-2.0:image-to-video')
+  assert.equal(operationFor('nano-banana-pro-edit', 'google/gemini-3-pro-image-preview'), 'edit')
+  assert.equal(operationFor('k3-edit', 'krea/k3-edit'), undefined) // the model is the edit model
+  const reg = new Registry({ 'z-ai/glm-5.1': {}, 'bytedance/seedance-2.0': {} }, new Map())
   const matcher = new Matcher()
   matcher.add('seedance-2.0', 'bytedance/seedance-2.0')
   matcher.add('glm-5.1', 'z-ai/glm-5.1')
@@ -403,15 +399,15 @@ test('media operations are variants of their model; reasoning modes are not', ()
     { id: 'glm-5.1:thinking' }, { id: 'glm-5.1-non-thinking' }, { id: 'glm-5.1-non-thinking:web' },
   ]
   const out = mapEntries({ reg, matcher }, { operation: (m) => m.op as string | undefined }, listed)
-  assert.equal(out.rows.get('seedance-2.0-image-to-video')?.model, 'bytedance/seedance-2.0:image-to-video')
-  assert.equal(out.rows.get('seedance-2.0-t2v')?.model, 'bytedance/seedance-2.0')
-  assert.equal(out.rows.get('seedance-2.0')?.model, 'bytedance/seedance-2.0:image-to-video')
+  assert.deepEqual(out.rows.get('seedance-2.0-image-to-video'), { model: 'bytedance/seedance-2.0', pin: 'pinned', operation: 'image-to-video' })
+  assert.deepEqual(out.rows.get('seedance-2.0-t2v'), { model: 'bytedance/seedance-2.0', pin: 'pinned' })
+  assert.equal(out.rows.get('seedance-2.0')?.operation, 'image-to-video')
   assert.equal(out.rows.get('glm-5.1:thinking')?.model, 'z-ai/glm-5.1')
   assert.deepEqual(out.unmapped, ['glm-5.1-non-thinking', 'glm-5.1-non-thinking:web'])
-  // Unless model-aliases.toml names the id: a model that only does image-to-video.
-  const reg2 = new Registry({ 'runway/gen-4-turbo': {} }, new Map([['runway/gen-4-turbo', { aliases: [], surplusLegacy: ['runway-gen4-turbo'] }]]))
-  const one = mapEntries({ reg: reg2, matcher: new Matcher() }, { operation: (m) => m.op as string | undefined }, [{ id: 'runway-gen4-turbo', op: 'image-to-video' }])
-  assert.equal(one.rows.get('runway-gen4-turbo')?.model, 'runway/gen-4-turbo')
+  // Also when model-aliases.toml names the id: "runway-gen4-5" is Venice's image-to-video of Gen-4.5.
+  const reg2 = new Registry({ 'runway/gen-4.5': {} }, new Map([['runway/gen-4.5', { aliases: [], surplusLegacy: ['runway-gen4-5'] }]]))
+  const one = mapEntries({ reg: reg2, matcher: new Matcher() }, { operation: (m) => m.op as string | undefined }, [{ id: 'runway-gen4-5', op: 'image-to-video' }])
+  assert.deepEqual(one.rows.get('runway-gen4-5'), { model: 'runway/gen-4.5', pin: 'pinned', operation: 'image-to-video' })
 })
 
 test('a free tier is the model itself, on a row marked free', () => {
@@ -481,25 +477,25 @@ test('host sync: a video endpoint is not a text model, and an edit endpoint name
     'openai/gpt-image-2': { input: ['text'], output: ['image'] },
     'alibaba/wan-2.7': { input: ['image', 'text'], output: ['video'] },
     'alibaba/wan-2.7-image': { input: ['text'], output: ['image'] },
-  }, new Map([['qwen/qwen-image', { aliases: [], surplusLegacy: [] }], ['qwen/qwen-image:edit', { aliases: [], surplusLegacy: [] }], ['pixverse/pixverse-c1', { aliases: [], surplusLegacy: [] }], ['pixverse/pixverse-c1:transition', { aliases: [], surplusLegacy: [] }]]))
+  }, new Map([['qwen/qwen-image', { aliases: [], surplusLegacy: [] }], ['pixverse/pixverse-c1', { aliases: [], surplusLegacy: [] }]]))
   const matcher = registryMatcher(reg)
   const fal = { modalities: (m: Record<string, unknown>) => categoryModalities(m.category) }
   // fal's "kling-video/o3/pro" is a video endpoint: not OpenRouter's o3-pro, loose as the name is.
   assert.equal(mapEntries({ reg, matcher }, undefined, [{ id: 'fal-ai/kling-video/o3/pro/text-to-video' }]).rows.get('fal-ai/kling-video/o3/pro/text-to-video')?.model, 'openai/o3-pro')
   assert.deepEqual(mapEntries({ reg, matcher }, fal, [{ id: 'fal-ai/kling-video/o3/pro/text-to-video', category: 'text-to-video' }]).unmapped, ['fal-ai/kling-video/o3/pro/text-to-video'])
   // "<model>/edit" and "<model>/text-to-image" name the model in front, when it returns that.
-  assert.equal(mapEntries({ reg, matcher }, undefined, [{ id: 'openai/gpt-image-2/edit' }]).rows.get('openai/gpt-image-2/edit')?.model, 'openai/gpt-image-2:edit')
+  assert.deepEqual(mapEntries({ reg, matcher }, undefined, [{ id: 'openai/gpt-image-2/edit' }]).rows.get('openai/gpt-image-2/edit'), { model: 'openai/gpt-image-2', pin: 'pinned', operation: 'edit' })
   assert.equal(mapEntries({ reg, matcher }, undefined, [{ id: 'fal-ai/openai/gpt-image-2/text-to-image' }]).rows.get('fal-ai/openai/gpt-image-2/text-to-image')?.model, 'openai/gpt-image-2')
   // "<model>/transition" too; a model OpenRouter does not describe needs a host's word for it.
   assert.deepEqual(mapEntries({ reg, matcher }, undefined, [{ id: 'fal-ai/pixverse/c1/transition' }]).unmapped, ['fal-ai/pixverse/c1/transition'])
-  assert.equal(mapEntries({ reg, matcher, outputOf: () => ['video'] }, undefined, [{ id: 'fal-ai/pixverse/c1/transition' }]).rows.get('fal-ai/pixverse/c1/transition')?.model, 'pixverse/pixverse-c1:transition')
+  assert.equal(mapEntries({ reg, matcher, outputOf: () => ['video'] }, undefined, [{ id: 'fal-ai/pixverse/c1/transition' }]).rows.get('fal-ai/pixverse/c1/transition')?.operation, 'transition')
   // A host's text-to-image of a video model is another model (Wan 2.7's image model).
   assert.deepEqual(mapEntries({ reg, matcher }, undefined, [{ id: 'wavespeed-ai/wan-2.7/text-to-image' }]).unmapped, ['wavespeed-ai/wan-2.7/text-to-image'])
   assert.deepEqual(mapEntries({ reg, matcher }, fal, [{ id: 'fal-ai/wan/v2.7/text-to-image', category: 'text-to-image' }]).unmapped, ['fal-ai/wan/v2.7/text-to-image'])
   // A model OpenRouter does not describe: what hosts say it returns decides.
   assert.deepEqual(mapEntries({ reg, matcher }, undefined, [{ id: 'fal-ai/qwen-image/edit' }]).unmapped, ['fal-ai/qwen-image/edit'])
   const image = { outputOf: (m: string) => (m.startsWith('qwen/') ? ['image'] : undefined) }
-  assert.equal(mapEntries({ reg, matcher, ...image }, undefined, [{ id: 'fal-ai/qwen-image/edit' }]).rows.get('fal-ai/qwen-image/edit')?.model, 'qwen/qwen-image:edit')
+  assert.deepEqual(mapEntries({ reg, matcher, ...image }, undefined, [{ id: 'fal-ai/qwen-image/edit' }]).rows.get('fal-ai/qwen-image/edit'), { model: 'qwen/qwen-image', pin: 'pinned', operation: 'edit' })
   assert.deepEqual(mapEntries({ reg, matcher, outputOf: () => ['video'] }, undefined, [{ id: 'fal-ai/qwen-image/edit' }]).unmapped, ['fal-ai/qwen-image/edit'])
   // A loose match the list's category contradicts: fal files MMAudio V2 under video-to-video.
   const audio = new Registry({}, new Map([['venice/mmaudio-v2', { aliases: [], surplusLegacy: [] }]]))

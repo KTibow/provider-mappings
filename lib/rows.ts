@@ -16,6 +16,12 @@ export interface Row {
    * spends several times the reasoning tokens of the plain id.
    */
   mode?: string
+  /**
+   * The media operation this id does, when it is not the model's default
+   * (text-to-video, plain image generation): Venice's "seedance-2-0-image-to-video"
+   * is Seedance 2.0, as image-to-video. Same model, sold as its own id.
+   */
+  operation?: string
 }
 /** A row written commented out because a person should look at it first. */
 export interface ReviewRow extends Row {
@@ -31,7 +37,9 @@ export const MODEL_RE = /^~?[A-Za-z0-9][A-Za-z0-9._-]*\/[A-Za-z0-9][A-Za-z0-9._:
 export const QUANT_RE = /^[a-z0-9]+$/
 export const MODE_RE = /^[a-z0-9][a-z0-9-]*$/
 export const PINS: readonly Pin[] = ['pinned', 'floating']
-const ROW_KEYS = new Set(['model', 'pin', 'quant', 'free', 'mode'])
+const ROW_KEYS = new Set(['model', 'pin', 'quant', 'free', 'mode', 'operation'])
+/** Media operations a host may sell as their own id; see Row.operation. */
+export const OPERATIONS = ['image-to-video', 'reference-to-video', 'enhanced-reference-to-video', 'transition', 'edit'] as const
 
 /** Quantization labels that carry no information. */
 export function cleanQuant(q: unknown): string | undefined {
@@ -66,6 +74,8 @@ export function rowProblems(id: string, v: unknown, { requirePin = true } = {}):
   if (typeof r.model === 'string' && /:free(:|$)/i.test(r.model)) p.push(`${JSON.stringify(id)}: model ${JSON.stringify(r.model)} names a free tier; a free tier is the model itself, so drop ":free" and set free = true`)
   if (r.free !== undefined && r.free !== true) p.push(`${JSON.stringify(id)}: free must be true or left out`)
   if (r.mode !== undefined && (typeof r.mode !== 'string' || !MODE_RE.test(r.mode))) p.push(`${JSON.stringify(id)}: mode ${JSON.stringify(r.mode)} must be a lowercase word such as "pro"`)
+  if (r.operation !== undefined && !(OPERATIONS as readonly unknown[]).includes(r.operation)) p.push(`${JSON.stringify(id)}: operation ${JSON.stringify(r.operation)} must be one of ${OPERATIONS.join(', ')}`)
+  if (typeof r.model === 'string' && new RegExp(`:(${OPERATIONS.join('|')})$`, 'i').test(r.model)) p.push(`${JSON.stringify(id)}: model ${JSON.stringify(r.model)} names an operation; an operation is the model itself, so drop it and set operation = "${r.model.split(':').pop()}"`)
   return p
 }
 
@@ -75,6 +85,7 @@ function toRow(v: Record<string, unknown>): Row {
   if (typeof v.quant === 'string') row.quant = v.quant
   if (v.free === true) row.free = true
   if (typeof v.mode === 'string') row.mode = v.mode
+  if (typeof v.operation === 'string') row.operation = v.operation
   return row
 }
 
@@ -131,6 +142,7 @@ function rowLines(id: string, r: Row): string[] {
   if (r.quant) l.push(`quant = ${tomlString(r.quant)}`)
   if (r.free) l.push('free = true')
   if (r.mode) l.push(`mode = ${tomlString(r.mode)}`)
+  if (r.operation) l.push(`operation = ${tomlString(r.operation)}`)
   return l
 }
 
@@ -166,7 +178,7 @@ export function writeIfChanged(file: string, text: string | null): boolean {
   return true
 }
 
-export const sameRow = (a: Row, b: Row) => a.model === b.model && a.pin === b.pin && a.quant === b.quant && a.free === b.free && a.mode === b.mode
+export const sameRow = (a: Row, b: Row) => a.model === b.model && a.pin === b.pin && a.quant === b.quant && a.free === b.free && a.mode === b.mode && a.operation === b.operation
 
 /** Stable JSON: object keys sorted recursively. */
 export function stableJson(v: unknown, indent?: number): string {

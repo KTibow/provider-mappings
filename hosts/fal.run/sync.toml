@@ -4,36 +4,42 @@
 # are listed in state/hosts.json.
 
 ["alibaba/happy-horse/v1.1/image-to-video"]
-model = "alibaba/happyhorse-1.1:image-to-video"
+model = "alibaba/happyhorse-1.1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba/happy-horse/v1.1/reference-to-video"]
-model = "alibaba/happyhorse-1.1:reference-to-video"
+model = "alibaba/happyhorse-1.1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba/happy-horse/v1.1/text-to-video"]
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
 ["alibaba/happy-wan/image-to-video"]
-model = "alibaba/happywan:image-to-video"
+model = "alibaba/happywan"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba/happy-wan/prime/image-to-video"]
-model = "alibaba/happywan-prime:image-to-video"
+model = "alibaba/happywan-prime"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba/happy-wan/prime/reference-to-video"]
-model = "alibaba/happywan-prime:reference-to-video"
+model = "alibaba/happywan-prime"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba/happy-wan/prime/text-to-video"]
 model = "alibaba/happywan-prime"
 pin = "pinned"
 
 ["alibaba/happy-wan/reference-to-video"]
-model = "alibaba/happywan:reference-to-video"
+model = "alibaba/happywan"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba/happy-wan/text-to-video"]
 model = "alibaba/happywan"
@@ -48,32 +54,37 @@ model = "qwen/qwen-audio-3.1-tts-plus"
 pin = "pinned"
 
 ["alibaba/qwen-image-3/edit"]
-model = "qwen/qwen-image-3:edit"
+model = "qwen/qwen-image-3"
 pin = "pinned"
+operation = "edit"
 
 ["alibaba/qwen-image-3/text-to-image"]
 model = "qwen/qwen-image-3"
 pin = "pinned"
 
 ["alibaba/wan-3.0-prime/image-to-video"]
-model = "alibaba/wan-3.0-prime:image-to-video"
+model = "alibaba/wan-3.0-prime"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba/wan-3.0-prime/reference-to-video"]
-model = "alibaba/wan-3.0-prime:reference-to-video"
+model = "alibaba/wan-3.0-prime"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba/wan-3.0-prime/text-to-video"]
 model = "alibaba/wan-3.0-prime"
 pin = "pinned"
 
 ["alibaba/wan-3.0/image-to-video"]
-model = "alibaba/wan-3.0:image-to-video"
+model = "alibaba/wan-3.0"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba/wan-3.0/reference-to-video"]
-model = "alibaba/wan-3.0:reference-to-video"
+model = "alibaba/wan-3.0"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba/wan-3.0/text-to-video"]
 model = "alibaba/wan-3.0"
@@ -92,64 +103,75 @@ model = "bytedance-seed/seed-audio-1-5"
 pin = "pinned"
 
 ["bytedance/seedance-2.0/fast/image-to-video"]
-model = "bytedance/seedance-2.0-fast:image-to-video"
+model = "bytedance/seedance-2.0-fast"
 pin = "pinned"
+operation = "image-to-video"
 
 ["bytedance/seedance-2.0/fast/reference-to-video"]
-model = "bytedance/seedance-2.0-fast:reference-to-video"
+model = "bytedance/seedance-2.0-fast"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["bytedance/seedance-2.0/fast/text-to-video"]
 model = "bytedance/seedance-2.0-fast"
 pin = "pinned"
 
 ["bytedance/seedance-2.0/mini/image-to-video"]
-model = "bytedance/seedance-2.0-mini:image-to-video"
+model = "bytedance/seedance-2.0-mini"
 pin = "pinned"
+operation = "image-to-video"
 
 ["bytedance/seedance-2.0/mini/reference-to-video"]
-model = "bytedance/seedance-2.0-mini:reference-to-video"
+model = "bytedance/seedance-2.0-mini"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["bytedance/seedance-2.0/mini/text-to-video"]
 model = "bytedance/seedance-2.0-mini"
 pin = "pinned"
 
 ["bytedance/seedance-2.5/flash/image-to-video"]
-model = "bytedance/seedance-2.5-flash:image-to-video"
+model = "bytedance/seedance-2.5-flash"
 pin = "pinned"
+operation = "image-to-video"
 
 ["bytedance/seedance-2.5/flash/reference-to-video"]
-model = "bytedance/seedance-2.5-flash:reference-to-video"
+model = "bytedance/seedance-2.5-flash"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["bytedance/seedance-2.5/flash/text-to-video"]
 model = "bytedance/seedance-2.5-flash"
 pin = "pinned"
 
 ["bytedance/seedance-2.5/image-to-video"]
-model = "bytedance/seedance-2.5:image-to-video"
+model = "bytedance/seedance-2.5"
 pin = "pinned"
+operation = "image-to-video"
 
 ["bytedance/seedance-2.5/reference-to-video"]
-model = "bytedance/seedance-2.5:reference-to-video"
+model = "bytedance/seedance-2.5"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["bytedance/seedance-2.6/image-to-video"]
-model = "bytedance/seedance-2.6:image-to-video"
+model = "bytedance/seedance-2.6"
 pin = "pinned"
+operation = "image-to-video"
 
 ["bytedance/seedance-2.6/reference-to-video"]
-model = "bytedance/seedance-2.6:reference-to-video"
+model = "bytedance/seedance-2.6"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["bytedance/seedance-2.6/text-to-video"]
 model = "bytedance/seedance-2.6"
 pin = "pinned"
 
 ["bytedance/seedream/v5.5/edit"]
-model = "bytedance-seed/seedream-5-5:edit"
+model = "bytedance-seed/seedream-5-5"
 pin = "pinned"
+operation = "edit"
 
 ["bytedance/seedream/v5.5/text-to-image"]
 model = "bytedance-seed/seedream-5-5"
@@ -172,16 +194,18 @@ model = "elevenlabs/eleven-v4-turbo"
 pin = "pinned"
 
 ["fal-ai/bytedance/seedream/v4.5/edit"]
-model = "bytedance-seed/seedream-4.5:edit"
+model = "bytedance-seed/seedream-4.5"
 pin = "pinned"
+operation = "edit"
 
 ["fal-ai/bytedance/seedream/v4.5/text-to-image"]
 model = "bytedance-seed/seedream-4.5"
 pin = "pinned"
 
 ["fal-ai/bytedance/seedream/v4/edit"]
-model = "bytedance-seed/seedream-4.0:edit"
+model = "bytedance-seed/seedream-4.0"
 pin = "pinned"
+operation = "edit"
 
 ["fal-ai/bytedance/seedream/v4/text-to-image"]
 model = "bytedance-seed/seedream-4.0"
@@ -216,68 +240,77 @@ model = "black-forest-labs/flux.2-flex"
 pin = "pinned"
 
 ["fal-ai/flux-2-flex/edit"]
-model = "black-forest-labs/flux.2-flex:edit"
+model = "black-forest-labs/flux.2-flex"
 pin = "pinned"
+operation = "edit"
 
 ["fal-ai/flux-2-max"]
 model = "black-forest-labs/flux.2-max"
 pin = "pinned"
 
 ["fal-ai/flux-2-max/edit"]
-model = "black-forest-labs/flux.2-max:edit"
+model = "black-forest-labs/flux.2-max"
 pin = "pinned"
+operation = "edit"
 
 ["fal-ai/flux-2-pro"]
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
 
 ["fal-ai/flux-2-pro/edit"]
-model = "black-forest-labs/flux.2-pro:edit"
+model = "black-forest-labs/flux.2-pro"
 pin = "pinned"
+operation = "edit"
 
 ["fal-ai/gemini-25-flash-image"]
 model = "google/gemini-2.5-flash-image"
 pin = "pinned"
 
 ["fal-ai/gemini-25-flash-image/edit"]
-model = "google/gemini-2.5-flash-image:edit"
+model = "google/gemini-2.5-flash-image"
 pin = "pinned"
+operation = "edit"
 
 ["fal-ai/gemini-3-pro-image-preview"]
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
 
 ["fal-ai/gemini-3-pro-image-preview/edit"]
-model = "google/gemini-3-pro-image-preview:edit"
+model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
+operation = "edit"
 
 ["fal-ai/gemini-3.1-flash-image-preview"]
 model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
 
 ["fal-ai/gemini-3.1-flash-image-preview/edit"]
-model = "google/gemini-3.1-flash-image-preview:edit"
+model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
+operation = "edit"
 
 ["fal-ai/hunyuan-image/v3/text-to-image"]
 model = "tencent/hunyuan-image-3.0"
 pin = "pinned"
 
 ["fal-ai/kling-video/o1/image-to-video"]
-model = "kwaivgi/kling-video-o1:image-to-video"
+model = "kwaivgi/kling-video-o1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/kling-video/o1/reference-to-video"]
-model = "kwaivgi/kling-video-o1:reference-to-video"
+model = "kwaivgi/kling-video-o1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["fal-ai/krea-2/turbo"]
 model = "krea/krea-2-turbo"
 pin = "pinned"
 
 ["fal-ai/ltx-2.3/image-to-video"]
-model = "lightricks/ltx-2.3:image-to-video"
+model = "lightricks/ltx-2.3"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/ltx-2.3/text-to-video"]
 model = "lightricks/ltx-2.3"
@@ -316,44 +349,52 @@ model = "venice/mmaudio-v2"
 pin = "pinned"
 
 ["fal-ai/nano-banana-2/edit"]
-model = "google/gemini-3.1-flash-image-preview:edit"
+model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
+operation = "edit"
 
 ["fal-ai/nano-banana-pro/edit"]
-model = "google/gemini-3-pro-image-preview:edit"
+model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
+operation = "edit"
 
 ["fal-ai/ovi/image-to-video"]
-model = "character-ai/ovi:image-to-video"
+model = "character-ai/ovi"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/pixverse/c1/image-to-video"]
-model = "pixverse/pixverse-c1:image-to-video"
+model = "pixverse/pixverse-c1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/pixverse/c1/reference-to-video"]
-model = "pixverse/pixverse-c1:reference-to-video"
+model = "pixverse/pixverse-c1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["fal-ai/pixverse/c1/text-to-video"]
 model = "pixverse/pixverse-c1"
 pin = "pinned"
 
 ["fal-ai/pixverse/c1/transition"]
-model = "pixverse/pixverse-c1:transition"
+model = "pixverse/pixverse-c1"
 pin = "pinned"
+operation = "transition"
 
 ["fal-ai/pixverse/v5.6/image-to-video"]
-model = "pixverse/pixverse-v5.6:image-to-video"
+model = "pixverse/pixverse-v5.6"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/pixverse/v5.6/text-to-video"]
 model = "pixverse/pixverse-v5.6"
 pin = "pinned"
 
 ["fal-ai/pixverse/v5.6/transition"]
-model = "pixverse/pixverse-v5.6:transition"
+model = "pixverse/pixverse-v5.6"
 pin = "pinned"
+operation = "transition"
 
 ["fal-ai/qwen-image"]
 model = "qwen/qwen-image"
@@ -388,64 +429,75 @@ model = "google/veo-3.1-fast"
 pin = "pinned"
 
 ["fal-ai/veo3.1/fast/image-to-video"]
-model = "google/veo-3.1-fast:image-to-video"
+model = "google/veo-3.1-fast"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/veo3.1/fast/reference-to-video"]
-model = "google/veo-3.1-fast:reference-to-video"
+model = "google/veo-3.1-fast"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["fal-ai/veo3.1/image-to-video"]
-model = "google/veo-3.1:image-to-video"
+model = "google/veo-3.1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/veo3.1/lite"]
 model = "google/veo-3.1-lite"
 pin = "pinned"
 
 ["fal-ai/veo3.1/lite/image-to-video"]
-model = "google/veo-3.1-lite:image-to-video"
+model = "google/veo-3.1-lite"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/veo3.1/reference-to-video"]
-model = "google/veo-3.1:reference-to-video"
+model = "google/veo-3.1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["fal-ai/veo3/fast"]
 model = "google/veo-3-fast"
 pin = "pinned"
 
 ["fal-ai/veo3/fast/image-to-video"]
-model = "google/veo-3-fast:image-to-video"
+model = "google/veo-3-fast"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/veo3/image-to-video"]
-model = "google/veo-3:image-to-video"
+model = "google/veo-3"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/wan-25-preview/image-to-video"]
-model = "alibaba/wan-2.5-preview:image-to-video"
+model = "alibaba/wan-2.5-preview"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/wan-25-preview/text-to-video"]
 model = "alibaba/wan-2.5-preview"
 pin = "pinned"
 
 ["fal-ai/wan/v2.2-a14b/image-to-video"]
-model = "alibaba/wan-2.2-a14b:image-to-video"
+model = "alibaba/wan-2.2-a14b"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/wan/v2.2-a14b/text-to-video"]
 model = "alibaba/wan-2.2-a14b"
 pin = "pinned"
 
 ["fal-ai/wan/v2.7/image-to-video"]
-model = "alibaba/wan-2.7:image-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "image-to-video"
 
 ["fal-ai/wan/v2.7/reference-to-video"]
-model = "alibaba/wan-2.7:reference-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["fal-ai/wan/v2.7/text-to-video"]
 model = "alibaba/wan-2.7"
@@ -468,28 +520,33 @@ model = "google/gemini-omni-flash"
 pin = "pinned"
 
 ["google/gemini-omni-flash/image-to-video"]
-model = "google/gemini-omni-flash:image-to-video"
+model = "google/gemini-omni-flash"
 pin = "pinned"
+operation = "image-to-video"
 
 ["google/gemini-omni-flash/reference-to-video"]
-model = "google/gemini-omni-flash:reference-to-video"
+model = "google/gemini-omni-flash"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["google/nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
 ["google/nano-banana-2.1/edit"]
-model = "google/gemini-nano-banana-2.1:edit"
+model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
+operation = "edit"
 
 ["heygen/avatar-6/image-to-video"]
-model = "heygen/heygen-avatar-6:image-to-video"
+model = "heygen/heygen-avatar-6"
 pin = "pinned"
+operation = "image-to-video"
 
 ["heygen/avatar-6/turbo/image-to-video"]
-model = "heygen/heygen-avatar-6-turbo:image-to-video"
+model = "heygen/heygen-avatar-6-turbo"
 pin = "pinned"
+operation = "image-to-video"
 
 ["ideogram/v4"]
 model = "ideogram/ideogram-v4"
@@ -500,8 +557,9 @@ model = "ideogram/ideogram-v4.5"
 pin = "pinned"
 
 ["ideogram/v4.5/edit"]
-model = "ideogram/ideogram-v4.5:edit"
+model = "ideogram/ideogram-v4.5"
 pin = "pinned"
+operation = "edit"
 
 ["krea/v2/large/text-to-image"]
 model = "krea/krea-2-large"
@@ -516,36 +574,42 @@ model = "meta/muse-image-2"
 pin = "pinned"
 
 ["meta/muse-image-2/edit"]
-model = "meta/muse-image-2:edit"
+model = "meta/muse-image-2"
 pin = "pinned"
+operation = "edit"
 
 ["meta/muse-image/edit"]
-model = "meta/muse-image:edit"
+model = "meta/muse-image"
 pin = "pinned"
+operation = "edit"
 
 ["meta/muse-image/text-to-image"]
 model = "meta/muse-image"
 pin = "pinned"
 
 ["meta/muse-video-2/image-to-video"]
-model = "meta/muse-video-2:image-to-video"
+model = "meta/muse-video-2"
 pin = "pinned"
+operation = "image-to-video"
 
 ["meta/muse-video-2/reference-to-video"]
-model = "meta/muse-video-2:reference-to-video"
+model = "meta/muse-video-2"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["meta/muse-video-2/text-to-video"]
 model = "meta/muse-video-2"
 pin = "pinned"
 
 ["microsoft/mai-image-2.7/edit"]
-model = "microsoft/mai-image-2.7:edit"
+model = "microsoft/mai-image-2.7"
 pin = "pinned"
+operation = "edit"
 
 ["microsoft/mai-image-2.7/flash/edit"]
-model = "microsoft/mai-image-2.7-flash:edit"
+model = "microsoft/mai-image-2.7-flash"
 pin = "pinned"
+operation = "edit"
 
 ["microsoft/mai-image-2.7/flash/text-to-image"]
 model = "microsoft/mai-image-2.7-flash"
@@ -556,12 +620,14 @@ model = "microsoft/mai-image-2.7"
 pin = "pinned"
 
 ["minimax/h3-image/edit"]
-model = "minimax/minimax-h3-image:edit"
+model = "minimax/minimax-h3-image"
 pin = "pinned"
+operation = "edit"
 
 ["minimax/h3-image/highspeed/edit"]
-model = "minimax/minimax-h3-image-highspeed:edit"
+model = "minimax/minimax-h3-image-highspeed"
 pin = "pinned"
+operation = "edit"
 
 ["minimax/h3-image/highspeed/text-to-image"]
 model = "minimax/minimax-h3-image-highspeed"
@@ -576,40 +642,45 @@ model = "openai/gpt-image-2"
 pin = "pinned"
 
 ["openai/gpt-image-2.5/flare/edit"]
-model = "openai/gpt-image-2.5-flare:edit"
+model = "openai/gpt-image-2.5-flare"
 pin = "pinned"
+operation = "edit"
 
 ["openai/gpt-image-2.5/flare/text-to-image"]
 model = "openai/gpt-image-2.5-flare"
 pin = "pinned"
 
 ["openai/gpt-image-2.5/sunburst/edit"]
-model = "openai/gpt-image-2.5-sunburst:edit"
+model = "openai/gpt-image-2.5-sunburst"
 pin = "pinned"
+operation = "edit"
 
 ["openai/gpt-image-2.5/sunburst/text-to-image"]
 model = "openai/gpt-image-2.5-sunburst"
 pin = "pinned"
 
 ["openai/gpt-image-2.6/flare/edit"]
-model = "openai/gpt-image-2.6-flare:edit"
+model = "openai/gpt-image-2.6-flare"
 pin = "pinned"
+operation = "edit"
 
 ["openai/gpt-image-2.6/flare/text-to-image"]
 model = "openai/gpt-image-2.6-flare"
 pin = "pinned"
 
 ["openai/gpt-image-2.6/sunburst/edit"]
-model = "openai/gpt-image-2.6-sunburst:edit"
+model = "openai/gpt-image-2.6-sunburst"
 pin = "pinned"
+operation = "edit"
 
 ["openai/gpt-image-2.6/sunburst/text-to-image"]
 model = "openai/gpt-image-2.6-sunburst"
 pin = "pinned"
 
 ["openai/gpt-image-2/edit"]
-model = "openai/gpt-image-2:edit"
+model = "openai/gpt-image-2"
 pin = "pinned"
+operation = "edit"
 
 ["recraft/remove-background"]
 model = "recraft/remove-background"
@@ -624,52 +695,60 @@ model = "recraft/recraft-v4.1-flash-v2"
 pin = "pinned"
 
 ["tbc/mischief-1/image-to-video"]
-model = "tbc/mischief-1:image-to-video"
+model = "tbc/mischief-1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["xai/grok-imagine-image"]
 model = "x-ai/grok-imagine-image"
 pin = "pinned"
 
 ["xai/grok-imagine-image/edit"]
-model = "x-ai/grok-imagine-image:edit"
+model = "x-ai/grok-imagine-image"
 pin = "pinned"
+operation = "edit"
 
 ["xai/grok-imagine-image/quality/edit"]
-model = "x-ai/grok-imagine-image-quality:edit"
+model = "x-ai/grok-imagine-image-quality"
 pin = "pinned"
+operation = "edit"
 
 ["xai/grok-imagine-image/quality/text-to-image"]
 model = "x-ai/grok-imagine-image-quality"
 pin = "pinned"
 
 ["xai/grok-imagine-image/v2.0/edit"]
-model = "x-ai/grok-imagine-image-2.0:edit"
+model = "x-ai/grok-imagine-image-2.0"
 pin = "pinned"
+operation = "edit"
 
 ["xai/grok-imagine-image/v2.0/text-to-image"]
 model = "x-ai/grok-imagine-image-2.0"
 pin = "pinned"
 
 ["xai/grok-imagine-video/image-to-video"]
-model = "x-ai/grok-imagine-video:image-to-video"
+model = "x-ai/grok-imagine-video"
 pin = "pinned"
+operation = "image-to-video"
 
 ["xai/grok-imagine-video/reference-to-video"]
-model = "x-ai/grok-imagine-video:reference-to-video"
+model = "x-ai/grok-imagine-video"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["xai/grok-imagine-video/text-to-video"]
 model = "x-ai/grok-imagine-video"
 pin = "pinned"
 
 ["xai/grok-imagine-video/v1.5/image-to-video"]
-model = "x-ai/grok-imagine-video-1.5:image-to-video"
+model = "x-ai/grok-imagine-video-1.5"
 pin = "pinned"
+operation = "image-to-video"
 
 ["xai/grok-imagine-video/v1.5/reference-to-video"]
-model = "x-ai/grok-imagine-video-1.5:reference-to-video"
+model = "x-ai/grok-imagine-video-1.5"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["xai/grok-imagine-video/v1.5/text-to-video"]
 model = "x-ai/grok-imagine-video-1.5"

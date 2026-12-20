@@ -12,7 +12,7 @@
  * it is a vote and never fills in a model OpenRouter already describes.
  */
 import type { Listed } from './hostsync.ts'
-import { variantRoot, type Registry } from './models.ts'
+import type { Registry } from './models.ts'
 
 export interface Modalities {
   input: string[]
@@ -116,14 +116,18 @@ export function disjointOutput(claim: Modalities | undefined, output: unknown): 
  * over every claim, "model -> host -> claim"). Undefined when neither says.
  */
 export function publishedOutput(reg: Registry, claims: Claims, model: string): string[] | undefined {
-  const root = variantRoot(model)
-  if (reg.describes(root)) return (reg.catalog[root]?.output ?? []).map(outputWord)
-  return vote(Object.values(claims[root] ?? {}).map(decode))?.output
+  if (reg.describes(model)) return (reg.catalog[model]?.output ?? []).map(outputWord)
+  return vote(Object.values(claims[model] ?? {}).map(decode))?.output
 }
 
 /** state/modalities-<source>.json: model id -> host -> claim, as "image,text>video". */
 export type Claims = Record<string, Record<string, string>>
 export const encode = (m: Modalities): string => `${m.input.join(',')}>${m.output.join(',')}`
+/** A host's claim for a model, adding to what its other ids for the model claim (an image-to-video id takes an image). */
+export const addClaim = (prev: string | undefined, m: Modalities): string => {
+  const p = prev ? decode(prev) : { input: [], output: [] }
+  return encode({ input: [...new Set([...p.input, ...m.input])].sort(), output: [...new Set([...p.output, ...m.output])].sort() })
+}
 export const decode = (s: string): Modalities => { const [i = '', o = ''] = s.split('>'); return { input: i.split(','), output: o.split(',') } }
 
 /**

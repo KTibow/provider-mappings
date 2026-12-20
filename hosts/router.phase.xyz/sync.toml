@@ -404,24 +404,28 @@ model = "thenlper/gte-large"
 pin = "pinned"
 
 ["happyhorse-1.0-i2v"]
-model = "alibaba/happyhorse-1.0:image-to-video"
+model = "alibaba/happyhorse-1.0"
 pin = "pinned"
+operation = "image-to-video"
 
 ["happyhorse-1.0-r2v"]
-model = "alibaba/happyhorse-1.0:reference-to-video"
+model = "alibaba/happyhorse-1.0"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["happyhorse-1.0-t2v"]
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
 ["happyhorse-1.1-i2v"]
-model = "alibaba/happyhorse-1.1:image-to-video"
+model = "alibaba/happyhorse-1.1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["happyhorse-1.1-r2v"]
-model = "alibaba/happyhorse-1.1:reference-to-video"
+model = "alibaba/happyhorse-1.1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["happyhorse-1.1-t2v"]
 model = "alibaba/happyhorse-1.1"
@@ -1096,12 +1100,14 @@ model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"
 
 ["wan2.7-i2v"]
-model = "alibaba/wan-2.7:image-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "image-to-video"
 
 ["wan2.7-r2v"]
-model = "alibaba/wan-2.7:reference-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["wan2.7-t2v"]
 model = "alibaba/wan-2.7"

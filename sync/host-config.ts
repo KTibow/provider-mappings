@@ -10,7 +10,8 @@
  */
 import { defaults, nextCursor, nextPage, ShapeError, type HostConfig, type Listed } from '../lib/hostsync.ts'
 import { getText } from '../lib/http.ts'
-import { veniceCharges, vercelCharges, wavespeedCharges } from '../lib/charges.ts'
+import { veniceCharges, vercelCharges, type Charge } from '../lib/charges.ts'
+import { probeHour } from '../lib/discover.ts'
 import { categoryModalities, listedModalities, specModalities } from '../lib/modalities.ts'
 import { OPERATIONS, operationOf } from '../lib/models.ts'
 
@@ -24,6 +25,42 @@ function specOperation(m: Listed): string | undefined {
   const byName = typeof spec?.name === 'string' ? operationOf(spec.name.trim().replace(/\s+/g, '-')) : undefined
   const type = spec?.constraints?.model_type === 'image-edit' ? 'edit' : spec?.constraints?.model_type
   return byName ?? (typeof type === 'string' && (OPERATIONS as readonly string[]).includes(type) ? type : undefined)
+}
+
+/**
+ * Venice's video prices, which its list leaves out: a quote (POST /video/quote,
+ * keyless) for each resolution the model offers, with audio and without when
+ * audio is optional, at the duration it offers nearest 5 s. Each id is quoted
+ * when new and then once a day; a failed quote keeps the last one. An id that
+ * can't be quoted from these params alone (it needs an input video) or is
+ * private gets none.
+ */
+async function veniceVideoQuote(m: Listed, prev: Charge[] | undefined): Promise<Charge[] | undefined> {
+  if (m.type !== 'video') return undefined
+  const id = String(m.id)
+  if (prev && probeHour(id) !== new Date().getUTCHours() && process.env.VENICE_QUOTES !== 'all') return prev
+  const c = ((m.model_spec as { constraints?: Record<string, unknown> } | undefined)?.constraints ?? {}) as { resolutions?: unknown; durations?: unknown; audio_configurable?: unknown }
+  const resolutions = Array.isArray(c.resolutions) && c.resolutions.length ? c.resolutions.map(String) : [undefined]
+  const durations = (Array.isArray(c.durations) ? c.durations.map(String) : []).filter((d) => /^\d+s$/.test(d))
+  const duration = durations.sort((a, b) => Math.abs(parseInt(a) - 5) - Math.abs(parseInt(b) - 5) || parseInt(a) - parseInt(b))[0]
+  const audios = c.audio_configurable === true ? [true, false] : [undefined]
+  const out: Charge[] = []
+  for (const resolution of resolutions)
+    for (const audio of audios) {
+      const body = { model: id, ...(resolution ? { resolution } : {}), ...(duration ? { duration } : {}), ...(audio === undefined ? {} : { audio }) }
+      let res: Response
+      try {
+        res = await fetch('https://api.venice.ai/api/v1/video/quote', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(30_000) })
+      } catch {
+        return prev
+      }
+      if (res.status === 400 || res.status === 403 || res.status === 404) return undefined
+      const q = res.ok ? ((await res.json().catch(() => ({}))) as { quote?: unknown }).quote : undefined
+      if (typeof q !== 'number' || !Number.isFinite(q) || q < 0) return prev
+      const when = { ...(resolution ? { resolution } : {}), ...(duration ? { duration: parseInt(duration) } : {}), ...(audio === undefined ? {} : { audio }) }
+      out.push({ unit: 'request', usd: q, ...(Object.keys(when).length ? { when } : {}) })
+    }
+  return out.length ? out : undefined
 }
 
 /**
@@ -87,6 +124,7 @@ const config: Record<string, HostConfig> = {
     operation: specOperation,
     modalities: specModalities,
     charges: veniceCharges,
+    quote: veniceVideoQuote,
   },
 
   // "hf:<repo>" ids are fixed checkpoints; "syn:*" / "infinite:*" are aliases
@@ -107,16 +145,6 @@ const config: Record<string, HostConfig> = {
     models: 'https://mordiem.com/api/models',
     list: (r) => defaults.list(r).map((m) => ({ ...m, id: m.veniceModelId })),
     mirrors: 'api.venice.ai',
-    // Billed at its catalog price, which each entry carries in Venice's shape
-    // as a string; it prices video, which Venice's own list does not.
-    charges: (m) => {
-      if (typeof m.generationPricing !== 'string') return undefined
-      try {
-        return veniceCharges({ type: m.modelType, model_spec: { pricing: JSON.parse(m.generationPricing) } })
-      } catch {
-        return undefined
-      }
-    },
   },
 
   // No keyless list (served.txt only). Ids like
@@ -236,8 +264,6 @@ const config: Record<string, HostConfig> = {
     next: nextPage,
     list: (r) => ((r as { items?: Listed[] }).items ?? []).map((m) => ({ ...m, id: m.model_name })),
     modalities: (m) => categoryModalities(m.type),
-    // The lowest price per run; what resolution or input images add is only on the model's page.
-    charges: wavespeedCharges,
   },
 }
 

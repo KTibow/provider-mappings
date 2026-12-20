@@ -46,24 +46,28 @@ model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["alibaba:global/happyhorse-1.0-i2v"]
-model = "alibaba/happyhorse-1.0:image-to-video"
+model = "alibaba/happyhorse-1.0"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba:global/happyhorse-1.0-r2v"]
-model = "alibaba/happyhorse-1.0:reference-to-video"
+model = "alibaba/happyhorse-1.0"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba:global/happyhorse-1.0-t2v"]
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
 ["alibaba:global/happyhorse-1.1-i2v"]
-model = "alibaba/happyhorse-1.1:image-to-video"
+model = "alibaba/happyhorse-1.1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba:global/happyhorse-1.1-r2v"]
-model = "alibaba/happyhorse-1.1:reference-to-video"
+model = "alibaba/happyhorse-1.1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba:global/happyhorse-1.1-t2v"]
 model = "alibaba/happyhorse-1.1"
@@ -126,24 +130,28 @@ model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["alibaba:global/wan2.6-i2v"]
-model = "alibaba/wan-2.6:image-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba:global/wan2.6-r2v"]
-model = "alibaba/wan-2.6:reference-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba:global/wan2.6-t2v"]
 model = "alibaba/wan-2.6"
 pin = "pinned"
 
 ["alibaba:global/wan2.7-i2v"]
-model = "alibaba/wan-2.7:image-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "image-to-video"
 
 ["alibaba:global/wan2.7-r2v"]
-model = "alibaba/wan-2.7:reference-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["alibaba:global/wan2.7-t2v"]
 model = "alibaba/wan-2.7"
@@ -1787,8 +1795,9 @@ model = "ideogram/ideogram-v4.5"
 pin = "pinned"
 
 ["fal/ideogram-v4.5-edit"]
-model = "ideogram/ideogram-v4.5:edit"
+model = "ideogram/ideogram-v4.5"
 pin = "pinned"
+operation = "edit"
 
 ["fal/minimax-h3"]
 model = "minimax/hailuo-3"
@@ -2864,24 +2873,28 @@ model = "openai/whisper-large-v3-turbo"
 pin = "pinned"
 
 ["happyhorse-1.0-i2v"]
-model = "alibaba/happyhorse-1.0:image-to-video"
+model = "alibaba/happyhorse-1.0"
 pin = "pinned"
+operation = "image-to-video"
 
 ["happyhorse-1.0-r2v"]
-model = "alibaba/happyhorse-1.0:reference-to-video"
+model = "alibaba/happyhorse-1.0"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["happyhorse-1.0-t2v"]
 model = "alibaba/happyhorse-1.0"
 pin = "pinned"
 
 ["happyhorse-1.1-i2v"]
-model = "alibaba/happyhorse-1.1:image-to-video"
+model = "alibaba/happyhorse-1.1"
 pin = "pinned"
+operation = "image-to-video"
 
 ["happyhorse-1.1-r2v"]
-model = "alibaba/happyhorse-1.1:reference-to-video"
+model = "alibaba/happyhorse-1.1"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["happyhorse-1.1-t2v"]
 model = "alibaba/happyhorse-1.1"
@@ -2980,8 +2993,9 @@ model = "ideogram/ideogram-v4.5"
 pin = "pinned"
 
 ["ideogram-v4.5-edit"]
-model = "ideogram/ideogram-v4.5:edit"
+model = "ideogram/ideogram-v4.5"
 pin = "pinned"
+operation = "edit"
 
 ["inceptron/deepseek-ai/DeepSeek-V4.1-Flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
@@ -3107,8 +3121,9 @@ model = "kwaivgi/kling-2.5-turbo-pro"
 pin = "pinned"
 
 ["kling-2.5-turbo-pro-i2v"]
-model = "kwaivgi/kling-2.5-turbo-pro:image-to-video"
+model = "kwaivgi/kling-2.5-turbo-pro"
 pin = "pinned"
+operation = "image-to-video"
 
 ["kling-o3-4k"]
 model = "kwaivgi/kling-o3-4k"
@@ -3123,8 +3138,9 @@ model = "kwaivgi/kling-2.5-turbo-pro"
 pin = "pinned"
 
 ["kling:sg/kling-2.5-turbo-pro-i2v"]
-model = "kwaivgi/kling-2.5-turbo-pro:image-to-video"
+model = "kwaivgi/kling-2.5-turbo-pro"
 pin = "pinned"
+operation = "image-to-video"
 
 ["kling:sg/kling-o3-4k"]
 model = "kwaivgi/kling-o3-4k"
@@ -5616,12 +5632,14 @@ model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["wan2.6-i2v"]
-model = "alibaba/wan-2.6:image-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "image-to-video"
 
 ["wan2.6-r2v"]
-model = "alibaba/wan-2.6:reference-to-video"
+model = "alibaba/wan-2.6"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["wan2.6-t2v"]
 model = "alibaba/wan-2.6"
@@ -5632,12 +5650,14 @@ model = "alibaba/wan-2.7"
 pin = "pinned"
 
 ["wan2.7-i2v"]
-model = "alibaba/wan-2.7:image-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "image-to-video"
 
 ["wan2.7-r2v"]
-model = "alibaba/wan-2.7:reference-to-video"
+model = "alibaba/wan-2.7"
 pin = "pinned"
+operation = "reference-to-video"
 
 ["wan2.7-t2v"]
 model = "alibaba/wan-2.7"

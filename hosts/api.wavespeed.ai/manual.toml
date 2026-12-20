@@ -7,5 +7,6 @@
 # "Seedream V4.5" edit (hosts/api.venice.ai/manual.toml), which the loose match
 # on "<model>/edit" would otherwise file it under.
 ["bytedance/seedream-v4/edit"]
-model = "bytedance-seed/seedream-4.0:edit"
+model = "bytedance-seed/seedream-4.0"
 pin = "pinned"
+operation = "edit"
