@@ -351,7 +351,7 @@ surplus_legacy = ["wan-2-7-pro-image-to-video"]
 ["alibaba/wan-2.7-pro-image"]
 name = "Wan 2.7 Pro (image)"
 surplus_legacy = ["venice-wan-2.7-pro", "wan-2-7-pro-edit"]
-aliases = ["wan-2-7-pro-text-to-image"]
+aliases = ["wan-2-7-pro-text-to-image", "wan2.7-image-pro"]
 
 ["alibaba/wan-3.0"]
 surplus_legacy = ["venice-wan-3-0-text-to-video", "venice-wan-3-0-image-to-video", "venice-wan-3-0-reference-to-video"]
@@ -860,10 +860,12 @@ surplus_legacy = ["venice-qwen-image"]
 ["qwen/qwen-image-2"]
 name = "Qwen Image 2"
 surplus_legacy = ["venice-qwen-image-2", "qwen-image-2-edit"]
+aliases = ["qwen-image-2.0"]
 
 ["qwen/qwen-image-2-pro"]
 name = "Qwen Image 2 Pro"
 surplus_legacy = ["venice-qwen-image-2-pro", "qwen-image-2-pro-edit"]
+aliases = ["qwen-image-2.0-pro"]
 
 ["qwen/qwen-image-2.1-pro"]
 surplus_legacy = ["venice-qwen-image-2-1-pro"]
@@ -936,7 +938,7 @@ surplus_legacy = ["venice-sd35", "venice-sdxl"]
 ["tencent/hunyuan-image-3.0"]
 name = "Hunyuan Image 3.0"
 surplus_legacy = ["venice-hunyuan-image-v3"]
-aliases = ["hunyuan-image-v3"]
+aliases = ["hunyuan-image-v3", "hunyuan-image-3"]
 
 ["tencent/hy-image-v3.5-preview"]
 surplus_legacy = ["hy-image-3.5"]

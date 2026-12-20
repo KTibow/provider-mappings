@@ -240,7 +240,6 @@ const config: Record<string, HostConfig> = {
       return defaults.list(r).map((m) => ({ ...m, alias: aliases.get(String(m.id)) }))
     },
     group: (m) => m.alias as string | undefined,
-    aliases: { 'alitp/wan2.7-image-pro': 'alibaba/wan-2.7-pro-image', 'wan2.7-image-pro': 'alibaba/wan-2.7-pro-image' },
   },
 
   // fal's queue API takes the path after fal.run/ as the model id. Its list is
@@ -285,9 +284,6 @@ const config: Record<string, HostConfig> = {
       'kwaivgi/kling-video-o3-4k': 'kwaivgi/kling-o3-4k',
       'kwaivgi/kling-video-o3-pro': 'kwaivgi/kling-o3-pro',
       'kwaivgi/kling-video-o3-std': 'kwaivgi/kling-o3-std',
-      'wavespeed-ai/hunyuan-image-3': 'tencent/hunyuan-image-3.0',
-      'wavespeed-ai/qwen-image-2.0': 'qwen/qwen-image-2',
-      'wavespeed-ai/qwen-image-2.0-pro': 'qwen/qwen-image-2-pro',
     },
   },
 }
