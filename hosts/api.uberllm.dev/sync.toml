@@ -35,6 +35,14 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
+["amazon/nova-lite-v1"]
+model = "amazon/nova-lite-v1"
+pin = "pinned"
+
+["amazon/nova-micro"]
+model = "amazon/nova-micro-v1"
+pin = "pinned"
+
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -69,6 +77,10 @@ pin = "pinned"
 
 ["anthropic/claude-opus-4.8"]
 model = "anthropic/claude-opus-4.8"
+pin = "pinned"
+
+["anthropic/claude-opus-4.8-fast"]
+model = "anthropic/claude-opus-4.8-fast"
 pin = "pinned"
 
 ["anthropic/claude-opus-5"]
@@ -199,8 +211,24 @@ pin = "pinned"
 model = "venice/e2ee-gemma-4-26b-a4b-uncensored"
 pin = "pinned"
 
+["google/gemini-2.5-flash"]
+model = "google/gemini-2.5-flash"
+pin = "pinned"
+
+["google/gemini-2.5-flash-lite"]
+model = "google/gemini-2.5-flash-lite"
+pin = "pinned"
+
+["google/gemini-2.5-pro"]
+model = "google/gemini-2.5-pro"
+pin = "pinned"
+
 ["google/gemini-3-6-flash"]
 model = "google/gemini-3.6-flash"
+pin = "pinned"
+
+["google/gemini-3-flash"]
+model = "google/gemini-3-flash-preview"
 pin = "pinned"
 
 ["google/gemini-3-flash-preview"]
@@ -289,6 +317,18 @@ pin = "pinned"
 
 ["ibm-granite/granite-4.2-8b"]
 model = "ibm-granite/granite-4.2-8b"
+pin = "pinned"
+
+["inception/mercury-3"]
+model = "inception/mercury-3"
+pin = "pinned"
+
+["inclusionai/ling-3.0-flash"]
+model = "inclusionai/ling-3.0-flash"
+pin = "pinned"
+
+["inclusionai/ling-3.0-flash-vl"]
+model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
 ["inclusionai/ling-3.1-flash"]
@@ -816,6 +856,14 @@ pin = "pinned"
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
+["qwen/qwen3.5-flash"]
+model = "qwen/qwen3.5-flash-02-23"
+pin = "pinned"
+
+["qwen/qwen3.5-plus"]
+model = "qwen/qwen3.5-plus-02-15"
+pin = "pinned"
+
 ["qwen/qwen3.6-27b"]
 model = "qwen/qwen3.6-27b"
 pin = "pinned"
@@ -914,6 +962,10 @@ pin = "pinned"
 
 ["tencent/hy4-flash"]
 model = "tencent/hy4-flash"
+pin = "pinned"
+
+["tencent/hy4-preview"]
+model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["thinking-machines/inkling"]

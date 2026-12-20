@@ -15,6 +15,10 @@ pin = "pinned"
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
+["ag/gemini-4-neon"]
+model = "google/gemini-4-neon"
+pin = "pinned"
+
 ["ag/gemini-helium"]
 model = "google/gemini-helium"
 pin = "pinned"
@@ -820,10 +824,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["ds/deepseek-flash"]
-model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-
 ["ds/deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -1416,10 +1416,6 @@ pin = "pinned"
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
 
-["mm/DeepSeek-Flash"]
-model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-
 ["mm/MiniMax-H3-Image"]
 model = "minimax/minimax-h3-image"
 pin = "pinned"
@@ -1454,10 +1450,6 @@ pin = "pinned"
 
 ["mm/MiniMax-M4"]
 model = "minimax/minimax-m4"
-pin = "pinned"
-
-["mmcn/DeepSeek-Flash"]
-model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["mmcn/MiniMax-H3-Image"]

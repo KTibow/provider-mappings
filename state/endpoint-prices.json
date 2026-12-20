@@ -905,6 +905,14 @@
    "output": 0
   }
  ],
+ "google/chirp-3": [
+  {
+   "host": "aiplatform.googleapis.com",
+   "id": "chirp_3",
+   "input": 266.6667,
+   "output": 0
+  }
+ ],
  "google/gemini-2.5-flash-lite": [
   {
    "cache_read": 0.01,
@@ -1532,6 +1540,14 @@
    "host": "westcentralus.api.cognitive.microsoft.com",
    "id": "maiimage26",
    "input": 5,
+   "output": 0
+  }
+ ],
+ "microsoft/mai-image-2.6-flash": [
+  {
+   "host": "westcentralus.api.cognitive.microsoft.com",
+   "id": "maiimage26flash",
+   "input": 1.75,
    "output": 0
   }
  ],

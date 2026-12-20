@@ -125,6 +125,7 @@
   "glm-5.3-flash-intl": {"context":1048576,"max_output":131072}
  },
  "api.bfl.ai": {
+  "flux-3-image-klein": {"context":46864},
   "flux-3.1-image": {"context":46864}
  },
  "api.cerebras.ai": {
@@ -840,7 +841,10 @@
  "external.api.recraft.ai": {
   "recraftv2": {"context":65536},
   "recraftv4_1_flash_v2": {"context":65536},
-  "recraftv4_styles": {"context":65536}
+  "recraftv4_1_pro_vector": {"context":65536},
+  "recraftv4_1_vector": {"context":65536},
+  "recraftv4_styles": {"context":65536},
+  "recraftv4_styles_pro_vector": {"context":65536}
  },
  "generativelanguage.googleapis.com": {
   "gemini-2.5-flash-lite": {"context":1048576,"max_output":65535},
@@ -1144,6 +1148,7 @@
  },
  "westcentralus.api.cognitive.microsoft.com": {
   "maiimage26": {"context":4096,"max_output":1024},
+  "maiimage26flash": {"context":4096,"max_output":1024},
   "maiimage27": {"context":4096,"max_output":1024},
   "maiimage27flash": {"context":4096,"max_output":1024}
  },
