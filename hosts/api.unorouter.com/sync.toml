@@ -178,6 +178,11 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek-v4.1-flash:free"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+free = true
+
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -464,6 +469,11 @@ free = true
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["mimo-v2.6-flash:free"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+free = true
+
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
@@ -522,6 +532,11 @@ free = true
 ["qwen3.7-max"]
 model = "qwen/qwen3.7-max"
 pin = "pinned"
+
+["qwen3.8-27b:free"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+free = true
 
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"

@@ -88,6 +88,14 @@ operation = "reference-to-video"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["kling/kling-4.0"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+
+["kling/kling-4.0-flash"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+
 ["minimax/MiniMax-H3"]
 model = "minimax/hailuo-3"
 pin = "pinned"

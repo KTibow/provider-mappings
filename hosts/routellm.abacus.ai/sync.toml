@@ -319,6 +319,10 @@ pin = "pinned"
 model = "x-ai/grok-imagine-image-quality"
 pin = "pinned"
 
+["ideogram45"]
+model = "ideogram/ideogram-v4.5"
+pin = "pinned"
+
 ["jev-latest"]
 model = "~typesafe/jev-latest"
 pin = "floating"

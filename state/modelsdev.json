@@ -81,13 +81,8 @@
     "ai-gateway.vercel.sh": [
       "alibaba/qwen3-vl-instruct",
       "alibaba/wan-v2.5-t2v-preview",
-      "alibaba/wan-v2.6-i2v",
       "alibaba/wan-v2.6-i2v-flash",
-      "alibaba/wan-v2.6-r2v",
       "alibaba/wan-v2.6-r2v-flash",
-      "alibaba/wan-v2.6-t2v",
-      "alibaba/wan-v2.7-r2v",
-      "alibaba/wan-v2.7-t2v",
       "alibaba/wan-v3.0-video",
       "alibaba/wan-v3.0-video-prime",
       "anthropic/claude-fable-5.2-fast",

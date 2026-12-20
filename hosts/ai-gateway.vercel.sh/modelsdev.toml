@@ -106,6 +106,29 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["alibaba/wan-v2.6-i2v"]
+model = "alibaba/wan-2.6"
+pin = "pinned"
+operation = "image-to-video"
+
+["alibaba/wan-v2.6-r2v"]
+model = "alibaba/wan-2.6"
+pin = "pinned"
+operation = "reference-to-video"
+
+["alibaba/wan-v2.6-t2v"]
+model = "alibaba/wan-2.6"
+pin = "pinned"
+
+["alibaba/wan-v2.7-r2v"]
+model = "alibaba/wan-2.7"
+pin = "pinned"
+operation = "reference-to-video"
+
+["alibaba/wan-v2.7-t2v"]
+model = "alibaba/wan-2.7"
+pin = "pinned"
+
 ["amazon/ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"

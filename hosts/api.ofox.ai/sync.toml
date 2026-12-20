@@ -227,6 +227,14 @@ pin = "pinned"
 model = "google/gemini-nano-banana-3"
 pin = "pinned"
 
+["kwaivgi/kling-4.0"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+
+["kwaivgi/kling-4.0-flash"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+
 ["microsoft/mai-image-2.6"]
 model = "microsoft/mai-image-2.6"
 pin = "pinned"

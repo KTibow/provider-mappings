@@ -223,6 +223,14 @@ pin = "pinned"
 model = "inclusionai/lingsante-3.1-air-vl"
 pin = "pinned"
 
+["klingai/kling-4.0"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+
+["klingai/kling-4.0-flash"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+
 ["meituan/longcat-2.0"]
 model = "meituan/longcat-2.0"
 pin = "pinned"

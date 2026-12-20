@@ -232,7 +232,8 @@
   "api.opper.ai": "image,text>image",
   "api.venice.ai": "image,text>image",
   "api.wavespeed.ai": "image,text>image",
-  "fal.run": "image,text>image"
+  "fal.run": "image,text>image",
+  "routellm.abacus.ai": "text>image"
  },
  "inception/mercury-3": {
   "ai-gateway.vercel.sh": "text>text",
@@ -281,6 +282,7 @@
   "fal.run": "image,text>video"
  },
  "kwaivgi/kling-v3.0-4k": {
+  "api.opper.ai": "image,text>video",
   "api.venice.ai": "image,text>video",
   "api.wavespeed.ai": "image,text>video"
  },
@@ -293,15 +295,24 @@
   "api.wavespeed.ai": "image,text>video"
  },
  "kwaivgi/kling-v4.0": {
+  "ai-gateway.vercel.sh": "text>video",
+  "api.empiriolabs.ai": "image,text,video>video",
+  "api.ofox.ai": "image,text,video>video",
+  "api.opper.ai": "image,text,video>video",
   "api.venice.ai": "image,text,video>video",
   "api.wavespeed.ai": "image,text>video",
   "fal.run": "image,text,video>video",
-  "go.fastrouter.ai": "audio,image,text,video>video"
+  "go.fastrouter.ai": "audio,image,text,video>video",
+  "zenmux.ai": "image,text,video>video"
  },
  "kwaivgi/kling-v4.0-flash": {
+  "ai-gateway.vercel.sh": "text>video",
+  "api.empiriolabs.ai": "image,text,video>video",
+  "api.ofox.ai": "image,text,video>video",
   "api.venice.ai": "image,text,video>video",
   "api.wavespeed.ai": "image,text>video",
-  "fal.run": "image,text,video>video"
+  "fal.run": "image,text,video>video",
+  "zenmux.ai": "image,text,video>video"
  },
  "kwaivgi/kling-v4.0-image": {
   "api.venice.ai": "image,text>image",

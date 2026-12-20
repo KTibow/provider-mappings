@@ -3134,6 +3134,33 @@ model = "kwaivgi/kling-2.5-turbo-pro"
 pin = "pinned"
 operation = "image-to-video"
 
+["kling-3.0-4k"]
+model = "kwaivgi/kling-v3.0-4k"
+pin = "pinned"
+
+["kling-3.0-4k-i2v"]
+model = "kwaivgi/kling-v3.0-4k"
+pin = "pinned"
+operation = "image-to-video"
+
+["kling-3.0-pro"]
+model = "kwaivgi/kling-v3.0-pro"
+pin = "pinned"
+
+["kling-3.0-pro-i2v"]
+model = "kwaivgi/kling-v3.0-pro"
+pin = "pinned"
+operation = "image-to-video"
+
+["kling-4.0"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+
+["kling-4.0-edit"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+operation = "edit"
+
 ["kling-o3-4k"]
 model = "kwaivgi/kling-o3-4k"
 pin = "pinned"
@@ -3150,6 +3177,33 @@ pin = "pinned"
 model = "kwaivgi/kling-2.5-turbo-pro"
 pin = "pinned"
 operation = "image-to-video"
+
+["kling:sg/kling-3.0-4k"]
+model = "kwaivgi/kling-v3.0-4k"
+pin = "pinned"
+
+["kling:sg/kling-3.0-4k-i2v"]
+model = "kwaivgi/kling-v3.0-4k"
+pin = "pinned"
+operation = "image-to-video"
+
+["kling:sg/kling-3.0-pro"]
+model = "kwaivgi/kling-v3.0-pro"
+pin = "pinned"
+
+["kling:sg/kling-3.0-pro-i2v"]
+model = "kwaivgi/kling-v3.0-pro"
+pin = "pinned"
+operation = "image-to-video"
+
+["kling:sg/kling-4.0"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+
+["kling:sg/kling-4.0-edit"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+operation = "edit"
 
 ["kling:sg/kling-o3-4k"]
 model = "kwaivgi/kling-o3-4k"
@@ -5028,6 +5082,28 @@ pin = "pinned"
 
 ["step-5-preview"]
 model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["tencent-video:sg/kling-3.0-4k"]
+model = "kwaivgi/kling-v3.0-4k"
+pin = "pinned"
+
+["tencent-video:sg/kling-3.0-4k-i2v"]
+model = "kwaivgi/kling-v3.0-4k"
+pin = "pinned"
+operation = "image-to-video"
+
+["tencent-video:sg/kling-3.0-pro"]
+model = "kwaivgi/kling-v3.0-pro"
+pin = "pinned"
+
+["tencent-video:sg/kling-3.0-pro-i2v"]
+model = "kwaivgi/kling-v3.0-pro"
+pin = "pinned"
+operation = "image-to-video"
+
+["tencent-video:sg/kling-4.0"]
+model = "kwaivgi/kling-v4.0"
 pin = "pinned"
 
 ["tencent-video:sg/kling-o3-4k"]

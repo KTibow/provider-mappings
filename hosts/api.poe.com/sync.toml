@@ -475,6 +475,14 @@ pin = "pinned"
 model = "google/veo-3.1-lite"
 pin = "pinned"
 
+["veo-v3.1"]
+model = "google/veo-3.1"
+pin = "pinned"
+
+["veo-v3.1-fast"]
+model = "google/veo-3.1-fast"
+pin = "pinned"
+
 ["wan-2.6"]
 model = "alibaba/wan-2.6"
 pin = "pinned"

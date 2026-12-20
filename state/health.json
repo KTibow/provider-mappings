@@ -8,11 +8,19 @@
   "failing_since": "2026-12-09"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261220211558688518249p6EYOuNn)\",\"type\":\"AgnesAI_error\"}}",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261220212659544778185nIQCz51s)\",\"type\":\"AgnesAI_error\"}}",
+  "failing_since": "2026-12-20"
+ },
+ "llm.agent-zero.ai": {
+  "error": "fetch failed",
   "failing_since": "2026-12-20"
  },
  "llms.krea.ai": {
   "error": "no list at https://llms.krea.ai/v1/models, https://llms.krea.ai/v1/models",
   "failing_since": "2026-12-19"
+ },
+ "llmtr.com": {
+  "error": "fetch failed",
+  "failing_since": "2026-12-20"
  }
 }

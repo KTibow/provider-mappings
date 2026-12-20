@@ -123,6 +123,14 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["kling-4-0"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+
+["kling-4-0-flash"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+
 ["mimo-v2-6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"

@@ -444,6 +444,10 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
+["tencent/hy-image-3.5-preview"]
+model = "tencent/hy-image-v3.5-preview"
+pin = "pinned"
+
 ["wan3.0-video"]
 model = "alibaba/wan-3.0"
 pin = "pinned"

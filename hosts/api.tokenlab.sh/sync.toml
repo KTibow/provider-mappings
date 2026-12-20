@@ -407,6 +407,10 @@ pin = "pinned"
 model = "tencent/hy4-preview"
 pin = "pinned"
 
+["ideogram-4-5"]
+model = "ideogram/ideogram-v4.5"
+pin = "pinned"
+
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
 pin = "pinned"
@@ -613,6 +617,14 @@ pin = "pinned"
 
 ["rerank-v4.0-pro"]
 model = "cohere/rerank-4-pro"
+pin = "pinned"
+
+["riverflow-2-5-fast"]
+model = "sourceful/riverflow-v2.5-fast"
+pin = "pinned"
+
+["riverflow-2-5-pro"]
+model = "sourceful/riverflow-v2.5-pro"
 pin = "pinned"
 
 ["runway-gen-4-5"]

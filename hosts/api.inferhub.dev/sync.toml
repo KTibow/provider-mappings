@@ -7,28 +7,16 @@
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
+["ag/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
 ["ag/gemini-helium"]
 model = "google/gemini-helium"
-pin = "pinned"
-
-["ali/deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
-pin = "pinned"
-
-["ali/deepseek-v4-pro-0813"]
-model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
-["ali/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["ali/deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["ali/deepseek-v4.1-flash-1214"]
@@ -1276,6 +1264,10 @@ pin = "pinned"
 
 ["kiro/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["kiro/deepseek-3.2"]
+model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
 ["kiro/glm-5"]
