@@ -6,6 +6,10 @@
 model = "aleph-alpha/kolibri-1"
 pin = "pinned"
 
+["allenai/molmo3-4b"]
+model = "allenai/molmo3-4b"
+pin = "pinned"
+
 ["deepseek-ai/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -14,8 +18,28 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-ai/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["google/gemma-4-12b"]
+model = "google/gemma-4-12b-it"
+pin = "pinned"
+
 ["qwen/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["thinkingmachines/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
+["xiaofengalg/mechvl-4b-rl"]
+model = "xiaofengalg/mechvl-4b-rl"
 pin = "pinned"
 
 ["zai-org/glm-5.3-flash"]

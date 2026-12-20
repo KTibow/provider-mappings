@@ -661,6 +661,9 @@
       "trustedrouter/synth-code",
       "trustedrouter/zdr"
     ],
+    "api.trustedtokens.eu": [
+      "auto"
+    ],
     "api.venice.ai": [
       "abliteration-abliterated-model-large-flash-v2",
       "claude-opus-5-5-fast",

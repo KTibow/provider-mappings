@@ -165,6 +165,10 @@
   "token-plan.maas.qianwenaiapi.com": "image,text>image",
   "token-plan.maas.qwencloudapi.com": "image,text>image"
  },
+ "allenai/molmo3-4b": {
+  "api.eu.munito.ai": "image,text>text",
+  "api.munito.ai": "image,text>text"
+ },
  "allenai/olmocr-2-7b": {
   "llm.stoney-cloud.com": "image,text>text"
  },
@@ -438,9 +442,6 @@
   "api.edenai.run": "image,text>text",
   "generativelanguage.googleapis.com": "audio,file,image,text,video>image,text"
  },
- "google/diffusiongemma-26b-a4b-it": {
-  "api.trustedtokens.eu": "image,text>text"
- },
  "google/gemini-2.0-flash": {
   "api.poe.com": "audio,image,text,video>text"
  },
@@ -484,7 +485,9 @@
   "api.edenai.run": "audio,file,image,text,video>text"
  },
  "google/gemma-4-12b-it": {
+  "api.eu.munito.ai": "audio,text>text",
   "api.kitani.ai": "text>text",
+  "api.munito.ai": "audio,text>text",
   "api.siliconflow.com": "image,text>text",
   "nano-gpt.com": "text>text"
  },
@@ -1237,6 +1240,10 @@
  },
  "x-ai/grok-voice-transcribe-2.0": {
   "zenmux.ai": "audio>text"
+ },
+ "xiaofengalg/mechvl-4b-rl": {
+  "api.eu.munito.ai": "image,text>text",
+  "api.munito.ai": "image,text>text"
  },
  "xiaomi/mimo-v2-flash": {
   "api.jiekou.ai": "text>text",

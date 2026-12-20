@@ -8,10 +8,14 @@
   "failing_since": "2026-12-09"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261220190228159222410G337wqKb)\",\"type\":\"AgnesAI_error\"}}",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 202612201925587666984709OU3OyO3)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-20"
  },
  "gateway.dothoosh.com": {
+  "error": "fetch failed",
+  "failing_since": "2026-12-20"
+ },
+ "llm.agent-zero.ai": {
   "error": "fetch failed",
   "failing_since": "2026-12-20"
  },

@@ -343,6 +343,15 @@
    "output": 4.631
   }
  },
+ "allenai/molmo3-4b": {
+  "cheapest": {
+   "cache_read": 0.25,
+   "host": "api.munito.ai",
+   "id": "allenai/molmo3-4b",
+   "input": 0.25,
+   "output": 0.75
+  }
+ },
  "allenai/olmocr-2-7b": {
   "cheapest": {
    "cache_read": 0.0107,
@@ -5122,11 +5131,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.04,
-   "host": "api.darkbloom.dev",
-   "id": "Qwen3.5-9B",
-   "input": 0.0764,
-   "output": 0.1117
+   "cache_read": 0.064,
+   "host": "api.pinference.ai",
+   "id": "qwen/qwen3.5-9b",
+   "input": 0.071,
+   "output": 0.105
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -6280,6 +6289,15 @@
    "id": "grok-code-fast-1",
    "input": 0.19,
    "output": 1.425
+  }
+ },
+ "xiaofengalg/mechvl-4b-rl": {
+  "cheapest": {
+   "cache_read": 0.25,
+   "host": "api.munito.ai",
+   "id": "xiaofengalg/mechvl-4b-rl",
+   "input": 0.25,
+   "output": 0.75
   }
  },
  "xiaomi/mimo-v2-flash": {

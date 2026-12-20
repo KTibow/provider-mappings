@@ -87,6 +87,10 @@ pin = "pinned"
 model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
+["meta-models/Muse-Glimmer-1.5-30B"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
 ["mistralai/Mistral-Nemo-Instruct-2407"]
 model = "mistralai/mistral-nemo"
 pin = "pinned"

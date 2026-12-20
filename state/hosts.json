@@ -3,7 +3,6 @@
   "groups": {
     "api.inferhub.dev": {
       "ag/gemini-3.8-flash-high": "gemini-3.8-flash",
-      "ag/gemini-4-carbon": "gemini-4-carbon",
       "ag/gemini-4-hydrogen": "gemini-4-hydrogen",
       "ag/gemini-helium": "gemini-helium",
       "ali/deepseek-v4.1-flash-1214": "deepseek-v4.1-flash-1214",
@@ -1200,8 +1199,8 @@
       "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"
     ],
     "api.unorouter.com": [
+      "deepseek-v4-flash:free",
       "gemma-4-31b-it:free",
-      "glm-4.5-flash:free",
       "nemotron-3-ultra-550b-a55b:free",
       "step-3.7-flash:free"
     ],
@@ -1269,6 +1268,7 @@
       "qwen/qwen3.5-397b-a17b"
     ],
     "nano-gpt.com": [
+      "TEE/ergo-1.0",
       "TEE/glm-5.2",
       "TEE/glm-5.2:thinking",
       "TEE/kimi-k3",
@@ -3654,6 +3654,7 @@
       "Qwen/Qwen3.5-4B",
       "ResembleAI/chatterbox",
       "TheDrummer/Artemis-31B-v1.2",
+      "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
       "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B",
       "google/gemma-4-E4B",
       "google/gemma-4-E4B-it",
@@ -6971,6 +6972,7 @@
       "absolutereality:free",
       "albedobase-xl-31:free",
       "albedobase-xl-sdxl:free",
+      "allam-2-7b:free",
       "amponyxl:free",
       "anything-v5:free",
       "beam",
@@ -6987,6 +6989,7 @@
       "gemma-4-26b-a4b-it-meromero:free",
       "gemma-4-26b-a4b-it-moonlight:free",
       "gemma-4-26b:free",
+      "glm-4.5-flash:free",
       "glm-4.7-thinking",
       "gpt-image-2.5",
       "granite-4.0-micro:free",
@@ -11095,7 +11098,6 @@
       "collection:content-creator-voice",
       "collection:deepseek",
       "collection:devstral",
-      "collection:dola",
       "collection:doubao",
       "collection:eva",
       "collection:flux-image",
@@ -11122,7 +11124,6 @@
       "deepseek-v4.1-flash-1214-uncensored",
       "deepseek-v4.1-flash-1214-uncensored:thinking",
       "devstral-small-2505",
-      "dola-seed-2.0-pro",
       "dolly2-security",
       "doubao-seed-2.0-code-preview-260215",
       "doubao-seed-2.0-lite-260215",
@@ -11215,7 +11216,6 @@
       "glm-5.3-flash-uncensored-roleplay",
       "glm-image",
       "glm-tts",
-      "gpt-6-luna-healthcare",
       "gpt-chat-latest",
       "gpt-latest",
       "hemmingway-1",
@@ -11253,7 +11253,6 @@
       "llama-3.1-nemotron-70b-instruct-hf",
       "longcat-2.5",
       "longcat-image",
-      "m2",
       "magnum-v2-72b",
       "manta-flash-1.0",
       "manta-mini-1.0",

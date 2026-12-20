@@ -46,7 +46,7 @@
   "gemini-3.8-flash-lite-tts": {"context":32768,"max_output":16384},
   "gemini-3.8-flash-tts": {"context":32768,"max_output":16384},
   "gemini-4-argon": {"context":1048576,"max_output":1048576},
-  "gemini-4-carbon": {"context":1048576,"max_output":1048576},
+  "gemini-4-carbon": {"context":1048576,"max_output":65536},
   "gemini-4-hydrogen": {"context":1048576,"max_output":1048576},
   "gemini-4-neon": {"context":1048576,"max_output":1048576},
   "gemini-decision-2": {"context":262144},
@@ -125,6 +125,7 @@
   "glm-5.3-flash-intl": {"context":1048576,"max_output":131072}
  },
  "api.bfl.ai": {
+  "flux-2-klein-4b": {"context":40960},
   "flux-3-image-klein": {"context":46864},
   "flux-3.1-image": {"context":46864}
  },
@@ -217,6 +218,7 @@
   "mistral-large-4-0": {"context":524288,"max_output":262144},
   "mistral-medium-3-5": {"context":262144},
   "mistral-small-2603": {"context":262144},
+  "voxtral-mini-tts-2603": {"context":4096},
   "voxtral-mini-tts-3-0": {"context":4096},
   "zai-glm-5-3": {"context":1048576,"max_output":131072}
  },
@@ -369,6 +371,7 @@
   "mistral-small-2603": {"context":262144,"max_output":262144},
   "voxtral-mini-2602": {"context":16384},
   "voxtral-mini-transcribe-3-0": {"context":65536},
+  "voxtral-mini-tts-2603": {"context":4096},
   "voxtral-mini-tts-3-0": {"context":4096},
   "voxtral-small-transcribe-3-0": {"context":65536},
   "zai-glm-5-3": {"context":1048576,"max_output":131072}
