@@ -268,8 +268,6 @@ const config: Record<string, HostConfig> = {
       'fal-ai/wan/v2.7/text-to-image': 'alibaba/wan-2.7-image',
       'fal-ai/wan/v2.7/pro': 'alibaba/wan-2.7-pro-image',
       'google/nano-banana-lite': 'google/gemini-3.1-flash-lite-image',
-      // only deeper paths' versions lose their "v"
-      'wan/v2.6': 'alibaba/wan-2.6',
     },
   },
 
@@ -290,8 +288,6 @@ const config: Record<string, HostConfig> = {
       'wavespeed-ai/hunyuan-image-3': 'tencent/hunyuan-image-3.0',
       'wavespeed-ai/qwen-image-2.0': 'qwen/qwen-image-2',
       'wavespeed-ai/qwen-image-2.0-pro': 'qwen/qwen-image-2-pro',
-      'x-ai/grok-imagine-image-v2.0': 'x-ai/grok-imagine-image-2.0',
-      'x-ai/grok-imagine-video-v1.5': 'x-ai/grok-imagine-video-1.5',
     },
   },
 }

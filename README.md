@@ -418,7 +418,10 @@ OpenRouter's naming but not always (`mistralai/mistral-medium-2604` is OpenRoute
      `-i2v`). In a deeper id the last two segments count as one name too
      (`veo3.1/fast` is `veo-3.1-fast`, `flux-2-max/edit` is `flux-2-max-edit`,
      `wan/v2.7` is `wan-2.7`); the last segment alone has to carry a digit there,
-     since it is often what the endpoint does (`video-upscale`, `music`);
+     since it is often what the endpoint does (`video-upscale`, `music`). A
+     dotted version's `v` doesn't count (`grok-imagine-image-v2.0` is
+     `grok-imagine-image-2.0`), but a lone `v1` does (`rerank-v1` is not
+     `rerank-1`);
    - `<model>/edit`, `<model>/transition` and `<model>/text-to-image` name the
      model in front of them, when that model is known to return what the
      endpoint makes (so a host's `text-to-image` of a video model is not the

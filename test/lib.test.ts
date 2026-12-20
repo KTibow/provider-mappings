@@ -334,6 +334,14 @@ test("a host's own spellings map with their operations, and endpoints only to a 
   assert.deepEqual([...out.rows].map(([id, r]) => [id, r.model, r.operation]), [['fal-ai/kling-video/o3/pro/text-to-video', 'kwaivgi/kling-o3-pro', undefined], ['fal-ai/kling-video/o3/pro/image-to-video', 'kwaivgi/kling-o3-pro', 'image-to-video']])
 })
 
+test('a dotted version matches without its "v"; a lone "v1" does not', () => {
+  const reg = new Registry({ 'x-ai/grok-imagine-image-2.0': { name: 'Grok Imagine Image 2.0' }, 'kwaivgi/kling-v4.0': { name: 'Kling V4' }, 'amazon/rerank-v1': { name: 'Rerank 1.0' } } as never)
+  const m = registryMatcher(reg)
+  assert.equal(m.match(['x-ai/grok-imagine-image-v2.0'])?.model, 'x-ai/grok-imagine-image-2.0')
+  assert.equal(m.match(['klingai/kling-4.0'])?.model, 'kwaivgi/kling-v4.0')
+  assert.equal(m.match(['voyage/rerank-1']), undefined)
+})
+
 test('fine-tunes and host variants are not their base model', () => {
   assert.equal(tierMismatch('deepseek-v4.1-flash-1017-abliterated', 'deepseek/deepseek-v4.1-flash-1017'), 'uncensored')
   assert.equal(tierMismatch('glm-4.7:web', 'z-ai/glm-4.7'), 'web')

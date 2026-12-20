@@ -511,8 +511,11 @@ export function normalizedForms(id: string): string[] {
   while (QUANT_SUFFIX.test(bare)) bare = bare.replace(QUANT_SUFFIX, '')
   const tail = cut > 0 ? s.slice(s.slice(0, cut).lastIndexOf('/') + 1) : s
   const deep = s.slice(0, cut).includes('/')
-  // "wan/v2.7" is "wan-2.7": the "v" of a version is not part of the name.
-  const forms = deep ? [alnum(last), alnum(tail), alnum(tail).replace(/v(?=\d)/g, ''), alnum(s), alnum(bare)] : [alnum(last), alnum(tail), alnum(s), alnum(bare)]
+  // "wan/v2.7" is "wan-2.7": the "v" of a version is not part of the name. Outside a
+  // deep path only before a dotted version ("grok-imagine-image-v2.0"): a lone "v1"
+  // is too often a different maker's model ("rerank-v1" is not "rerank-1").
+  const unv = deep ? alnum(tail).replace(/v(?=\d)/g, '') : alnum(tail.replace(/(^|[^a-z])v(?=\d+\.\d)/g, '$1'))
+  const forms = [alnum(last), alnum(tail), unv, alnum(s), alnum(bare)]
   // Short digit-free words ("auto", "fusion") are too generic to match loosely.
   const ok = (f: string, own: boolean) => (/\d/.test(f) ? f.length >= 3 : f.length >= 8 && !(own && deep))
   return [...new Set(forms.filter((f, i) => ok(f, i === 0 || i === forms.length - 1)))]
