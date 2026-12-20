@@ -4,11 +4,12 @@
  * what that can't work out by itself:
  *   - `models`: the list URL, when it isn't <base>/models for a reported base URL
  *     (or the host isn't in models.dev or OpenRouter at all);
- *   - `next`, `hints`, `include`, `pin`, `quant`, `list`, `modalities`: quirks
+ *   - `next`, `hints`, `include`, `pin`, `quant`, `list`, `modalities`, `group`: quirks
  *     of a host's list (see lib/hostsync.ts);
  *   - `resells`: a router lib/resellers.ts can't spot by itself.
  */
-import { defaults, nextCursor, nextPage, type HostConfig, type Listed } from '../lib/hostsync.ts'
+import { defaults, nextCursor, nextPage, ShapeError, type HostConfig, type Listed } from '../lib/hostsync.ts'
+import { getText } from '../lib/http.ts'
 import { categoryModalities, listedModalities, specModalities } from '../lib/modalities.ts'
 import { OPERATIONS, operationOf } from '../lib/models.ts'
 
@@ -22,6 +23,41 @@ function specOperation(m: Listed): string | undefined {
   const byName = typeof spec?.name === 'string' ? operationOf(spec.name.trim().replace(/\s+/g, '-')) : undefined
   const type = spec?.constraints?.model_type === 'image-edit' ? 'edit' : spec?.constraints?.model_type
   return byName ?? (typeof type === 'string' && (OPERATIONS as readonly string[]).includes(type) ? type : undefined)
+}
+
+/**
+ * InferHub's aliases, route id -> alias id, from the data its pricing page
+ * embeds: `"aliases":[{ alias, members: [{ upstreamPrefix, upstreamModelId }] }]`
+ * inside Next.js's `self.__next_f.push([1,"..."])` chunks.
+ */
+export function inferhubAliases(html: string): Map<string, string> {
+  const flight = [...html.matchAll(/self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)/g)].map((m) => JSON.parse(m[1]!) as string).join('')
+  const key = '"aliases":['
+  const at = flight.indexOf(key)
+  if (at < 0) throw new ShapeError('inferhub.dev/pricing has no "aliases" array; its page changed')
+  let depth = 0, inString = false, escaped = false, end = -1
+  for (let i = at + key.length - 1; i < flight.length && end < 0; i++) {
+    const c = flight[i]
+    if (escaped) escaped = false
+    else if (inString) {
+      if (c === '\\') escaped = true
+      else if (c === '"') inString = false
+    } else if (c === '"') inString = true
+    else if (c === '[') depth++
+    else if (c === ']' && --depth === 0) end = i
+  }
+  type Alias = { alias?: unknown; members?: { upstreamPrefix?: unknown; upstreamModelId?: unknown }[] }
+  let aliases: Alias[]
+  try {
+    aliases = JSON.parse(flight.slice(at + key.length - 1, end + 1)) as Alias[]
+  } catch (e) {
+    throw new ShapeError(`inferhub.dev/pricing's "aliases" array doesn't parse: ${(e as Error).message}`)
+  }
+  const out = new Map<string, string>()
+  for (const a of aliases)
+    for (const m of a.members ?? []) if (typeof a.alias === 'string' && typeof m.upstreamPrefix === 'string' && typeof m.upstreamModelId === 'string') out.set(`${m.upstreamPrefix}/${m.upstreamModelId}`, a.alias)
+  if (!out.size) throw new ShapeError('inferhub.dev/pricing lists no alias members; its page changed')
+  return out
 }
 
 const config: Record<string, HostConfig> = {
@@ -151,6 +187,17 @@ const config: Record<string, HostConfig> = {
     models: 'https://api.sandbase.ai/api/models',
     list: (r) => defaults.list(r).map((m) => ({ ...m, id: m.name })),
     include: (m) => m.type === 'llm' || m.type === 'embedding',
+  },
+
+  // InferHub lists each upstream's route ("mm/DeepSeek-Flash") and its own alias
+  // for the model ("deepseek-v4.1-flash-1017") side by side, but only its
+  // pricing page says which alias a route is under.
+  'api.inferhub.dev': {
+    list: async (r) => {
+      const aliases = inferhubAliases((await getText('https://inferhub.dev/pricing', { cacheTtlMs: 30 * 60_000, attempts: 2, timeoutMs: 30_000 })).text)
+      return defaults.list(r).map((m) => ({ ...m, alias: aliases.get(String(m.id)) }))
+    },
+    group: (m) => m.alias as string | undefined,
   },
 
   // fal's queue API takes the path after fal.run/ as the model id. Its list is

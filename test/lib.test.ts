@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { Matcher, Registry, isFree, normalizedForms, operationOf, registryMatcher, settlePin, shortName, splitVariant, tierMismatch, toCatalog, toPrice, undecorate, variantRoot, withOperation } from '../lib/models.ts'
-import { nextCursor, nextPage } from '../lib/hostsync.ts'
+import { nextCursor, nextPage, ShapeError } from '../lib/hostsync.ts'
+import { inferhubAliases } from '../sync/host-config.ts'
 import { categoryModalities } from '../lib/modalities.ts'
 import { parseBaseUrl } from '../lib/host.ts'
 import { formatRows, guessPin, readRowsText, type Row, type RowsFile } from '../lib/rows.ts'
@@ -165,6 +166,28 @@ test('an id a host accepts without listing it gets the row of the ids it stands 
   // Two providers whose same bare id is two different models: no auto row.
   const clash = mapEntries({ reg, matcher: registryMatcher(reg) }, { also: () => 'auto/x' }, [{ id: 'gpt-5' }, { id: 'gpt-5-mini' }])
   assert.equal(clash.rows.has('auto/x'), false)
+})
+
+test("an id nothing maps takes the row of the host's own id it is filed under", () => {
+  const reg = new Registry({ 'deepseek/deepseek-v4.1-flash-1017': {}, 'deepseek/deepseek-v4-flash': {}, 'deepseek/deepseek-v4-flash-0731': {} })
+  const def = { group: (m: Record<string, unknown>) => m.group as string | undefined }
+  const out = mapEntries({ reg, matcher: registryMatcher(reg) }, def, [
+    { id: 'deepseek-v4.1-flash-1017' }, { id: 'deepseek-v4-flash' },
+    { id: 'mm/DeepSeek-Flash', group: 'deepseek-v4.1-flash-1017' },
+    { id: 'ali/deepseek-v4-flash-0731', group: 'deepseek-v4-flash' }, // its own id says more than the group
+    { id: 'cmc/deepseek-v4-flash-fast', group: 'deepseek-v4-flash' }, // a tier the model lacks
+    { id: 'x/unknown', group: 'nothing-maps-this' },
+  ])
+  assert.equal(out.rows.get('mm/DeepSeek-Flash')?.model, 'deepseek/deepseek-v4.1-flash-1017')
+  assert.equal(out.rows.get('ali/deepseek-v4-flash-0731')?.model, 'deepseek/deepseek-v4-flash-0731')
+  assert.deepEqual(out.unmapped, ['cmc/deepseek-v4-flash-fast', 'x/unknown'])
+})
+
+test("InferHub's aliases, from the data its pricing page embeds", () => {
+  const data = JSON.stringify({ aliases: [{ alias: 'deepseek-v4.1-flash-1017', label: 'a "quoted] label', members: [{ upstreamPrefix: 'mm', upstreamModelId: 'DeepSeek-Flash' }] }], after: [1] })
+  const page = `<script>self.__next_f.push([1,${JSON.stringify('3:' + data.slice(0, 40))}])</script><script>self.__next_f.push([1,${JSON.stringify(data.slice(40))}])</script>`
+  assert.deepEqual([...inferhubAliases(page)], [['mm/DeepSeek-Flash', 'deepseek-v4.1-flash-1017']])
+  assert.throws(() => inferhubAliases('<html>redesigned</html>'), ShapeError)
 })
 
 test('pin guess', () => {

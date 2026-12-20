@@ -9,8 +9,12 @@ export interface HostDef {
   host: string
   /** Public, keyless model list, usually `<base>/models`. */
   models: string
-  /** Entries from the response. Default: `response.data`. */
-  list?: (response: unknown) => Listed[]
+  /**
+   * Entries from the response. Default: `response.data`. It may fetch more (a
+   * page that says what the list doesn't); throw ShapeError when that is no
+   * longer there.
+   */
+  list?: (response: unknown) => Listed[] | Promise<Listed[]>
   /** Skip entries that are not callable models (e.g. routers). Default: keep all. */
   include?: (m: Listed) => boolean
   /** Extra strings to match on besides the native id (HF ids, OpenRouter slugs, ...). */
@@ -43,6 +47,12 @@ export interface HostDef {
    */
   next?: (res: unknown, url: string) => string | undefined
   /**
+   * The host's own id this entry is filed under, when the host groups its routes
+   * to one model under a name of its own (InferHub's "deepseek-v4.1-flash-1017"
+   * holds "mm/DeepSeek-Flash"). An entry nothing else maps takes that id's row.
+   */
+  group?: (m: Listed) => string | undefined
+  /**
    * Another id the host accepts for this entry that its list leaves out (aile's
    * "auto/<bare id>": any upstream that lists the id). It gets the entry's row
    * when every entry it stands for maps to the same model.
@@ -60,6 +70,12 @@ export interface HostDef {
    */
   resells?: boolean
 }
+
+/**
+ * A list that answered but no longer has what its config reads (a redesigned
+ * page): the host fails, keeping its rows, and so does the run, so a person looks.
+ */
+export class ShapeError extends Error {}
 
 /** sync/host-config.ts entry: an explicit list URL and/or quirks. */
 export type HostConfig = Partial<Omit<HostDef, 'host'>>

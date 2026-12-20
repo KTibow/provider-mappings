@@ -34,7 +34,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { candidates, listIds } from '../lib/discover.ts'
 import { loadAliases, resolveHost } from '../lib/host.ts'
-import { BIG_LIST, defaults, type HostDef, type Listed } from '../lib/hostsync.ts'
+import { BIG_LIST, defaults, ShapeError, type HostDef, type Listed } from '../lib/hostsync.ts'
 import { getJson } from '../lib/http.ts'
 import { isFree, loadRegistry, registryMatcher, operationOf, settlePin, splitFree, splitVariant, withOperation, type MatchVia, type Matcher, type Registry } from '../lib/models.ts'
 import { HOSTS_DIR, STATE_DIR, hostFile, isMain, servedFile, type Source } from '../lib/paths.ts'
@@ -82,7 +82,7 @@ export async function fetchList(def: HostDef, opts: { attempts?: number; timeout
     pages.push(await getJson(url, o))
   }
   const read = def.list ?? defaults.list
-  const all = pages.flatMap((p) => read(p)).filter((m) => typeof m?.id === 'string' && m.id.trim())
+  const all = (await Promise.all(pages.map(async (p) => read(p)))).flat().filter((m) => typeof m?.id === 'string' && m.id.trim())
   return Object.assign(all.filter((m) => (def.include ?? (() => true))(m)), { ids: new Set(all.map((m) => String(m.id).trim())) })
 }
 
@@ -140,7 +140,7 @@ export interface Mapped {
  * of (see upstreamRows). The importer calls this too, so it can tell which
  * of a marketplace's pairs the sync derives by itself.
  */
-export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' | 'operation' | 'pin' | 'quant' | 'also' | 'modalities'> | undefined, entries: Listed[], prev: Map<string, Row> = new Map(), others?: Map<Source, RowsFile>, upstream?: Map<string, Row>): Mapped {
+export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' | 'operation' | 'pin' | 'quant' | 'also' | 'group' | 'modalities'> | undefined, entries: Listed[], prev: Map<string, Row> = new Map(), others?: Map<Source, RowsFile>, upstream?: Map<string, Row>): Mapped {
   const { reg, matcher } = ctx
   const outputOf = ctx.outputOf ?? ((model: string) => publishedOutput(reg, {}, model))
   const rows = new Map<string, Row>()
@@ -224,6 +224,18 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     // does image-to-video).
     const op = operationOf(id) ?? (how === 'explicit' ? undefined : def?.operation?.(m))
     rows.set(id, { ...settled, model: withOperation(id, settled.model, op), ...(quant ? { quant } : {}), ...free, ...moded(settled.model) })
+  }
+  // An entry nothing mapped, filed by the host under its own id for a model
+  // (`group`): that id's row, unless the entry has a tier word the model lacks.
+  for (const m of def?.group ? entries : []) {
+    const id = String(m.id).trim()
+    const g = def!.group!(m)
+    const row = g && unmapped.includes(id) ? (rows.get(g) ?? others?.get('manual')?.rows.get(g) ?? others?.get('openrouter')?.rows.get(g)) : undefined
+    if (!row || row.model.startsWith('~') || reg.tierMismatch(id, row.model)) continue
+    const quant = (def?.quant ?? defaults.quant)(m)
+    rows.set(id, { model: row.model, pin: row.pin, ...(quant ? { quant } : {}), ...(isFree(id) ? { free: true as const } : {}), ...(row.mode ? { mode: row.mode } : {}) })
+    unmapped.splice(unmapped.indexOf(id), 1)
+    via.exact++
   }
   // Ids the host accepts without listing them (`also`): the row of the listed ids
   // they stand for, unless those disagree about the model.
@@ -348,6 +360,10 @@ async function main() {
       if (fromList >= 10 && result.listed.length < fromList * 0.5 && shrunk < SHRINK_BELIEVED_AFTER_DAYS) result = new Error(`list shrank to ${result.listed.length} entries (had ${fromList} mapped rows)`)
     }
 
+    if (result instanceof ShapeError) {
+      console.error(`  ! ${host}: ${result.message}`)
+      process.exitCode = 1
+    }
     if (result instanceof Error) {
       const h = (health[host] ??= { failing_since: now.toISOString().slice(0, 10), error: '' })
       h.error = result.message.slice(0, 200)
