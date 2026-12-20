@@ -605,9 +605,7 @@ export function registryMatcher(reg: Registry): Matcher {
   // An operation's names find its model, and the native id or the host's list then
   // says the operation (operationFor): "runway-gen4-5" is Venice's image-to-video
   // of Runway Gen-4.5, but Poe's "runway-gen-4.5" is the model.
-  // A deep path ("fal-ai/kling-video/o3/pro") is one host's endpoint spelling: exact
-  // only, since its loose forms ("o3pro") would name other models too.
-  for (const [id, d] of reg.declared) for (const n of [id, shortName(id), ...d.aliases, ...d.surplusLegacy]) (n.split('/').length > 2 ? m.addExact(n, id) : m.add(n, id))
+  for (const [id, d] of reg.declared) for (const n of [id, shortName(id), ...d.aliases, ...d.surplusLegacy]) m.add(n, id)
   for (const id of reg.extra) for (const n of [id, shortName(id)]) m.add(n, id)
   return m
 }

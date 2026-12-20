@@ -36,7 +36,7 @@ import { candidates, listIds } from '../lib/discover.ts'
 import { loadAliases, resolveHost } from '../lib/host.ts'
 import { BIG_LIST, defaults, ShapeError, type HostDef, type Listed } from '../lib/hostsync.ts'
 import { getJson } from '../lib/http.ts'
-import { isFree, loadRegistry, registryMatcher, operationFor, operationOf, settlePin, splitFree, splitVariant, type MatchVia, type Matcher, type Registry } from '../lib/models.ts'
+import { isFree, loadRegistry, registryMatcher, operationFor, operationOf, settlePin, splitFree, splitVariant, undecorate, type MatchVia, type Matcher, type Registry } from '../lib/models.ts'
 import { HOSTS_DIR, STATE_DIR, hostFile, isMain, servedFile, type Source } from '../lib/paths.ts'
 import { byKey, formatRows, readRowsFile, sameRow, stableJson, writeIfChanged, type Row, type RowsFile } from '../lib/rows.ts'
 import { LISTS_FILE, allClaims, readClaims, readLists, readState, writeClaims, writeReport, writeState, type Drop } from '../lib/state.ts'
@@ -128,6 +128,21 @@ export interface MapContext {
 /** The last segment of an id that says what the endpoint makes, and what: the model is in front of it. */
 const ENDPOINT_OPS = new Map([['edit', { input: [], output: ['image'] }], ['transition', { input: [], output: ['video'] }], ['text-to-image', { input: [], output: ['image'] }]])
 
+/**
+ * The model a host's own spelling names (HostDef.aliases): the id's, or the id's
+ * without its operation (/text-to-video); an endpoint's (/edit) only when the
+ * model returns what the endpoint makes, as in mapEntries.
+ */
+function ownAlias(aliases: Record<string, string>, id: string, outputOf: (model: string) => string[] | undefined): string | undefined {
+  const hit = aliases[id] ?? aliases[undecorate(id)]
+  if (hit) return hit
+  const cut = id.lastIndexOf('/')
+  const made = ENDPOINT_OPS.get(id.slice(cut + 1))
+  const model = made ? aliases[id.slice(0, cut)] : undefined
+  const returns = model ? outputOf(model) : undefined
+  return made && returns && !disjointOutput(made, returns) ? model : undefined
+}
+
 export interface Mapped {
   rows: Map<string, Row>
   unmapped: string[]
@@ -143,7 +158,7 @@ export interface Mapped {
  * of (see upstreamRows). The importer calls this too, so it can tell which
  * of a marketplace's pairs the sync derives by itself.
  */
-export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' | 'operation' | 'pin' | 'quant' | 'also' | 'group' | 'modalities'> | undefined, entries: Listed[], prev: Map<string, Row> = new Map(), others?: Map<Source, RowsFile>, upstream?: Map<string, Row>): Mapped {
+export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'aliases' | 'name' | 'operation' | 'pin' | 'quant' | 'also' | 'group' | 'modalities'> | undefined, entries: Listed[], prev: Map<string, Row> = new Map(), others?: Map<Source, RowsFile>, upstream?: Map<string, Row>): Mapped {
   const { reg, matcher } = ctx
   const outputOf = ctx.outputOf ?? ((model: string) => publishedOutput(reg, {}, model))
   const rows = new Map<string, Row>()
@@ -182,7 +197,9 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     // under worse knowledge must not outlive the fix.
     let model: string | undefined
     let how: MatchVia | undefined
-    const explicit = hints.map((h) => reg.explicit(h)).find(Boolean)
+    // The host's own spelling of a model (HostDef.aliases).
+    const own = def?.aliases ? ownAlias(def.aliases, id, outputOf) : undefined
+    const explicit = own ?? hints.map((h) => reg.explicit(h)).find(Boolean)
     // A router's prefix in front of a model id ("vercel-ai-gateway/sakana/fugu-max"):
     // the last two segments, but only as an exact model name, never a loose match.
     const routed = !explicit && id.split('/').length > 2 ? reg.ofTail(id.split('/').slice(-2).join('/')) : undefined
@@ -211,7 +228,7 @@ export function mapEntries(ctx: MapContext, def: Pick<HostDef, 'hints' | 'name' 
     if (model && how === 'normalized' && disjointOutput((def?.modalities ?? listedModalities)(m), outputOf(model))) model = undefined
     // Never let a heuristic fold a tier ("-fast", "e2ee-") into its base model.
     const name = def?.name?.(m)
-    if (model && !(how === 'explicit' && reg.explicit(id)) && (reg.tierMismatch(id, model) || (name && reg.tierMismatch(name.replace(/\s+/g, '-'), model)))) model = undefined
+    if (model && !(how === 'explicit' && (own || reg.explicit(id))) && (reg.tierMismatch(id, model) || (name && reg.tierMismatch(name.replace(/\s+/g, '-'), model)))) model = undefined
     // A moving native id only goes live under a "~" model id.
     const settled = model ? settlePin(reg, id, model, (def?.pin ?? defaults.pin)(m)) : undefined
     if (!settled || !how) {

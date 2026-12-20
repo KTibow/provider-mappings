@@ -21,6 +21,13 @@ export interface HostDef {
   /** Extra strings to match on besides the native id (HF ids, OpenRouter slugs, ...). */
   hints?: (m: Listed) => (string | null | undefined)[]
   /**
+   * The host's own spellings of models (fal's "fal-ai/kling-video/o3/pro"):
+   * the id without its operation ("/text-to-video", "/edit") -> model. Tried
+   * exactly, before any match. A name more than one host uses goes in
+   * model-aliases.toml instead.
+   */
+  aliases?: Record<string, string>
+  /**
    * The entry's display name, when it says more than the id: its tier and
    * fine-tune words ("Qwen 3.6 Plus Uncensored") count like the id's, so a
    * heuristic match never files it under a model without them.

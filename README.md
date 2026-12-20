@@ -348,8 +348,8 @@ Each model id also resolves from these names, case-insensitively:
   or any of its operations, other than the short name (`kling-o3-4k-image-to-video`
   on `kwaivgi/kling-o3-4k`). The catalog sometimes has one id per
   seller for the same offer (`uncensored-seedance-2-0-t2v`); the model lists each;
-- other `aliases`. One with two or more slashes (`fal-ai/kling-video/o3/pro`) is
-  one host's endpoint path and matches only exactly, never loosely;
+- other `aliases`, names more than one host uses. One host's own spelling
+  (fal's `fal-ai/kling-video/o3/pro`) is its `aliases` in `sync/host-config.ts`;
 - ids for models OpenRouter doesn't list, in the same `vendor/slug` shape.
 
 Models only models.dev knows use its `canonical_model_id`, which mostly follows

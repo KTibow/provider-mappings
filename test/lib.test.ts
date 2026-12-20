@@ -327,11 +327,11 @@ test('routing decorations are not part of the model', () => {
   assert.equal(undecorate('kling-v4-video-to-video'), 'kling-v4')
 })
 
-test("a deep path alias matches only exactly: its loose forms name other models", () => {
-  const reg = new Registry({ 'openai/o3-pro': { name: 'o3 Pro' } } as never, new Map([['kwaivgi/kling-o3-pro', { aliases: ['fal-ai/kling-video/o3/pro'], surplusLegacy: [] }]]))
-  const m = registryMatcher(reg)
-  assert.equal(m.match(['fal-ai/kling-video/o3/pro/text-to-video'])?.model, 'kwaivgi/kling-o3-pro')
-  assert.equal(m.match(['O3 Pro'])?.model, 'openai/o3-pro')
+test("a host's own spellings map with their operations, and endpoints only to a model making that", () => {
+  const reg = new Registry({ 'openai/o3-pro': { name: 'o3 Pro' } } as never, new Map([['kwaivgi/kling-o3-pro', { aliases: [], surplusLegacy: [] }]]))
+  const def = { aliases: { 'fal-ai/kling-video/o3/pro': 'kwaivgi/kling-o3-pro' } }
+  const out = mapEntries({ reg, matcher: registryMatcher(reg), outputOf: () => ['video'] }, def, [{ id: 'fal-ai/kling-video/o3/pro/text-to-video' }, { id: 'fal-ai/kling-video/o3/pro/image-to-video' }, { id: 'fal-ai/kling-video/o3/pro/edit' }])
+  assert.deepEqual([...out.rows].map(([id, r]) => [id, r.model, r.operation]), [['fal-ai/kling-video/o3/pro/text-to-video', 'kwaivgi/kling-o3-pro', undefined], ['fal-ai/kling-video/o3/pro/image-to-video', 'kwaivgi/kling-o3-pro', 'image-to-video']])
 })
 
 test('fine-tunes and host variants are not their base model', () => {

@@ -240,6 +240,7 @@ const config: Record<string, HostConfig> = {
       return defaults.list(r).map((m) => ({ ...m, alias: aliases.get(String(m.id)) }))
     },
     group: (m) => m.alias as string | undefined,
+    aliases: { 'alitp/wan2.7-image-pro': 'alibaba/wan-2.7-pro-image', 'wan2.7-image-pro': 'alibaba/wan-2.7-pro-image' },
   },
 
   // fal's queue API takes the path after fal.run/ as the model id. Its list is
@@ -253,6 +254,23 @@ const config: Record<string, HostConfig> = {
     list: (r) => ((r as { models?: Listed[] }).models ?? []).map((m) => ({ ...m, id: m.endpoint_id })),
     include: (m) => (m.metadata as { kind?: unknown } | undefined)?.kind !== 'training',
     modalities: (m) => categoryModalities((m.metadata as { category?: unknown } | undefined)?.category),
+    aliases: {
+      'bytedance/seedream/v5/lite': 'bytedance-seed/seedream-5-0-lite',
+      'fal-ai/kling-video/o3/4k': 'kwaivgi/kling-o3-4k',
+      'fal-ai/kling-video/o3/pro': 'kwaivgi/kling-o3-pro',
+      'fal-ai/kling-video/o3/standard': 'kwaivgi/kling-o3-std',
+      'fal-ai/kling-video/v2.5-turbo/pro': 'kwaivgi/kling-2.5-turbo-pro',
+      'fal-ai/kling-video/v2.6/pro': 'kwaivgi/kling-2.6-pro',
+      'fal-ai/kling-video/v3/pro': 'kwaivgi/kling-v3.0-pro',
+      'fal-ai/nano-banana-pro': 'google/gemini-3-pro-image-preview',
+      'fal-ai/recraft/v4/pro': 'recraft/recraft-v4-pro',
+      // "fal-ai/wan/v2.7" alone is the video model
+      'fal-ai/wan/v2.7/text-to-image': 'alibaba/wan-2.7-image',
+      'fal-ai/wan/v2.7/pro': 'alibaba/wan-2.7-pro-image',
+      'google/nano-banana-lite': 'google/gemini-3.1-flash-lite-image',
+      // only deeper paths' versions lose their "v"
+      'wan/v2.6': 'alibaba/wan-2.6',
+    },
   },
 
   // The API's own /api/v3/models needs a key; the website publishes the same
@@ -264,6 +282,17 @@ const config: Record<string, HostConfig> = {
     next: nextPage,
     list: (r) => ((r as { items?: Listed[] }).items ?? []).map((m) => ({ ...m, id: m.model_name })),
     modalities: (m) => categoryModalities(m.type),
+    aliases: {
+      'kwaivgi/kling-v3-turbo-std': 'kwaivgi/kling-v3.0-turbo-std',
+      'kwaivgi/kling-video-o3-4k': 'kwaivgi/kling-o3-4k',
+      'kwaivgi/kling-video-o3-pro': 'kwaivgi/kling-o3-pro',
+      'kwaivgi/kling-video-o3-std': 'kwaivgi/kling-o3-std',
+      'wavespeed-ai/hunyuan-image-3': 'tencent/hunyuan-image-3.0',
+      'wavespeed-ai/qwen-image-2.0': 'qwen/qwen-image-2',
+      'wavespeed-ai/qwen-image-2.0-pro': 'qwen/qwen-image-2-pro',
+      'x-ai/grok-imagine-image-v2.0': 'x-ai/grok-imagine-image-2.0',
+      'x-ai/grok-imagine-video-v1.5': 'x-ai/grok-imagine-video-1.5',
+    },
   },
 }
 
