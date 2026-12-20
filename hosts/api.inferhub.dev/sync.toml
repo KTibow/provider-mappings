@@ -355,10 +355,6 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["cb/claude-opus-4.6"]
-model = "anthropic/claude-opus-4.6"
-pin = "pinned"
-
 ["cb/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -742,6 +738,10 @@ pin = "pinned"
 
 ["cmc/zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["cp/zai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["cx/gpt-5.6-luna"]
@@ -1429,42 +1429,6 @@ model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["mm/MiniMax-M4"]
-model = "minimax/minimax-m4"
-pin = "pinned"
-
-["mmcn/MiniMax-H3-Image"]
-model = "minimax/minimax-h3-image"
-pin = "pinned"
-
-["mmcn/MiniMax-H3-Image-Highspeed"]
-model = "minimax/minimax-h3-image-highspeed"
-pin = "pinned"
-
-["mmcn/MiniMax-M2.5"]
-model = "minimax/minimax-m2.5"
-pin = "pinned"
-
-["mmcn/MiniMax-M2.5-highspeed"]
-model = "minimax/minimax-m2.5-highspeed"
-pin = "pinned"
-
-["mmcn/MiniMax-M2.7"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-
-["mmcn/MiniMax-M2.7-highspeed"]
-model = "minimax/minimax-m2.7-highspeed"
-pin = "pinned"
-
-["mmcn/MiniMax-M3"]
-model = "minimax/minimax-m3"
-pin = "pinned"
-
-["mmcn/MiniMax-M3.1-Flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
-["mmcn/MiniMax-M4"]
 model = "minimax/minimax-m4"
 pin = "pinned"
 
