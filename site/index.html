@@ -239,7 +239,7 @@ function chargesNote(charges) {
     const v = cs.map((c) => c.usd), lo = Math.min(...v), hi = Math.max(...v)
     return (cs.every((c) => c.minimum) ? 'from ' : '') + usd(lo) + (hi > lo ? '–' + usd(hi).slice(1) : '') + '/' + UNIT_LABEL[u]
   }).join(' · ')
-  const line = (c) => `${usd(c.usd)}/${UNIT_LABEL[c.unit]}${c.when ? ' when ' + Object.entries(c.when).map(([k, v]) => `${k}=${v}`).join(', ') : ''}${c.included ? `, first ${c.included} free` : ''}${c.minimum ? ' (at least)' : ''}`
+  const line = (c) => `${usd(c.usd)}/${UNIT_LABEL[c.unit]}${c.when ? ' when ' + Object.entries(c.when).map(([k, v]) => `${k}=${v}`).join(', ') : ''}${c.included ? `, first ${c.included} free` : ''}${c.minimum ? ' (at least)' : ''}${c.maximum ? ' (at most)' : ''}`
   return el('span', { class: 'q', title: 'What the host charges, in USD (from its own list or OpenRouter)\n' + charges.map(line).join('\n') }, label)
 }
 const idButton = (native) => el('button', { class: 'id', title: 'Copy', onclick: () => copy(native) }, marked(native))

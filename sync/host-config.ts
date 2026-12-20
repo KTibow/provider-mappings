@@ -107,6 +107,16 @@ const config: Record<string, HostConfig> = {
     models: 'https://mordiem.com/api/models',
     list: (r) => defaults.list(r).map((m) => ({ ...m, id: m.veniceModelId })),
     mirrors: 'api.venice.ai',
+    // Billed at its catalog price, which each entry carries in Venice's shape
+    // as a string; it prices video, which Venice's own list does not.
+    charges: (m) => {
+      if (typeof m.generationPricing !== 'string') return undefined
+      try {
+        return veniceCharges({ type: m.modelType, model_spec: { pricing: JSON.parse(m.generationPricing) } })
+      } catch {
+        return undefined
+      }
+    },
   },
 
   // No keyless list (served.txt only). Ids like

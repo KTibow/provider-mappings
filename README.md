@@ -60,7 +60,7 @@ To view it locally, run `pnpm preview`.
   `models.json`). Hosts round differently: "1M" is 1000000 on some, 1048576 on others.
 - **`charges`**: on a media id (image, video, speech, music, transcription), what
   the host charges, as a list of charges that add up. From the host's own list
-  (Venice, Vercel's AI Gateway, WaveSpeed), else OpenRouter's image and video
+  (Venice, Mordiem, Vercel's AI Gateway, WaveSpeed), else OpenRouter's image and video
   listings; absent when neither prices the id. See [Media prices](#media-prices).
 - **`free`**: the host's free tier of the model (`…:free`, `…-free`, `free/…`):
   the same model at no charge, usually with tighter limits or prompt logging. A
@@ -240,7 +240,7 @@ into `manual.toml`.
 
 ## Media prices
 
-A charge is `{ unit, usd, when?, included?, minimum? }`, in USD:
+A charge is `{ unit, usd, when?, included?, minimum?, maximum? }`, in USD:
 
 ```jsonc
 "charges": [
@@ -267,6 +267,8 @@ A charge is `{ unit, usd, when?, included?, minimum? }`, in USD:
   request costs at least that (OpenRouter's minimum per video); elsewhere the
   lowest the unit costs, from a host that lists nothing more (WaveSpeed's list
   gives each model's cheapest settings only).
+- **`maximum`**: the most the unit costs, at the host's priciest settings,
+  when a host gives a range and not what sets it (Mordiem's video).
 
 A request pays, for each unit it uses, the charge whose `when` it matches with
 the most params. Venice prices its video only per request (a quote), so its

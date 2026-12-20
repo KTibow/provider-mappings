@@ -11,6 +11,7 @@ test('chargeProblems', () => {
   assert.equal(chargeProblems({ unit: 'request', usd: 1, when: { audio: 'yes' } }).length, 1)
   assert.equal(chargeProblems({ unit: 'request', usd: 1, when: {} }).length, 1)
   assert.equal(chargeProblems({ unit: 'request', usd: 1, extra: 1 }).length, 1)
+  assert.equal(chargeProblems({ unit: 'request', usd: 1, minimum: true, maximum: true }).length, 1)
 })
 
 test('veniceCharges', () => {
@@ -26,6 +27,10 @@ test('veniceCharges', () => {
   assert.deepEqual(p({ per_audio_second: { usd: 0.0001 } }, 'asr'), [{ unit: 'input_second', usd: 0.0001 }])
   assert.deepEqual(p({ per_thousand_characters: { usd: 0.03 } }, 'music'), [{ unit: 'input_character', usd: 30 }])
   assert.deepEqual(p({ durations: { 60: { usd: 0.03, min_seconds: 60, max_seconds: 60 } } }, 'music'), [{ unit: 'request', usd: 0.03, when: { duration: 60 } }])
+  assert.deepEqual(p({ per_video_second: { usd: 0.18 }, per_video_second_max: { usd: 0.51 } }, 'image-to-video'), [{ unit: 'output_second', usd: 0.18, minimum: true }, { unit: 'output_second', usd: 0.51, maximum: true }])
+  assert.deepEqual(p({ per_video_second: { usd: 0.1 } }, 'video'), [{ unit: 'output_second', usd: 0.1 }])
+  assert.deepEqual(p({ per_audio_minute: { usd: 0.18 } }, 'text-to-audio'), [{ unit: 'output_second', usd: 0.003 }])
+  assert.deepEqual(p({ generation: { usd: 1 }, tiers: { high: { usd: 1.5 } } }, '3d'), [{ unit: 'request', usd: 1 }, { unit: 'request', usd: 1.5, when: { mode: 'high' } }])
   assert.equal(p({ input: { usd: 1 } }, 'text'), undefined)
   assert.equal(p({ input: { usd: 1 } }, 'embedding'), undefined)
   assert.equal(veniceCharges({ id: 'v', type: 'video', model_spec: { pricing: null } }), undefined)

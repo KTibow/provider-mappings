@@ -448,7 +448,12 @@ async function main() {
         if (claim) (claims[row!.model] ??= {})[host] = encode(claim)
         const lim = row && listedLimits(m)
         if (lim) (limits[host] ??= {})[id] = lim
-        const ch = row && def?.charges?.(m)
+      }
+    // A mirror bills its own way, so only a charges parser set for it reads its list.
+    if (def?.charges)
+      for (const m of listed) {
+        const id = String(m.id).trim()
+        const ch = (out.rows.has(id) || others?.get('manual')?.rows.has(id)) && def.charges(m)
         if (ch) (charges[host] ??= {})[id] = ch
       }
     for (const id of prev.rows.keys())

@@ -7,7 +7,8 @@
  * A request pays, for each unit it uses, the charge for that unit whose `when`
  * it matches with the most params (a charge with no `when` is the flat one).
  * A `minimum` charge is a lower bound, not added on top: on `request`, the
- * whole request costs at least that; on another unit, that unit does.
+ * whole request costs at least that; on another unit, that unit does. A
+ * `maximum` charge is the most the unit costs.
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -44,17 +45,21 @@ export interface Charge {
   included?: number
   /** A lower bound: a floor on the request, or the lowest price of a host that states no more. */
   minimum?: true
+  /** An upper bound: the most the unit costs, at the host's priciest settings. */
+  maximum?: true
 }
 
 export function chargeProblems(c: unknown): string[] {
   if (!c || typeof c !== 'object' || Array.isArray(c)) return ['a charge is not an object']
   const x = c as Record<string, unknown>
   const p: string[] = []
-  for (const k of Object.keys(x)) if (!['unit', 'usd', 'when', 'included', 'minimum'].includes(k)) p.push(`unknown field "${k}"`)
+  for (const k of Object.keys(x)) if (!['unit', 'usd', 'when', 'included', 'minimum', 'maximum'].includes(k)) p.push(`unknown field "${k}"`)
   if (!UNITS.includes(x.unit as Unit)) p.push(`unit ${JSON.stringify(x.unit)} is not one of ${UNITS.join(', ')}`)
   if (typeof x.usd !== 'number' || !Number.isFinite(x.usd) || x.usd < 0 || x.usd > 10_000) p.push(`usd ${JSON.stringify(x.usd)} is not a price`)
   if (x.included !== undefined && !(Number.isInteger(x.included) && (x.included as number) > 0)) p.push('included must be a positive whole number')
   if (x.minimum !== undefined && x.minimum !== true) p.push('minimum must be true or left out')
+  if (x.maximum !== undefined && x.maximum !== true) p.push('maximum must be true or left out')
+  if (x.minimum && x.maximum) p.push('a charge is a minimum or a maximum, not both')
   if (x.when !== undefined) {
     if (!x.when || typeof x.when !== 'object' || Array.isArray(x.when) || !Object.keys(x.when).length) p.push('when must be a non-empty object')
     else for (const [k, v] of Object.entries(x.when)) if (!(k in WHEN)) p.push(`when.${k} is not a known param`)
@@ -85,7 +90,7 @@ const done = (cs: (Charge | undefined)[]): Charge[] | undefined => {
 
 /** Stable order: by unit, then flat before conditional, then by `when`. */
 export function sortCharges(cs: Charge[]): Charge[] {
-  const key = (c: Charge) => `${UNITS.indexOf(c.unit).toString().padStart(2, '0')}${c.when ? 1 : 0}${JSON.stringify(c.when ?? {})}`
+  const key = (c: Charge) => `${UNITS.indexOf(c.unit).toString().padStart(2, '0')}${c.when ? 1 : 0}${JSON.stringify(c.when ?? {})}${c.maximum ? 1 : 0}`
   return [...cs].sort((a, b) => byKey(key(a), key(b)))
 }
 
@@ -115,6 +120,15 @@ export function veniceCharges(m: Listed): Charge[] | undefined {
     if (inputs) out.push(charge('input_image', usd(inputs.additional), undefined, Number(inputs.included) > 0 ? { included: Number(inputs.included) } : {}))
     if (type === 'upscale') for (const [scale, v] of Object.entries(obj(p.upscale) ?? {})) out.push(charge('output_image', usd(v), { scale }))
   } else if (type === 'tts') out.push(charge('input_character', usd(p.input)))
+  else if (/video/.test(type)) {
+    // A range over resolution and length when the host gives one (Mordiem).
+    const max = usd(p.per_video_second_max)
+    out.push(charge('output_second', usd(p.per_video_second), undefined, max !== undefined ? { minimum: true } : {}))
+    if (max !== undefined) out.push(charge('output_second', max, undefined, { maximum: true }))
+  } else if (type === '3d') {
+    out.push(charge('request', usd(p.generation)))
+    for (const [mode, v] of Object.entries(obj(p.tiers) ?? {})) out.push(charge('request', usd(v), { mode }))
+  } else if (type === 'text-to-audio') out.push(charge('output_second', (num(usd(p.per_audio_minute)) ?? NaN) / 60))
   else if (type === 'asr') out.push(charge('input_second', usd(p.per_audio_second)))
   else if (type === 'music') {
     out.push(charge('request', usd(p.generation)), charge('output_second', usd(p.per_second)))
