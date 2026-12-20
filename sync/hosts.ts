@@ -43,6 +43,7 @@ import { LISTS_FILE, allClaims, readClaims, readLists, readState, writeClaims, w
 import { disjointOutput, encode, listedModalities, publishedOutput, type Claims } from '../lib/modalities.ts'
 import { addRowEvidence, formatServed, loadHostFiles, undatedAlias } from '../lib/store.ts'
 import { listedLimits, readLimits, writeLimits, type LimitsFile } from '../lib/limits.ts'
+import { readCharges, writeCharges, type ChargesFile } from '../lib/charges.ts'
 import config from './host-config.ts'
 
 const HEALTH_FILE = path.join(STATE_DIR, 'health.json')
@@ -278,6 +279,8 @@ async function main() {
   const claims: Claims = {}
   /** What hosts synced this run say each id's context and max output are (lib/limits.ts). */
   const limits: LimitsFile = {}
+  /** What hosts synced this run say each media id costs (lib/charges.ts). */
+  const charges: ChargesFile = {}
   const claimedHosts = new Set<string>()
 
   // Where each host's list is: its configured URL, else the URL it answered at
@@ -445,6 +448,8 @@ async function main() {
         if (claim) (claims[row!.model] ??= {})[host] = encode(claim)
         const lim = row && listedLimits(m)
         if (lim) (limits[host] ??= {})[id] = lim
+        const ch = row && def?.charges?.(m)
+        if (ch) (charges[host] ??= {})[id] = ch
       }
     for (const id of prev.rows.keys())
       if (!out.rows.has(id))
@@ -489,6 +494,8 @@ async function main() {
   writeClaims('hosts', claims)
   for (const [h, byId] of Object.entries(readLimits('hosts'))) if (!claimedHosts.has(h) && (only.length || h in lists)) limits[h] ??= byId
   writeLimits('hosts', limits)
+  for (const [h, byId] of Object.entries(readCharges('hosts'))) if (!claimedHosts.has(h) && (only.length || h in lists)) charges[h] ??= byId
+  writeCharges('hosts', charges)
   writeIfChanged(HEALTH_FILE, stableJson(health, 1))
   writeIfChanged(LISTS_FILE, stableJson(Object.fromEntries(Object.entries(lists).sort(([a], [b]) => byKey(a, b))), 1))
   stats.drops = drops.length

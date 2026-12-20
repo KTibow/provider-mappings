@@ -1,6 +1,6 @@
 /**
  * Merge every hosts/<host>/<source>.toml into dist/:
- *   model-hosts.json  { "<host>": { "<native id>": { model, pin, current?, quant?, free?, mode?, main?, context?, max_output? } } }
+ *   model-hosts.json  { "<host>": { "<native id>": { model, pin, current?, quant?, free?, mode?, main?, context?, max_output?, charges? } } }
  *   unmapped.json     { "<host>": { "<native id>": ["<source>", ...] } }
  *   conflicts.json    [{ host, id, chosen: { source, model }, others: [...] }]
  *   needs-review.json [{ host, id, model, reason, source }]
@@ -23,10 +23,11 @@ import { decode, modalities, operationModalities, vote, type Modalities } from '
 import hostConfig from './sync/host-config.ts'
 import { resellers } from './lib/resellers.ts'
 import { mergeLimits, readLimits, voteLimits, type Limits } from './lib/limits.ts'
+import { readCharges, type Charge } from './lib/charges.ts'
 import { catalogDates, loadHostFiles, mainIds, merge, type HostFiles } from './lib/store.ts'
 
 export interface BuildOutput {
-  modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true; mode?: string; main?: string } & Limits>>
+  modelHosts: Record<string, Record<string, { model: string; pin: string; current?: string; quant?: string; free?: true; mode?: string; main?: string; charges?: Charge[] } & Limits>>
   unmapped: Record<string, Record<string, string[]>>
   conflicts: Conflict[]
   needsReview: { host: string; id: string; model: string; reason: string; source: string }[]
@@ -246,6 +247,12 @@ export function build(files: HostFiles): BuildOutput {
   }
   // A row's limits, as its host states them.
   for (const [host, m] of Object.entries(modelHosts)) for (const [id, r] of Object.entries(m)) Object.assign(r, limitsOf(host, id))
+  // What a media id costs: the host's own list, else its OpenRouter listing.
+  const charges = (['hosts', 'openrouter'] as const).map(readCharges)
+  for (const [host, m] of Object.entries(modelHosts)) for (const [id, r] of Object.entries(m)) {
+    const c = charges.find((f) => f[host]?.[id])?.[host]?.[id]
+    if (c) r.charges = c
+  }
 
   // hosts.json: per-host facts, and which hosts just resell another host.
   const lists = readLists()

@@ -1,5 +1,6 @@
 import { cleanQuant, guessPin, type Pin } from './rows.ts'
 import type { Modalities } from './modalities.ts'
+import type { Charge } from './charges.ts'
 
 /** One entry from a host's GET /models. */
 export type Listed = Record<string, unknown> & { id?: unknown }
@@ -40,6 +41,8 @@ export interface HostDef {
   /** Report ids we cannot map in unmapped.json (default: true unless the list has more than BIG_LIST entries). */
   reportUnmapped?: boolean
   quant?: (m: Listed) => string | undefined
+  /** What the entry costs per image, second, character or request, when the list says (lib/charges.ts). */
+  charges?: (m: Listed) => Charge[] | undefined
   /**
    * The URL of the next page of a list that is paginated, or undefined after
    * the last one. `res` is the page just fetched, at `url`; see `nextCursor`

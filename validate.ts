@@ -7,6 +7,7 @@
  * - hosts/ only holds hosts/<host>/{manual,sync,openrouter,modelsdev}.toml and served.txt
  * - host directory names are normalized host keys and not aliases
  * - every row is well formed: model is a model id ("vendor/slug") and pin agrees with it
+ * - every media price in state/charges-*.json is well formed (lib/charges.ts)
  * - machine-written files are exactly what the formatter writes (sorted, stable quoting)
  * - no row disappears from a sync file unless that sync's run report says it
  *   dropped it (compared with --base, default HEAD)
@@ -26,6 +27,7 @@ import { build } from './build.ts'
 import { Registry } from './lib/models.ts'
 import { readCatalog } from './build.ts'
 import hostConfig from './sync/host-config.ts'
+import { chargeProblems, readCharges } from './lib/charges.ts'
 
 import { isHostKey, loadAliases } from './lib/host.ts'
 import { LOCK_FILE, ROOT, SYNC_SOURCES, type Source } from './lib/paths.ts'
@@ -140,6 +142,14 @@ for (const [host, bySource] of files)
 // 7. Two models may not share a short name: the short name is a catalog id downstream.
 // Not an error: those models just publish no `short`, and blocking every hourly commit over it would be worse.
 for (const s of reg.shortCollisions()) stale.push(`short name "${s}" is shared by several models, so none of them publishes it; merge them or rename one via model-aliases.toml`)
+
+// 7b. Media prices.
+for (const source of ['hosts', 'openrouter'] as const)
+  for (const [host, byId] of Object.entries(readCharges(source)))
+    for (const [id, list] of Object.entries(byId)) {
+      if (!Array.isArray(list) || !list.length) errors.push(`state/charges-${source}.json: ${host} ${JSON.stringify(id)} has no charges`)
+      else for (const c of list) for (const p of chargeProblems(c)) errors.push(`state/charges-${source}.json: ${host} ${JSON.stringify(id)}: ${p}`)
+    }
 
 // 8. The build must succeed. Its size is logged, not capped.
 let size = ''

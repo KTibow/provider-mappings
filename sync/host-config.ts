@@ -10,6 +10,7 @@
  */
 import { defaults, nextCursor, nextPage, ShapeError, type HostConfig, type Listed } from '../lib/hostsync.ts'
 import { getText } from '../lib/http.ts'
+import { veniceCharges, vercelCharges, wavespeedCharges } from '../lib/charges.ts'
 import { categoryModalities, listedModalities, specModalities } from '../lib/modalities.ts'
 import { OPERATIONS, operationOf } from '../lib/models.ts'
 
@@ -85,6 +86,7 @@ const config: Record<string, HostConfig> = {
     name: (m) => (m.model_spec as { name?: unknown } | undefined)?.name as string | undefined,
     operation: specOperation,
     modalities: specModalities,
+    charges: veniceCharges,
   },
 
   // "hf:<repo>" ids are fixed checkpoints; "syn:*" / "infinite:*" are aliases
@@ -125,6 +127,8 @@ const config: Record<string, HostConfig> = {
   },
 
   // Lists that live somewhere other than <base>/models.
+  // Media models carry their prices per image, second or character.
+  'ai-gateway.vercel.sh': { charges: vercelCharges },
   'ai-gateway.kilo.ai': { models: 'https://ai-gateway.kilo.ai/api/v1/models' },
   // Hack Club AI proxies OpenRouter under OpenRouter's ids, so it's filtered the
   // same way. The account ignores Cerebras, which leaves no model unserved.
@@ -222,6 +226,8 @@ const config: Record<string, HostConfig> = {
     next: nextPage,
     list: (r) => ((r as { items?: Listed[] }).items ?? []).map((m) => ({ ...m, id: m.model_name })),
     modalities: (m) => categoryModalities(m.type),
+    // The lowest price per run; what resolution or input images add is only on the model's page.
+    charges: wavespeedCharges,
   },
 }
 

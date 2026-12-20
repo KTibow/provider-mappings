@@ -228,6 +228,20 @@ function marked(text) {
   return hit ? [text.slice(0, hit[0]), el('mark', {}, text.slice(hit[0], hit[0] + hit[1])), text.slice(hit[0] + hit[1])] : text
 }
 const found = (text) => [state.q, state.find].some((t) => t && text.toLowerCase().includes(t))
+/** A row's media prices as one short label per unit ("$0.03–0.12/image"), every charge in the title. */
+const UNIT_LABEL = { output_image: 'image', input_image: 'input image', output_megapixel: 'MP', input_megapixel: 'input MP', output_second: 's', input_second: 'input s', input_character: '1M chars', input_token: '1M in', output_token: '1M out', input_image_token: '1M image in', output_image_token: '1M image out', output_video_token: '1M video', request: 'request' }
+const usd = (n) => '$' + (n >= 1 ? +n.toFixed(2) : +n.toPrecision(2))
+function chargesNote(charges) {
+  if (!charges?.length) return null
+  const by = new Map()
+  for (const c of charges) by.set(c.unit, [...(by.get(c.unit) ?? []), c])
+  const label = [...by].map(([u, cs]) => {
+    const v = cs.map((c) => c.usd), lo = Math.min(...v), hi = Math.max(...v)
+    return (cs.every((c) => c.minimum) ? 'from ' : '') + usd(lo) + (hi > lo ? '–' + usd(hi).slice(1) : '') + '/' + UNIT_LABEL[u]
+  }).join(' · ')
+  const line = (c) => `${usd(c.usd)}/${UNIT_LABEL[c.unit]}${c.when ? ' when ' + Object.entries(c.when).map(([k, v]) => `${k}=${v}`).join(', ') : ''}${c.included ? `, first ${c.included} free` : ''}${c.minimum ? ' (at least)' : ''}`
+  return el('span', { class: 'q', title: 'What the host charges, in USD (from its own list or OpenRouter)\n' + charges.map(line).join('\n') }, label)
+}
 const idButton = (native) => el('button', { class: 'id', title: 'Copy', onclick: () => copy(native) }, marked(native))
 
 async function load() {
@@ -355,6 +369,7 @@ function idsTable(groups, heads, lead, tail) {
     return el('tr', {}, lead(key, s),
       el('td', {}, idButton(p.native),
         p.quant ? el('span', { class: 'q', title: 'Quantization' }, p.quant) : null,
+        chargesNote(p.charges),
         p.free ? el('span', { class: 'chip free static', title: 'This host only has the free tier of the model', style: 'margin-left:8px' }, 'free') : null,
         p.mode ? el('span', { class: 'chip mode static', title: 'This host only has the model fixed to this reasoning mode', style: 'margin-left:8px' }, p.mode + ' mode') : null,
         p.pin === 'floating' ? el('span', { class: 'chip moving static', title: p.via ? `Moving alias (${p.via}); serves this checkpoint today, may move` : 'Moving alias; the host may repoint it', style: 'margin-left:8px' }, p.via ? 'floating, today' : 'floating') : null),

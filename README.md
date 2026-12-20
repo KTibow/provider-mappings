@@ -58,6 +58,10 @@ To view it locally, run `pnpm preview`.
   the first source that states each: the host's own list, its OpenRouter
   endpoint, its models.dev entry. Absent when none does (see the model's in
   `models.json`). Hosts round differently: "1M" is 1000000 on some, 1048576 on others.
+- **`charges`**: on a media id (image, video, speech, music, transcription), what
+  the host charges, as a list of charges that add up. From the host's own list
+  (Venice, Vercel's AI Gateway, WaveSpeed), else OpenRouter's image and video
+  listings; absent when neither prices the id. See [Media prices](#media-prices).
 - **`free`**: the host's free tier of the model (`…:free`, `…-free`, `free/…`):
   the same model at no charge, usually with tighter limits or prompt logging. A
   free tier is never a model id of its own, so every way to call a model is
@@ -195,6 +199,7 @@ state/prices.json             what each model costs on its maker's API (models.d
 state/endpoint-prices.json    each model's cheapest OpenRouter endpoints, with their hosts
 state/modalities-<source>.json what each host's list (hosts) or models.dev entry says a model takes and returns
 state/limits-<source>.json    the context and max output each host's list, OpenRouter endpoint or models.dev entry states per id
+state/charges-<source>.json   what each host's list (hosts) or OpenRouter (openrouter) says a media id costs
 sync/host-config.ts           list URLs discovery can't guess; hosts' quirks
 upstream.lock                 sha256 of the models.dev snapshot in use
 ```
@@ -231,6 +236,44 @@ with no `~` model, tier words, and ids several OpenRouter models claim. Endpoint
 OpenRouter can call (an OpenRouter-only hostname, base URL path or model id, or one
 account's `ep-…` endpoint) are skipped. To confirm one, copy it uncommented
 into `manual.toml`.
+
+
+## Media prices
+
+A charge is `{ unit, usd, when?, included?, minimum? }`, in USD:
+
+```jsonc
+"charges": [
+  { "unit": "output_image", "usd": 0.03, "when": { "resolution": "1K" } },
+  { "unit": "output_image", "usd": 0.06, "when": { "resolution": "2K" } },
+  { "unit": "input_image",  "usd": 0.01, "included": 1 }
+]
+```
+
+- **`unit`**: `output_image`, `input_image`, `output_megapixel`, `input_megapixel`,
+  `output_second`, `input_second`, `input_character`, `input_token`,
+  `output_token`, `input_image_token`, `output_image_token`,
+  `output_video_token` or `request`. Characters and tokens are per 1M, like
+  text prices; the rest are per one. Plain tokens are text: hosts bill an
+  image's or a video's tokens apart, often at another rate.
+- **`when`**: the request params the charge depends on, with the host's own
+  values: `resolution`, `quality`, `size`, `style`, `scale`, `mode` (a host's
+  named tier: `reference`, `moodboards`, `long`), `audio`, `video_input`,
+  `voice_control`, `duration` (a job of that many seconds), `duration_over`
+  (past that many seconds), `max_pixels`, `min_pixels`. A charge without it is
+  the flat one.
+- **`included`**: the first that many are free (an edit's first input image).
+- **`minimum`**: a lower bound, not a price to add: on `request`, the whole
+  request costs at least that (OpenRouter's minimum per video); elsewhere the
+  lowest the unit costs, from a host that lists nothing more (WaveSpeed's list
+  gives each model's cheapest settings only).
+
+A request pays, for each unit it uses, the charge whose `when` it matches with
+the most params. Venice prices its video only per request (a quote), so its
+video ids have none. The host lists are read every hour, OpenRouter's video
+list every hour and each image model's endpoints when the model is new and
+then once a day. When its endpoints disagree, openrouter.ai gets the price
+of the endpoint OpenRouter lists first.
 
 ## Model ids
 

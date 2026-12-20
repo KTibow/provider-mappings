@@ -24,6 +24,7 @@ import { getJson } from '../lib/http.ts'
 import { HOSTS_DIR, SPEEDS_FILE, STATE_DIR, hostFile } from '../lib/paths.ts'
 import { byKey, cleanQuant, emptyRows, formatRows, guessPin, readRowsFile, stableJson, writeIfChanged, type ReviewRow, type Row, type RowsFile } from '../lib/rows.ts'
 import { limits as toLimits, readLimits, writeLimits, type Limits, type LimitsFile } from '../lib/limits.ts'
+import { openrouterImageCharges, openrouterVideoCharges, readCharges, writeCharges, type Charge } from '../lib/charges.ts'
 import { ENDPOINT_PRICES_FILE, readEndpointPrices, readState, writeReport, writeState, type Conflict, type Drop, type EndpointPrices, type PriceRef } from '../lib/state.ts'
 
 const OR = 'https://openrouter.ai'
@@ -198,6 +199,59 @@ function readPrevious() {
       if (fs.existsSync(f)) prev.set(host, readRowsFile(f))
     }
   return prev
+}
+
+/**
+ * What openrouter.ai charges for its video and image models, by model id. The
+ * video list carries every model's prices; image prices are per endpoint, one
+ * request per model, so a model's are fetched when it is new and otherwise
+ * once a day, like its text endpoints. An image model's price is the one its
+ * endpoints agree on, else the first-listed endpoint's, leaving out service tiers.
+ * A list that fails keeps the previous prices.
+ */
+async function mediaCharges(hour: number, failures: string[]): Promise<Record<string, Charge[]>> {
+  const prev = readCharges('openrouter')['openrouter.ai'] ?? {}
+  const out: Record<string, Charge[]> = {}
+  const list = async (kind: string) => {
+    const res = await getJson<{ data?: unknown }>(`${OR}/api/v1/${kind}/models`, REQ)
+    if (!Array.isArray(res.data)) throw new Error(`${kind}/models: no data array`)
+    return res.data as { id?: unknown; pricing_skus?: unknown }[]
+  }
+  let failed = false
+  try {
+    for (const m of await list('videos')) {
+      const c = typeof m.id === 'string' && openrouterVideoCharges(m.pricing_skus)
+      if (c) out[m.id as string] = c
+    }
+  } catch (e) {
+    failures.push(`video prices: ${(e as Error).message}`)
+    failed = true
+  }
+  let images: string[] = []
+  try {
+    images = (await list('images')).map((m) => m.id).filter((id): id is string => typeof id === 'string')
+  } catch (e) {
+    failures.push(`image prices: ${(e as Error).message}`)
+    failed = true
+  }
+  for (const id of images) {
+    if (prev[id] && probeHour(id) !== hour && process.env.OPENROUTER_ALL !== '1') { out[id] = prev[id]; continue }
+    try {
+      const res = await getJson<{ endpoints?: { pricing?: unknown; provider_slug?: unknown }[] }>(`${OR}/api/v1/images/models/${id}/endpoints`, REQ)
+      // A provider's cheaper service tier ("google-ai-studio/global/flex") is not what a plain request gets.
+      const eps = res.endpoints ?? []
+      const plain = eps.filter((e) => !/\/(flex|batch)$/.test(String(e.provider_slug)))
+      const each = (plain.length ? plain : eps).map((e) => openrouterImageCharges(e.pricing))
+      const agreed = new Set(each.map((c) => JSON.stringify(c))).size === 1
+      const c = agreed ? each[0] : each.find(Boolean)
+      if (c) out[id] = c
+    } catch (e) {
+      failures.push(`${id} image prices: ${(e as Error).message}`)
+      if (prev[id]) out[id] = prev[id]
+    }
+  }
+  if (failed) for (const [id, c] of Object.entries(prev)) out[id] ??= c
+  return out
 }
 
 async function main() {
@@ -478,6 +532,7 @@ async function main() {
   // Only for rows that are published.
   for (const [h, byId] of Object.entries(endpointLimits)) for (const id of Object.keys(byId)) if (!next.get(h)?.rows.has(id)) delete byId[id]
   writeLimits('openrouter', endpointLimits)
+  writeCharges('openrouter', { 'openrouter.ai': await mediaCharges(hour, failures) })
   // Speeds change every few minutes, so they're published but never committed.
   fs.mkdirSync(path.dirname(SPEEDS_FILE), { recursive: true })
   fs.writeFileSync(SPEEDS_FILE, stableJson({ fetched_at: new Date().toISOString(), models: speeds }, 1))
