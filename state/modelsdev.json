@@ -641,13 +641,17 @@
       "grok-4.20-non-reasoning"
     ],
     "api.trustedrouter.com": [
+      "deepseek/deepseek-v4.1-flash-1017-fast",
+      "deepseek/deepseek-v4.1-flash-fast",
       "trustedrouter/auto",
       "trustedrouter/cheap",
       "trustedrouter/e2e",
       "trustedrouter/fast",
       "trustedrouter/synth",
       "trustedrouter/synth-code",
-      "trustedrouter/zdr"
+      "trustedrouter/zdr",
+      "z-ai/glm-5.2-fast",
+      "z-ai/glm-5.3-fast"
     ],
     "api.trustedtokens.eu": [
       "auto"

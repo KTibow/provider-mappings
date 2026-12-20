@@ -1265,6 +1265,14 @@
    "output": 0
   }
  ],
+ "heygen/heygen-voice-1": [
+  {
+   "host": "api.heygen.com",
+   "id": "heygen-voice-1",
+   "input": 15,
+   "output": 0
+  }
+ ],
  "heygen/heygen-voice-1-turbo": [
   {
    "host": "api.heygen.com",
@@ -1711,6 +1719,14 @@
    "host": "api.minimax.io",
    "id": "speech-2.8-hd",
    "input": 100,
+   "output": 0
+  }
+ ],
+ "minimax/speech-2.8-turbo": [
+  {
+   "host": "api.minimax.io",
+   "id": "speech-2.8-turbo",
+   "input": 60,
    "output": 0
   }
  ],

@@ -67,10 +67,6 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
-["c4ai-command-r-08-2024"]
-model = "cohere/command-r-08-2024"
-pin = "pinned"
-
 ["c4ai-command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -607,14 +603,6 @@ pin = "pinned"
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
-["gpt-4.1-mini-2025-04-14"]
-model = "openai/gpt-4.1-mini"
-pin = "pinned"
-
-["gpt-4o"]
-model = "openai/gpt-4o"
-pin = "pinned"
-
 ["gpt-4o-2024-08-06"]
 model = "openai/gpt-4o-2024-08-06"
 pin = "pinned"
@@ -725,10 +713,6 @@ pin = "pinned"
 ["gpt-astra-latest"]
 model = "~openai/gpt-astra-latest"
 pin = "floating"
-
-["gpt-audio-2025-08-28"]
-model = "openai/gpt-audio"
-pin = "pinned"
 
 ["gpt-image-2"]
 model = "openai/gpt-image-2"

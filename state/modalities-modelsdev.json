@@ -66,7 +66,11 @@
   "api.edenai.run": "text>text",
   "api.siliconflow.cn": "text>text",
   "api.siliconflow.com": "text>text",
+  "api.trustedrouter.com": "text>text",
   "inference.phala.com": "text>text"
+ },
+ "alibaba/qwen2.5-coder-0.5b": {
+  "api.trustedrouter.com": "text>text"
  },
  "alibaba/qwen3-235b-a22b": {
   "api-gateway.merge.dev": "text>text",
@@ -118,6 +122,7 @@
   "api.concentrate.ai": "file,image,text>text",
   "api.llmgateway.io": "image,text,video>text",
   "api.novita.ai": "image,text,video>text",
+  "api.trustedrouter.com": "image,text>text",
   "dashscope.aliyuncs.com": "image,text,video>text",
   "llmtr.com": "image,text,video>text"
  },
@@ -403,6 +408,7 @@
  "deepseek/deepseek-v4-flash-0731-fast": {
   "aihubmix.com": "text>text",
   "api-gateway.merge.dev": "text>text",
+  "api.trustedrouter.com": "text>text",
   "api.venice.ai": "text>text",
   "pass.wafer.ai": "text>text"
  },
@@ -560,6 +566,7 @@
   "ai-gateway.vercel.sh": "text>text",
   "api.concentrate.ai": "text>text",
   "api.inceptionlabs.ai": "text>text",
+  "api.trustedrouter.com": "text>text",
   "nano-gpt.com": "text>text"
  },
  "inception/mercury-edit-2": {
@@ -606,6 +613,9 @@
  "meta/llama-3.2-11b-vision-instruct": {
   "api.cloudflare.com": "image,text>text",
   "api.edenai.run": "image,text>text"
+ },
+ "meta/llama-3.2-3b": {
+  "api.trustedrouter.com": "text>text"
  },
  "meta/llama-guard-3-8b": {
   "api.cloudflare.com": "text>text",
@@ -694,6 +704,7 @@
   "api.minimax.cn": "text>text",
   "api.minimax.io": "text>text",
   "api.qnaigc.com": "text>text",
+  "api.trustedrouter.com": "text>text",
   "bedrock-runtime.{region}.amazonaws.com": "text>text",
   "zenmux.ai": "text>text"
  },
@@ -741,6 +752,9 @@
   "kenari.id": "text>text",
   "zenmux.ai": "text>text"
  },
+ "mistralai/devstral-small-2507": {
+  "api.trustedrouter.com": "text>text"
+ },
  "mistralai/magistral-small-2509": {
   "bedrock-runtime.{region}.amazonaws.com": "image,text>text"
  },
@@ -751,6 +765,9 @@
  },
  "mistralai/ministral-3b": {
   "ai-gateway.kilo.ai": "image,text>text"
+ },
+ "mistralai/mistral-7b-instruct-v0.3": {
+  "api.trustedrouter.com": "text>text"
  },
  "mistralai/mistral-embed": {
   "ai-gateway.vercel.sh": "text>text"
@@ -790,6 +807,7 @@
   "api.moonshot.ai": "image,text,video>text",
   "api.moonshot.cn": "image,text,video>text",
   "api.ofox.ai": "image,text,video>text",
+  "api.trustedrouter.com": "text>text",
   "nano-gpt.com": "image,text>text",
   "tokenhub.tencentmaas.com": "image,text,video>text",
   "zenmux.ai": "image,text,video>text"
@@ -808,6 +826,7 @@
   "api.abliteratedllm.dev": "image,text>text",
   "api.fireworks.ai": "image,text>text",
   "api.llmgateway.io": "image,text,video>text",
+  "api.trustedrouter.com": "image,text>text",
   "api.venice.ai": "image,text>text",
   "tokenharbor.ai": "file,image,text>text"
  },
@@ -843,13 +862,15 @@
  },
  "nousresearch/hermes-2-pro-llama-3-8b": {
   "ai-gateway.helicone.ai": "text>text",
-  "api.novita.ai": "text>text"
+  "api.novita.ai": "text>text",
+  "api.trustedrouter.com": "text>text"
  },
  "nousresearch/hermes-3-llama-3.1-405b": {
   "api.edenai.run": "text>text"
  },
  "nousresearch/hermes-3-llama-3.1-70b": {
-  "api.edenai.run": "text>text"
+  "api.edenai.run": "text>text",
+  "api.trustedrouter.com": "text>text"
  },
  "nvidia/ising-calibration-1.5-31b": {
   "integrate.api.nvidia.com": "image,text>text"
@@ -960,6 +981,7 @@
   "api-gateway.merge.dev": "text>text",
   "api.cortecs.ai": "text>text",
   "api.lowrouter.ai": "text>text",
+  "api.trustedrouter.com": "text>text",
   "bedrock-runtime.{region}.amazonaws.com": "text>text",
   "inference.tinfoil.sh": "text>text"
  },
@@ -1143,7 +1165,8 @@
  "stepfun/step-3.5-flash-2603": {
   "api.empiriolabs.ai": "text>text",
   "api.stepfun.ai": "text>text",
-  "api.stepfun.com": "text>text"
+  "api.stepfun.com": "text>text",
+  "api.trustedrouter.com": "text>text"
  },
  "stepfun/stepaudio-2.5-chat": {
   "api.stepfun.ai": "audio,text>text",

@@ -58,6 +58,11 @@ model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 quant = "fp16"
 
+["deepseek-v3-1"]
+model = "deepseek/deepseek-chat-v3.1"
+pin = "pinned"
+quant = "fp16"
+
 ["deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -319,6 +324,11 @@ quant = "fp16"
 
 ["gpt-6.3-astra"]
 model = "openai/gpt-6.3-astra"
+pin = "pinned"
+quant = "fp16"
+
+["grok-4"]
+model = "x-ai/grok-4"
 pin = "pinned"
 quant = "fp16"
 
