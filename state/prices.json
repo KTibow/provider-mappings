@@ -5123,11 +5123,11 @@
  },
  "qwen/qwen3.5-9b": {
   "cheapest": {
-   "cache_read": 0.054,
-   "host": "ai-gateway.kilo.ai",
+   "cache_read": 0.039,
+   "host": "api.pinference.ai",
    "id": "qwen/qwen3.5-9b",
-   "input": 0.06,
-   "output": 0.088
+   "input": 0.043,
+   "output": 0.063
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -5441,8 +5441,8 @@
  },
  "rekaai/reka-flash-3": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
-   "id": "rekaai/reka-flash-3",
+   "host": "api.reka.ai",
+   "id": "reka-flash-3",
    "input": 0.1,
    "output": 0.2
   }

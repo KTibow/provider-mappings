@@ -79,12 +79,24 @@ pin = "pinned"
 model = "google/gemini-4-argon"
 pin = "pinned"
 
+["google/gemini-4-neon"]
+model = "google/gemini-4-neon"
+pin = "pinned"
+
 ["minimax/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
 
 ["minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["mistralai/mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistralai/mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
 ["mistralai/mistral-large-4-0"]
@@ -125,6 +137,10 @@ pin = "pinned"
 
 ["openai/gpt-6.1-terra"]
 model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
+["openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["qwen/qwen3.7-flash"]
@@ -173,4 +189,8 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"

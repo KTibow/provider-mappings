@@ -47,6 +47,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["dphn/Dolphin-Mistral-24B-Venice-Edition"]
+model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+pin = "pinned"
+
 ["google/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
 pin = "pinned"

@@ -812,10 +812,6 @@ pin = "floating"
 model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 
-["qwen/qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
-pin = "pinned"
-
 ["qwen/qwen3-30b-a3b"]
 model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
@@ -1050,10 +1046,6 @@ pin = "pinned"
 
 ["x-ai/grok-4.7"]
 model = "x-ai/grok-4.7"
-pin = "pinned"
-
-["xiaomi/mimo-v2-5"]
-model = "xiaomi/mimo-v2.5"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash"]

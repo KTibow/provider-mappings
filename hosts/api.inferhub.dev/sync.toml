@@ -3,10 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["ag/claude-sonnet-5-5"]
-model = "anthropic/claude-sonnet-5.5"
-pin = "pinned"
-
 ["ag/gemini-4-carbon"]
 model = "google/gemini-4-carbon"
 pin = "pinned"
@@ -21,10 +17,6 @@ pin = "pinned"
 
 ["ag/gemini-helium"]
 model = "google/gemini-helium"
-pin = "pinned"
-
-["ali/deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
 ["ali/deepseek-v4-pro-0813"]
@@ -47,10 +39,6 @@ pin = "pinned"
 model = "z-ai/glm-5.2"
 pin = "pinned"
 
-["ali/glm-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
 ["ali/glm-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
@@ -71,21 +59,9 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
-["ali/qwen3.8-flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
 ["ali/qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
-
-["ali/qwen3.8-max-0902"]
-model = "qwen/qwen3.8-max-0902"
-pin = "pinned"
-
-["ali/qwen3.8-omni-flash"]
-model = "qwen/qwen3.8-omni-flash"
-pin = "pinned"
 
 ["ali/qwen4-max"]
 model = "qwen/qwen4-max"
@@ -548,8 +524,8 @@ pin = "pinned"
 model = "anthropic/claude-fable-5"
 pin = "pinned"
 
-["cc/claude-fable-5-1"]
-model = "anthropic/claude-fable-5.1"
+["cc/claude-fable-5-2"]
+model = "anthropic/claude-fable-5.2"
 pin = "pinned"
 
 ["cc/claude-haiku-4-5"]
@@ -786,6 +762,10 @@ pin = "pinned"
 
 ["cmc/zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["cp/zai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["cx/gpt-5.6-luna"]
@@ -1738,6 +1718,38 @@ pin = "pinned"
 
 ["veo-3.1-lite"]
 model = "google/veo-3.1-lite"
+pin = "pinned"
+
+["vtp/amazon/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["vtp/deepseek/deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["vtp/deepseek/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["vtp/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["vtp/moonshotai/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["vtp/moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["vtp/zai/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["vtp/zai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["wan-2.6"]

@@ -204,6 +204,11 @@ model = "google/gemini-3-flash-preview"
 pin = "pinned"
 free = true
 
+["gemini-3.1-flash-lite:free"]
+model = "google/gemini-3.1-flash-lite"
+pin = "pinned"
+free = true
+
 ["gemini-3.1-pro"]
 model = "google/gemini-3.1-pro"
 pin = "pinned"
@@ -320,11 +325,6 @@ free = true
 
 ["gpt-4.1:free"]
 model = "openai/gpt-4.1"
-pin = "pinned"
-free = true
-
-["gpt-4o:free"]
-model = "openai/gpt-4o"
 pin = "pinned"
 free = true
 
@@ -463,6 +463,11 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["lfm-3-1.7b:free"]
+model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+free = true
+
 ["llama-4-scout:free"]
 model = "meta-llama/llama-4-scout"
 pin = "pinned"
@@ -520,6 +525,11 @@ pin = "pinned"
 
 ["nemotron-3-nano-omni-30b-a3b-reasoning:free"]
 model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+pin = "pinned"
+free = true
+
+["nemotron-3.5-super-vl:free"]
+model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 free = true
 

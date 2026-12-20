@@ -39,6 +39,14 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["TEE/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["TEE/glm-5.2:thinking"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
 ["TEE/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -59,10 +67,6 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
-["TEE/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["TEE/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -81,6 +85,10 @@ pin = "pinned"
 
 ["TEE/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["TEE/qwen3.8-27b-uncensored-fp8"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["abliteration-ai/abliterated-model"]

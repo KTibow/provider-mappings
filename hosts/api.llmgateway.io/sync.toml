@@ -907,12 +907,28 @@ pin = "pinned"
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"
 
+["pplx-embed-v2-context-0.6b"]
+model = "perplexity/pplx-embed-v2-context-0.6b"
+pin = "pinned"
+
+["pplx-embed-v2-context-9b"]
+model = "perplexity/pplx-embed-v2-context-9b"
+pin = "pinned"
+
 ["qwen-audio-3.0-tts-flash"]
 model = "qwen/qwen-audio-3.0-tts-flash"
 pin = "pinned"
 
 ["qwen-audio-3.0-tts-plus"]
 model = "qwen/qwen-audio-3.0-tts-plus"
+pin = "pinned"
+
+["qwen-audio-3.1-tts-flash"]
+model = "qwen/qwen-audio-3.1-tts-flash"
+pin = "pinned"
+
+["qwen-audio-3.1-tts-next"]
+model = "qwen/qwen-audio-3.1-tts-next"
 pin = "pinned"
 
 ["qwen-audio-3.1-tts-plus"]
@@ -1061,6 +1077,10 @@ pin = "pinned"
 
 ["reka-edge-2603"]
 model = "rekaai/reka-edge"
+pin = "pinned"
+
+["rerank-v1"]
+model = "amazon/rerank-v1"
 pin = "pinned"
 
 ["rerank-v5.0-fast"]

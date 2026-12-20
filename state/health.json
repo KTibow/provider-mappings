@@ -7,6 +7,10 @@
   "error": "GET https://api.tryaiflow.io/v1/models -> HTTP 403: Forbidden",
   "failing_since": "2026-12-09"
  },
+ "apihub.agnes-ai.com": {
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 2026122008091584190104ZDAXepgj)\",\"type\":\"AgnesAI_error\"}}",
+  "failing_since": "2026-12-20"
+ },
  "gateway.dothoosh.com": {
   "error": "fetch failed",
   "failing_since": "2026-12-19"

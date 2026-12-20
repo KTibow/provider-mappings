@@ -775,6 +775,14 @@
    "output": 0.22
   }
  ],
+ "elevenlabs/eleven-flash-v2": [
+  {
+   "host": "api.elevenlabs.io",
+   "id": "eleven_flash_v2",
+   "input": 40,
+   "output": 0
+  }
+ ],
  "elevenlabs/eleven-flash-v2.5": [
   {
    "host": "api.elevenlabs.io",
@@ -1516,6 +1524,14 @@
    "host": "westcentralus.api.cognitive.microsoft.com",
    "id": "maiimage27flash",
    "input": 1.75,
+   "output": 0
+  }
+ ],
+ "microsoft/mai-transcribe-2": [
+  {
+   "host": "{resource}.cognitiveservices.azure.com",
+   "id": "mai-transcribe-2",
+   "input": 100000,
    "output": 0
   }
  ],
@@ -2957,11 +2973,11 @@
  ],
  "qwen/qwen3.5-9b": [
   {
-   "cache_read": 0.04,
-   "host": "api.darkbloom.dev",
-   "id": "Qwen3.5-9B",
-   "input": 0.0764,
-   "output": 0.1117
+   "cache_read": 0.039,
+   "host": "api.pinference.ai",
+   "id": "qwen/qwen3.5-9b",
+   "input": 0.043,
+   "output": 0.063
   }
  ],
  "qwen/qwen3.5-flash-02-23": [
@@ -3136,6 +3152,14 @@
    "id": "Beam-1.0-501B-A23B",
    "input": 0.125,
    "output": 0.4
+  }
+ ],
+ "rekaai/reka-flash-3": [
+  {
+   "host": "api.reka.ai",
+   "id": "reka-flash-3",
+   "input": 0.1,
+   "output": 0.2
   }
  ],
  "respan/span-02": [

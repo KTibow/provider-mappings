@@ -530,6 +530,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
+["azure/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["azure/gpt-live-transcribe"]
 model = "openai/gpt-live-transcribe"
 pin = "pinned"
@@ -874,6 +878,10 @@ pin = "pinned"
 model = "mistralai/mistral-nemo"
 pin = "pinned"
 
+["deepinfra/muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
 ["deepinfra/muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
@@ -1016,6 +1024,10 @@ pin = "pinned"
 
 ["fireworks/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["fireworks/minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["fireworks/muse-spark-open"]
@@ -1972,6 +1984,10 @@ pin = "pinned"
 
 ["muse-ember-1.1"]
 model = "meta/muse-ember-1.1"
+pin = "pinned"
+
+["muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["muse-glimmer-30b"]
