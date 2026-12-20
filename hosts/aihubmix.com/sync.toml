@@ -636,6 +636,11 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
+["intellect-4-free"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+free = true
+
 ["kimi-k2-thinking"]
 model = "moonshotai/kimi-k2-thinking"
 pin = "pinned"

@@ -15,8 +15,12 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["TEE/ergo-1.0"]
-model = "amazon/ergo-1.0"
+["TEE/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["TEE/deepseek-v4.1-flash-1214:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["TEE/gemma-4-26b-a4b-uncensored"]
@@ -53,6 +57,10 @@ pin = "pinned"
 
 ["TEE/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
+["TEE/kimi-k3"]
+model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["TEE/kimi-k3.1-pro"]

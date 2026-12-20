@@ -85,6 +85,14 @@
    "output": 3.2
   }
  ],
+ "amazon/titan-embed-image-v1": [
+  {
+   "host": "bedrock-runtime.{region}.amazonaws.com",
+   "id": "amazon.titan-embed-image-v1",
+   "input": 0.8,
+   "output": 0
+  }
+ ],
  "anthropic/claude-fable-5": [
   {
    "cache_read": 1,
@@ -461,6 +469,14 @@
    "output": 3.94
   }
  ],
+ "bytedance-seed/seed-audio-1-0": [
+  {
+   "host": "voice.ap-southeast-1.bytepluses.com",
+   "id": "seed-audio-1.0",
+   "input": 0,
+   "output": 2500
+  }
+ ],
  "bytedance-seed/seed-audio-1-5": [
   {
    "host": "ark.ap-southeast.bytepluses.com",
@@ -547,6 +563,14 @@
    "id": "command-a-plus-05-2026",
    "input": 0.3,
    "output": 1.5
+  }
+ ],
+ "cohere/command-r-08-2024": [
+  {
+   "host": "api.cohere.com",
+   "id": "command-r-08-2024",
+   "input": 0.15,
+   "output": 0.6
   }
  ],
  "cohere/command-r-plus-08-2024": [

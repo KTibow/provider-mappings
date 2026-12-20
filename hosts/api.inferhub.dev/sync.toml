@@ -3,6 +3,10 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["ag/claude-sonnet-5-5"]
+model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
 ["ag/gemini-4-carbon"]
 model = "google/gemini-4-carbon"
 pin = "pinned"
@@ -546,10 +550,6 @@ pin = "pinned"
 
 ["cc/claude-fable-5-1"]
 model = "anthropic/claude-fable-5.1"
-pin = "pinned"
-
-["cc/claude-fable-5-2"]
-model = "anthropic/claude-fable-5.2"
 pin = "pinned"
 
 ["cc/claude-haiku-4-5"]

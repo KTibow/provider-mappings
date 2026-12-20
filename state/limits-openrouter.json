@@ -149,6 +149,7 @@
  "api.cohere.com": {
   "command-a-03-2025": {"context":256000,"max_output":8192},
   "command-a-plus-05-2026": {"context":192000,"max_output":64000},
+  "command-r-08-2024": {"context":128000,"max_output":4000},
   "command-r-plus-08-2024": {"context":128000,"max_output":4000},
   "deepseek-v4-1-flash": {"context":1048576,"max_output":384000},
   "deepseek-v4-1-flash-1017": {"context":1048576,"max_output":384000},
@@ -708,6 +709,7 @@
  },
  "bedrock-runtime.{region}.amazonaws.com": {
   "amazon.rerank-v1:0": {"context":512},
+  "amazon.titan-embed-image-v1": {"context":128},
   "cohere.embed-english-v3": {"context":512},
   "cohere.embed-multilingual-v3": {"context":512},
   "cohere.rerank-v3-5:0": {"context":4096},
@@ -815,6 +817,9 @@
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":393216},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211},
   "zai-org/GLM-5.3": {"context":1044480,"max_output":131072}
+ },
+ "dashscope-intl.aliyuncs.com": {
+  "qwen-image-2.1-turbo": {"context":65536}
  },
  "design-api.sourceful.com": {
   "riverflow-2.5-fast": {"context":32768}
@@ -965,6 +970,7 @@
   "Qwen3.8-27B": {"context":262144,"max_output":262144}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
+  "hy-image-v3.5-preview": {"context":100000},
   "hy-mt2-pro": {"context":8192,"max_output":4096},
   "hy4": {"context":1048576,"max_output":65536},
   "hy4-flash": {"context":1048576,"max_output":65536}
@@ -980,6 +986,8 @@
   "zai-org/GLM-5.3-Flash": {"context":1048575}
  },
  "us.api.deepinfra.com": {
+  "BAAI/bge-base-en-v1.5": {"context":512},
+  "BAAI/bge-large-en-v1.5": {"context":512},
   "BAAI/bge-m3": {"context":8192},
   "Cloudflare/clef": {"context":65537},
   "MiniMaxAI/MiniMax-M3": {"context":524288,"max_output":131072},
@@ -1047,6 +1055,7 @@
   "openai/gpt-oss-20b": {"context":131072,"max_output":131072},
   "tencent/Hy4": {"context":1048576,"max_output":131072},
   "tencent/Hy4-flash": {"context":1048576,"max_output":131072},
+  "thenlper/gte-base": {"context":512},
   "thinkingmachines/Inkling-2-Mini": {"context":1048576},
   "thinkingmachines/Inkling-2-Small": {"context":1048576},
   "thinkingmachines/Inkling-Small": {"context":524288,"max_output":262144},

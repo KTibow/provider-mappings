@@ -311,6 +311,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["gemini/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -321,6 +325,14 @@ pin = "pinned"
 
 ["meta/muse-wonder"]
 model = "meta/muse-wonder"
+pin = "pinned"
+
+["mistralai/Mistral-5-Flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistralai/Mistral-5-Nano"]
+model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
 ["mistralai/Mistral-Nemo-Instruct-2407"]
