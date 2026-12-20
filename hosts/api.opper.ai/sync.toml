@@ -1892,6 +1892,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["fireworks/minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["fireworks/muse-spark-open"]
 model = "meta/muse-spark-open"
 pin = "pinned"

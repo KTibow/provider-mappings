@@ -102,22 +102,6 @@ pin = "pinned"
 model = "qwen/qwen-image"
 pin = "pinned"
 
-["alibaba/qwen-image-2-0"]
-model = "qwen/qwen-image-2"
-pin = "pinned"
-
-["alibaba/qwen-image-2-0-pro"]
-model = "qwen/qwen-image-2-pro"
-pin = "pinned"
-
-["alibaba/qwen-image-2.0"]
-model = "qwen/qwen-image-2"
-pin = "pinned"
-
-["alibaba/qwen-image-2.0-pro"]
-model = "qwen/qwen-image-2-pro"
-pin = "pinned"
-
 ["alibaba/qwen-image-3"]
 model = "qwen/qwen-image-3"
 pin = "pinned"
@@ -225,10 +209,6 @@ operation = "image-to-video"
 model = "alibaba/wan-2.7-image"
 pin = "pinned"
 
-["alibaba/wan-2-7-image-pro"]
-model = "alibaba/wan-2.7-pro-image"
-pin = "pinned"
-
 ["alibaba/wan-2-7-r2v"]
 model = "alibaba/wan-2.7"
 pin = "pinned"
@@ -259,10 +239,6 @@ operation = "image-to-video"
 
 ["alibaba/wan2.7-image"]
 model = "alibaba/wan-2.7-image"
-pin = "pinned"
-
-["alibaba/wan2.7-image-pro"]
-model = "alibaba/wan-2.7-pro-image"
 pin = "pinned"
 
 ["alibaba/wan2.7-r2v"]

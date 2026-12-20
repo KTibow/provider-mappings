@@ -247,14 +247,6 @@ pin = "pinned"
 model = "minimax/minimax-h3-image"
 pin = "pinned"
 
-["qwen-image-2.0"]
-model = "qwen/qwen-image-2"
-pin = "pinned"
-
-["qwen-image-2.0-pro"]
-model = "qwen/qwen-image-2-pro"
-pin = "pinned"
-
 ["qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
@@ -281,10 +273,6 @@ pin = "pinned"
 
 ["wan2.7-image"]
 model = "alibaba/wan-2.7-image"
-pin = "pinned"
-
-["wan2.7-image-pro"]
-model = "alibaba/wan-2.7-pro-image"
 pin = "pinned"
 
 ["wan3.0-video"]

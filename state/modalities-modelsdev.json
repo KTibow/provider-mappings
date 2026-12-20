@@ -157,10 +157,6 @@
   "token-plan.maas.qianwenaiapi.com": "image,text>image",
   "token-plan.maas.qwencloudapi.com": "image,text>image"
  },
- "alibaba/wan-2.7-pro-image": {
-  "token-plan.maas.qianwenaiapi.com": "image,text>image",
-  "token-plan.maas.qwencloudapi.com": "image,text>image"
- },
  "allenai/molmo3-4b": {
   "api.eu.munito.ai": "image,text>text",
   "api.munito.ai": "image,text>text"
@@ -1082,14 +1078,6 @@
  "qwen/qwen-image": {
   "api.regolo.ai": "text>image",
   "integrate.api.nvidia.com": "text>image"
- },
- "qwen/qwen-image-2": {
-  "token-plan.maas.qianwenaiapi.com": "image,text>image",
-  "token-plan.maas.qwencloudapi.com": "image,text>image"
- },
- "qwen/qwen-image-2-pro": {
-  "token-plan.maas.qianwenaiapi.com": "image,text>image",
-  "token-plan.maas.qwencloudapi.com": "image,text>image"
  },
  "qwen/qwen3-coder-turbo": {
   "api.deepinfra.com": "text>text",

@@ -49,11 +49,9 @@
   "api.uncensored.com": "image,text>video"
  },
  "alibaba/wan-2.7-pro-image": {
-  "api.llmgateway.io": "image,text>image,text",
   "api.venice.ai": "image,text>image",
   "api.wavespeed.ai": "image,text>image",
-  "fal.run": "image,text>image",
-  "router-api.0g.ai": "image,text>image"
+  "fal.run": "image,text>image"
  },
  "alibaba/wan-3.0-prime-pro": {
   "api.venice.ai": "image,text>video"
@@ -508,7 +506,6 @@
   "go.fastrouter.ai": "text>image"
  },
  "qwen/qwen-image-2": {
-  "api.empiriolabs.ai": "image,text>image",
   "api.venice.ai": "image,text>image",
   "api.wavespeed.ai": "image,text>image"
  },
@@ -564,8 +561,6 @@
   "api.venice.ai": "text>image"
  },
  "tencent/hunyuan-image-3.0": {
-  "api.empiriolabs.ai": "text>image",
-  "api.poe.com": "text>image",
   "api.venice.ai": "text>image",
   "api.wavespeed.ai": "text>image",
   "fal.run": "text>image"

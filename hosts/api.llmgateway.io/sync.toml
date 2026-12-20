@@ -1203,10 +1203,6 @@ pin = "pinned"
 model = "alibaba/wan-2.7-image"
 pin = "pinned"
 
-["wan-2-7-image-pro"]
-model = "alibaba/wan-2.7-pro-image"
-pin = "pinned"
-
 ["whisper-large-v3-turbo"]
 model = "openai/whisper-large-v3-turbo"
 pin = "pinned"
