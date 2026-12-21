@@ -279,6 +279,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["gemini-decision-1"]
+model = "google/gemini-decision-1"
+pin = "pinned"
+
 ["gemini-decision-2"]
 model = "google/gemini-decision-2"
 pin = "pinned"
@@ -767,6 +771,10 @@ pin = "pinned"
 model = "minimax/minimax-h3-image"
 pin = "pinned"
 
+["minimax-h3-image-highspeed"]
+model = "minimax/minimax-h3-image-highspeed"
+pin = "pinned"
+
 ["minimax-h3-max"]
 model = "minimax/hailuo-3-max"
 pin = "pinned"
@@ -1117,6 +1125,10 @@ pin = "pinned"
 
 ["scribe-v2"]
 model = "elevenlabs/scribe-v2"
+pin = "pinned"
+
+["scribe-v3"]
+model = "elevenlabs/scribe-v3"
 pin = "pinned"
 
 ["seedance-2-0"]

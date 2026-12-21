@@ -642,6 +642,7 @@
     ],
     "api.trustedrouter.com": [
       "deepseek/deepseek-v4.1-flash-1017-fast",
+      "deepseek/deepseek-v4.1-flash-1214-fast",
       "deepseek/deepseek-v4.1-flash-fast",
       "trustedrouter/auto",
       "trustedrouter/cheap",

@@ -751,7 +751,7 @@
    "cache_read": 0.2,
    "host": "models.relace.ai",
    "id": "deepseek-ai/DeepSeek-V4-Pro",
-   "input": 0.8812,
+   "input": 0.8882,
    "output": 1.5082
   }
  ],
@@ -766,11 +766,11 @@
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.0018,
-   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
-   "id": "deepseek-v4.1-flash",
-   "input": 0.09,
-   "output": 0.36
+   "cache_read": 0.02,
+   "host": "models.relace.ai",
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "input": 0.15,
+   "output": 0.2
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -1691,11 +1691,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0075,
-   "host": "api.minimax.io",
-   "id": "MiniMax-M3.1-Flash",
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.0098,
+   "host": "api.venice.ai",
+   "id": "minimax-m3-1-flash",
+   "input": 0.0975,
+   "output": 0.39
   }
  ],
  "minimax/minimax-m4": [
@@ -3437,11 +3437,11 @@
  ],
  "tencent/hy4-flash": [
   {
-   "cache_read": 0.0024,
-   "host": "inference.pearlresearch.ai",
+   "cache_read": 0.0012,
+   "host": "api.featherless.ai",
    "id": "tencent/Hy4-flash",
-   "input": 0.04,
-   "output": 0.16
+   "input": 0.0234,
+   "output": 0.0861
   }
  ],
  "thedrummer/cydonia-24b-v4.1": [
@@ -3733,11 +3733,11 @@
  ],
  "z-ai/glm-5.2": [
   {
-   "cache_read": 0.1032,
-   "host": "vanchin.streamlake.ai",
-   "id": "glm-5.2",
-   "input": 0.5555,
-   "output": 1.7459
+   "cache_read": 0.105,
+   "host": "us.api.deepinfra.com",
+   "id": "zai-org/GLM-5.2",
+   "input": 0.5625,
+   "output": 1.8
   }
  ],
  "z-ai/glm-5.3": [

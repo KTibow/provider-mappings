@@ -27,12 +27,32 @@ pin = "pinned"
 model = "anthropic/claude-fable-5.2"
 pin = "pinned"
 
+["auto/claude-haiku-4-5-20251001"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
 ["auto/claude-haiku-4.5"]
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
 ["auto/claude-haiku-5-5"]
 model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
+["auto/claude-opus-4-5-20251101"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
+["auto/claude-opus-4-6"]
+model = "anthropic/claude-opus-4.6"
+pin = "pinned"
+
+["auto/claude-opus-4-7"]
+model = "anthropic/claude-opus-4.7"
+pin = "pinned"
+
+["auto/claude-opus-4-8"]
+model = "anthropic/claude-opus-4.8"
 pin = "pinned"
 
 ["auto/claude-opus-4.5"]
@@ -55,8 +75,16 @@ pin = "pinned"
 model = "anthropic/claude-opus-5"
 pin = "pinned"
 
+["auto/claude-opus-5-5"]
+model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
 ["auto/claude-opus-5.5"]
 model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["auto/claude-sonnet-4-6"]
+model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
 
 ["auto/claude-sonnet-4.5"]
@@ -69,6 +97,10 @@ pin = "pinned"
 
 ["auto/claude-sonnet-5"]
 model = "anthropic/claude-sonnet-5"
+pin = "pinned"
+
+["auto/claude-sonnet-5-5"]
+model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
 ["auto/claude-sonnet-5.5"]
@@ -428,6 +460,11 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["auto/mimo-v2.6-flash-free"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+free = true
+
 ["auto/mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
@@ -562,6 +599,50 @@ pin = "pinned"
 
 ["auto/venice-uncensored-role-play"]
 model = "venice/venice-uncensored-role-play"
+pin = "pinned"
+
+["cc/claude-haiku-4-5-20251001"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
+["cc/claude-haiku-5-5"]
+model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
+["cc/claude-opus-4-5-20251101"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
+["cc/claude-opus-4-6"]
+model = "anthropic/claude-opus-4.6"
+pin = "pinned"
+
+["cc/claude-opus-4-7"]
+model = "anthropic/claude-opus-4.7"
+pin = "pinned"
+
+["cc/claude-opus-4-8"]
+model = "anthropic/claude-opus-4.8"
+pin = "pinned"
+
+["cc/claude-opus-5"]
+model = "anthropic/claude-opus-5"
+pin = "pinned"
+
+["cc/claude-opus-5-5"]
+model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["cc/claude-sonnet-4-6"]
+model = "anthropic/claude-sonnet-4.6"
+pin = "pinned"
+
+["cc/claude-sonnet-5"]
+model = "anthropic/claude-sonnet-5"
+pin = "pinned"
+
+["cc/claude-sonnet-5-5"]
+model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
 ["cloudflare-ai/@cf/black-forest-labs/flux-2-klein-4b"]
@@ -832,6 +913,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["local/mimo-v2.6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
 ["minimax/MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -926,6 +1011,11 @@ pin = "floating"
 
 ["opencode/glm-5.3-flash-free"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+free = true
+
+["opencode/mimo-v2.6-flash-free"]
+model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 free = true
 

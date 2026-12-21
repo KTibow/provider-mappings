@@ -2073,7 +2073,7 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.881228,
+   "input": 0.888188,
    "output": 1.5082
   }
  },
@@ -2109,9 +2109,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20260910",
   "price": {
-   "cache_read": 0.018,
-   "input": 0.05,
-   "output": 0.48
+   "cache_read": 0.002,
+   "input": 0.13,
+   "output": 0.59
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -2147,9 +2147,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.0165,
-   "input": 0.034,
-   "output": 0.6
+   "cache_read": 0.0089,
+   "input": 0.032,
+   "output": 0.35
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -2319,6 +2319,20 @@
   "permaslug": "elevenlabs/scribe-v2-medical-20260929",
   "price": {
    "input": 61.11111111,
+   "output": 0
+  }
+ },
+ "elevenlabs/scribe-v3": {
+  "input": [
+   "audio"
+  ],
+  "name": "ElevenLabs: Scribe v3",
+  "output": [
+   "transcription"
+  ],
+  "permaslug": "elevenlabs/scribe-v3-20261110",
+  "price": {
+   "input": 55.55555556,
    "output": 0
   }
  },
@@ -2705,7 +2719,7 @@
    "image",
    "text"
   ],
-  "max_output": 32768,
+  "max_output": 58982,
   "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
   "output": [
    "image",
@@ -3332,16 +3346,15 @@
    "image",
    "text"
   ],
-  "max_output": 117964,
+  "max_output": 16384,
   "name": "Google: Gemma 3 27B",
   "output": [
    "text"
   ],
   "permaslug": "google/gemma-3-27b-it",
   "price": {
-   "cache_read": 0.04,
    "input": 0.08,
-   "output": 0.45
+   "output": 0.16
   }
  },
  "google/gemma-3-4b-it": {
@@ -3351,16 +3364,15 @@
    "image",
    "text"
   ],
-  "max_output": 117964,
+  "max_output": 16384,
   "name": "Google: Gemma 3 4B",
   "output": [
    "text"
   ],
   "permaslug": "google/gemma-3-4b-it",
   "price": {
-   "cache_read": 0.02,
-   "input": 0.04,
-   "output": 0.05
+   "input": 0.05,
+   "output": 0.1
   }
  },
  "google/gemma-4-26b-a4b-it": {
@@ -5065,9 +5077,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -5922,9 +5934,9 @@
   ],
   "permaslug": "moonshotai/kimi-k2.5-0127",
   "price": {
-   "cache_read": 0.15,
-   "input": 0.5,
-   "output": 2.5
+   "cache_read": 0.1,
+   "input": 0.6,
+   "output": 3
   }
  },
  "moonshotai/kimi-k2.6": {
@@ -6471,16 +6483,16 @@
   "input": [
    "text"
   ],
-  "max_output": 65536,
+  "max_output": 235929,
   "name": "NVIDIA: Nemotron 3.5 Lightning",
   "output": [
    "text"
   ],
   "permaslug": "nvidia/nemotron-3.5-lightning-20260807",
   "price": {
-   "cache_read": 0.01,
-   "input": 0.02,
-   "output": 0.096
+   "cache_read": 0.005,
+   "input": 0.025,
+   "output": 0.1
   }
  },
  "nvidia/nemotron-3.5-rerank-8b": {
@@ -8718,15 +8730,16 @@
   "input": [
    "text"
   ],
-  "max_output": 16384,
+  "max_output": 235929,
   "name": "Qwen: Qwen3 235B A22B Instruct 2507",
   "output": [
    "text"
   ],
   "permaslug": "qwen/qwen3-235b-a22b-07-25",
   "price": {
-   "input": 0.09,
-   "output": 0.55
+   "cache_read": 0.05,
+   "input": 0.14,
+   "output": 0.8
   }
  },
  "qwen/qwen3-235b-a22b-thinking-2507": {
@@ -9251,9 +9264,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.1,
-   "input": 0.111,
-   "output": 0.835
+   "cache_read": 0.108,
+   "input": 0.12,
+   "output": 0.9
   }
  },
  "qwen/qwen3.6-flash": {

@@ -551,6 +551,10 @@ pin = "pinned"
 model = "elevenlabs/scribe-v2-medical"
 pin = "pinned"
 
+["elevenlabs/scribe-v3"]
+model = "elevenlabs/scribe-v3"
+pin = "pinned"
+
 ["elorian/glimpse"]
 model = "elorian/glimpse"
 pin = "pinned"

@@ -265,8 +265,8 @@ pin = "pinned"
 model = "meta/muse-ember-1.1"
 pin = "pinned"
 
-["muse-image"]
-model = "meta/muse-image"
+["muse-image-2"]
+model = "meta/muse-image-2"
 pin = "pinned"
 
 ["muse-spark-1-2"]
@@ -283,6 +283,10 @@ pin = "pinned"
 
 ["muse-spark-1-3-contributor"]
 model = "meta/muse-spark-1.3-contributor"
+pin = "pinned"
+
+["muse-video-2"]
+model = "meta/muse-video-2"
 pin = "pinned"
 
 ["nano-banana-2"]

@@ -223,6 +223,10 @@ pin = "pinned"
 model = "elevenlabs/scribe-v2"
 pin = "pinned"
 
+["elevenlabs/scribe-v3"]
+model = "elevenlabs/scribe-v3"
+pin = "pinned"
+
 ["google/gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"

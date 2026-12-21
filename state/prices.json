@@ -352,6 +352,14 @@
    "output": 4.631
   }
  },
+ "alibaba/qwq-32b": {
+  "cheapest": {
+   "host": "api.trustedrouter.com",
+   "id": "qwen/qwq-32b",
+   "input": 2.8696,
+   "output": 5.064
+  }
+ },
  "allenai/molmo3-4b": {
   "cheapest": {
    "cache_read": 0.25,
@@ -1271,6 +1279,14 @@
    "output": 0.13
   }
  },
+ "deepseek/deepseek-r1-distill-qwen-32b": {
+  "cheapest": {
+   "host": "api.trustedrouter.com",
+   "id": "deepseek/deepseek-r1-distill-qwen-32b",
+   "input": 2.8696,
+   "output": 5.064
+  }
+ },
  "deepseek/deepseek-reasoner": {
   "cheapest": {
    "cache_read": 0.0077,
@@ -2068,7 +2084,7 @@
  },
  "google/gemma-3-27b-it": {
   "cheapest": {
-   "host": "api.deepinfra.com",
+   "host": "ai-gateway.kilo.ai",
    "id": "google/gemma-3-27b-it",
    "input": 0.08,
    "output": 0.16
@@ -2138,10 +2154,10 @@
  },
  "google/gemma-4-E4B-it": {
   "cheapest": {
-   "host": "model.graphn.ai",
-   "id": "gemma-4-e4b",
-   "input": 0.15,
-   "output": 0.6
+   "host": "api.trustedrouter.com",
+   "id": "google/gemma-4-e4b-it",
+   "input": 0.1055,
+   "output": 0.211
   }
  },
  "gryphe/mythomax-l2-13b": {
@@ -3006,6 +3022,15 @@
    "cache_read": 0.0422,
    "host": "api.trustedrouter.com",
    "id": "mistralai/devstral-small-2507",
+   "input": 0.7385,
+   "output": 1.2238
+  }
+ },
+ "mistralai/magistral-small-2506": {
+  "cheapest": {
+   "cache_read": 0.0422,
+   "host": "api.trustedrouter.com",
+   "id": "mistralai/magistral-small-2506",
    "input": 0.7385,
    "output": 1.2238
   }
@@ -5903,6 +5928,15 @@
    "output": 0.26
   }
  },
+ "tencent/hy3-preview": {
+  "cheapest": {
+   "cache_read": 0.0633,
+   "host": "api.trustedrouter.com",
+   "id": "tencent/hy3-preview",
+   "input": 0.1899,
+   "output": 0.633
+  }
+ },
  "tencent/hy4": {
   "cheapest": {
    "cache_read": 0.0333,
@@ -5914,11 +5948,11 @@
  },
  "tencent/hy4-flash": {
   "cheapest": {
-   "cache_read": 0.0015,
-   "host": "router.huggingface.co",
+   "cache_read": 0.0012,
+   "host": "api.featherless.ai",
    "id": "tencent/Hy4-flash",
-   "input": 0.035,
-   "output": 0.1405
+   "input": 0.0234,
+   "output": 0.0861
   }
  },
  "tencent/hy4-preview": {

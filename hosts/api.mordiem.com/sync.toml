@@ -919,12 +919,24 @@ pin = "pinned"
 model = "minimax/music-2.6"
 pin = "pinned"
 
+["mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistral-small-3-2-24b-instruct"]
 model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
 ["mmaudio-v2-text-to-audio"]
 model = "venice/mmaudio-v2"
+pin = "pinned"
+
+["muse-glimmer-1-5"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["muse-image"]

@@ -920,7 +920,7 @@
   "deepseek-v4.1-flash": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1017": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1214": {"context":1048576},
-  "glm-5.2": {"context":1048576,"max_output":262144},
+  "glm-5.2": {"context":262144,"max_output":262144},
   "glm-5.3": {"context":1048576,"max_output":1048576},
   "glm-5.3-flash": {"context":1048576,"max_output":1048576},
   "inkling-2-small": {"context":1048576,"max_output":131072},
@@ -1116,8 +1116,6 @@
  "us.api.particle.ai": {
   "deepseek-ai/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":1048576},
   "deepseek-ai/deepseek-v41-flash-1017": {"context":1048576,"max_output":1048576},
-  "moonshotai/kimi-k3": {"context":1048576,"max_output":1048576},
-  "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
   "particle-ai/particle-1": {"context":1048576,"max_output":1048576},
   "z-ai/glm-5.3-flash": {"context":1048576,"max_output":1048576}
  },

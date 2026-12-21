@@ -863,6 +863,10 @@ pin = "pinned"
 model = "elevenlabs/scribe-v2-medical"
 pin = "pinned"
 
+["openrouter/elevenlabs/scribe-v3"]
+model = "elevenlabs/scribe-v3"
+pin = "pinned"
+
 ["openrouter/elorian/glimpse"]
 model = "elorian/glimpse"
 pin = "pinned"
@@ -2377,6 +2381,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
+["openrouter/thinkingmachines/inkling-2-small:tee"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["openrouter/thinkingmachines/inkling-small"]
 model = "thinkingmachines/inkling-small"
 pin = "pinned"
@@ -2731,6 +2739,10 @@ pin = "pinned"
 
 ["scribe-v2-medical"]
 model = "elevenlabs/scribe-v2-medical"
+pin = "pinned"
+
+["scribe-v3"]
+model = "elevenlabs/scribe-v3"
 pin = "pinned"
 
 ["text-embedding-3-large"]

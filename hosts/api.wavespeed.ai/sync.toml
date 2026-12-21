@@ -353,6 +353,10 @@ pin = "pinned"
 model = "elevenlabs/scribe-v2"
 pin = "pinned"
 
+["elevenlabs/scribe-v3"]
+model = "elevenlabs/scribe-v3"
+pin = "pinned"
+
 ["elevenlabs/sound-effects-v2"]
 model = "elevenlabs/sound-effects-v2"
 pin = "pinned"
