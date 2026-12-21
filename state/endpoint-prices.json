@@ -93,6 +93,14 @@
    "output": 0
   }
  ],
+ "amazon/titan-embed-text-v1": [
+  {
+   "host": "bedrock-runtime.{region}.amazonaws.com",
+   "id": "amazon.titan-embed-text-v1",
+   "input": 0.1,
+   "output": 0
+  }
+ ],
  "anthropic/claude-fable-5": [
   {
    "cache_read": 1,
@@ -766,11 +774,11 @@
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.02,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "input": 0.15,
-   "output": 0.2
+   "cache_read": 0.0018,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4.1-flash",
+   "input": 0.09,
+   "output": 0.36
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -812,6 +820,14 @@
    "host": "api.elevenlabs.io",
    "id": "eleven_multilingual_v2",
    "input": 80,
+   "output": 0
+  }
+ ],
+ "elevenlabs/eleven-turbo-v2.5": [
+  {
+   "host": "api.elevenlabs.io",
+   "id": "eleven_turbo_v2_5",
+   "input": 40,
    "output": 0
   }
  ],
@@ -3437,11 +3453,11 @@
  ],
  "tencent/hy4-flash": [
   {
-   "cache_read": 0.0012,
-   "host": "api.featherless.ai",
+   "cache_read": 0.0024,
+   "host": "inference.pearlresearch.ai",
    "id": "tencent/Hy4-flash",
-   "input": 0.0234,
-   "output": 0.0861
+   "input": 0.04,
+   "output": 0.16
   }
  ],
  "thedrummer/cydonia-24b-v4.1": [

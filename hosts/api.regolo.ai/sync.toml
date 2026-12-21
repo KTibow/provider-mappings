@@ -23,10 +23,6 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["glm5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
 ["glm5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"

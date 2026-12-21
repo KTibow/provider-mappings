@@ -31,7 +31,6 @@
       "kilo-auto/free",
       "kilo-auto/frontier",
       "kilo-auto/small",
-      "mistralai/codestral",
       "mistralai/ministral-8b",
       "mistralai/mistral-small",
       "mixedbread/toast-1",
@@ -76,7 +75,8 @@
       "~deepseek/deepseek-flash-latest:tee",
       "~moonshotai/kimi-latest:tee",
       "~recursive/flint-latest:free",
-      "~z-ai/glm-flash-latest:tee"
+      "~z-ai/glm-flash-latest:tee",
+      "~z-ai/glm-latest:tee"
     ],
     "ai-gateway.vercel.sh": [
       "alibaba/qwen3-vl-instruct",
@@ -1035,7 +1035,8 @@
       "openrouter/pareto-code",
       "~deepseek/deepseek-flash-latest:tee",
       "~moonshotai/kimi-latest:tee",
-      "~z-ai/glm-flash-latest:tee"
+      "~z-ai/glm-flash-latest:tee",
+      "~z-ai/glm-latest:tee"
     ],
     "routellm.abacus.ai": [
       "claude-opus-5-5-fast",

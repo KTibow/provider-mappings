@@ -1311,6 +1311,10 @@ pin = "pinned"
 model = "openai/whisper-large-v3-turbo"
 pin = "pinned"
 
+["orcarouter/qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
 ["perceptron/perceptron-mk1.5"]
 model = "perceptron/perceptron-mk1.5"
 pin = "pinned"

@@ -78,8 +78,7 @@
   "api.uncensored.com": "text>text"
  },
  "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.vercel.sh": "file,image,text>text",
-  "api.uberllm.dev": "image,text>text"
+  "ai-gateway.vercel.sh": "file,image,text>text"
  },
  "anthropic/claude-opus-5-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text",
@@ -242,7 +241,6 @@
   "ai-gateway.vercel.sh": "text>text",
   "api.inceptionlabs.ai": "text>text",
   "api.trustedrouter.com": "text>text",
-  "api.uberllm.dev": "text>text",
   "llmtr.com": "text>text"
  },
  "inworld/inworld-tts-1.5-max": {
@@ -474,7 +472,6 @@
  "openai/gpt-image-1.5": {
   "api.ofox.ai": "image,text>image",
   "api.wavespeed.ai": "image,text>image",
-  "go.fastrouter.ai": "text>image",
   "router.hostinger.com": "image,text>image",
   "zenmux.ai": "image,text>image"
  },
@@ -489,13 +486,11 @@
  },
  "openai/sora-2": {
   "api.trustedrouter.com": "image,text>video",
-  "api.wavespeed.ai": "image,text>video",
-  "go.fastrouter.ai": "text>video"
+  "api.wavespeed.ai": "image,text>video"
  },
  "openai/sora-2-pro": {
   "api.trustedrouter.com": "image,text>video",
-  "api.wavespeed.ai": "image,text>video",
-  "go.fastrouter.ai": "text>video"
+  "api.wavespeed.ai": "image,text>video"
  },
  "pixverse/pixverse-c1": {
   "api.empiriolabs.ai": "image,text>video",
@@ -542,6 +537,7 @@
  },
  "qwen/qwen3.8-27b-uncensored": {
   "api.opper.ai": "text>text",
+  "api.trustedrouter.com": "image,text>text",
   "cloud-api.near.ai": "image,text>text",
   "inference.phala.com": "image,text,video>text",
   "llm.chutes.ai": "image,text>text"
@@ -701,7 +697,6 @@
   "api.opper.ai": "image,text>image",
   "api.wavespeed.ai": "image,text>image",
   "fal.run": "image,text>image",
-  "go.fastrouter.ai": "text>image",
   "kenari.id": "text>image",
   "routellm.abacus.ai": "image,text>image"
  },

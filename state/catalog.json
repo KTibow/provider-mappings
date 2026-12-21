@@ -2147,9 +2147,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.0089,
-   "input": 0.032,
-   "output": 0.35
+   "cache_read": 0.0165,
+   "input": 0.034,
+   "output": 0.6
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3390,9 +3390,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.028125,
-   "input": 0.05625,
-   "output": 0.16875
+   "cache_read": 0.0375,
+   "input": 0.075,
+   "output": 0.225
   }
  },
  "google/gemma-4-31b-it": {
@@ -6005,16 +6005,16 @@
    "text",
    "video"
   ],
-  "max_output": 693000,
+  "max_output": 943718,
   "name": "MoonshotAI: Kimi K3.1 Pro",
   "output": [
    "text"
   ],
   "permaslug": "moonshotai/kimi-k3.1-pro-20261023",
   "price": {
-   "cache_read": 0.155,
-   "input": 0.207,
-   "output": 8.1
+   "cache_read": 0.17205,
+   "input": 0.2298,
+   "output": 8.991
   }
  },
  "morph/morph-v3-fast": {
@@ -9169,9 +9169,9 @@
   ],
   "permaslug": "qwen/qwen3.5-9b-20260310",
   "price": {
-   "cache_read": 0.0765,
-   "input": 0.085,
-   "output": 0.125
+   "cache_read": 0.069,
+   "input": 0.077,
+   "output": 0.113
   }
  },
  "qwen/qwen3.5-flash-02-23": {
@@ -9264,9 +9264,9 @@
   ],
   "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
   "price": {
-   "cache_read": 0.108,
-   "input": 0.12,
-   "output": 0.9
+   "cache_read": 0.105,
+   "input": 0.117,
+   "output": 0.878
   }
  },
  "qwen/qwen3.6-flash": {
@@ -11625,9 +11625,9 @@
   ],
   "permaslug": "z-ai/glm-5.3-20260816",
   "price": {
-   "cache_read": 0.0689,
-   "input": 0.0697,
-   "output": 1.4
+   "cache_read": 0.0765,
+   "input": 0.0774,
+   "output": 1.554
   }
  },
  "z-ai/glm-5.3-flash": {

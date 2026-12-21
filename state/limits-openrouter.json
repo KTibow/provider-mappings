@@ -529,7 +529,7 @@
   "qwen/qwen4-35b-a3b": {"context":1048576,"max_output":65536},
   "thinkingmachines/inkling-2-mini": {"context":1048576,"max_output":65536},
   "thinkingmachines/inkling-2-small": {"context":1048576,"max_output":1048576},
-  "z-ai/glm-5.4": {"context":1048576,"max_output":943718}
+  "z-ai/glm-5.4": {"context":1048576,"max_output":1048576}
  },
  "api.reflection.ai": {
   "Beam-1.0-501B-A23B": {"context":1048576,"max_output":131072}
@@ -655,7 +655,6 @@
   "reflection/beam": {"context":1048576,"max_output":131072},
   "thinkingmachines/Inkling-2-Small": {"context":1048576},
   "zai-org/GLM-5.2": {"context":1048576},
-  "zai-org/GLM-5.3": {"context":1048576},
   "zai-org/GLM-5.3-Flash": {"context":1048576}
  },
  "api.tryjuice.ai": {
@@ -726,6 +725,7 @@
  "bedrock-runtime.{region}.amazonaws.com": {
   "amazon.rerank-v1:0": {"context":512},
   "amazon.titan-embed-image-v1": {"context":128},
+  "amazon.titan-embed-text-v1": {"context":8192},
   "cohere.embed-english-v3": {"context":512},
   "cohere.embed-multilingual-v3": {"context":512},
   "cohere.rerank-v3-5:0": {"context":4096},
@@ -850,7 +850,8 @@
   "recraftv4_1_vector": {"context":65536},
   "recraftv4_styles": {"context":65536},
   "recraftv4_styles_pro": {"context":65536},
-  "recraftv4_styles_pro_vector": {"context":65536}
+  "recraftv4_styles_pro_vector": {"context":65536},
+  "recraftv4_vector": {"context":65536}
  },
  "generativelanguage.googleapis.com": {
   "gemini-2.5-flash-lite": {"context":1048576,"max_output":65535},
@@ -991,7 +992,7 @@
   "GLM-5.3": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash": {"context":1048576,"max_output":943718},
   "Kimi-K3": {"context":1048576,"max_output":1048576},
-  "Kimi-K3.1-Pro": {"context":770000,"max_output":770000},
+  "Kimi-K3.1-Pro": {"context":1048576,"max_output":943718},
   "Qwen3.8-27B": {"context":262144,"max_output":262144}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
@@ -1132,7 +1133,7 @@
   "GLM-5.3-Flash-US": {"context":1048576,"max_output":943718},
   "GLM-5.3-US": {"context":1048576,"max_output":1048576},
   "Kimi-K3-US": {"context":1048576,"max_output":1048576},
-  "Kimi-K3.1-Pro-US": {"context":770000,"max_output":770000}
+  "Kimi-K3.1-Pro-US": {"context":1048576,"max_output":943718}
  },
  "us.scaledown.ai": {
   "classify-1": {"context":1000000},
@@ -1150,6 +1151,7 @@
   "deepseek-v4.1-flash-1214": {"context":1024000,"max_output":384000},
   "glm-5.1": {"context":200000,"max_output":128000},
   "glm-5.2": {"context":1024000,"max_output":128000},
+  "glm-5.3-flash": {"context":1024000,"max_output":128000},
   "qwen3.5-397b-a17b": {"context":256000,"max_output":64000},
   "qwen3.8-27b": {"context":1024000,"max_output":128000}
  },

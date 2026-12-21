@@ -111,6 +111,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["gemma-4-31b"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
@@ -327,8 +331,28 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
+["mistral-large-3"]
+model = "mistralai/mistral-large-2512"
+pin = "pinned"
+
 ["mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
+["mistral-medium-3.5"]
+model = "mistralai/mistral-medium-3-5"
+pin = "pinned"
+
+["mistral-small-4"]
+model = "mistralai/mistral-small-2603"
 pin = "pinned"
 
 ["muse-ember-1.0"]

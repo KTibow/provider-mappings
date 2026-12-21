@@ -15,10 +15,6 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
-["CohereLabs/c4ai-command-r-08-2024"]
-model = "cohere/command-r-08-2024"
-pin = "pinned"
-
 ["CohereLabs/c4ai-command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -163,10 +159,6 @@ pin = "pinned"
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
-["RadixArk/DaisyRose-27B"]
-model = "radixark/daisyrose-27b"
-pin = "pinned"
-
 ["RekaAI/reka-edge-2603"]
 model = "rekaai/reka-edge"
 pin = "pinned"
@@ -193,6 +185,10 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V3"]
 model = "deepseek/deepseek-chat"
+pin = "pinned"
+
+["deepseek-ai/DeepSeek-V3-0324"]
+model = "deepseek/deepseek-chat-v3-0324"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V3.1"]

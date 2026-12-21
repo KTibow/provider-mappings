@@ -250,11 +250,6 @@ pin = "pinned"
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
-["gemma-4-31b:free"]
-model = "google/gemma-4-31b-it"
-pin = "pinned"
-free = true
-
 ["glm-4.6"]
 model = "z-ai/glm-4.6"
 pin = "pinned"
@@ -292,11 +287,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
-["glm-5.3-flash:free"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-free = true
-
 ["glm-5.3-flashx"]
 model = "z-ai/glm-5.3-flashx"
 pin = "pinned"
@@ -311,16 +301,6 @@ pin = "pinned"
 
 ["gpt-4.1-mini:free"]
 model = "openai/gpt-4.1-mini"
-pin = "pinned"
-free = true
-
-["gpt-4.1:free"]
-model = "openai/gpt-4.1"
-pin = "pinned"
-free = true
-
-["gpt-4o:free"]
-model = "openai/gpt-4o"
 pin = "pinned"
 free = true
 
@@ -459,6 +439,11 @@ free = true
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
+
+["mimo-v2.6-flash:free"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+free = true
 
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"

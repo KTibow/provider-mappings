@@ -758,10 +758,6 @@ pin = "pinned"
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
 
-["nvidia-nemotron-3-ultra"]
-model = "nvidia/nemotron-3-ultra-550b-a55b"
-pin = "pinned"
-
 ["qwen3.5-27b"]
 model = "qwen/qwen3.5-27b"
 pin = "pinned"

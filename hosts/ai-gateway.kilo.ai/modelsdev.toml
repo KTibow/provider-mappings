@@ -82,18 +82,6 @@ pin = "pinned"
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
-["anthropic/claude-mythos-5"]
-model = "anthropic/claude-mythos-5"
-pin = "pinned"
-
-["anthropic/claude-mythos-5.1"]
-model = "anthropic/claude-mythos-5.1"
-pin = "pinned"
-
-["anthropic/claude-mythos-5.2"]
-model = "anthropic/claude-mythos-5.2"
-pin = "pinned"
-
 ["anthropic/claude-opus-4.1"]
 model = "anthropic/claude-opus-4.1"
 pin = "pinned"
@@ -601,10 +589,6 @@ pin = "pinned"
 
 ["minimax/minimax-m4"]
 model = "minimax/minimax-m4"
-pin = "pinned"
-
-["mistralai/codestral-2508"]
-model = "mistralai/codestral-2508"
 pin = "pinned"
 
 ["mistralai/ministral-14b"]
@@ -1413,6 +1397,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
+["thinkingmachines/inkling-2-small:tee"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["thinkingmachines/inkling-small"]
 model = "thinkingmachines/inkling-small"
 pin = "pinned"
@@ -1560,6 +1548,10 @@ pin = "pinned"
 
 ["z-ai/glm-5.3-prime"]
 model = "z-ai/glm-5.3-prime"
+pin = "pinned"
+
+["z-ai/glm-5.3:tee"]
+model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["z-ai/glm-5.4"]

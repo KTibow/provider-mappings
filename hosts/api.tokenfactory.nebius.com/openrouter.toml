@@ -72,11 +72,6 @@ model = "z-ai/glm-5.2"
 pin = "pinned"
 quant = "fp4"
 
-["zai-org/GLM-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-quant = "fp4"
-
 ["zai-org/GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"

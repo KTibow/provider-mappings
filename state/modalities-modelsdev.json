@@ -1404,7 +1404,7 @@
  "~deepseek/deepseek-v4-flash-latest": {
   "ai-gateway.kilo.ai": "text>text",
   "api.arcee.ai": "text>text",
-  "api.edenai.run": "text>text",
+  "api.edenai.run": "image,text>text",
   "nano-gpt.com": "image,text>text",
   "openrouter.ai": "text>text"
  },
@@ -1453,7 +1453,7 @@
  },
  "~moonshotai/kimi-latest": {
   "ai-gateway.kilo.ai": "image,text,video>text",
-  "api.edenai.run": "image,text,video>text",
+  "api.edenai.run": "image,text>text",
   "api.fireworks.ai": "image,text>text",
   "openrouter.ai": "image,text,video>text"
  },

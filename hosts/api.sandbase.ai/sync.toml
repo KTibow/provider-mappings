@@ -317,10 +317,6 @@ pin = "pinned"
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
-["openai/gpt-4.1-nano"]
-model = "openai/gpt-4.1-nano"
-pin = "pinned"
-
 ["openai/gpt-4o"]
 model = "openai/gpt-4o"
 pin = "pinned"
@@ -329,16 +325,12 @@ pin = "pinned"
 model = "openai/gpt-4o-mini"
 pin = "pinned"
 
-["openai/gpt-5"]
-model = "openai/gpt-5"
+["openai/gpt-5.1"]
+model = "openai/gpt-5.1"
 pin = "pinned"
 
-["openai/gpt-5-mini"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
-["openai/gpt-5.3-codex"]
-model = "openai/gpt-5.3-codex"
+["openai/gpt-5.2"]
+model = "openai/gpt-5.2"
 pin = "pinned"
 
 ["openai/gpt-5.4"]
@@ -351,10 +343,6 @@ pin = "pinned"
 
 ["openai/gpt-5.5"]
 model = "openai/gpt-5.5"
-pin = "pinned"
-
-["openai/gpt-5.5-pro"]
-model = "openai/gpt-5.5-pro"
 pin = "pinned"
 
 ["openai/gpt-5.6-luna"]

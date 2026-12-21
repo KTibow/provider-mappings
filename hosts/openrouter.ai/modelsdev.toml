@@ -1267,6 +1267,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
+["thinkingmachines/inkling-2-small:tee"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["thinkingmachines/inkling-small"]
 model = "thinkingmachines/inkling-small"
 pin = "pinned"
@@ -1395,6 +1399,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 free = true
+
+["z-ai/glm-5.3:tee"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
 
 ["z-ai/glm-5.4"]
 model = "z-ai/glm-5.4"

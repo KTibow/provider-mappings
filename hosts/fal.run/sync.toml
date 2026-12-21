@@ -905,6 +905,11 @@ model = "tbc/mischief-1"
 pin = "pinned"
 operation = "image-to-video"
 
+["tbc/mischief/mischief-1/image-to-video"]
+model = "tbc/mischief-1"
+pin = "pinned"
+operation = "image-to-video"
+
 ["wan/v2.6/image-to-video"]
 model = "alibaba/wan-2.6"
 pin = "pinned"

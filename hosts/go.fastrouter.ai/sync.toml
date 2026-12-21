@@ -19,6 +19,10 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["amazon/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -311,16 +315,16 @@ pin = "pinned"
 model = "google/gemini-embedding-001"
 pin = "pinned"
 
+["google/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["google/gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
 ["google/gemini-nano-banana-3"]
 model = "google/gemini-nano-banana-3"
-pin = "pinned"
-
-["google/gemini-omni-1.1-flash"]
-model = "google/gemini-omni-1.1-flash"
 pin = "pinned"
 
 ["google/gemini-omni-1.2-flash"]
@@ -347,28 +351,20 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["google/lyria-3-clip-preview"]
+model = "google/lyria-3-clip-preview"
+pin = "pinned"
+
+["google/lyria-4"]
+model = "google/lyria-4"
+pin = "pinned"
+
 ["google/veo3"]
 model = "google/veo-3"
 pin = "pinned"
 
 ["google/veo3-fast"]
 model = "google/veo-3-fast"
-pin = "pinned"
-
-["ibm/granite-4.2-8b"]
-model = "ibm-granite/granite-4.2-8b"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash-vl"]
-model = "inclusionai/ling-3.0-flash-vl"
-pin = "pinned"
-
-["inclusionai/ling-3.1-flash"]
-model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
 ["kling-ai/kling-v4"]
@@ -389,6 +385,14 @@ pin = "pinned"
 
 ["meta/muse-ember-1.0"]
 model = "meta/muse-ember"
+pin = "pinned"
+
+["meta/muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
+["meta/muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["meta/muse-glimmer-30b"]
@@ -471,6 +475,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["morph/reflex"]
+model = "morph/reflex"
+pin = "pinned"
+
 ["nace-ai/drex-max-v2"]
 model = "nace-ai/drex-max-v2"
 pin = "pinned"
@@ -487,20 +495,12 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
-["nvidia/nemotron-content-safety-3.5"]
-model = "nvidia/nemotron-3.5-content-safety"
-pin = "pinned"
-
 ["openai/gpt-3.5-turbo-16k"]
 model = "openai/gpt-3.5-turbo-16k"
 pin = "pinned"
 
 ["openai/gpt-4"]
 model = "openai/gpt-4"
-pin = "pinned"
-
-["openai/gpt-4-turbo"]
-model = "openai/gpt-4-turbo"
 pin = "pinned"
 
 ["openai/gpt-4.1"]
@@ -517,10 +517,6 @@ pin = "pinned"
 
 ["openai/gpt-4o"]
 model = "openai/gpt-4o"
-pin = "pinned"
-
-["openai/gpt-4o-2024-05-13"]
-model = "openai/gpt-4o-2024-05-13"
 pin = "pinned"
 
 ["openai/gpt-4o-2024-08-06"]
@@ -635,18 +631,6 @@ pin = "pinned"
 model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
-["openai/gpt-image-1"]
-model = "openai/gpt-image-1"
-pin = "pinned"
-
-["openai/gpt-image-1-mini"]
-model = "openai/gpt-image-1-mini"
-pin = "pinned"
-
-["openai/gpt-image-1.5"]
-model = "openai/gpt-image-1.5"
-pin = "pinned"
-
 ["openai/gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -689,24 +673,12 @@ free = true
 model = "openai/gpt-transcribe"
 pin = "pinned"
 
-["openai/o3"]
-model = "openai/o3"
-pin = "pinned"
-
 ["openai/o3-mini"]
 model = "openai/o3-mini"
 pin = "pinned"
 
 ["openai/o4-mini"]
 model = "openai/o4-mini"
-pin = "pinned"
-
-["openai/sora-2"]
-model = "openai/sora-2"
-pin = "pinned"
-
-["openai/sora-2-pro"]
-model = "openai/sora-2-pro"
 pin = "pinned"
 
 ["openai/text-embedding-3-large"]
@@ -861,10 +833,6 @@ pin = "pinned"
 model = "runway/gen-4-turbo"
 pin = "pinned"
 
-["sao10k/l3.1-70b-euryale-v2.2"]
-model = "sao10k/l3.1-euryale-70b"
-pin = "pinned"
-
 ["sentence-transformers/all-minilm-l6-v2"]
 model = "sentence-transformers/all-minilm-l6-v2"
 pin = "pinned"
@@ -875,10 +843,6 @@ pin = "pinned"
 
 ["tencent/hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["tencent/hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["thinkingmachines/inkling"]
@@ -925,10 +889,6 @@ pin = "pinned"
 model = "x-ai/grok-imagine-image-2.0"
 pin = "pinned"
 
-["x-ai/grok-imagine-image-quality"]
-model = "x-ai/grok-imagine-image-quality"
-pin = "pinned"
-
 ["x-ai/grok-imagine-video"]
 model = "x-ai/grok-imagine-video"
 pin = "pinned"
@@ -951,10 +911,6 @@ pin = "pinned"
 
 ["z-ai/glm-4.7"]
 model = "z-ai/glm-4.7"
-pin = "pinned"
-
-["z-ai/glm-5"]
-model = "z-ai/glm-5"
 pin = "pinned"
 
 ["z-ai/glm-5.1"]

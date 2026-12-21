@@ -572,33 +572,6 @@
    "output": 0.5
   }
  },
- "anthropic/claude-mythos-5": {
-  "cheapest": {
-   "cache_read": 1,
-   "host": "api.anthropic.com",
-   "id": "claude-mythos-5",
-   "input": 10,
-   "output": 50
-  }
- },
- "anthropic/claude-mythos-5.1": {
-  "cheapest": {
-   "cache_read": 0.25,
-   "host": "api.anthropic.com",
-   "id": "claude-mythos-5-1",
-   "input": 10,
-   "output": 50
-  }
- },
- "anthropic/claude-mythos-5.2": {
-  "cheapest": {
-   "cache_read": 0.2,
-   "host": "api.anthropic.com",
-   "id": "claude-mythos-5-2",
-   "input": 8,
-   "output": 40
-  }
- },
  "anthropic/claude-opus-4-0": {
   "cheapest": {
    "cache_read": 1.3,
@@ -4088,8 +4061,8 @@
   "cheapest": {
    "host": "api.saygm.com",
    "id": "gpt-5.5-pro",
-   "input": 15.45,
-   "output": 92.7
+   "input": 25.956,
+   "output": 155.736
   },
   "official": {
    "host": "api.openai.com",
@@ -5821,11 +5794,11 @@
  },
  "subquadratic/subq-savant-1.4": {
   "cheapest": {
-   "cache_read": 0.01,
-   "host": "api.subq.ai",
-   "id": "subq-savant-1.4",
-   "input": 0.1,
-   "output": 0.5
+   "cache_read": 0.005,
+   "host": "ai-gateway.kilo.ai",
+   "id": "subquadratic/subq-savant-1.4",
+   "input": 0.05,
+   "output": 0.25
   }
  },
  "substrate-ai/orion-plus-27.1": {
@@ -5948,11 +5921,11 @@
  },
  "tencent/hy4-flash": {
   "cheapest": {
-   "cache_read": 0.0012,
-   "host": "api.featherless.ai",
+   "cache_read": 0.0015,
+   "host": "router.huggingface.co",
    "id": "tencent/Hy4-flash",
-   "input": 0.0234,
-   "output": 0.0861
+   "input": 0.035,
+   "output": 0.1405
   }
  },
  "tencent/hy4-preview": {
@@ -6034,9 +6007,8 @@
  "thinkingmachines/inkling-2-small": {
   "cheapest": {
    "cache_read": 0.03,
-   "cache_write": 0.15,
-   "host": "api.pinference.ai",
-   "id": "thinkingmachines/inkling-2-small",
+   "host": "api.llmgateway.io",
+   "id": "inkling-2-small",
    "input": 0.15,
    "output": 0.5
   },
