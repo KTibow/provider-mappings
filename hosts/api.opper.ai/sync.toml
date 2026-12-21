@@ -241,6 +241,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -251,6 +255,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["arcee/deepseek/deepseek-v4.1-flash-1017"]
@@ -1024,6 +1032,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["claude-sonnet-4-5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -1038,6 +1050,10 @@ pin = "pinned"
 
 ["claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["clef"]
@@ -5084,6 +5100,14 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
+["subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
+pin = "pinned"
+
+["subq/subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
+pin = "pinned"
+
 ["tencent-video:sg/kling-3.0-4k"]
 model = "kwaivgi/kling-v3.0-4k"
 pin = "pinned"
@@ -5326,6 +5350,20 @@ pin = "pinned"
 model = "google/veo-3.1"
 pin = "pinned"
 
+["verda/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "mxfp4"
+
+["verda/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["verda/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+quant = "mxfp4"
+
 ["vertexai-enterprise/claude-haiku-5-5"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
@@ -5452,6 +5490,14 @@ pin = "pinned"
 
 ["vertexai/claude-sonnet-5-5-eu"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["vertexai/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
+["vertexai/claude-sonnet-5-6-eu"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["vertexai/claude-sonnet-5-eu"]

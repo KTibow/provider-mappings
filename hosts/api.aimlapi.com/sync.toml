@@ -382,8 +382,16 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-opus-5.5"]
 model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
 pin = "pinned"
 
 ["anthropic/claude-opus-latest"]
@@ -414,8 +422,16 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["anthropic/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["anthropic/claude-sonnet-latest"]
@@ -962,10 +978,6 @@ pin = "pinned"
 
 ["luma/uni-1-max"]
 model = "luma/uni-1-max"
-pin = "pinned"
-
-["meituan/longcat-2.0"]
-model = "meituan/longcat-2.0"
 pin = "pinned"
 
 ["meta/muse-ember"]
@@ -1606,6 +1618,10 @@ model = "thinkingmachines/inkling"
 pin = "pinned"
 
 ["thinkingmachines/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
+["thinkingmachines/inkling-2-small-tee"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 

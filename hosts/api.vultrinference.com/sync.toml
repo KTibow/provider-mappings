@@ -77,6 +77,11 @@ model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 quant = "nvfp4"
 
+["muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+quant = "fp8"
+
 ["nemotron-3.5-content-safety"]
 model = "nvidia/nemotron-3.5-content-safety"
 pin = "pinned"

@@ -5,3 +5,7 @@
 ["tbc/mischief-1"]
 model = "tbc/mischief-1"
 pin = "pinned"
+
+["tbc/mischief-2"]
+model = "tbc/mischief-2"
+pin = "pinned"

@@ -107,6 +107,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4.5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -125,6 +129,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5.5:thinking"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["astorias/kimi-k3.1-pro-uncensored"]
@@ -839,10 +847,6 @@ pin = "pinned"
 model = "openai/gpt-5.4-nano"
 pin = "pinned"
 
-["openai/gpt-5.4-pro"]
-model = "openai/gpt-5.4-pro"
-pin = "pinned"
-
 ["openai/gpt-5.5"]
 model = "openai/gpt-5.5"
 pin = "pinned"
@@ -919,6 +923,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
 mode = "pro"
+
+["openai/gpt-6.2-cyber"]
+model = "openai/gpt-6.2-cyber"
+pin = "pinned"
 
 ["openai/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
@@ -1223,6 +1231,10 @@ pin = "pinned"
 
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["subquadratic/subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
 pin = "pinned"
 
 ["tee/deepseek-v4.1-flash-1017"]

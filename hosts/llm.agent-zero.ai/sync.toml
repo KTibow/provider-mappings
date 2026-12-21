@@ -71,6 +71,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["claude-opus-5-fast"]
 model = "anthropic/claude-opus-5-fast"
 pin = "pinned"
@@ -85,6 +89,10 @@ pin = "pinned"
 
 ["claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["deepseek-v3.2"]

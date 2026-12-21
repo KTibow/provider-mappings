@@ -86,8 +86,28 @@ pin = "pinned"
 model = "google/gemini-3.5-flash-lite"
 pin = "pinned"
 
+["google/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
+["google/gemini-4-hydrogen"]
+model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["google/gemini-4-neon"]
+model = "google/gemini-4-neon"
+pin = "pinned"
+
 ["google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["meta/muse-ember-1.0"]
+model = "meta/muse-ember"
+pin = "pinned"
+
+["meta/muse-spark-1.2"]
+model = "meta/muse-spark-1.2"
 pin = "pinned"
 
 ["minimax/minimax-m2.7"]
@@ -98,8 +118,16 @@ pin = "pinned"
 model = "minimax/minimax-m2.7-highspeed"
 pin = "pinned"
 
+["minimax/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
 ["moonshotai/kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
+pin = "pinned"
+
+["moonshotai/kimi-k3"]
+model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["moonshotai/kimi-k3.1-pro"]
@@ -186,6 +214,18 @@ pin = "pinned"
 model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
+["openai/gpt-6.2-astra"]
+model = "openai/gpt-6.2-astra"
+pin = "pinned"
+
+["openai/gpt-6.2-sol"]
+model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["openai/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
 ["openai/gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -198,6 +238,10 @@ pin = "pinned"
 model = "openai/gpt-oss-20b"
 pin = "pinned"
 
+["qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["sarvam/sarvam-105b"]
 model = "sarvam/sarvam-105b"
 pin = "pinned"
@@ -208,6 +252,10 @@ pin = "pinned"
 
 ["x-ai/grok-4.3"]
 model = "x-ai/grok-4.3"
+pin = "pinned"
+
+["x-ai/grok-4.5"]
+model = "x-ai/grok-4.5"
 pin = "pinned"
 
 ["x-ai/grok-4.6"]

@@ -74,6 +74,7 @@
   "router-api.0g.ai": "text>image"
  },
  "amazon/ergo-1.0-uncensored": {
+  "api.impossibl.com": "text>text",
   "api.llmgateway.io": "text>text",
   "api.uncensored.com": "text>text"
  },
@@ -132,6 +133,7 @@
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
   "api.aile.sh": "image,text>text",
+  "api.entrim.ai": "file,image,text>text",
   "api.trustedrouter.com": "image,text>text",
   "api.uberllm.dev": "image,text>text",
   "api.venice.ai": "image,text>text",
@@ -140,6 +142,7 @@
   "router-api.0g.ai": "image,text>text"
  },
  "deepseek/deepseek-v4.1-flash-1214-uncensored": {
+  "api.entrim.ai": "file,image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.llmgateway.io": "image,text>text",
   "api.trustedrouter.com": "image,text>text",
@@ -437,7 +440,7 @@
   "api.trustedrouter.com": "image,text>text",
   "api.uberllm.dev": "text>text",
   "api.venice.ai": "image,text>text",
-  "cloud-api.near.ai": "text>text",
+  "cloud-api.near.ai": "image,text>text",
   "inference.phala.com": "image,text,video>text",
   "kenari.id": "file,text>text"
  },
@@ -709,6 +712,7 @@
  "z-ai/glm-5.3-flash-uncensored": {
   "api.abliteratedllm.dev": "image,text>text",
   "api.aile.sh": "image,text>text",
+  "api.entrim.ai": "file,image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.koscompute.com": "text>text",
   "api.opper.ai": "image,text>text",
@@ -720,6 +724,7 @@
   "llm.chutes.ai": "text>text"
  },
  "z-ai/glm-5.3-uncensored": {
+  "api.entrim.ai": "file,text>text",
   "api.impossibl.com": "text>text",
   "api.uberllm.dev": "text>text",
   "go.fastrouter.ai": "text>text",

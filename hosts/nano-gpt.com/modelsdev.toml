@@ -158,6 +158,10 @@ pin = "pinned"
 model = "aleph-alpha/kolibri-1"
 pin = "pinned"
 
+["alibaba/qwen-audio-3.1-understanding"]
+model = "alibaba/qwen-audio-3.1-understanding"
+pin = "pinned"
+
 ["alibaba/qwen-flash"]
 model = "alibaba/qwen-flash"
 pin = "pinned"

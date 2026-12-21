@@ -6,39 +6,49 @@
 ["Qwen/Qwen3-Embedding-8B"]
 model = "qwen/qwen3-embedding-8b"
 pin = "pinned"
+quant = "bf16"
 
 ["Qwen/Qwen3.8-27B"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
+quant = "fp8"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
+quant = "fp8"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
+quant = "fp8"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+quant = "fp8"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash-1214-Uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
+quant = "fp8"
 
 ["zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
+quant = "nvfp4"
 
 ["zai-org/GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
+quant = "nvfp4"
 
 ["zai-org/GLM-5.3-Flash-Uncensored"]
 model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
+quant = "nvfp4"
 
 ["zai-org/GLM-5.3-Uncensored"]
 model = "z-ai/glm-5.3-uncensored"
 pin = "pinned"
+quant = "nvfp4"

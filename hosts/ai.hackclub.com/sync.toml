@@ -119,6 +119,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4.5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -133,6 +137,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["baai/bge-base-en-v1.5"]
@@ -973,6 +981,10 @@ model = "openai/gpt-6.2-astra"
 pin = "pinned"
 mode = "pro"
 
+["openai/gpt-6.2-cyber"]
+model = "openai/gpt-6.2-cyber"
+pin = "pinned"
+
 ["openai/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
@@ -1344,6 +1356,10 @@ pin = "pinned"
 
 ["stepfun/step-5"]
 model = "stepfun/step-5"
+pin = "pinned"
+
+["subquadratic/subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
 pin = "pinned"
 
 ["tencent/hy-mt2-1.8b"]

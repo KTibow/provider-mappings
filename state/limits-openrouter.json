@@ -22,9 +22,11 @@
   "claude-opus-4-8": {"context":1000000,"max_output":128000},
   "claude-opus-5": {"context":1000000,"max_output":128000},
   "claude-opus-5-5": {"context":1000000,"max_output":128000},
+  "claude-opus-5-6": {"context":1000000,"max_output":128000},
   "claude-sonnet-4-6": {"context":1000000,"max_output":128000},
   "claude-sonnet-5": {"context":1000000,"max_output":128000},
   "claude-sonnet-5-5": {"context":1000000,"max_output":128000},
+  "claude-sonnet-5-6": {"context":1000000,"max_output":128000},
   "deepseek-ai/deepseek-v4.1-flash-1017-maas": {"context":1048576,"max_output":1048576},
   "deepseek-ai/deepseek-v4.1-flash-maas": {"context":1048576,"max_output":1048576},
   "gemini-2.5-flash-image": {"context":32768,"max_output":8192},
@@ -107,9 +109,11 @@
   "claude-opus-4-8": {"context":1000000,"max_output":128000},
   "claude-opus-5": {"context":1000000,"max_output":128000},
   "claude-opus-5-5": {"context":1000000,"max_output":128000},
+  "claude-opus-5-6": {"context":1000000,"max_output":128000},
   "claude-sonnet-4-6": {"context":1000000,"max_output":128000},
   "claude-sonnet-5": {"context":1000000,"max_output":128000},
-  "claude-sonnet-5-5": {"context":1000000,"max_output":128000}
+  "claude-sonnet-5-5": {"context":1000000,"max_output":128000},
+  "claude-sonnet-5-6": {"context":1000000,"max_output":128000}
  },
  "api.baiduqianfan.ai": {
   "deepseek-v3.2-intl": {"context":131072,"max_output":65536},
@@ -219,8 +223,11 @@
   "mistral-large-4-0": {"context":524288,"max_output":262144},
   "mistral-medium-3-5": {"context":262144},
   "mistral-small-2603": {"context":262144},
+  "voxtral-mini-transcribe-3-1": {"context":65536},
   "voxtral-mini-tts-2603": {"context":4096},
   "voxtral-mini-tts-3-0": {"context":4096},
+  "voxtral-mini-tts-3-1": {"context":4096},
+  "voxtral-small-transcribe-3-1": {"context":65536},
   "zai-glm-5-3": {"context":1048576,"max_output":131072}
  },
  "api.featherless.ai": {
@@ -317,7 +324,6 @@
   "meta-llama/Llama-3.3-70B-Instruct": {"context":128000,"max_output":128000},
   "moonshotai/Kimi-K2.6": {"context":262144,"max_output":262144},
   "moonshotai/Kimi-K2.7-Code": {"context":262144,"max_output":262144},
-  "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": {"context":262144,"max_output":262144},
   "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B": {"context":262144,"max_output":262144},
   "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B": {"context":1048576,"max_output":1048576},
   "openai/gpt-oss-120b": {"context":131072,"max_output":131072},
@@ -372,9 +378,12 @@
   "mistral-small-2603": {"context":262144,"max_output":262144},
   "voxtral-mini-2602": {"context":16384},
   "voxtral-mini-transcribe-3-0": {"context":65536},
+  "voxtral-mini-transcribe-3-1": {"context":65536},
   "voxtral-mini-tts-2603": {"context":4096},
   "voxtral-mini-tts-3-0": {"context":4096},
+  "voxtral-mini-tts-3-1": {"context":4096},
   "voxtral-small-transcribe-3-0": {"context":65536},
+  "voxtral-small-transcribe-3-1": {"context":65536},
   "zai-glm-5-3": {"context":1048576,"max_output":131072}
  },
  "api.moonshot.ai": {
@@ -425,6 +434,7 @@
   "gpt-6.1-sol": {"context":1050000,"max_output":128000},
   "gpt-6.1-terra": {"context":1050000,"max_output":128000},
   "gpt-6.2-astra": {"context":1050000,"max_output":128000},
+  "gpt-6.2-cyber": {"context":1050000,"max_output":128000},
   "gpt-6.2-sol": {"context":1050000,"max_output":128000},
   "gpt-6.3-astra": {"context":1050000,"max_output":128000},
   "gpt-audio-2025-08-28": {"context":128000,"max_output":16384},
@@ -609,6 +619,9 @@
   "step-3.7-flash": {"context":256000,"max_output":256000},
   "step-5": {"context":1000000,"max_output":64000}
  },
+ "api.subq.ai": {
+  "subq-savant-1.5": {"context":4194304,"max_output":32768}
+ },
  "api.together.xyz": {
   "MiniMaxAI/MiniMax-M3.1-Flash": {"context":1048576},
   "Qwen/Qwen3.5-9B": {"context":262144},
@@ -655,6 +668,7 @@
   "reflection/beam": {"context":1048576,"max_output":131072},
   "thinkingmachines/Inkling-2-Small": {"context":1048576},
   "zai-org/GLM-5.2": {"context":1048576},
+  "zai-org/GLM-5.3": {"context":1048576},
   "zai-org/GLM-5.3-Flash": {"context":1048576}
  },
  "api.tryjuice.ai": {
@@ -676,7 +690,10 @@
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576}
  },
  "api.us.mistral.ai": {
-  "mistral-small-2603": {"context":262144}
+  "mistral-small-2603": {"context":262144},
+  "voxtral-mini-transcribe-3-1": {"context":65536},
+  "voxtral-mini-tts-3-1": {"context":4096},
+  "voxtral-small-transcribe-3-1": {"context":65536}
  },
  "api.venice.ai": {
   "deepseek-v4-1-flash-1017": {"context":1000000,"max_output":262144},
@@ -718,14 +735,17 @@
   "claude-opus-4-8": {"context":1000000,"max_output":128000},
   "claude-opus-5": {"context":1000000,"max_output":128000},
   "claude-opus-5-5": {"context":1000000,"max_output":128000},
+  "claude-opus-5-6": {"context":1000000,"max_output":128000},
   "claude-sonnet-4-6": {"context":1000000,"max_output":128000},
   "claude-sonnet-5": {"context":1000000,"max_output":128000},
-  "claude-sonnet-5-5": {"context":1000000,"max_output":128000}
+  "claude-sonnet-5-5": {"context":1000000,"max_output":128000},
+  "claude-sonnet-5-6": {"context":1000000,"max_output":128000}
  },
  "bedrock-runtime.{region}.amazonaws.com": {
   "amazon.rerank-v1:0": {"context":512},
   "amazon.titan-embed-image-v1": {"context":128},
   "amazon.titan-embed-text-v1": {"context":8192},
+  "amazon.titan-embed-text-v2:0": {"context":8192},
   "cohere.embed-english-v3": {"context":512},
   "cohere.embed-multilingual-v3": {"context":512},
   "cohere.rerank-v3-5:0": {"context":4096},
@@ -760,10 +780,12 @@
   "global.anthropic.claude-opus-4-8": {"context":1000000,"max_output":128000},
   "global.anthropic.claude-opus-5": {"context":1000000,"max_output":128000},
   "global.anthropic.claude-opus-5-5": {"context":1000000,"max_output":128000},
+  "global.anthropic.claude-opus-5-6": {"context":1000000,"max_output":128000},
   "global.anthropic.claude-sonnet-4-5-20250929-v1:0": {"context":1000000,"max_output":64000},
   "global.anthropic.claude-sonnet-4-6": {"context":1000000,"max_output":128000},
   "global.anthropic.claude-sonnet-5": {"context":1000000,"max_output":128000},
   "global.anthropic.claude-sonnet-5-5": {"context":1000000,"max_output":128000},
+  "global.anthropic.claude-sonnet-5-6": {"context":1000000,"max_output":128000},
   "global.moonshotai.kimi-k3": {"context":1048576,"max_output":128000},
   "global.moonshotai.kimi-k3.1": {"context":1048576,"max_output":128000},
   "global.openai.gpt-5.6-luna": {"context":1050000,"max_output":128000},
@@ -813,6 +835,7 @@
   "us.anthropic.claude-sonnet-4-6": {"context":1000000,"max_output":128000},
   "us.anthropic.claude-sonnet-5": {"context":1000000,"max_output":128000},
   "us.anthropic.claude-sonnet-5-5": {"context":1000000,"max_output":128000},
+  "us.anthropic.claude-sonnet-5-6": {"context":1000000,"max_output":128000},
   "us.meta.llama3-1-70b-instruct-v1:0": {"context":131072,"max_output":8192},
   "us.meta.llama3-1-8b-instruct-v1:0": {"context":131072,"max_output":8192},
   "us.meta.llama3-3-70b-instruct-v1:0": {"context":131072,"max_output":8192},
@@ -921,7 +944,7 @@
   "deepseek-v4.1-flash": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1017": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1214": {"context":1048576},
-  "glm-5.2": {"context":262144,"max_output":262144},
+  "glm-5.2": {"context":1048576,"max_output":262144},
   "glm-5.3": {"context":1048576,"max_output":1048576},
   "glm-5.3-flash": {"context":1048576,"max_output":1048576},
   "inkling-2-small": {"context":1048576,"max_output":131072},
@@ -934,16 +957,10 @@
   "reflection-beam": {"context":1048576,"max_output":1048576}
  },
  "inference.makora.com": {
-  "Qwen/Qwen4-35B-A3B": {"context":1048576,"max_output":262144},
-  "XiaomiMiMo/MiMo-V2.6-Flash-RL": {"context":1048576,"max_output":131072},
-  "deepseek-ai/DeepSeek-V4.1-Flash": {"context":1048576,"max_output":943718},
-  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":943718},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":943718},
   "google/gemma-4-26B-A4B": {"context":262144,"max_output":128000},
-  "google/gemma-4-31B-it": {"context":262144,"max_output":128000},
   "moonshotai/Kimi-K3": {"context":1048576,"max_output":1048576},
   "moonshotai/Kimi-K3.1-Pro": {"context":1048576},
-  "zai-org/GLM-5.3": {"context":1048576,"max_output":128000},
   "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":131072}
  },
  "inference.pearlresearch.ai": {
@@ -967,6 +984,9 @@
   "thinkingmachines/Inkling-2-Mini-TEE": {"context":262144,"max_output":65536},
   "zai-org/GLM-5.1-TEE": {"context":202752,"max_output":65535}
  },
+ "llms.krea.ai": {
+  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":393216}
+ },
  "maas-api.computrix.ai": {
   "ling-3.0-flash": {"context":262144,"max_output":32768},
   "ling-3.1-flash": {"context":1048576,"max_output":262144}
@@ -979,6 +999,7 @@
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":1048576},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":1048576},
   "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
+  "relace-apply-3": {"context":256000,"max_output":128000},
   "relace-search": {"context":256000,"max_output":128000},
   "z-ai/glm-5.3": {"context":1048576,"max_output":131072}
  },
@@ -1082,6 +1103,7 @@
   "nvidia/Nemotron-3.5-Rerank-8B-BF16": {"context":32768},
   "openai/gpt-oss-120b": {"context":131072,"max_output":131072},
   "openai/gpt-oss-20b": {"context":131072,"max_output":131072},
+  "sentence-transformers/all-mpnet-base-v2": {"context":512},
   "sentence-transformers/paraphrase-MiniLM-L6-v2": {"context":512},
   "tencent/Hy4": {"context":1048576,"max_output":131072},
   "tencent/Hy4-flash": {"context":1048576,"max_output":131072},
@@ -1107,6 +1129,8 @@
  "us.api.morphllm.com": {
   "morph-dsv41flash-1214": {"context":1048576,"max_output":1048576},
   "morph-ergo": {"context":1048576,"max_output":131072},
+  "morph-glm52-744b": {"context":1048576,"max_output":1048576},
+  "morph-glm53-744b": {"context":1048576,"max_output":1048576},
   "morph-kimik31": {"context":1048576,"max_output":1048576},
   "morph-qwen4-35b-a3b": {"context":1048576,"max_output":131072},
   "morph-v3-fast": {"context":262144,"max_output":131072},
@@ -1117,6 +1141,8 @@
  "us.api.particle.ai": {
   "deepseek-ai/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":1048576},
   "deepseek-ai/deepseek-v41-flash-1017": {"context":1048576,"max_output":1048576},
+  "moonshotai/kimi-k3": {"context":1048576,"max_output":1048576},
+  "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
   "particle-ai/particle-1": {"context":1048576,"max_output":1048576},
   "z-ai/glm-5.3-flash": {"context":1048576,"max_output":1048576}
  },
@@ -1253,9 +1279,11 @@
   "claude-opus-4-8": {"context":1000000,"max_output":128000},
   "claude-opus-5": {"context":1000000,"max_output":128000},
   "claude-opus-5-5": {"context":1000000,"max_output":128000},
+  "claude-opus-5-6": {"context":1000000,"max_output":128000},
   "claude-sonnet-4-6": {"context":1000000,"max_output":128000},
   "claude-sonnet-5": {"context":1000000,"max_output":128000},
   "claude-sonnet-5-5": {"context":1000000,"max_output":128000},
+  "claude-sonnet-5-6": {"context":1000000,"max_output":128000},
   "gpt-4.1": {"context":1047576},
   "gpt-4.1-mini": {"context":1047576},
   "gpt-4.1-nano": {"context":1047576},
@@ -1280,6 +1308,7 @@
   "claude-opus-5-5": {"context":1000000,"max_output":128000},
   "claude-sonnet-5": {"context":1000000,"max_output":128000},
   "claude-sonnet-5-5": {"context":1000000,"max_output":128000},
+  "claude-sonnet-5-6": {"context":1000000,"max_output":128000},
   "decision-1": {"context":32768},
   "decision-1.1": {"context":32768},
   "gpt-5.4": {"context":1050000,"max_output":128000},

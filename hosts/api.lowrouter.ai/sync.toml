@@ -75,6 +75,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/anthropic/claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -85,6 +89,10 @@ pin = "pinned"
 
 ["anthropic/anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["arkane/amazon-fmr/ergo"]
@@ -191,6 +199,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["auto/anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["auto/anthropic/claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -201,6 +213,10 @@ pin = "pinned"
 
 ["auto/anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["auto/anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["auto/baai/bge-base-en-v1.5"]

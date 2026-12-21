@@ -101,6 +101,14 @@
    "output": 0
   }
  ],
+ "amazon/titan-embed-text-v2": [
+  {
+   "host": "bedrock-runtime.{region}.amazonaws.com",
+   "id": "amazon.titan-embed-text-v2:0",
+   "input": 0.02,
+   "output": 0
+  }
+ ],
  "anthropic/claude-fable-5": [
   {
    "cache_read": 1,
@@ -397,6 +405,29 @@
    "output": 20
   }
  ],
+ "anthropic/claude-opus-5.6": [
+  {
+   "cache_read": 0.2,
+   "host": "api.anthropic.com",
+   "id": "claude-opus-5-6",
+   "input": 4,
+   "output": 20
+  },
+  {
+   "cache_read": 0.2,
+   "host": "aws-external-anthropic.us-east-1.api.aws",
+   "id": "claude-opus-5-6",
+   "input": 4,
+   "output": 20
+  },
+  {
+   "cache_read": 0.2,
+   "host": "bedrock-runtime.{region}.amazonaws.com",
+   "id": "global.anthropic.claude-opus-5-6",
+   "input": 4,
+   "output": 20
+  }
+ ],
  "anthropic/claude-sonnet-4.5": [
   {
    "cache_read": 0.3,
@@ -457,6 +488,29 @@
    "cache_read": 0.1,
    "host": "bedrock-runtime.{region}.amazonaws.com",
    "id": "global.anthropic.claude-sonnet-5-5",
+   "input": 2,
+   "output": 10
+  }
+ ],
+ "anthropic/claude-sonnet-5.6": [
+  {
+   "cache_read": 0.1,
+   "host": "api.anthropic.com",
+   "id": "claude-sonnet-5-6",
+   "input": 2,
+   "output": 10
+  },
+  {
+   "cache_read": 0.1,
+   "host": "aws-external-anthropic.us-east-1.api.aws",
+   "id": "claude-sonnet-5-6",
+   "input": 2,
+   "output": 10
+  },
+  {
+   "cache_read": 0.1,
+   "host": "bedrock-runtime.{region}.amazonaws.com",
+   "id": "global.anthropic.claude-sonnet-5-6",
    "input": 2,
    "output": 10
   }
@@ -756,20 +810,20 @@
  ],
  "deepseek/deepseek-v4-pro": [
   {
-   "cache_read": 0.2,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4-Pro",
-   "input": 0.8882,
-   "output": 1.5082
+   "cache_read": 0.0608,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4-pro",
+   "input": 0.7335,
+   "output": 1.4669
   }
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.3,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-   "input": 0.55,
-   "output": 2
+   "cache_read": 0.0175,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4-pro-0813-intl",
+   "input": 0.5491,
+   "output": 1.6474
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
@@ -910,6 +964,14 @@
    "host": "api.fish.audio",
    "id": "s3-pro",
    "input": 15,
+   "output": 0
+  }
+ ],
+ "fish-audio/transcribe-1": [
+  {
+   "host": "api.fish.audio",
+   "id": "transcribe-1",
+   "input": 100,
    "output": 0
   }
  ],
@@ -1473,13 +1535,6 @@
  "meta/muse-glimmer-1.5": [
   {
    "cache_read": 0.04,
-   "host": "api.inworld.ai",
-   "id": "inworld/models/muse-glimmer-1.5",
-   "input": 0.3,
-   "output": 1.2
-  },
-  {
-   "cache_read": 0.04,
    "host": "us.api.deepinfra.com",
    "id": "meta-models/Muse-Glimmer-1.5-30B",
    "input": 0.3,
@@ -1707,11 +1762,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0098,
-   "host": "api.venice.ai",
-   "id": "minimax-m3-1-flash",
-   "input": 0.0975,
-   "output": 0.39
+   "cache_read": 0.0075,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3.1-Flash",
+   "input": 0.075,
+   "output": 0.3
   }
  ],
  "minimax/minimax-m4": [
@@ -2547,6 +2602,15 @@
    "output": 40
   }
  ],
+ "openai/gpt-6.2-cyber": [
+  {
+   "cache_read": 2,
+   "host": "api.openai.com",
+   "id": "gpt-6.2-cyber",
+   "input": 40,
+   "output": 200
+  }
+ ],
  "openai/gpt-6.2-sol": [
   {
    "cache_read": 0.1,
@@ -3308,6 +3372,14 @@
    "output": 0.2
   }
  ],
+ "relace/relace-apply-3": [
+  {
+   "host": "models.relace.ai",
+   "id": "relace-apply-3",
+   "input": 0.85,
+   "output": 1.25
+  }
+ ],
  "relace/relace-search": [
   {
    "host": "models.relace.ai",
@@ -3424,6 +3496,15 @@
    "id": "stepaudio-3-tts",
    "input": 14,
    "output": 0
+  }
+ ],
+ "subquadratic/subq-savant-1.5": [
+  {
+   "cache_read": 0.005,
+   "host": "api.subq.ai",
+   "id": "subq-savant-1.5",
+   "input": 0.05,
+   "output": 0.25
   }
  ],
  "tencent/hy-mt2-30b-a3b": [

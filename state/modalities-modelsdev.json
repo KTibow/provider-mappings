@@ -37,6 +37,10 @@
   "inference.hetzner.com": "text>text",
   "nano-gpt.com": "text>text"
  },
+ "alibaba/qwen-audio-3.1-understanding": {
+  "api.empiriolabs.ai": "audio,text>text",
+  "nano-gpt.com": "audio,text>text"
+ },
  "alibaba/qwen-flash": {
   "api-gateway.merge.dev": "text>text",
   "api.concentrate.ai": "file,text>text",
@@ -240,6 +244,12 @@
  "baidu/cobuddy": {
   "api.novita.ai": "text>text"
  },
+ "baidu/ernie-light-dt-1.0": {
+  "api.empiriolabs.ai": "text>text"
+ },
+ "baidu/unlimited-svg": {
+  "api.empiriolabs.ai": "image>text"
+ },
  "bytedance-seed/coze-2.2-turbo": {
   "ark.cn-beijing.volces.com": "audio,file,image,text,video>text"
  },
@@ -261,7 +271,7 @@
   "api-gateway.merge.dev": "image,text>text",
   "api.deepinfra.com": "image,text>text",
   "api.edenai.run": "image,text>text",
-  "api.empiriolabs.ai": "image,text,video>text",
+  "api.empiriolabs.ai": "file,image,text,video>text",
   "api.moneo.one": "text>text",
   "api.ofox.ai": "image,text,video>text",
   "api.qnaigc.com": "image,text,video>text",
@@ -274,7 +284,7 @@
   "aihubmix.com": "file,image,text,video>text",
   "api-gateway.merge.dev": "image,text>text",
   "api.deepinfra.com": "image,text>text",
-  "api.empiriolabs.ai": "image,text,video>text",
+  "api.empiriolabs.ai": "file,image,text,video>text",
   "api.ofox.ai": "image,text,video>text",
   "api.qnaigc.com": "image,text,video>text",
   "ark.ap-southeast.bytepluses.com": "image,text,video>text",
@@ -1016,7 +1026,7 @@
   "ai-gateway.vercel.sh": "audio,text>audio,text"
  },
  "openai/gpt-realtime-whisper": {
-  "ai-gateway.vercel.sh": "audio>text"
+  "ai-gateway.vercel.sh": "audio,text>text"
  },
  "openai/o1": {
   "ai-gateway.helicone.ai": "text>text",
@@ -1187,6 +1197,7 @@
   "api.trustedrouter.com": "text>text"
  },
  "stepfun/stepaudio-2.5-chat": {
+  "api.empiriolabs.ai": "audio,text>text",
   "api.stepfun.ai": "audio,text>text",
   "api.stepfun.com": "audio,text>text"
  },

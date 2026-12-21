@@ -22,6 +22,7 @@
       "deepseek/deepseek-v4.1-flash-1017-fast",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
       "deepseek/deepseek-v4.1-flash-1214-fast",
+      "deepseek/deepseek-v4.1-flash-1214-ultrafast",
       "deepseek/deepseek-v4.1-flash-fast",
       "google/gemini-4-neon-fast",
       "humansand/ampersand-v0.1",
@@ -63,6 +64,7 @@
       "quiverai/arrow-2-telos",
       "quiverai/arrow-2.5",
       "quiverai/arrow-2.5-telos",
+      "reflection/beam-contributor",
       "scaledown/scaledown-extract-1",
       "scaledown/scaledown-summarize-1",
       "stealth/glyph-cluster",
@@ -74,6 +76,7 @@
       "z-ai/glm-5.3-fast",
       "~deepseek/deepseek-flash-latest:tee",
       "~moonshotai/kimi-latest:tee",
+      "~moonshotai/kimi-pro-latest:tee",
       "~recursive/flint-latest:free",
       "~z-ai/glm-flash-latest:tee",
       "~z-ai/glm-latest:tee"
@@ -97,6 +100,7 @@
       "deepseek/deepseek-v4.1-flash-1017-fast",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
       "deepseek/deepseek-v4.1-flash-1214-fast",
+      "deepseek/deepseek-v4.1-flash-1214-ultrafast",
       "deepseek/deepseek-v4.1-flash-fast",
       "google/gemini-4-neon-fast",
       "humansand/ampersand-v0.1",
@@ -282,6 +286,9 @@
       "voxtral-small-latest",
       "~gemini-pro-latest"
     ],
+    "api.empiriolabs.ai": [
+      "glm-4-6v-flashx"
+    ],
     "api.fastino.ai": [
       "fastino/GLiNER-2.5-Decide",
       "fastino/gliguard-LLMGuardrails-300M",
@@ -412,6 +419,7 @@
       "minimax-m2.1-lightning",
       "minimax/minimax-m2.1-lightning",
       "moonshot/kimi-k3.1-pro-highspeed",
+      "prime-intellect/deepseek-v4.1-flash-latest",
       "qwen-plus-latest",
       "reka-ai/deepseek-v4.1-flash-latest",
       "runpod/kimi-k3.1-pro-highspeed",
@@ -871,7 +879,6 @@
       "TheDrummer/artemis-31b-v1.2",
       "abliteration-ai/abliterated-model-large-flash-v2",
       "aisingapore/qwen-sea-lion-v4-32b-it",
-      "alibaba/qwen-audio-3.1-understanding",
       "anthracite-org/magnum-v2-72b",
       "anthropic/claude-fable-latest",
       "anthropic/claude-haiku-latest",
@@ -927,7 +934,6 @@
       "huihui-ai/Qwen2.5-32B-Instruct-abliterated",
       "hyperresearch/ousia-1",
       "inflatebot/MN-12B-Mag-Mell-R1",
-      "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
       "lyber/ergo-abliterated",
       "meganova-ai/manta-flash-1.0",
       "meganova-ai/manta-mini-1.0",
@@ -1035,6 +1041,7 @@
       "openrouter/pareto-code",
       "~deepseek/deepseek-flash-latest:tee",
       "~moonshotai/kimi-latest:tee",
+      "~moonshotai/kimi-pro-latest:tee",
       "~z-ai/glm-flash-latest:tee",
       "~z-ai/glm-latest:tee"
     ],

@@ -76,6 +76,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -86,6 +90,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["azure/gpt-4.1"]
@@ -938,6 +946,22 @@ pin = "pinned"
 
 ["bedrock/claude-sonnet-5-5@us-west-2"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["bedrock/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
+["bedrock/claude-sonnet-5-6@us-east-1"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
+["bedrock/claude-sonnet-5-6@us-east-2"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
+["bedrock/claude-sonnet-5-6@us-west-2"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["bedrock/claude-sonnet-5@ap-south-1"]
@@ -2353,11 +2377,6 @@ model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 quant = "fp4"
 
-["tensorx/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-quant = "fp8"
-
 ["tensorx/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -2528,6 +2547,14 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["vertex/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
+["vertex/claude-opus-5-6@eu"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["vertex/claude-opus-5@eu"]
 model = "anthropic/claude-opus-5"
 pin = "pinned"
@@ -2562,6 +2589,14 @@ pin = "pinned"
 
 ["vertex/claude-sonnet-5-5@us"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["vertex/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
+["vertex/claude-sonnet-5-6@eu"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["vertex/claude-sonnet-5@eu"]

@@ -280,16 +280,8 @@ pin = "pinned"
 model = "meta/muse-wonder"
 pin = "pinned"
 
-["nano-banana-2"]
-model = "google/gemini-3.1-flash-image-preview"
-pin = "pinned"
-
 ["nano-banana-2-lite"]
 model = "google/gemini-3.1-flash-lite-image"
-pin = "pinned"
-
-["nano-banana-pro"]
-model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
 
 ["nemotron-3-5-lightning:free"]

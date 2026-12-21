@@ -159,6 +159,10 @@ pin = "pinned"
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
+["RadixArk/DaisyRose-27B"]
+model = "radixark/daisyrose-27b"
+pin = "pinned"
+
 ["RekaAI/reka-edge-2603"]
 model = "rekaai/reka-edge"
 pin = "pinned"

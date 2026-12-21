@@ -154,6 +154,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["global.anthropic.claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["global.anthropic.claude-sonnet-4-5-20250929-v1:0"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -168,6 +172,10 @@ pin = "pinned"
 
 ["global.anthropic.claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["global.anthropic.claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["global.moonshotai.kimi-k3"]
@@ -368,6 +376,10 @@ pin = "pinned"
 
 ["us.anthropic.claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["us.anthropic.claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["us.meta.llama3-1-70b-instruct-v1:0"]

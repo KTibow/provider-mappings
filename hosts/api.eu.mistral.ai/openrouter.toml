@@ -82,6 +82,10 @@ pin = "pinned"
 model = "mistralai/voxtral-mini-transcribe-3-0"
 pin = "pinned"
 
+["voxtral-mini-transcribe-3-1"]
+model = "mistralai/voxtral-mini-transcribe-3-1"
+pin = "pinned"
+
 ["voxtral-mini-tts-2603"]
 model = "mistralai/voxtral-mini-tts-2603"
 pin = "pinned"
@@ -90,12 +94,20 @@ pin = "pinned"
 model = "mistralai/voxtral-mini-tts-3-0"
 pin = "pinned"
 
+["voxtral-mini-tts-3-1"]
+model = "mistralai/voxtral-mini-tts-3-1"
+pin = "pinned"
+
 ["voxtral-small-2507"]
 model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"
 
 ["voxtral-small-transcribe-3-0"]
 model = "mistralai/voxtral-small-transcribe-3-0"
+pin = "pinned"
+
+["voxtral-small-transcribe-3-1"]
+model = "mistralai/voxtral-small-transcribe-3-1"
 pin = "pinned"
 
 ["zai-glm-5-3"]

@@ -114,6 +114,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
 
+["gpt-6.2-cyber"]
+model = "openai/gpt-6.2-cyber"
+pin = "pinned"
+
 ["gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
 pin = "pinned"

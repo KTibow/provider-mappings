@@ -98,6 +98,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4.5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -112,6 +116,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["baidu/ernie-5.5-flash-preview"]
@@ -626,6 +634,10 @@ model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["moonshotai/kimi-k3.1-pro:tee"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
@@ -1217,6 +1229,10 @@ pin = "pinned"
 
 ["stepfun/step-5"]
 model = "stepfun/step-5"
+pin = "pinned"
+
+["subquadratic/subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
 pin = "pinned"
 
 ["tencent/hy-mt2-1.8b"]

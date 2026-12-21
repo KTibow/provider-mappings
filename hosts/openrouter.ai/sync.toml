@@ -152,6 +152,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4.5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -166,6 +170,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["assemblyai/assemblyai-tts-1"]
@@ -1248,12 +1256,20 @@ pin = "pinned"
 model = "mistralai/voxtral-mini-transcribe-3-0"
 pin = "pinned"
 
+["mistralai/voxtral-mini-transcribe-3-1"]
+model = "mistralai/voxtral-mini-transcribe-3-1"
+pin = "pinned"
+
 ["mistralai/voxtral-mini-tts-2603"]
 model = "mistralai/voxtral-mini-tts-2603"
 pin = "pinned"
 
 ["mistralai/voxtral-mini-tts-3-0"]
 model = "mistralai/voxtral-mini-tts-3-0"
+pin = "pinned"
+
+["mistralai/voxtral-mini-tts-3-1"]
+model = "mistralai/voxtral-mini-tts-3-1"
 pin = "pinned"
 
 ["mistralai/voxtral-small-24b-2507"]
@@ -1266,6 +1282,10 @@ pin = "pinned"
 
 ["mistralai/voxtral-small-transcribe-3-0"]
 model = "mistralai/voxtral-small-transcribe-3-0"
+pin = "pinned"
+
+["mistralai/voxtral-small-transcribe-3-1"]
+model = "mistralai/voxtral-small-transcribe-3-1"
 pin = "pinned"
 
 ["mongodb/rerank-2.5"]
@@ -1656,6 +1676,10 @@ pin = "pinned"
 model = "openai/gpt-6.2-astra"
 pin = "pinned"
 mode = "pro"
+
+["openai/gpt-6.2-cyber"]
+model = "openai/gpt-6.2-cyber"
+pin = "pinned"
 
 ["openai/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
@@ -2301,8 +2325,16 @@ pin = "pinned"
 model = "stepfun/stepaudio-3-tts"
 pin = "pinned"
 
+["subquadratic/subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
+pin = "pinned"
+
 ["tbc/mischief-1"]
 model = "tbc/mischief-1"
+pin = "pinned"
+
+["tbc/mischief-2"]
+model = "tbc/mischief-2"
 pin = "pinned"
 
 ["tencent/hy-image-v3.5-preview"]

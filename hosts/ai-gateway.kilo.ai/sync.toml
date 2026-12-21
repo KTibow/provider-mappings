@@ -107,6 +107,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4.5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -121,6 +125,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["baidu/ernie-5.5-flash-preview"]
@@ -257,10 +265,6 @@ pin = "pinned"
 
 ["google/gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
-pin = "pinned"
-
-["google/gemini-2.5-pro-preview"]
-model = "google/gemini-2.5-pro-preview"
 pin = "pinned"
 
 ["google/gemini-3-flash"]
@@ -1260,6 +1264,10 @@ pin = "pinned"
 
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["subquadratic/subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
 pin = "pinned"
 
 ["tencent/hy-mt2-1.8b"]

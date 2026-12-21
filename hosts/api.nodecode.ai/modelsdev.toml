@@ -3,5 +3,5 @@
 # and additions in manual.toml next to it.
 
 ["nodecode-cyber-v1"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"

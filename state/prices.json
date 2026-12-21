@@ -124,6 +124,14 @@
    "output": 0.33
   }
  },
+ "alibaba/qwen-audio-3.1-understanding": {
+  "cheapest": {
+   "host": "nano-gpt.com",
+   "id": "alibaba/qwen-audio-3.1-understanding",
+   "input": 0.9,
+   "output": 0.41
+  }
+ },
  "alibaba/qwen-flash": {
   "cheapest": {
    "cache_read": 0.0044,
@@ -719,6 +727,24 @@
    "output": 20
   }
  },
+ "anthropic/claude-opus-5.6": {
+  "cheapest": {
+   "cache_read": 0.2,
+   "cache_write": 5,
+   "host": "api.anthropic.com",
+   "id": "claude-opus-5-6",
+   "input": 4,
+   "output": 20
+  },
+  "official": {
+   "cache_read": 0.2,
+   "cache_write": 5,
+   "host": "api.anthropic.com",
+   "id": "claude-opus-5-6",
+   "input": 4,
+   "output": 20
+  }
+ },
  "anthropic/claude-sonnet-4-0": {
   "cheapest": {
    "cache_read": 0.26,
@@ -788,6 +814,24 @@
    "output": 10
   }
  },
+ "anthropic/claude-sonnet-5.6": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "host": "api.anthropic.com",
+   "id": "claude-sonnet-5-6",
+   "input": 2,
+   "output": 10
+  },
+  "official": {
+   "cache_read": 0.1,
+   "cache_write": 2.5,
+   "host": "api.anthropic.com",
+   "id": "claude-sonnet-5-6",
+   "input": 2,
+   "output": 10
+  }
+ },
  "arcee-ai/trinity-large-thinking": {
   "cheapest": {
    "cache_read": 0.06,
@@ -849,11 +893,20 @@
  },
  "baidu/ernie-5.5-flash-preview": {
   "cheapest": {
-   "cache_read": 0.028,
-   "host": "api.baiduqianfan.ai",
-   "id": "ernie-5.5-flash-preview-intl",
-   "input": 0.28,
-   "output": 1.13
+   "cache_read": 0.021,
+   "host": "api.empiriolabs.ai",
+   "id": "ernie-5-5-flash-preview",
+   "input": 0.21,
+   "output": 0.8475
+  }
+ },
+ "baidu/ernie-light-dt-1.0": {
+  "cheapest": {
+   "cache_read": 0.08475,
+   "host": "api.empiriolabs.ai",
+   "id": "ernie-light-dt-1-0",
+   "input": 0.8475,
+   "output": 2.955
   }
  },
  "baidu/ernie-light-dt-1.0-intl": {
@@ -863,6 +916,14 @@
    "id": "ernie-light-dt-1.0-intl",
    "input": 1.13,
    "output": 3.94
+  }
+ },
+ "baidu/unlimited-svg": {
+  "cheapest": {
+   "host": "api.empiriolabs.ai",
+   "id": "unlimited-svg",
+   "input": 0.3,
+   "output": 1.2
   }
  },
  "bytedance-seed/coze-2.2-turbo": {
@@ -1572,7 +1633,7 @@
   "cheapest": {
    "cache_read": 0.125,
    "cache_write": 0.375,
-   "host": "ai-gateway.kilo.ai",
+   "host": "openrouter.ai",
    "id": "google/gemini-2.5-pro-preview",
    "input": 1.25,
    "output": 10
@@ -2592,11 +2653,11 @@
  },
  "meta/muse-glimmer-1.5": {
   "cheapest": {
-   "cache_read": 0.04,
-   "host": "api.inworld.ai",
-   "id": "inworld/models/muse-glimmer-1.5",
-   "input": 0.3,
-   "output": 1.2
+   "cache_read": 0.012,
+   "host": "api.empiriolabs.ai",
+   "id": "muse-glimmer-1-5-30b",
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "meta/muse-glimmer-30b": {
@@ -5507,8 +5568,8 @@
  },
  "relace/relace-apply-3": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
-   "id": "relace/relace-apply-3",
+   "host": "models.relace.ai",
+   "id": "relace-apply-3",
    "input": 0.85,
    "output": 1.25
   }
@@ -5797,6 +5858,15 @@
    "cache_read": 0.005,
    "host": "ai-gateway.kilo.ai",
    "id": "subquadratic/subq-savant-1.4",
+   "input": 0.05,
+   "output": 0.25
+  }
+ },
+ "subquadratic/subq-savant-1.5": {
+  "cheapest": {
+   "cache_read": 0.005,
+   "host": "api.subq.ai",
+   "id": "subq-savant-1.5",
    "input": 0.05,
    "output": 0.25
   }
