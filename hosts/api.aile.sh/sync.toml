@@ -920,6 +920,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["local/deepseek-v4.1-flash-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["local/gemini-4-argon"]
 model = "google/gemini-4-argon"
 pin = "pinned"
@@ -950,6 +954,10 @@ pin = "pinned"
 
 ["local/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
+["local/muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["minimax/MiniMax-M3.1-Flash"]
@@ -1160,6 +1168,38 @@ free = true
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 free = true
+
+["openrouter/anthropic/claude-fable-5.1"]
+model = "anthropic/claude-fable-5.1"
+pin = "pinned"
+
+["openrouter/anthropic/claude-fable-5.2"]
+model = "anthropic/claude-fable-5.2"
+pin = "pinned"
+
+["openrouter/anthropic/claude-opus-5.5"]
+model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["openrouter/anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
+["openrouter/anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
+["openrouter/google/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
+["openrouter/google/gemini-4-neon"]
+model = "google/gemini-4-neon"
+pin = "pinned"
+
+["openrouter/google/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
 
 ["orcarouter/anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"

@@ -38,13 +38,23 @@ model = "anthropic/claude-opus-4.7"
 pin = "pinned"
 quant = "fp16"
 
+["claude-opus-4.8"]
+model = "anthropic/claude-opus-4.8"
+pin = "pinned"
+quant = "fp16"
+
+["claude-opus-5"]
+model = "anthropic/claude-opus-5"
+pin = "pinned"
+quant = "fp16"
+
 ["claude-opus-5-5"]
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 quant = "fp16"
 
-["claude-sonnet-4.5"]
-model = "anthropic/claude-sonnet-4.5"
+["claude-sonnet-4.6"]
+model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
 quant = "fp16"
 
@@ -359,6 +369,11 @@ quant = "fp16"
 
 ["minimax-m3-1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+quant = "fp16"
+
+["minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 quant = "fp16"
 

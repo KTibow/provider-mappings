@@ -79,10 +79,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["mercury-3"]
-model = "inception/mercury-3"
-pin = "pinned"
-
 ["minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"

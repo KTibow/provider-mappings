@@ -810,29 +810,29 @@
  ],
  "deepseek/deepseek-v4-pro": [
   {
-   "cache_read": 0.0608,
-   "host": "api.baiduqianfan.ai",
-   "id": "deepseek-v4-pro",
-   "input": 0.7335,
-   "output": 1.4669
+   "cache_read": 0.2,
+   "host": "models.relace.ai",
+   "id": "deepseek-ai/DeepSeek-V4-Pro",
+   "input": 0.8882,
+   "output": 1.5082
   }
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.0175,
-   "host": "api.baiduqianfan.ai",
-   "id": "deepseek-v4-pro-0813-intl",
-   "input": 0.5491,
-   "output": 1.6474
+   "cache_read": 0.3,
+   "host": "models.relace.ai",
+   "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+   "input": 0.55,
+   "output": 2
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.0018,
-   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
-   "id": "deepseek-v4.1-flash",
-   "input": 0.09,
-   "output": 0.36
+   "cache_read": 0.02,
+   "host": "models.relace.ai",
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "input": 0.15,
+   "output": 0.2
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -1430,6 +1430,30 @@
    "output": 0
   }
  ],
+ "inworld/inworld-stt-1.5": [
+  {
+   "host": "api.inworld.ai",
+   "id": "inworld/inworld-stt-1.5",
+   "input": 27.7778,
+   "output": 0
+  }
+ ],
+ "inworld/inworld-tts-2": [
+  {
+   "host": "api.inworld.ai",
+   "id": "inworld-tts-2",
+   "input": 20,
+   "output": 0
+  }
+ ],
+ "inworld/inworld-tts-2-flash": [
+  {
+   "host": "api.inworld.ai",
+   "id": "inworld-tts-2-flash",
+   "input": 15,
+   "output": 0
+  }
+ ],
  "jaredpalmer/kev-4b": [
   {
    "host": "api.siliconflow.com",
@@ -1762,11 +1786,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0075,
-   "host": "api.minimax.io",
-   "id": "MiniMax-M3.1-Flash",
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.0098,
+   "host": "api.venice.ai",
+   "id": "minimax-m3-1-flash",
+   "input": 0.0975,
+   "output": 0.39
   }
  ],
  "minimax/minimax-m4": [
@@ -3507,6 +3531,15 @@
    "output": 0.25
   }
  ],
+ "subquadratic/subq-snap-1.3": [
+  {
+   "cache_read": 0.02,
+   "host": "api.subq.ai",
+   "id": "subq-snap-1.3",
+   "input": 0.02,
+   "output": 0
+  }
+ ],
  "tencent/hy-mt2-30b-a3b": [
   {
    "host": "tokenhub-intl.tencentcloudmaas.com",
@@ -3534,11 +3567,11 @@
  ],
  "tencent/hy4-flash": [
   {
-   "cache_read": 0.0024,
-   "host": "inference.pearlresearch.ai",
+   "cache_read": 0.0021,
+   "host": "api.featherless.ai",
    "id": "tencent/Hy4-flash",
-   "input": 0.04,
-   "output": 0.16
+   "input": 0.039,
+   "output": 0.1435
   }
  ],
  "thedrummer/cydonia-24b-v4.1": [

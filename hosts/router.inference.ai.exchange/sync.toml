@@ -11,6 +11,10 @@ pin = "pinned"
 model = "minimax/hailuo-3-max"
 pin = "pinned"
 
+["MiniMax-M2.1"]
+model = "minimax/minimax-m2.1"
+pin = "pinned"
+
 ["MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -499,10 +503,6 @@ pin = "pinned"
 model = "elorian/glimpse"
 pin = "pinned"
 
-["glm-4.5"]
-model = "z-ai/glm-4.5"
-pin = "pinned"
-
 ["glm-4.5-air"]
 model = "z-ai/glm-4.5-air"
 pin = "pinned"
@@ -571,10 +571,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
-["glm-5.3-flashx"]
-model = "z-ai/glm-5.3-flashx"
-pin = "pinned"
-
 ["glm-5.3-flashx-legal"]
 model = "z-ai/glm-5.3-flashx-legal"
 pin = "pinned"
@@ -623,8 +619,8 @@ pin = "pinned"
 model = "openai/gpt-4o-2024-11-20"
 pin = "pinned"
 
-["gpt-4o-mini-2024-07-18"]
-model = "openai/gpt-4o-mini-2024-07-18"
+["gpt-4o-mini"]
+model = "openai/gpt-4o-mini"
 pin = "pinned"
 
 ["gpt-5-mini"]
@@ -1752,6 +1748,10 @@ pin = "pinned"
 
 ["venice-uncensored"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+pin = "pinned"
+
+["veo3.1-fast"]
+model = "google/veo-3.1-fast"
 pin = "pinned"
 
 ["voxtral-mini-transcribe-3.0"]

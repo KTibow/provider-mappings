@@ -812,6 +812,14 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["bedrock/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
+["bedrock/claude-opus-5-6@us-east-1"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["bedrock/claude-opus-5@ap-south-1"]
 model = "anthropic/claude-opus-5"
 pin = "pinned"

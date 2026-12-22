@@ -2,6 +2,18 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
+["inworld-tts-2"]
+model = "inworld/inworld-tts-2"
+pin = "pinned"
+
+["inworld-tts-2-flash"]
+model = "inworld/inworld-tts-2-flash"
+pin = "pinned"
+
+["inworld/inworld-stt-1.5"]
+model = "inworld/inworld-stt-1.5"
+pin = "pinned"
+
 ["inworld/models/GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"

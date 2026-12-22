@@ -5104,8 +5104,16 @@ pin = "pinned"
 model = "subquadratic/subq-savant-1.5"
 pin = "pinned"
 
+["subq-snap-1.3"]
+model = "subquadratic/subq-snap-1.3"
+pin = "pinned"
+
 ["subq/subq-savant-1.5"]
 model = "subquadratic/subq-savant-1.5"
+pin = "pinned"
+
+["subq/subq-snap-1.3"]
+model = "subquadratic/subq-snap-1.3"
 pin = "pinned"
 
 ["tencent-video:sg/kling-3.0-4k"]

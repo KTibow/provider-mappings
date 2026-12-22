@@ -47,6 +47,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["claude-opus-5-fast"]
 model = "anthropic/claude-opus-5-fast"
 pin = "pinned"
@@ -61,6 +65,10 @@ pin = "pinned"
 
 ["claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["cosmos-predict"]
@@ -162,6 +170,10 @@ pin = "pinned"
 
 ["gemini-4-neon"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["gemini-helium"]
+model = "google/gemini-helium"
 pin = "pinned"
 
 ["gemini-omni-1-2-flash"]
@@ -424,6 +436,10 @@ pin = "pinned"
 model = "minimax/minimax-m2.7"
 pin = "pinned"
 
+["minimax-m3-1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
 ["minimax-m4"]
 model = "minimax/minimax-m4"
 pin = "pinned"
@@ -432,12 +448,24 @@ pin = "pinned"
 model = "mistralai/ministral-14b-2512"
 pin = "pinned"
 
+["mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistral-small-3.2-24b-instruct"]
 model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
 ["muse-ember"]
 model = "meta/muse-ember"
+pin = "pinned"
+
+["muse-glimmer-1-5"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["muse-spark-open"]
@@ -472,6 +500,10 @@ pin = "pinned"
 
 ["nvidia-nemotron-3-5-lightning-30b-a3b"]
 model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+
+["nvidia-nemotron-3-5-super-vl-120b-a12b"]
+model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
 ["nvidia-nemotron-3-nano-30b-a3b"]

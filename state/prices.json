@@ -28,20 +28,20 @@
  },
  "abliteration-ai/abliterated-model-large-flash": {
   "cheapest": {
-   "cache_read": 0.1,
-   "host": "api.abliteration.ai",
-   "id": "abliterated-model-large-flash",
-   "input": 1,
-   "output": 2
+   "cache_read": 0.0625,
+   "host": "api.venice.ai",
+   "id": "abliteration-abliterated-model-large-flash",
+   "input": 0.625,
+   "output": 1.25
   }
  },
  "abliteration-ai/abliterated-model-large-v2": {
   "cheapest": {
-   "cache_read": 0.3,
-   "host": "api.abliteration.ai",
-   "id": "abliterated-model-large-v2",
-   "input": 3,
-   "output": 5
+   "cache_read": 0.15,
+   "host": "api.venice.ai",
+   "id": "abliteration-abliterated-model-large-v2",
+   "input": 1.5,
+   "output": 2.5
   }
  },
  "affine/affine-i-9b": {
@@ -64,38 +64,38 @@
  },
  "aion-labs/aion-3.0": {
   "cheapest": {
-   "cache_read": 0.75,
-   "host": "api.aionlabs.ai",
-   "id": "aion-labs/aion-3.0",
-   "input": 3,
-   "output": 6
+   "cache_read": 0.46875,
+   "host": "api.venice.ai",
+   "id": "aion-labs-aion-3-0",
+   "input": 1.875,
+   "output": 3.75
   }
  },
  "aion-labs/aion-3.0-mini": {
   "cheapest": {
-   "cache_read": 0.18,
-   "host": "api.aionlabs.ai",
-   "id": "aion-labs/aion-3.0-mini",
-   "input": 0.7,
-   "output": 1.4
+   "cache_read": 0.1125,
+   "host": "api.venice.ai",
+   "id": "aion-labs-aion-3-0-mini",
+   "input": 0.4375,
+   "output": 0.875
   }
  },
  "aion-labs/aion-3.5": {
   "cheapest": {
-   "cache_read": 0.75,
-   "host": "api.aionlabs.ai",
-   "id": "aion-labs/aion-3.5",
-   "input": 3,
-   "output": 6
+   "cache_read": 0.46875,
+   "host": "api.venice.ai",
+   "id": "aion-labs-aion-3-5",
+   "input": 1.875,
+   "output": 3.75
   }
  },
  "aion-labs/aion-3.5-mini": {
   "cheapest": {
-   "cache_read": 0.18,
-   "host": "api.aionlabs.ai",
-   "id": "aion-labs/aion-3.5-mini",
-   "input": 0.7,
-   "output": 1.4
+   "cache_read": 0.1125,
+   "host": "api.venice.ai",
+   "id": "aion-labs-aion-3-5-mini",
+   "input": 0.4375,
+   "output": 0.875
   }
  },
  "aion-labs/aion-rp-llama-3.1-8b": {
@@ -1090,8 +1090,8 @@
   "cheapest": {
    "host": "ai-gateway.kilo.ai",
    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-   "input": 0.2,
-   "output": 0.9
+   "input": 0.1,
+   "output": 0.45
   }
  },
  "cohere/c4ai-aya-expanse-32b": {
@@ -1436,11 +1436,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
   "cheapest": {
-   "cache_read": 0.01,
-   "host": "api.entrim.ai",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored",
-   "input": 0.3,
-   "output": 1
+   "cache_read": 0.004125,
+   "host": "api.venice.ai",
+   "id": "deepseek-v4-1-flash-1017-uncensored",
+   "input": 0.165,
+   "output": 0.66
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {
@@ -3714,11 +3714,11 @@
  },
  "olafangensan/glm-4.7-flash-heretic": {
   "cheapest": {
-   "cache_read": 0.035,
+   "cache_read": 0.0175,
    "host": "api.venice.ai",
    "id": "olafangensan-glm-4.7-flash-heretic",
-   "input": 0.07,
-   "output": 0.4
+   "input": 0.035,
+   "output": 0.2
   }
  },
  "openai/gpt-3.5-turbo": {
@@ -6198,28 +6198,28 @@
  },
  "venice/qwen3.6-plus-uncensored": {
   "cheapest": {
-   "cache_read": 0.0625,
-   "cache_write": 0.78,
+   "cache_read": 0.03125,
+   "cache_write": 0.39,
    "host": "api.venice.ai",
    "id": "qwen-3-6-plus",
-   "input": 0.625,
-   "output": 3.75
+   "input": 0.3125,
+   "output": 1.875
   }
  },
  "venice/venice-uncensored-1.2": {
   "cheapest": {
    "host": "api.venice.ai",
    "id": "venice-uncensored-1-2",
-   "input": 0.2,
-   "output": 0.9
+   "input": 0.1,
+   "output": 0.45
   }
  },
  "venice/venice-uncensored-role-play": {
   "cheapest": {
    "host": "api.venice.ai",
    "id": "venice-uncensored-role-play",
-   "input": 0.5,
-   "output": 2
+   "input": 0.25,
+   "output": 1
   }
  },
  "vispark/vision-large": {
@@ -6776,11 +6776,11 @@
  },
  "z-ai/glm-5.3-flash-uncensored": {
   "cheapest": {
-   "cache_read": 0.0098,
-   "host": "api.abliteratedllm.dev",
-   "id": "glm-5.3-flash-abliterated",
-   "input": 0.0977,
-   "output": 0.3421
+   "cache_read": 0.0165,
+   "host": "api.venice.ai",
+   "id": "glm-5-3-flash-uncensored",
+   "input": 0.0825,
+   "output": 0.275
   }
  },
  "z-ai/glm-5.3-flashx": {

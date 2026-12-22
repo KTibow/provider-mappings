@@ -5,31 +5,39 @@
 ["google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
+quant = "nvfp4"
 
 ["kt/midm-k-3.0-pro"]
 model = "kt/midm-k-3.0-pro"
 pin = "pinned"
+quant = "nvfp4"
 
 ["moonshotai/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
+quant = "nvfp4"
 
 ["moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
+quant = "mxfp4"
 
 ["motif/motif-3"]
 model = "motif-technologies/motif-3"
 pin = "pinned"
+quant = "nvfp4"
 
 ["nvidia/nemotron-3-ultra-550b-a55b"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
+quant = "nvfp4"
 
 ["upstage/solar-pro4"]
 model = "upstage/solar-pro4"
 pin = "pinned"
+quant = "mxfp4"
 
 ["z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
+quant = "fp8"

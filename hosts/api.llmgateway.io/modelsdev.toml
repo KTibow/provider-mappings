@@ -198,6 +198,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -208,6 +212,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["aws-bedrock/claude-fable-5"]
@@ -258,6 +266,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["aws-bedrock/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["aws-bedrock/claude-sonnet-4-5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -276,6 +288,10 @@ pin = "pinned"
 
 ["aws-bedrock/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["aws-bedrock/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["aws-bedrock/ergo-1.0"]
@@ -394,12 +410,20 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["azure-anthropic/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["azure-anthropic/claude-sonnet-5"]
 model = "anthropic/claude-sonnet-5"
 pin = "pinned"
 
 ["azure-anthropic/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["azure-anthropic/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["azure/gpt-4.1"]
@@ -714,6 +738,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["claude-sonnet-4-5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -732,6 +760,10 @@ pin = "pinned"
 
 ["claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["cloudflare/deepseek-v4.1-flash-1017"]
@@ -2798,6 +2830,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["vertex-anthropic/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["vertex-anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -2808,6 +2844,10 @@ pin = "pinned"
 
 ["vertex-anthropic/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["vertex-anthropic/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["vertex-openai/deepseek-v4.1-flash-1017"]

@@ -885,6 +885,10 @@
   "kenari.id": "text>text",
   "nano-gpt.com": "image,text>text"
  },
+ "moonshotai/kimi-k3.2-flash": {
+  "api.kimi.ai": "image,text,video>text",
+  "api.kimi.com": "image,text,video>text"
+ },
  "nex-agi/nex-n2-pro": {
   "api.siliconflow.com": "image,text>text"
  },

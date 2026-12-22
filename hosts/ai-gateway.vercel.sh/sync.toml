@@ -663,6 +663,14 @@ pin = "pinned"
 model = "inference-net/schematron-v2-turbo"
 pin = "pinned"
 
+["inworld/inworld-tts-2"]
+model = "inworld/inworld-tts-2"
+pin = "pinned"
+
+["inworld/inworld-tts-2-flash"]
+model = "inworld/inworld-tts-2-flash"
+pin = "pinned"
+
 ["juice/juice-1"]
 model = "juice/juice-1"
 pin = "pinned"
@@ -1290,6 +1298,10 @@ pin = "pinned"
 
 ["subquadratic/subq-savant-1.5"]
 model = "subquadratic/subq-savant-1.5"
+pin = "pinned"
+
+["subquadratic/subq-snap-1.3"]
+model = "subquadratic/subq-snap-1.3"
 pin = "pinned"
 
 ["tencent/hy-mt2-plus"]

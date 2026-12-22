@@ -15,8 +15,16 @@ pin = "pinned"
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
+["ag/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["ag/gemini-4-neon"]
+model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["ag/gemini-helium"]
@@ -307,10 +315,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
-["az/FW-GLM-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
 ["az/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -423,8 +427,44 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["cb/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["cb/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["cb/hy3"]
+model = "tencent/hy3"
+pin = "pinned"
+
+["cb/hy4-preview"]
+model = "tencent/hy4-preview"
+pin = "pinned"
+
+["cb/kimi-k2.5"]
+model = "moonshotai/kimi-k2.5"
+pin = "pinned"
+
+["cb/kimi-k2.6"]
+model = "moonshotai/kimi-k2.6"
+pin = "pinned"
+
+["cb/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
 ["cb/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["cb/minimax-m3"]
+model = "minimax/minimax-m3"
+pin = "pinned"
+
+["cb/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["cbcn/deepseek-v4-flash"]
@@ -514,6 +554,14 @@ pin = "pinned"
 
 ["cbcn/step-5-preview"]
 model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["cc/claude-fable-5"]
+model = "anthropic/claude-fable-5"
+pin = "pinned"
+
+["cc/claude-fable-5-1"]
+model = "anthropic/claude-fable-5.1"
 pin = "pinned"
 
 ["cc/claude-fable-5-2"]
@@ -754,14 +802,6 @@ pin = "pinned"
 
 ["cmc/zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
-pin = "pinned"
-
-["cp/cline-pass/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
-["cp/cline-pass/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
 ["cx/gpt-5.6-luna"]

@@ -131,6 +131,7 @@
  "api.bfl.ai": {
   "flux-2-klein-4b": {"context":40960},
   "flux-2-pro": {"context":46864},
+  "flux-3-image": {"context":46864},
   "flux-3-image-klein": {"context":46864},
   "flux-3.1-image": {"context":46864}
  },
@@ -393,6 +394,7 @@
   "kimi-k3.1-pro": {"context":1048576}
  },
  "api.nex-agi.cn": {
+  "deepseek-v4-1-flash-261214": {"context":1048576,"max_output":393216},
   "glm-5.3-for-or": {"context":1024000,"max_output":131072},
   "kimi-k3.1-pro": {"context":1048576,"max_output":943718},
   "nex-agi/Nex-IC": {"context":262144,"max_output":262144}
@@ -507,6 +509,7 @@
  },
  "api.perplexity.ai": {
   "perplexity/deepseek-v4.1-flash-1214": {"context":262144,"max_output":65536},
+  "perplexity/glm-5.3-flash": {"context":1000000,"max_output":131072},
   "perplexity/guardian-1-decider": {"context":262144},
   "pplx-decider-flash-v1.2": {"context":262144},
   "pplx-decider-v1.2": {"context":262144},
@@ -620,10 +623,12 @@
   "step-5": {"context":1000000,"max_output":64000}
  },
  "api.subq.ai": {
-  "subq-savant-1.5": {"context":4194304,"max_output":32768}
+  "subq-savant-1.5": {"context":4194304,"max_output":32768},
+  "subq-snap-1.3": {"context":393216}
  },
  "api.together.xyz": {
   "MiniMaxAI/MiniMax-M3.1-Flash": {"context":1048576},
+  "Qwen/Qwen3-TTS-12Hz-1.7B": {"context":4096},
   "Qwen/Qwen3.5-9B": {"context":262144},
   "deepseek-ai/DeepSeek-V4.1-Flash": {"context":1048576},
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576},
@@ -685,6 +690,9 @@
   "solar-mini-4-5": {"context":524288,"max_output":131072},
   "solar-pro-4-contributor": {"context":524288,"max_output":131072},
   "solar-pro4": {"context":524288,"max_output":131072}
+ },
+ "api.us.bfl.ai": {
+  "flux-2-max": {"context":46864}
  },
  "api.us.doubleword.ai": {
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576}
@@ -1082,6 +1090,7 @@
   "inclusionAI/Ling-3.2-flash": {"context":262144},
   "inclusionAI/LingSante-3.1-air-VL": {"context":131072,"max_output":32768},
   "intfloat/e5-base-v2": {"context":512},
+  "intfloat/e5-large-v2": {"context":512},
   "intfloat/multilingual-e5-large": {"context":512},
   "meta-llama/Llama-4-Scout-17B-16E-Instruct": {"context":327680,"max_output":16384},
   "meta-llama/Llama-Guard-4-12B": {"context":163840,"max_output":16384},
@@ -1096,13 +1105,14 @@
   "moonshotai/Kimi-K3.1-Pro": {"context":1048576,"max_output":943718},
   "nace-ai/drex-max-v2": {"context":262144},
   "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B": {"context":262144,"max_output":16384},
-  "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": {"context":262144,"max_output":16384},
+  "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": {"context":262144,"max_output":262144},
   "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4": {"context":131072},
   "nvidia/NVIDIA-Nemotron-3.5-Lightning": {"context":262144,"max_output":32768},
   "nvidia/NVIDIA-Nemotron-3.5-Super-VL": {"context":262144},
   "nvidia/Nemotron-3.5-Rerank-8B-BF16": {"context":32768},
   "openai/gpt-oss-120b": {"context":131072,"max_output":131072},
   "openai/gpt-oss-20b": {"context":131072,"max_output":131072},
+  "sentence-transformers/all-MiniLM-L6-v2": {"context":512},
   "sentence-transformers/all-mpnet-base-v2": {"context":512},
   "sentence-transformers/paraphrase-MiniLM-L6-v2": {"context":512},
   "tencent/Hy4": {"context":1048576,"max_output":131072},

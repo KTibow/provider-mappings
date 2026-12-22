@@ -68,6 +68,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -78,6 +82,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["black-forest-labs/FLUX.2-klein-4B"]
@@ -99,10 +107,6 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["deepseek/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1017"]
