@@ -126,6 +126,14 @@ model = "radixark/daisyrose-27b"
 pin = "pinned"
 quant = "fp8"
 
+["ResembleAI/chatterbox-multilingual"]
+model = "resembleai/chatterbox-multilingual"
+pin = "pinned"
+
+["ResembleAI/chatterbox-turbo"]
+model = "resembleai/chatterbox-turbo"
+pin = "pinned"
+
 ["Sao10K/L3.1-70B-Euryale-v2.2"]
 model = "sao10k/l3.1-euryale-70b"
 pin = "pinned"

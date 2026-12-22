@@ -1344,6 +1344,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-small"
 pin = "pinned"
 
+["upstage/solar-mini-4.5"]
+model = "upstage/solar-mini-4-5"
+pin = "pinned"
+
 ["voyage/rerank-2.5"]
 model = "mongodb/rerank-2.5"
 pin = "pinned"

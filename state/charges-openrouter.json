@@ -138,6 +138,8 @@
   "recraft/recraft-v4.1-utility-pro": [{"unit":"output_image","usd":0.21}],
   "recraft/recraft-v4.1-vector": [{"unit":"output_image","usd":0.08}],
   "recraft/remove-background": [{"unit":"output_image","usd":0.01}],
+  "resembleai/chatterbox-multilingual": [{"unit":"input_character","usd":1}],
+  "resembleai/chatterbox-turbo": [{"unit":"input_character","usd":1}],
   "runway/aleph-2": [{"unit":"output_second","usd":0.28},{"unit":"request","usd":0.56,"minimum":true}],
   "runway/gen-4.5": [{"unit":"output_second","usd":0.12}],
   "sesame/csm-1b": [{"unit":"input_character","usd":7}],

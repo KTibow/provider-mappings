@@ -295,13 +295,14 @@
   "ergo-1.0": {"context":1048576,"max_output":131072},
   "glm-5.3": {"context":1048576,"max_output":943718},
   "glm-5.3-flash": {"context":1048576,"max_output":262144},
+  "google/gemma-4-26b-a4b-it": {"context":262144,"max_output":235929},
   "inference-net/schematron-v2-small": {"context":128000,"max_output":8192},
   "inference-net/schematron-v2-turbo": {"context":128000,"max_output":8192},
   "minimax-m3.1-flash": {"context":1000000,"max_output":524288},
   "moonshotai/kimi-k3": {"context":1048576,"max_output":1048576},
   "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
   "qwen/qwen3.6-35b-a3b": {"context":262144,"max_output":235929},
-  "qwen/qwen3.8-27b": {"context":262144,"max_output":235929}
+  "qwen/qwen4-35b-a3b": {"context":1048576,"max_output":65536}
  },
  "api.inference.wandb.ai": {
   "MiniMaxAI/MiniMax-M3": {"context":262144,"max_output":262144},
@@ -853,14 +854,13 @@
  },
  "chat.ionstream.ai": {
   "deepseek-ai/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":943718},
-  "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":943718}
+  "zai-org/glm-5.3-flash": {"context":1048576,"max_output":943718}
  },
  "console.tenstorrent.com": {
   "Qwen/Qwen3-32B": {"context":20000,"max_output":16400},
   "Qwen/Qwen3.8-27B": {"context":262144,"max_output":262144},
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":393216},
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211},
-  "zai-org/GLM-5.3": {"context":1044480,"max_output":131072}
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211}
  },
  "dashscope-intl.aliyuncs.com": {
   "qwen-image-2.1-turbo": {"context":65536}
@@ -971,6 +971,7 @@
   "reflection-beam": {"context":1048576,"max_output":1048576}
  },
  "inference.makora.com": {
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":943718},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":943718},
   "google/gemma-4-26B-A4B": {"context":262144,"max_output":128000},
   "moonshotai/Kimi-K3": {"context":1048576,"max_output":1048576},
@@ -1072,6 +1073,8 @@
   "Qwen/Qwen3.8-27B": {"context":262144},
   "Qwen/Qwen4-35B-A3B": {"context":1048576},
   "RadixArk/DaisyRose-27B": {"context":262144},
+  "ResembleAI/chatterbox-multilingual": {"context":4096},
+  "ResembleAI/chatterbox-turbo": {"context":4096},
   "XiaomiMiMo/MiMo-V2.6-Flash": {"context":1048576},
   "XiaomiMiMo/MiMo-V2.6-Pro": {"context":1048576},
   "canopylabs/orpheus-3b-0.1-ft": {"context":4096},

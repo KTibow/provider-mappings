@@ -23,10 +23,6 @@ pin = "pinned"
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
-["ag/gemini-4-neon"]
-model = "google/gemini-4-neon"
-pin = "pinned"
-
 ["ag/gemini-helium"]
 model = "google/gemini-helium"
 pin = "pinned"
@@ -1368,6 +1364,10 @@ pin = "pinned"
 
 ["mai/muse-spark-1.2"]
 model = "meta/muse-spark-1.2"
+pin = "pinned"
+
+["mai/muse-spark-1.2-contributor"]
+model = "meta/muse-spark-1.2-contributor"
 pin = "pinned"
 
 ["mai/muse-spark-1.3"]

@@ -345,10 +345,6 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
-["Kimi K2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
 ["Kimi K3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

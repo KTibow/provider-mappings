@@ -235,10 +235,6 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
 
-["google/gemini-3.1-pro"]
-model = "google/gemini-3.1-pro"
-pin = "pinned"
-
 ["google/gemini-3.1-pro-preview"]
 model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
@@ -859,14 +855,6 @@ pin = "pinned"
 
 ["perplexity/sonar-deep-research"]
 model = "perplexity/sonar-deep-research"
-pin = "pinned"
-
-["perplexity/sonar-pro"]
-model = "perplexity/sonar-pro"
-pin = "pinned"
-
-["perplexity/sonar-pro-search"]
-model = "perplexity/sonar-pro-search"
 pin = "pinned"
 
 ["perplexity/sonar-reasoning-pro"]

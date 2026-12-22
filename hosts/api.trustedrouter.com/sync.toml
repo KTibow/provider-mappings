@@ -1655,6 +1655,14 @@ pin = "pinned"
 model = "relace/relace-search"
 pin = "pinned"
 
+["resembleai/chatterbox-multilingual"]
+model = "resembleai/chatterbox-multilingual"
+pin = "pinned"
+
+["resembleai/chatterbox-turbo"]
+model = "resembleai/chatterbox-turbo"
+pin = "pinned"
+
 ["ricursiveai/ripple-65b-preview"]
 model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"

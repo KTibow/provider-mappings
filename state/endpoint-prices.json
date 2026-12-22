@@ -826,11 +826,11 @@
  ],
  "deepseek/deepseek-v4-pro": [
   {
-   "cache_read": 0.065,
+   "cache_read": 0.0547,
    "host": "api.baiduqianfan.ai",
    "id": "deepseek-v4-pro",
-   "input": 0.7842,
-   "output": 1.5683
+   "input": 0.6608,
+   "output": 1.3216
   }
  ],
  "deepseek/deepseek-v4-pro-0813": [
@@ -3862,11 +3862,11 @@
  ],
  "z-ai/glm-5.2": [
   {
-   "cache_read": 0.105,
-   "host": "us.api.deepinfra.com",
-   "id": "zai-org/GLM-5.2",
-   "input": 0.5625,
-   "output": 1.8
+   "cache_read": 0.1045,
+   "host": "vanchin.streamlake.ai",
+   "id": "glm-5.2",
+   "input": 0.5628,
+   "output": 1.7688
   }
  ],
  "z-ai/glm-5.3": [

@@ -307,20 +307,8 @@ pin = "pinned"
 model = "google/gemini-4-argon"
 pin = "pinned"
 
-["google/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
 ["google/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
-pin = "pinned"
-
-["google/gemini-4-neon"]
-model = "google/gemini-4-neon"
-pin = "pinned"
-
-["google/gemini-helium"]
-model = "google/gemini-helium"
 pin = "pinned"
 
 ["google/gemini-nano-banana-2.1"]
@@ -1135,10 +1123,9 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
-["scaledown/toolcall-fast:free"]
+["scaledown/toolcall-fast"]
 model = "scaledown/toolcall-fast"
 pin = "pinned"
-free = true
 
 ["scaledown/toolcall:free"]
 model = "scaledown/toolcall"
@@ -1372,10 +1359,6 @@ pin = "floating"
 
 ["~google/gemini-helium-latest"]
 model = "~google/gemini-helium-latest"
-pin = "floating"
-
-["~google/gemini-neon-latest"]
-model = "~google/gemini-neon-latest"
 pin = "floating"
 
 ["~google/gemini-pro-latest"]

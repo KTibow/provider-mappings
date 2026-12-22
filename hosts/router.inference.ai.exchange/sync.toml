@@ -11,10 +11,6 @@ pin = "pinned"
 model = "minimax/hailuo-3-max"
 pin = "pinned"
 
-["MiniMax-M2.1"]
-model = "minimax/minimax-m2.1"
-pin = "pinned"
-
 ["MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -391,10 +387,6 @@ pin = "pinned"
 model = "fireworks/ember-1"
 pin = "pinned"
 
-["ergo-1.0-uncensored"]
-model = "amazon/ergo-1.0-uncensored"
-pin = "pinned"
-
 ["ernie-5.5-flash-preview"]
 model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
@@ -733,10 +725,6 @@ pin = "pinned"
 ["gpt-astra-latest"]
 model = "~openai/gpt-astra-latest"
 pin = "floating"
-
-["gpt-audio-2025-08-28"]
-model = "openai/gpt-audio"
-pin = "pinned"
 
 ["gpt-image-2"]
 model = "openai/gpt-image-2"
@@ -1090,10 +1078,6 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
-["mistral-large-4.0"]
-model = "mistralai/mistral-large-4-0"
-pin = "pinned"
-
 ["mistral-medium-3.5"]
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
@@ -1188,10 +1172,6 @@ pin = "pinned"
 
 ["nemochonk-nano-95b-a7b-preview"]
 model = "mistralai/mistral-5-nano"
-pin = "pinned"
-
-["nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["nemotron-3-super-120b-a12b:thinking"]

@@ -2125,9 +2125,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.2,
-   "input": 0.7843,
-   "output": 1.5734
+   "cache_read": 0.21,
+   "input": 0.66093,
+   "output": 1.5604
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -10082,6 +10082,38 @@
    "output": 3
   }
  },
+ "resembleai/chatterbox-multilingual": {
+  "context": 4096,
+  "input": [
+   "text"
+  ],
+  "max_output": 3686,
+  "name": "Resemble AI: Chatterbox Multilingual",
+  "output": [
+   "speech"
+  ],
+  "permaslug": "resembleai/chatterbox-multilingual-20261222",
+  "price": {
+   "input": 1,
+   "output": 0
+  }
+ },
+ "resembleai/chatterbox-turbo": {
+  "context": 4096,
+  "input": [
+   "text"
+  ],
+  "max_output": 3686,
+  "name": "Resemble AI: Chatterbox Turbo",
+  "output": [
+   "speech"
+  ],
+  "permaslug": "resembleai/chatterbox-turbo-20261222",
+  "price": {
+   "input": 1,
+   "output": 0
+  }
+ },
  "respan/span-01": {
   "input": [
    "text"
@@ -11086,6 +11118,7 @@
  },
  "togethercomputer/tev1-4b-experimental": {
   "context": 32768,
+  "delisted": "2026-12-22",
   "hf": "togethercomputer/Tev1-4B-experimental",
   "input": [
    "text"

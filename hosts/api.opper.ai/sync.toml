@@ -1004,6 +1004,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["chatterbox-turbo"]
+model = "resembleai/chatterbox-turbo"
+pin = "pinned"
+
 ["clairic"]
 model = "cloudflare/clairic"
 pin = "pinned"
@@ -1275,6 +1279,10 @@ pin = "pinned"
 ["deepinfra/Qwen/Qwen3.8-Max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
+
+["deepinfra/ResembleAI/chatterbox-turbo"]
+model = "resembleai/chatterbox-turbo"
+pin = "pinned"
 
 ["deepinfra/XiaomiMiMo/MiMo-V2.6-Flash"]
 model = "xiaomi/mimo-v2.6-flash"
@@ -1752,6 +1760,10 @@ quant = "nvfp4"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
+["evroc/Cloudflare/clef-flash"]
+model = "cloudflare/clef-flash"
+pin = "pinned"
+
 ["evroc/google/gemma-4-26B-A4B-it"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
@@ -1759,11 +1771,6 @@ pin = "pinned"
 ["evroc/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
-
-["evroc/llama-3.3-70b-instruct"]
-model = "meta-llama/llama-3.3-70b-instruct"
-pin = "pinned"
-quant = "fp8"
 
 ["evroc/mistralai/Mistral-Medium-3.5-128B"]
 model = "mistralai/mistral-medium-3-5"
@@ -1783,6 +1790,14 @@ pin = "pinned"
 
 ["evroc/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["evroc/thinkingmachines/Inkling-2-Mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
+["evroc/thinkingmachines/Inkling-2-Small"]
+model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
 ["evroc/zai-org/GLM-5.3"]
@@ -2997,6 +3012,11 @@ model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 quant = "fp4"
 
+["inceptron/deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+quant = "fp4"
+
 ["inceptron/kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"
@@ -3035,6 +3055,10 @@ pin = "pinned"
 
 ["inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
+["inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
 ["inkling-small"]
@@ -3224,10 +3248,6 @@ model = "liquid/d1.1"
 pin = "pinned"
 
 ["llama-3.3-70b-instruct"]
-model = "meta-llama/llama-3.3-70b-instruct"
-pin = "pinned"
-
-["llama-3.3-70b-instruct-fp8"]
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 

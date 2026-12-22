@@ -199,8 +199,7 @@
   "fal.run": "audio,text>audio"
  },
  "google/gemini-3.1-pro": {
-  "api.lowrouter.ai": "image,text>text",
-  "api.uberllm.dev": "image,text>text"
+  "api.lowrouter.ai": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",
@@ -818,7 +817,6 @@
  "~google/gemini-neon-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
   "ai.hackclub.com": "audio,file,image,text,video>text",
-  "api.hubris.pw": "audio,file,image,text,video>text",
   "api.orbio.so": "audio,file,image,text,video>text",
   "openrouter.ai": "audio,file,image,text,video>text"
  },

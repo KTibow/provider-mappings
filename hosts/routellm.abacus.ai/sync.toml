@@ -103,10 +103,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["elorian-labs/glimpse-1.0"]
-model = "elorian/glimpse"
-pin = "pinned"
-
 ["flux2_pro"]
 model = "black-forest-labs/flux.2-pro"
 pin = "pinned"

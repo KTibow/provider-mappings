@@ -19,7 +19,7 @@ pin = "pinned"
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
-["claude-haiku-5-5"]
+["claude-haiku-5.5"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
@@ -43,16 +43,16 @@ pin = "pinned"
 model = "anthropic/claude-opus-5"
 pin = "pinned"
 
-["claude-opus-5-5"]
+["claude-opus-5-fast"]
+model = "anthropic/claude-opus-5-fast"
+pin = "pinned"
+
+["claude-opus-5.5"]
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
-["claude-opus-5-6"]
+["claude-opus-5.6"]
 model = "anthropic/claude-opus-5.6"
-pin = "pinned"
-
-["claude-opus-5-fast"]
-model = "anthropic/claude-opus-5-fast"
 pin = "pinned"
 
 ["claude-sonnet-4.5"]
@@ -63,11 +63,11 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
 
-["claude-sonnet-5-5"]
+["claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["claude-sonnet-5-6"]
+["claude-sonnet-5.6"]
 model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
@@ -436,7 +436,7 @@ pin = "pinned"
 model = "minimax/minimax-m2.7"
 pin = "pinned"
 
-["minimax-m3-1-flash"]
+["minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 

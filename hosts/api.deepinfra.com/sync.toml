@@ -147,6 +147,14 @@ pin = "pinned"
 model = "radixark/daisyrose-27b"
 pin = "pinned"
 
+["ResembleAI/chatterbox-multilingual"]
+model = "resembleai/chatterbox-multilingual"
+pin = "pinned"
+
+["ResembleAI/chatterbox-turbo"]
+model = "resembleai/chatterbox-turbo"
+pin = "pinned"
+
 ["XiaomiMiMo/MiMo-V2.6-Flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"

@@ -542,6 +542,10 @@ pin = "pinned"
 model = "meta/muse-spark-1.3"
 pin = "pinned"
 
+["auto/muse-spark-1.3-contributor"]
+model = "meta/muse-spark-1.3-contributor"
+pin = "pinned"
+
 ["auto/muse-spark-open"]
 model = "meta/muse-spark-open"
 pin = "pinned"
@@ -892,12 +896,24 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["local/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["local/deepseek-v4.1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["local/deepseek/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
 ["local/gemini-3.1-pro-preview"]
 model = "google/gemini-3.1-pro-preview"
+pin = "pinned"
+
+["local/gemini-3.8-flash"]
+model = "google/gemini-3.8-flash"
 pin = "pinned"
 
 ["local/gemini-4-argon"]
@@ -914,6 +930,10 @@ pin = "pinned"
 
 ["local/gemini-4-neon"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["local/gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
 ["local/glm-5.3-flash-uncensored"]
@@ -958,6 +978,10 @@ pin = "pinned"
 
 ["muse-code/muse-spark-1.3"]
 model = "meta/muse-spark-1.3"
+pin = "pinned"
+
+["muse-code/muse-spark-1.3-contributor"]
+model = "meta/muse-spark-1.3-contributor"
 pin = "pinned"
 
 ["ollama-cloud/deepseek-v4-pro:0813"]

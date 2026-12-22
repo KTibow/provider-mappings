@@ -2195,6 +2195,14 @@ pin = "pinned"
 model = "relace/relace-search"
 pin = "pinned"
 
+["resembleai/chatterbox-multilingual"]
+model = "resembleai/chatterbox-multilingual"
+pin = "pinned"
+
+["resembleai/chatterbox-turbo"]
+model = "resembleai/chatterbox-turbo"
+pin = "pinned"
+
 ["respan/span-01"]
 model = "respan/span-01"
 pin = "pinned"
@@ -2415,10 +2423,6 @@ pin = "pinned"
 
 ["tngtech/deepseek-r1t2-chimera"]
 model = "tngtech/deepseek-r1t2-chimera"
-pin = "pinned"
-
-["togethercomputer/tev1-4b-experimental"]
-model = "togethercomputer/tev1-4b-experimental"
 pin = "pinned"
 
 ["typesafe/jev-1.13"]
