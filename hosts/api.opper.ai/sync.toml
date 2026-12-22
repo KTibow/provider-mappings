@@ -585,6 +585,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["azure/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["azure/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -735,6 +739,10 @@ pin = "pinned"
 
 ["azure:global/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["azure:global/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["azure:global/gpt-6-luna"]

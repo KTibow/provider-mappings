@@ -26,6 +26,10 @@ pin = "pinned"
 model = "google/gemma-4-12b-it"
 pin = "pinned"
 
+["munito/deepseek-v4.1-flash-1017-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
 ["qwen/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"

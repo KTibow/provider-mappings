@@ -35,6 +35,14 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
+["amazon/nova-lite-v1"]
+model = "amazon/nova-lite-v1"
+pin = "pinned"
+
+["amazon/nova-micro"]
+model = "amazon/nova-micro-v1"
+pin = "pinned"
+
 ["anthropic/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -71,6 +79,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
 
+["anthropic/claude-opus-4.8-fast"]
+model = "anthropic/claude-opus-4.8-fast"
+pin = "pinned"
+
 ["anthropic/claude-opus-5"]
 model = "anthropic/claude-opus-5"
 pin = "pinned"
@@ -81,6 +93,10 @@ pin = "pinned"
 
 ["anthropic/claude-opus-5.5"]
 model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
 pin = "pinned"
 
 ["anthropic/claude-sonnet-4.5"]
@@ -97,6 +113,10 @@ pin = "pinned"
 
 ["anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["bytedance/seed-2-1-turbo"]
@@ -203,8 +223,16 @@ pin = "pinned"
 model = "google/gemini-3.6-flash"
 pin = "pinned"
 
+["google/gemini-3-flash"]
+model = "google/gemini-3-flash-preview"
+pin = "pinned"
+
 ["google/gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
+pin = "pinned"
+
+["google/gemini-3.1-flash-image-preview"]
+model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-flash-lite"]
@@ -213,6 +241,10 @@ pin = "pinned"
 
 ["google/gemini-3.1-flash-lite-preview"]
 model = "google/gemini-3.1-flash-lite-preview"
+pin = "pinned"
+
+["google/gemini-3.1-pro"]
+model = "google/gemini-3.1-pro"
 pin = "pinned"
 
 ["google/gemini-3.1-pro-preview"]
@@ -289,6 +321,18 @@ pin = "pinned"
 
 ["ibm-granite/granite-4.2-8b"]
 model = "ibm-granite/granite-4.2-8b"
+pin = "pinned"
+
+["inception/mercury-3"]
+model = "inception/mercury-3"
+pin = "pinned"
+
+["inclusionai/ling-3.0-flash"]
+model = "inclusionai/ling-3.0-flash"
+pin = "pinned"
+
+["inclusionai/ling-3.0-flash-vl"]
+model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
 ["inclusionai/ling-3.1-flash"]
@@ -914,6 +958,10 @@ pin = "pinned"
 
 ["tencent/hy4-flash"]
 model = "tencent/hy4-flash"
+pin = "pinned"
+
+["tencent/hy4-preview"]
+model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["thinking-machines/inkling"]

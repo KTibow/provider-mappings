@@ -515,6 +515,14 @@
    "output": 10
   }
  ],
+ "assemblyai/universal-3-5-pro": [
+  {
+   "host": "sync.assemblyai.com",
+   "id": "universal-3-5-pro",
+   "input": 83.3333,
+   "output": 0
+  }
+ ],
  "baai/bge-m3": [
   {
    "host": "api.parasail.io",
@@ -715,6 +723,14 @@
    "output": 0
   }
  ],
+ "deepgram/nova-3": [
+  {
+   "host": "api.deepgram.com",
+   "id": "nova-3",
+   "input": 71.6667,
+   "output": 0
+  }
+ ],
  "deepseek/deepseek-chat": [
   {
    "host": "vanchin.streamlake.ai",
@@ -890,6 +906,14 @@
    "host": "api.elevenlabs.io",
    "id": "eleven_v3",
    "input": 80,
+   "output": 0
+  }
+ ],
+ "elevenlabs/eleven-v3-conversational": [
+  {
+   "host": "api.elevenlabs.io",
+   "id": "eleven_v3_conversational",
+   "input": 40,
    "output": 0
   }
  ],
@@ -1413,6 +1437,15 @@
    "output": 0.36
   }
  ],
+ "inference-net/schematron-v2-small": [
+  {
+   "cache_read": 0.05,
+   "host": "api.inference.net",
+   "id": "inference-net/schematron-v2-small",
+   "input": 0.05,
+   "output": 0.23
+  }
+ ],
  "inference-net/schematron-v2-turbo": [
   {
    "cache_read": 0.03,
@@ -1754,6 +1787,14 @@
   {
    "host": "api.minimax.io",
    "id": "MiniMax-H3-Image",
+   "input": 2.3,
+   "output": 0
+  }
+ ],
+ "minimax/minimax-h3-image-highspeed": [
+  {
+   "host": "api.minimax.io",
+   "id": "MiniMax-H3-Image-Highspeed",
    "input": 2.3,
    "output": 0
   }

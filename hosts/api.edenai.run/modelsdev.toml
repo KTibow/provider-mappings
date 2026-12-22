@@ -830,6 +830,10 @@ pin = "pinned"
 model = "microsoft/phi-4"
 pin = "pinned"
 
+["phonellm-mini-alpha-2"]
+model = "pipecat-ai/phonellm-mini-alpha-2"
+pin = "pinned"
+
 ["pixtral-large-2502"]
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"

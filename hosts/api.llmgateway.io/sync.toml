@@ -615,8 +615,8 @@ pin = "pinned"
 model = "x-ai/grok-imagine-video-1.5-lite"
 pin = "pinned"
 
-["grok-stt-1-0"]
-model = "x-ai/grok-stt-1.0"
+["grok-stt-2-0"]
+model = "x-ai/grok-stt-2.0"
 pin = "pinned"
 
 ["guardian-1-decider"]
@@ -931,6 +931,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
+["nemotron-3.5-transcribe"]
+model = "nvidia/nemotron-3.5-transcribe"
+pin = "pinned"
+
 ["pixtral-large-2502"]
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"
@@ -1213,6 +1217,18 @@ pin = "pinned"
 
 ["text-embedding-ada-002"]
 model = "openai/text-embedding-ada-002"
+pin = "pinned"
+
+["voxtral-mini-transcribe-3-1"]
+model = "mistralai/voxtral-mini-transcribe-3-1"
+pin = "pinned"
+
+["voxtral-mini-tts-3-1"]
+model = "mistralai/voxtral-mini-tts-3-1"
+pin = "pinned"
+
+["voxtral-small-transcribe-3-1"]
+model = "mistralai/voxtral-small-transcribe-3-1"
 pin = "pinned"
 
 ["wan-2-6-t2v"]

@@ -3,14 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["ag/claude-opus-5-5"]
-model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["ag/claude-sonnet-5-5"]
-model = "anthropic/claude-sonnet-5.5"
-pin = "pinned"
-
 ["ag/gemini-3.8-flash-high"]
 model = "google/gemini-3.8-flash"
 pin = "pinned"
@@ -427,44 +419,8 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["cb/glm-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
-["cb/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["cb/hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
-["cb/hy4-preview"]
-model = "tencent/hy4-preview"
-pin = "pinned"
-
-["cb/kimi-k2.5"]
-model = "moonshotai/kimi-k2.5"
-pin = "pinned"
-
-["cb/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["cb/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["cb/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["cb/minimax-m3"]
-model = "minimax/minimax-m3"
-pin = "pinned"
-
-["cb/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["cbcn/deepseek-v4-flash"]
@@ -600,6 +556,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["cc/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["cc/claude-sonnet-4-6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -610,6 +570,10 @@ pin = "pinned"
 
 ["cc/claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["cc/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["claude-fable-5"]
@@ -660,6 +624,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["claude-sonnet-4.5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -674,6 +642,10 @@ pin = "pinned"
 
 ["claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["cmc/MiniMaxAI/MiniMax-M3"]
@@ -804,6 +776,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
+["cp/zai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
 ["cx/gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
@@ -866,6 +842,10 @@ pin = "pinned"
 
 ["deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["ds/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["ember-1"]
@@ -1160,6 +1140,26 @@ pin = "pinned"
 model = "x-ai/grok-imagine-image-quality"
 pin = "pinned"
 
+["grok/grok-4.5"]
+model = "x-ai/grok-4.5"
+pin = "pinned"
+
+["grok/grok-4.6"]
+model = "x-ai/grok-4.6"
+pin = "pinned"
+
+["grok/grok-4.7"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+
+["grok/grok-imagine-image"]
+model = "x-ai/grok-imagine-image"
+pin = "pinned"
+
+["grok/grok-imagine-image-quality"]
+model = "x-ai/grok-imagine-image-quality"
+pin = "pinned"
+
 ["hailuo-2_3"]
 model = "minimax/hailuo-2.3"
 pin = "pinned"
@@ -1360,6 +1360,10 @@ pin = "pinned"
 
 ["mai/muse-spark-1.2"]
 model = "meta/muse-spark-1.2"
+pin = "pinned"
+
+["mai/muse-spark-1.2-contributor"]
+model = "meta/muse-spark-1.2-contributor"
 pin = "pinned"
 
 ["mai/muse-spark-1.3"]

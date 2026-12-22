@@ -190,6 +190,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -203,6 +207,11 @@ free = true
 model = "google/gemini-2.5-flash"
 pin = "pinned"
 
+["gemini-2.5-flash:free"]
+model = "google/gemini-2.5-flash"
+pin = "pinned"
+free = true
+
 ["gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
 pin = "pinned"
@@ -213,6 +222,11 @@ pin = "pinned"
 
 ["gemini-3-flash:free"]
 model = "google/gemini-3-flash-preview"
+pin = "pinned"
+free = true
+
+["gemini-3.1-flash-lite:free"]
+model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 free = true
 
@@ -335,11 +349,6 @@ model = "openai/gpt-4.1"
 pin = "pinned"
 free = true
 
-["gpt-4o-mini:free"]
-model = "openai/gpt-4o-mini"
-pin = "pinned"
-free = true
-
 ["gpt-5.4-mini:free"]
 model = "openai/gpt-5.4-mini"
 pin = "pinned"
@@ -437,16 +446,6 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["grok-4.7:free"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-free = true
-
-["intellect-4:free"]
-model = "prime-intellect/intellect-4"
-pin = "pinned"
-free = true
-
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
 pin = "pinned"
@@ -470,11 +469,6 @@ pin = "pinned"
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
-
-["mimo-v2.6-flash:free"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-free = true
 
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
@@ -540,11 +534,6 @@ model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 free = true
 
-["nova-3:free"]
-model = "deepgram/nova-3"
-pin = "pinned"
-free = true
-
 ["particle-1"]
 model = "particle-ai/particle-1"
 pin = "pinned"
@@ -553,10 +542,9 @@ pin = "pinned"
 model = "qwen/qwen3.7-max"
 pin = "pinned"
 
-["qwen3.8-27b:free"]
-model = "qwen/qwen3.8-27b"
+["qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
 pin = "pinned"
-free = true
 
 ["qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
@@ -583,10 +571,5 @@ free = true
 
 ["voyage-code-4:free"]
 model = "mongodb/voyage-code-4"
-pin = "pinned"
-free = true
-
-["whisper-large-v3-turbo:free"]
-model = "openai/whisper-large-v3-turbo"
 pin = "pinned"
 free = true

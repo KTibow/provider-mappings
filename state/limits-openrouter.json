@@ -238,7 +238,7 @@
   "deepseek-ai/DeepSeek-R1-0528": {"context":131072,"max_output":32768},
   "deepseek-ai/DeepSeek-V3-0324": {"context":131072,"max_output":32768},
   "deepseek-ai/DeepSeek-V3.2": {"context":131072,"max_output":32768},
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":262144,"max_output":32768},
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":32768},
   "google/gemma-4-31B-it": {"context":262144,"max_output":32768},
   "inclusionAI/Ling-3.2-air": {"context":262144,"max_output":32768},
   "moonshotai/Kimi-K3.1-Pro": {"context":262144,"max_output":32768},
@@ -303,6 +303,7 @@
   "ergo-1.0": {"context":1048576,"max_output":131072},
   "glm-5.3": {"context":1048576,"max_output":943718},
   "glm-5.3-flash": {"context":1048576,"max_output":262144},
+  "inference-net/schematron-v2-small": {"context":128000,"max_output":8192},
   "inference-net/schematron-v2-turbo": {"context":128000,"max_output":8192},
   "minimax-m3.1-flash": {"context":1000000,"max_output":524288},
   "moonshotai/kimi-k3": {"context":1048576,"max_output":1048576},
@@ -343,6 +344,7 @@
   "inworld/models/gemma-4-26b-a4b-it": {"context":262144},
   "inworld/models/gemma-4-31b-it": {"context":262144},
   "inworld/models/inkling-2-mini": {"context":1048576},
+  "inworld/models/mimo-v2.6-pro": {"context":524288,"max_output":131072},
   "inworld/models/muse-glimmer-1.5": {"context":1048576},
   "inworld/models/qwen4-35b-a3b": {"context":983040,"max_output":131072}
  },
@@ -359,6 +361,7 @@
  },
  "api.minimax.io": {
   "MiniMax-H3-Image": {"context":4096},
+  "MiniMax-H3-Image-Highspeed": {"context":4096},
   "MiniMax-M3": {"context":524288,"max_output":512000},
   "MiniMax-M3.1-Flash": {"context":1048576,"max_output":524288},
   "MiniMax-M4": {"context":1000000,"max_output":524288}
@@ -876,6 +879,7 @@
  "external.api.recraft.ai": {
   "recraftv2": {"context":65536},
   "recraftv4_1": {"context":65536},
+  "recraftv4_1_flash": {"context":65536},
   "recraftv4_1_flash_v2": {"context":65536},
   "recraftv4_1_pro_vector": {"context":65536},
   "recraftv4_1_vector": {"context":65536},

@@ -51,6 +51,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214-uncensored-tee"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -145,6 +149,10 @@ pin = "pinned"
 
 ["glm-5.3-flash-tee"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["glm-5.3-flash-uncensored-tee"]
+model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
 ["glm-5.4"]
@@ -257,4 +265,8 @@ pin = "pinned"
 
 ["qwen3.8-27b-tee"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["qwen3.8-27b-uncensored-tee"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"

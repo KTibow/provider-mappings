@@ -603,6 +603,14 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
+["mistral-5-flash"]
+model = "mistralai/mistral-5-flash"
+pin = "pinned"
+
+["mistral-5-nano"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
 ["mistral-large-3"]
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
@@ -615,6 +623,10 @@ pin = "pinned"
 model = "mistralai/mistral-nemo"
 pin = "pinned"
 
+["mistral-small-4"]
+model = "mistralai/mistral-small-2603"
+pin = "pinned"
+
 ["multi-qa-mpnet-base-dot-v1"]
 model = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
 pin = "pinned"
@@ -625,6 +637,10 @@ pin = "pinned"
 
 ["muse-ember-1.1"]
 model = "meta/muse-ember-1.1"
+pin = "pinned"
+
+["muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["muse-spark-1.1"]

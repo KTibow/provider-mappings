@@ -251,7 +251,8 @@
       "claudius"
     ],
     "api.cloudflare.com": [
-      "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+      "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "@cf/mistral/mistral-7b-instruct-v0.2-lora"
     ],
     "api.commandcode.ai": [
       "deepseek/deepseek-v4-flash-fast",

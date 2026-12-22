@@ -2130,9 +2130,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.044,
-   "input": 1.32,
-   "output": 3.96
+   "cache_read": 0.022,
+   "input": 0.66,
+   "output": 1.98
   }
  },
  "deepseek/deepseek-v4.1-flash": {
@@ -3431,9 +3431,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.031875,
-   "input": 0.06375,
-   "output": 0.19125
+   "cache_read": 0.0375,
+   "input": 0.075,
+   "output": 0.225
   }
  },
  "google/gemma-4-31b-it": {

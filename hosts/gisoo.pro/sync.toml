@@ -523,6 +523,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["openrouter/anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["openrouter/anthropic/claude-sonnet-4.5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -537,6 +541,10 @@ pin = "pinned"
 
 ["openrouter/anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["openrouter/anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["openrouter/assemblyai/assemblyai-tts-1"]
@@ -1163,6 +1171,18 @@ pin = "pinned"
 model = "intfloat/multilingual-e5-large"
 pin = "pinned"
 
+["openrouter/inworld/inworld-stt-1.5"]
+model = "inworld/inworld-stt-1.5"
+pin = "pinned"
+
+["openrouter/inworld/inworld-tts-2"]
+model = "inworld/inworld-tts-2"
+pin = "pinned"
+
+["openrouter/inworld/inworld-tts-2-flash"]
+model = "inworld/inworld-tts-2-flash"
+pin = "pinned"
+
 ["openrouter/juice/juice-1"]
 model = "juice/juice-1"
 pin = "pinned"
@@ -1415,12 +1435,20 @@ pin = "pinned"
 model = "mistralai/voxtral-mini-transcribe-3-0"
 pin = "pinned"
 
+["openrouter/mistralai/voxtral-mini-transcribe-3-1"]
+model = "mistralai/voxtral-mini-transcribe-3-1"
+pin = "pinned"
+
 ["openrouter/mistralai/voxtral-mini-tts-2603"]
 model = "mistralai/voxtral-mini-tts-2603"
 pin = "pinned"
 
 ["openrouter/mistralai/voxtral-mini-tts-3-0"]
 model = "mistralai/voxtral-mini-tts-3-0"
+pin = "pinned"
+
+["openrouter/mistralai/voxtral-mini-tts-3-1"]
+model = "mistralai/voxtral-mini-tts-3-1"
 pin = "pinned"
 
 ["openrouter/mistralai/voxtral-small-24b-2507"]
@@ -1433,6 +1461,10 @@ pin = "pinned"
 
 ["openrouter/mistralai/voxtral-small-transcribe-3-0"]
 model = "mistralai/voxtral-small-transcribe-3-0"
+pin = "pinned"
+
+["openrouter/mistralai/voxtral-small-transcribe-3-1"]
+model = "mistralai/voxtral-small-transcribe-3-1"
 pin = "pinned"
 
 ["openrouter/mongodb/voyage-4"]
@@ -1476,6 +1508,10 @@ model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["openrouter/moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["openrouter/moonshotai/kimi-k3.1-pro:tee"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
@@ -2313,8 +2349,16 @@ pin = "pinned"
 model = "stepfun/stepaudio-3-tts"
 pin = "pinned"
 
+["openrouter/subquadratic/subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
+pin = "pinned"
+
 ["openrouter/tbc/mischief-1"]
 model = "tbc/mischief-1"
+pin = "pinned"
+
+["openrouter/tbc/mischief-2"]
+model = "tbc/mischief-2"
 pin = "pinned"
 
 ["openrouter/tencent/hy-image-v3.5-preview"]
@@ -2527,6 +2571,10 @@ pin = "pinned"
 
 ["openrouter/z-ai/glm-5.3-prime"]
 model = "z-ai/glm-5.3-prime"
+pin = "pinned"
+
+["openrouter/z-ai/glm-5.3:tee"]
+model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["openrouter/z-ai/glm-5.4"]

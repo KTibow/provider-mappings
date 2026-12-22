@@ -435,6 +435,8 @@
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
   "api.entrim.ai": "image,text>text",
+  "api.eu.munito.ai": "image,text>text",
+  "api.munito.ai": "image,text>text",
   "api.venice.ai": "image,text>text",
   "api.withhopper.com": "image,text>text",
   "cloud-api.near.ai": "text>text",
@@ -1113,7 +1115,8 @@
   "nano-gpt.com": "image,text>text"
  },
  "pipecat-ai/phonellm-mini-alpha-2": {
-  "api.cloudflare.com": "text>text"
+  "api.cloudflare.com": "text>text",
+  "api.edenai.run": "text>text"
  },
  "poolside/laguna-m.1": {
   "inference.poolside.ai": "text>text"

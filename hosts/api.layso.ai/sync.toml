@@ -224,10 +224,6 @@ pin = "pinned"
 model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
-["gpt-image-2"]
-model = "openai/gpt-image-2"
-pin = "pinned"
-
 ["gpt-image-2.5-flare"]
 model = "openai/gpt-image-2.5-flare"
 pin = "pinned"
@@ -274,10 +270,6 @@ pin = "pinned"
 
 ["minimax-h3-max"]
 model = "minimax/hailuo-3-max"
-pin = "pinned"
-
-["minimax-m2.7"]
-model = "minimax/minimax-m2.7"
 pin = "pinned"
 
 ["minimax-m3"]

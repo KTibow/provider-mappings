@@ -787,11 +787,6 @@ model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
 pin = "pinned"
 free = true
 
-["nemotron-3-ultra-550b-a55b-free"]
-model = "nvidia/nemotron-3-ultra-550b-a55b"
-pin = "pinned"
-free = true
-
 ["nemotron-3.5-lightning-free"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
@@ -823,20 +818,8 @@ pin = "pinned"
 model = "nvidia/nemotron-nano-9b-v2"
 pin = "pinned"
 
-["o3"]
-model = "openai/o3"
-pin = "pinned"
-
 ["o3-mini"]
 model = "openai/o3-mini"
-pin = "pinned"
-
-["o3-pro"]
-model = "openai/o3-pro"
-pin = "pinned"
-
-["o4-mini"]
-model = "openai/o4-mini"
 pin = "pinned"
 
 ["particle-1-free"]

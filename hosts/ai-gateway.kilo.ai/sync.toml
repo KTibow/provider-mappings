@@ -500,6 +500,14 @@ pin = "pinned"
 model = "meta-llama/llama-guard-4-12b"
 pin = "pinned"
 
+["meta/llama-4-maverick"]
+model = "meta-llama/llama-4-maverick"
+pin = "pinned"
+
+["meta/llama-4-scout"]
+model = "meta-llama/llama-4-scout"
+pin = "pinned"
+
 ["meta/muse-ember"]
 model = "meta/muse-ember"
 pin = "pinned"
