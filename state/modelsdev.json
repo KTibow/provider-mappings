@@ -251,8 +251,7 @@
       "claudius"
     ],
     "api.cloudflare.com": [
-      "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "@cf/mistral/mistral-7b-instruct-v0.2-lora"
+      "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
     ],
     "api.commandcode.ai": [
       "deepseek/deepseek-v4-flash-fast",
@@ -384,6 +383,8 @@
       "alibaba/deepseek-v4.1-flash-latest",
       "alibaba/kimi-k3.1-pro-prime",
       "alibaba/qwen-plus-latest",
+      "arrow-2.5",
+      "arrow-2.5-telos",
       "auto",
       "bytedance/seed-2-0-code-preview-260328",
       "bytedance/seed-2-0-lite-260428",
@@ -421,6 +422,8 @@
       "minimax/minimax-m2.1-lightning",
       "moonshot/kimi-k3.1-pro-highspeed",
       "prime-intellect/deepseek-v4.1-flash-latest",
+      "quiver/arrow-2.5",
+      "quiver/arrow-2.5-telos",
       "qwen-plus-latest",
       "reka-ai/deepseek-v4.1-flash-latest",
       "runpod/kimi-k3.1-pro-highspeed",
@@ -583,6 +586,7 @@
       "meta-llama/Llama-3.3-70B-Instruct-Turbo"
     ],
     "api.saygm.com": [
+      "gemma-4-31b-heretic-tee",
       "gemma-4-31b-turbo-tee"
     ],
     "api.siliconflow.cn": [
@@ -610,7 +614,6 @@
       "stepaudio-2.5-tts"
     ],
     "api.stepfun.com": [
-      "step-router-v1",
       "step-tts-2",
       "stepaudio-2.5-asr",
       "stepaudio-2.5-tts"
@@ -673,6 +676,7 @@
       "abliteration-abliterated-model-large-flash-v2",
       "claude-opus-5-5-fast",
       "deepseek-v4-1-flash-1017-ultrafast",
+      "deepseek-v4-1-flash-1214-unrestricted",
       "obliteratus-kimi-k3-1-pro",
       "openai-gpt-61-sol-ultrafast",
       "qwen3-vl-235b-a22b"
@@ -761,7 +765,9 @@
       "infer/claude-fable-5-2:low-cost",
       "infer/claude-fable-5:low-cost",
       "infer/claude-opus-5-5:low-cost",
+      "infer/claude-opus-5-6:low-cost",
       "infer/claude-sonnet-5-5:low-cost",
+      "infer/claude-sonnet-5-6:low-cost",
       "infer/gemini-3.5-flash-lite:low-cost",
       "infer/gemini-3.8-flash:low-cost",
       "infer/gemini-4-carbon:low-cost",
@@ -879,7 +885,6 @@
       "TEE/qwen4-35b-a3b-uncensored",
       "TheDrummer/artemis-31b-v1.2",
       "abliteration-ai/abliterated-model-large-flash-v2",
-      "aisingapore/qwen-sea-lion-v4-32b-it",
       "anthracite-org/magnum-v2-72b",
       "anthropic/claude-fable-latest",
       "anthropic/claude-haiku-latest",
@@ -893,6 +898,7 @@
       "claw-high",
       "claw-low",
       "claw-medium",
+      "creekside/qwen4-35b-a3b-uncensored",
       "dealignai/qwen4-35b-a3b-abliterated",
       "deepseek-ai/deepseek-v3.2-exp-thinking",
       "deepseek/deepseek-latest",

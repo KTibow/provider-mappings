@@ -339,6 +339,10 @@ pin = "pinned"
 model = "bytedance/seedance-2.6"
 pin = "pinned"
 
+["bytedance/seedance-2.6-flash"]
+model = "bytedance/seedance-2.6-flash"
+pin = "pinned"
+
 ["bytedance/ui-tars-1.5-7b"]
 model = "bytedance/ui-tars-1.5-7b"
 pin = "pinned"
@@ -847,10 +851,6 @@ pin = "pinned"
 model = "ibm-granite/granite-4.2-8b"
 pin = "pinned"
 
-["inclusionai/ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
 ["inclusionai/ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
@@ -1053,10 +1053,6 @@ pin = "pinned"
 
 ["microsoft/mai-image-2.7-flash"]
 model = "microsoft/mai-image-2.7-flash"
-pin = "pinned"
-
-["microsoft/mai-transcribe-1.5"]
-model = "microsoft/mai-transcribe-1.5"
 pin = "pinned"
 
 ["microsoft/mai-transcribe-2"]
@@ -1341,14 +1337,6 @@ pin = "pinned"
 
 ["nex-agi/nex-ic"]
 model = "nex-agi/nex-ic"
-pin = "pinned"
-
-["nousresearch/hermes-4-405b"]
-model = "nousresearch/hermes-4-405b"
-pin = "pinned"
-
-["nvidia/nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["nvidia/nemotron-3-super-120b-a12b"]
@@ -2157,6 +2145,10 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
+["scaledown/toolcall-fast"]
+model = "scaledown/toolcall-fast"
+pin = "pinned"
+
 ["sentence-transformers/all-minilm-l12-v2"]
 model = "sentence-transformers/all-minilm-l12-v2"
 pin = "pinned"
@@ -2199,6 +2191,10 @@ pin = "pinned"
 
 ["sourceful/riverflow-v2.6-pro"]
 model = "sourceful/riverflow-v2.6-pro"
+pin = "pinned"
+
+["sourceful/riverflow-v2.7-pro"]
+model = "sourceful/riverflow-v2.7-pro"
 pin = "pinned"
 
 ["speechify/simba-3.5"]

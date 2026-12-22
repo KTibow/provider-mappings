@@ -109,14 +109,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-5"
 pin = "pinned"
 
-["claude-sonnet-4.5"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
-["claude-sonnet-4.5[1m]"]
-model = "anthropic/claude-sonnet-4.5"
-pin = "pinned"
-
 ["claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -207,11 +199,6 @@ free = true
 model = "google/gemini-2.5-flash"
 pin = "pinned"
 
-["gemini-2.5-flash:free"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-free = true
-
 ["gemini-2.5-pro"]
 model = "google/gemini-2.5-pro"
 pin = "pinned"
@@ -222,11 +209,6 @@ pin = "pinned"
 
 ["gemini-3-flash:free"]
 model = "google/gemini-3-flash-preview"
-pin = "pinned"
-free = true
-
-["gemini-3.1-flash-lite:free"]
-model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 free = true
 
@@ -339,6 +321,11 @@ pin = "pinned"
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
 
+["glm-latest:free"]
+model = "~z-ai/glm-latest"
+pin = "floating"
+free = true
+
 ["gpt-4.1-mini:free"]
 model = "openai/gpt-4.1-mini"
 pin = "pinned"
@@ -351,6 +338,11 @@ free = true
 
 ["gpt-5.4-mini:free"]
 model = "openai/gpt-5.4-mini"
+pin = "pinned"
+free = true
+
+["gpt-5.4:free"]
+model = "openai/gpt-5.4"
 pin = "pinned"
 free = true
 
@@ -403,10 +395,6 @@ pin = "pinned"
 model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
-["gpt-image-1"]
-model = "openai/gpt-image-1"
-pin = "pinned"
-
 ["gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -456,6 +444,10 @@ pin = "pinned"
 
 ["kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
+pin = "pinned"
+
+["kimi-k2.7-code"]
+model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
 ["kimi-k3"]
@@ -542,12 +534,30 @@ pin = "pinned"
 model = "qwen/qwen3.7-max"
 pin = "pinned"
 
+["qwen3.8-27b:free"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+free = true
+
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
+["qwen3.8-flash-next:free"]
+model = "qwen/qwen3.8-flash-next"
+pin = "pinned"
+free = true
+
+["qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+
 ["qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
+["qwen4-max"]
+model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["text-embedding-3-large"]

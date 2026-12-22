@@ -59,8 +59,8 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
-["NousResearch/Hermes-4-405B"]
-model = "nousresearch/hermes-4-405b"
+["Motif-Technologies/Motif-3"]
+model = "motif-technologies/motif-3"
 pin = "pinned"
 
 ["PrimeIntellect/INTELLECT-4"]
@@ -351,10 +351,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
-pin = "pinned"
-
 ["nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
@@ -393,10 +389,6 @@ pin = "pinned"
 
 ["tencent/Hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["thinkingmachines/Inkling"]
-model = "thinkingmachines/inkling"
 pin = "pinned"
 
 ["thinkingmachines/Inkling-2-Mini"]

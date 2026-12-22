@@ -734,6 +734,10 @@ pin = "pinned"
 model = "~openai/gpt-astra-latest"
 pin = "floating"
 
+["gpt-audio-2025-08-28"]
+model = "openai/gpt-audio"
+pin = "pinned"
+
 ["gpt-image-2"]
 model = "openai/gpt-image-2"
 pin = "pinned"
@@ -800,10 +804,6 @@ pin = "pinned"
 
 ["happywan"]
 model = "alibaba/happywan"
-pin = "pinned"
-
-["hermes-4-405b"]
-model = "nousresearch/hermes-4-405b"
 pin = "pinned"
 
 ["hunyuan-image-3"]
@@ -1090,6 +1090,10 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
+["mistral-large-4.0"]
+model = "mistralai/mistral-large-4-0"
+pin = "pinned"
+
 ["mistral-medium-3.5"]
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
@@ -1240,10 +1244,6 @@ pin = "pinned"
 
 ["nova-pro-v1"]
 model = "amazon/nova-pro-v1"
-pin = "pinned"
-
-["nvidia-nemotron-3-nano-30b-a3b-bf16"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["nvidia-nemotron-3-super-120b-a12b-fp8"]
@@ -1660,6 +1660,10 @@ pin = "pinned"
 
 ["seedance-2-6"]
 model = "bytedance/seedance-2.6"
+pin = "pinned"
+
+["seedance-2-6-flash"]
+model = "bytedance/seedance-2.6-flash"
 pin = "pinned"
 
 ["seedream-4-0"]

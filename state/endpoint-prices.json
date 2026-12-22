@@ -826,29 +826,29 @@
  ],
  "deepseek/deepseek-v4-pro": [
   {
-   "cache_read": 0.2,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4-Pro",
-   "input": 0.8882,
-   "output": 1.5082
+   "cache_read": 0.065,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4-pro",
+   "input": 0.7842,
+   "output": 1.5683
   }
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.3,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-   "input": 0.55,
-   "output": 2
+   "cache_read": 0.0175,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4-pro-0813-intl",
+   "input": 0.5491,
+   "output": 1.6474
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.02,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "input": 0.15,
-   "output": 0.2
+   "cache_read": 0.0018,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4.1-flash",
+   "input": 0.09,
+   "output": 0.36
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -1392,15 +1392,6 @@
    "output": 0.15
   }
  ],
- "inclusionai/ling-3.0-flash": [
-  {
-   "cache_read": 0.0042,
-   "host": "maas-api.computrix.ai",
-   "id": "ling-3.0-flash",
-   "input": 0.021,
-   "output": 0.063
-  }
- ],
  "inclusionai/ling-3.1-flash": [
   {
    "cache_read": 0.015,
@@ -1703,14 +1694,6 @@
    "output": 0
   }
  ],
- "microsoft/mai-transcribe-1.5": [
-  {
-   "host": "{resource}.cognitiveservices.azure.com",
-   "id": "mai-transcribe-1.5",
-   "input": 360000,
-   "output": 0
-  }
- ],
  "microsoft/mai-transcribe-2": [
   {
    "host": "{resource}.cognitiveservices.azure.com",
@@ -1827,11 +1810,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0098,
-   "host": "api.venice.ai",
-   "id": "minimax-m3-1-flash",
-   "input": 0.0975,
-   "output": 0.39
+   "cache_read": 0.0075,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3.1-Flash",
+   "input": 0.075,
+   "output": 0.3
   }
  ],
  "minimax/minimax-m4": [
@@ -2106,24 +2089,6 @@
    "id": "nex-agi/Nex-IC",
    "input": 0.6,
    "output": 2.4
-  }
- ],
- "nousresearch/hermes-4-405b": [
-  {
-   "cache_read": 0.2,
-   "host": "api.tokenfactory.nebius.com",
-   "id": "NousResearch/Hermes-4-405B",
-   "input": 1,
-   "output": 3
-  }
- ],
- "nvidia/nemotron-3-nano-30b-a3b": [
-  {
-   "cache_read": 0.012,
-   "host": "api.tokenfactory.nebius.com",
-   "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-   "input": 0.06,
-   "output": 0.24
   }
  ],
  "nvidia/nemotron-3-super-120b-a12b": [
@@ -3800,18 +3765,11 @@
  ],
  "xiaomi/mimo-v2.6-flash": [
   {
-   "cache_read": 0.0028,
-   "host": "api.xiaomimimo.com",
-   "id": "xiaomi/mimo-v2.6-flash",
-   "input": 0.14,
-   "output": 0.28
-  },
-  {
-   "cache_read": 0.0028,
-   "host": "us.api.deepinfra.com",
-   "id": "XiaomiMiMo/MiMo-V2.6-Flash",
-   "input": 0.14,
-   "output": 0.28
+   "cache_read": 0.0027,
+   "host": "api.inworld.ai",
+   "id": "inworld/models/mimo-v2.6-flash",
+   "input": 0.126,
+   "output": 0.252
   }
  ],
  "xiaomi/mimo-v2.6-flash-mopd": [
@@ -3825,11 +3783,11 @@
  ],
  "xiaomi/mimo-v2.6-pro": [
   {
-   "cache_read": 0.0032,
-   "host": "us.api.deepinfra.com",
-   "id": "XiaomiMiMo/MiMo-V2.6-Pro",
-   "input": 0.387,
-   "output": 0.783
+   "cache_read": 0.0031,
+   "host": "api.inworld.ai",
+   "id": "inworld/models/mimo-v2.6-pro",
+   "input": 0.3655,
+   "output": 0.7395
   }
  ],
  "xiaomi/mimo-v2.6-pro-ultraspeed": [
@@ -3895,11 +3853,11 @@
  ],
  "z-ai/glm-5.1": [
   {
-   "cache_read": 0.1794,
-   "host": "vanchin.streamlake.ai",
+   "cache_read": 0.1791,
+   "host": "api.baiduqianfan.ai",
    "id": "glm-5.1",
-   "input": 0.966,
-   "output": 3.036
+   "input": 0.9646,
+   "output": 3.0316
   }
  ],
  "z-ai/glm-5.2": [

@@ -447,6 +447,7 @@
  "deepseek/deepseek-v4.1-flash-1214-uncensored": {
   "api.entrim.ai": "image,text>text",
   "api.llmgateway.io": "image,text>text",
+  "api.saygm.com": "image,text>text",
   "api.unrestricted.sh": "image,text>text",
   "cloud-api.near.ai": "text>text",
   "inference.phala.com": "image,text>text",
@@ -862,6 +863,7 @@
  "moonshotai/kimi-k3.1-pro-highspeed": {
   "ai-gateway.kilo.ai": "image,text>text",
   "ai-gateway.vercel.sh": "image,text>text",
+  "api.302.ai": "image,text,video>text",
   "api.concentrate.ai": "image,text>text",
   "api.edenai.run": "image,text,video>text",
   "api.kimi.ai": "image,text,video>text",
@@ -889,7 +891,8 @@
  },
  "moonshotai/kimi-k3.2-flash": {
   "api.kimi.ai": "image,text,video>text",
-  "api.kimi.com": "image,text,video>text"
+  "api.kimi.com": "image,text,video>text",
+  "opencode.ai": "image,text,video>text"
  },
  "nex-agi/nex-n2-pro": {
   "api.siliconflow.com": "image,text>text"
@@ -1131,10 +1134,12 @@
   "oai.endpoints.kepler.ai.cloud.ovh.net": "text>text"
  },
  "quiverai/arrow-2": {
-  "ai-gateway.vercel.sh": "image,text>image,text"
+  "ai-gateway.vercel.sh": "image,text>image,text",
+  "api.llmgateway.io": "image,text>image,text"
  },
  "quiverai/arrow-2-telos": {
-  "ai-gateway.vercel.sh": "image,text>image,text"
+  "ai-gateway.vercel.sh": "image,text>image,text",
+  "api.llmgateway.io": "image,text>image,text"
  },
  "qwen/qwen-image": {
   "api.regolo.ai": "text>image",
@@ -1154,6 +1159,7 @@
   "api.venice.ai": "text>text"
  },
  "qwen/qwen3.8-27b-uncensored": {
+  "api.saygm.com": "image,text>text",
   "api.unrestricted.sh": "text>text",
   "cloud-api.near.ai": "image,text>text",
   "inference.phala.com": "image,text,video>text",
@@ -1371,6 +1377,7 @@
   "api.abliteratedllm.dev": "image,text>text",
   "api.entrim.ai": "image,text,video>text",
   "api.refuseless.com": "image,text>text",
+  "api.saygm.com": "text>text",
   "api.unrestricted.sh": "image,text>text",
   "api.venice.ai": "image,text>text",
   "llm.chutes.ai": "text>text",

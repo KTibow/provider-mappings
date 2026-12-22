@@ -46,6 +46,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
+["inworld/models/mimo-v2.6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
 ["inworld/models/mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"

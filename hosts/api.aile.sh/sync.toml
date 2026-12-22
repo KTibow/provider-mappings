@@ -752,32 +752,12 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
-["gemini/gemini-2.5-flash"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-
-["gemini/gemini-2.5-flash-lite"]
-model = "google/gemini-2.5-flash-lite"
-pin = "pinned"
-
-["gemini/gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
-pin = "pinned"
-
 ["gemini/gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
 
 ["gemini/gemini-3.1-flash-lite"]
 model = "google/gemini-3.1-flash-lite"
-pin = "pinned"
-
-["gemini/gemini-3.1-pro-preview"]
-model = "google/gemini-3.1-pro-preview"
-pin = "pinned"
-
-["gemini/gemini-3.1-pro-preview-customtools"]
-model = "google/gemini-3.1-pro-preview-customtools"
 pin = "pinned"
 
 ["gemini/gemini-3.5-flash-lite"]
@@ -800,20 +780,8 @@ pin = "pinned"
 model = "google/gemini-3.8-flash-tts"
 pin = "pinned"
 
-["gemini/gemini-4-argon"]
-model = "google/gemini-4-argon"
-pin = "pinned"
-
-["gemini/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
 ["gemini/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
-pin = "pinned"
-
-["gemini/gemini-4-neon"]
-model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["gh/gpt-4o-2024-11-20"]
@@ -906,6 +874,10 @@ pin = "pinned"
 
 ["local/deepseek-v4-1-flash-1017-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["local/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["local/deepseek-v4.1-flash"]

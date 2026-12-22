@@ -9,12 +9,3 @@ pin = "pinned"
 ["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
-
-# ---------------------------------------------------------------------------
-# Rows below need a person to check them, so they are commented out.
-# Once verified, copy the row (uncommented) into manual.toml.
-
-# needs review: native id has "prime", which deepseek/deepseek-v4.1-flash-1214 lacks: a tier or variant, not the model itself
-# ["deepseek-ai/DeepSeek-V4.1-Flash-1214-prime"]
-# model = "deepseek/deepseek-v4.1-flash-1214"
-# pin = "pinned"

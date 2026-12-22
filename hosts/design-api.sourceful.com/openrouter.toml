@@ -21,3 +21,7 @@ pin = "pinned"
 ["riverflow-2.6-pro"]
 model = "sourceful/riverflow-v2.6-pro"
 pin = "pinned"
+
+["riverflow-2.7-pro"]
+model = "sourceful/riverflow-v2.7-pro"
+pin = "pinned"

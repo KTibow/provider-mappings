@@ -979,11 +979,6 @@ pin = "pinned"
 model = "tencent/hunyuan-a13b-instruct"
 pin = "pinned"
 
-["toolcall-fast-free"]
-model = "scaledown/toolcall-fast"
-pin = "pinned"
-free = true
-
 ["unsloth/gemma-3-12b-it"]
 model = "google/gemma-3-12b-it"
 pin = "pinned"

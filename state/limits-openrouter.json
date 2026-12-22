@@ -288,14 +288,6 @@
   "deepseek-v4.1-flash-1214": {"context":1048576,"max_output":131072},
   "glm-5.3-flash": {"context":1048576,"max_output":131072}
  },
- "api.inceptron.io": {
-  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":1048576},
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":1048576},
-  "moonshotai/Kimi-K2.6": {"context":262144,"max_output":262144},
-  "moonshotai/Kimi-K2.7-Code": {"context":262144,"max_output":262144},
-  "zai-org/GLM-5.3": {"context":1048576,"max_output":1048576},
-  "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":1048576}
- },
  "api.inference.net": {
   "deepseek-v4.1-flash": {"context":1040000,"max_output":943718},
   "deepseek-v4.1-flash-1017": {"context":1040000,"max_output":943718},
@@ -307,7 +299,9 @@
   "inference-net/schematron-v2-turbo": {"context":128000,"max_output":8192},
   "minimax-m3.1-flash": {"context":1000000,"max_output":524288},
   "moonshotai/kimi-k3": {"context":1048576,"max_output":1048576},
-  "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":1048576}
+  "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
+  "qwen/qwen3.6-35b-a3b": {"context":262144,"max_output":235929},
+  "qwen/qwen3.8-27b": {"context":262144,"max_output":235929}
  },
  "api.inference.wandb.ai": {
   "MiniMaxAI/MiniMax-M3": {"context":262144,"max_output":262144},
@@ -344,6 +338,7 @@
   "inworld/models/gemma-4-26b-a4b-it": {"context":262144},
   "inworld/models/gemma-4-31b-it": {"context":262144},
   "inworld/models/inkling-2-mini": {"context":1048576},
+  "inworld/models/mimo-v2.6-flash": {"context":524288,"max_output":131072},
   "inworld/models/mimo-v2.6-pro": {"context":524288,"max_output":131072},
   "inworld/models/muse-glimmer-1.5": {"context":1048576},
   "inworld/models/qwen4-35b-a3b": {"context":983040,"max_output":131072}
@@ -667,7 +662,6 @@
   "Qwen/Qwen3-Embedding-8B": {"context":40960,"max_output":32000},
   "Qwen/Qwen3.8-27B": {"context":1000000},
   "deepseek-ai/DeepSeek-V4-Pro-0813": {"context":1048576},
-  "google/gemma-3-27b-it": {"context":110000},
   "meta-models/muse-spark-open": {"context":1048576},
   "moonshotai/Kimi-K3": {"context":1048576},
   "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B": {"context":262144},
@@ -675,7 +669,6 @@
   "openai/gpt-oss-120b": {"context":131072},
   "reflection/beam": {"context":1048576,"max_output":131072},
   "thinkingmachines/Inkling-2-Small": {"context":1048576},
-  "zai-org/GLM-5.2": {"context":1048576},
   "zai-org/GLM-5.3": {"context":1048576},
   "zai-org/GLM-5.3-Flash": {"context":1048576}
  },
@@ -860,7 +853,7 @@
  },
  "chat.ionstream.ai": {
   "deepseek-ai/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":943718},
-  "zai-org/glm-5.3-flash": {"context":1048576,"max_output":943718}
+  "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":943718}
  },
  "console.tenstorrent.com": {
   "Qwen/Qwen3-32B": {"context":20000,"max_output":16400},
@@ -874,7 +867,16 @@
  },
  "design-api.sourceful.com": {
   "riverflow-2-pro": {"context":8192},
-  "riverflow-2.5-fast": {"context":32768}
+  "riverflow-2.5-fast": {"context":32768},
+  "riverflow-2.7-pro": {"context":32768}
+ },
+ "eu.api.inceptron.io": {
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":1048576},
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":1048576},
+  "moonshotai/Kimi-K2.6": {"context":262144,"max_output":262144},
+  "moonshotai/Kimi-K2.7-Code": {"context":262144,"max_output":262144},
+  "zai-org/GLM-5.3": {"context":1048576,"max_output":1048576},
+  "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":1048576}
  },
  "external.api.recraft.ai": {
   "recraftv2": {"context":65536},
@@ -1178,7 +1180,8 @@
  "us.scaledown.ai": {
   "classify-1": {"context":1000000},
   "extract": {"context":1000000},
-  "summarize": {"context":1000000,"max_output":4000}
+  "summarize": {"context":1000000,"max_output":4000},
+  "toolcall-fast": {"context":100000}
  },
  "vanchin.streamlake.ai": {
   "deepseek-r1": {"context":128000,"max_output":32000},

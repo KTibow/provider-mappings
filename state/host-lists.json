@@ -123,6 +123,7 @@
  "coding-intl.dashscope.aliyuncs.com": "https://coding-intl.dashscope.aliyuncs.com/v1/models",
  "coding.dashscope.aliyuncs.com": "https://coding.dashscope.aliyuncs.com/v1/models",
  "echo.tracerml.ai": "https://echo.tracerml.ai/v1/models",
+ "eu.api.inceptron.io": "https://eu.api.inceptron.io/v1/models",
  "fal.run": "https://api.fal.ai/v1/models?limit=500",
  "gate.joingonka.ai": "https://gate.joingonka.ai/v1/models",
  "gateway.dothoosh.com": "https://gateway.dothoosh.com/v1/models",

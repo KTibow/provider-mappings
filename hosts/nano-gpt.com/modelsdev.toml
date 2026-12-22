@@ -258,6 +258,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-4.5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -286,8 +290,20 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
 ["anthropic/claude-sonnet-5:thinking"]
 model = "anthropic/claude-sonnet-5"
+pin = "pinned"
+
+["arnict/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["arnict/deepseek-v4.1-flash-1214-uncensored:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["astorias/kimi-k3.1-pro-uncensored"]
@@ -324,6 +340,10 @@ pin = "pinned"
 
 ["command-a-reasoning-08-2025"]
 model = "cohere/command-a-reasoning-08-2025"
+pin = "pinned"
+
+["coralbricks/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
 ["dealignai/deepseek-v4.1-flash-1214-uncensored"]

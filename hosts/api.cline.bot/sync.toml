@@ -373,6 +373,10 @@ pin = "pinned"
 model = "inference-net/schematron-v2-turbo"
 pin = "pinned"
 
+["kt/midm-k-3.0-pro"]
+model = "kt/midm-k-3.0-pro"
+pin = "pinned"
+
 ["liquid/lfm-2.5-24b-a2b"]
 model = "liquid/lfm-2.5-24b-a2b"
 pin = "pinned"
@@ -537,12 +541,8 @@ pin = "pinned"
 model = "morph/morph-v3-large"
 pin = "pinned"
 
-["nousresearch/hermes-4-405b"]
-model = "nousresearch/hermes-4-405b"
-pin = "pinned"
-
-["nvidia/nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
+["motif-technologies/motif-3"]
+model = "motif-technologies/motif-3"
 pin = "pinned"
 
 ["nvidia/nemotron-3-super-120b-a12b"]
@@ -955,10 +955,9 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
-["scaledown/toolcall-fast:free"]
+["scaledown/toolcall-fast"]
 model = "scaledown/toolcall-fast"
 pin = "pinned"
-free = true
 
 ["scaledown/toolcall:free"]
 model = "scaledown/toolcall"

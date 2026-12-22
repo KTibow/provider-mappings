@@ -318,6 +318,10 @@ pin = "pinned"
 model = "bytedance/seedance-2.6"
 pin = "pinned"
 
+["bytedance/seedance-2.6-flash"]
+model = "bytedance/seedance-2.6-flash"
+pin = "pinned"
+
 ["bytedance/seedream-4.0"]
 model = "bytedance-seed/seedream-4.0"
 pin = "pinned"
@@ -661,6 +665,10 @@ pin = "pinned"
 
 ["inference-net/schematron-v2-turbo"]
 model = "inference-net/schematron-v2-turbo"
+pin = "pinned"
+
+["inworld/inworld-stt-1.5"]
+model = "inworld/inworld-stt-1.5"
 pin = "pinned"
 
 ["inworld/inworld-tts-2"]

@@ -672,14 +672,6 @@ pin = "pinned"
 model = "nex-agi/nex-ic"
 pin = "pinned"
 
-["nousresearch/hermes-4-405b"]
-model = "nousresearch/hermes-4-405b"
-pin = "pinned"
-
-["nvidia/nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
-pin = "pinned"
-
 ["nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"]
 model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
 pin = "pinned"
@@ -961,6 +953,11 @@ pin = "pinned"
 ["particle-ai/particle-1"]
 model = "particle-ai/particle-1"
 pin = "pinned"
+
+["particle-ai/particle-1:free"]
+model = "particle-ai/particle-1"
+pin = "pinned"
+free = true
 
 ["particle/particle-1"]
 model = "particle-ai/particle-1"
@@ -1252,10 +1249,9 @@ pin = "pinned"
 model = "scaledown/toolcall"
 pin = "pinned"
 
-["scaledown/toolcall-fast:free"]
+["scaledown/toolcall-fast"]
 model = "scaledown/toolcall-fast"
 pin = "pinned"
-free = true
 
 ["scaledown/toolcall:free"]
 model = "scaledown/toolcall"

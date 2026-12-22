@@ -282,6 +282,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["global.anthropic.claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["global.anthropic.claude-sonnet-4-5-20250929-v1:0"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -296,6 +300,10 @@ pin = "pinned"
 
 ["global.anthropic.claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["global.anthropic.claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["global.moonshotai.kimi-k3"]
@@ -392,6 +400,10 @@ pin = "pinned"
 
 ["in.anthropic.claude-sonnet-5"]
 model = "anthropic/claude-sonnet-5"
+pin = "pinned"
+
+["in.anthropic.claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["in.moonshotai.kimi-k3"]
@@ -658,6 +670,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["us.anthropic.claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["us.anthropic.claude-sonnet-4-5-20250929-v1:0"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -672,6 +688,10 @@ pin = "pinned"
 
 ["us.anthropic.claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["us.anthropic.claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["us.deepseek.r1-v1:0"]

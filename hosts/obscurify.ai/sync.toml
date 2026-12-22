@@ -135,6 +135,14 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
+["arnict/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["arnict/deepseek-v4.1-flash-1214-uncensored:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["astorias/kimi-k3.1-pro-uncensored"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
@@ -459,10 +467,6 @@ pin = "pinned"
 model = "inception/mercury-3"
 pin = "pinned"
 
-["inclusionai/ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
 ["inclusionai/ling-3.0-flash-sante"]
 model = "inclusionai/ling-3.0-flash-sante"
 pin = "pinned"
@@ -721,10 +725,6 @@ pin = "pinned"
 
 ["nex-agi/nex-ic"]
 model = "nex-agi/nex-ic"
-pin = "pinned"
-
-["nousresearch/hermes-4-405b"]
-model = "nousresearch/hermes-4-405b"
 pin = "pinned"
 
 ["nvidia/nemotron-3-nano-30b-a3b"]
@@ -1221,6 +1221,10 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
+["scaledown/toolcall-fast"]
+model = "scaledown/toolcall-fast"
+pin = "pinned"
+
 ["stepfun/step-5"]
 model = "stepfun/step-5"
 pin = "pinned"
@@ -1455,10 +1459,6 @@ pin = "pinned"
 
 ["z-ai/glm-5"]
 model = "z-ai/glm-5"
-pin = "pinned"
-
-["z-ai/glm-5.1"]
-model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["z-ai/glm-5.3"]

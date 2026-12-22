@@ -79,8 +79,7 @@
   "api.uncensored.com": "text>text"
  },
  "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.vercel.sh": "file,image,text>text",
-  "api.uberllm.dev": "image,text>text"
+  "ai-gateway.vercel.sh": "file,image,text>text"
  },
  "anthropic/claude-opus-5-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text",
@@ -133,6 +132,7 @@
   "api.venice.ai": "text>text"
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
+  "api.aile.sh": "image,text>text",
   "api.entrim.ai": "file,image,text>text",
   "api.trustedrouter.com": "image,text>text",
   "api.uberllm.dev": "image,text>text",
@@ -146,13 +146,16 @@
   "api.llmgateway.io": "image,text>text",
   "api.saygm.com": "image,text>text",
   "api.trustedrouter.com": "image,text>text",
+  "api.uberllm.dev": "image,text>text",
   "api.uncensored.com": "image,text>text",
+  "api.venice.ai": "image,text>text",
   "cloud-api.near.ai": "image,text>text",
   "inference.phala.com": "image,text>text",
   "llm.chutes.ai": "image,text>text",
   "router-api.0g.ai": "image,text>text"
  },
  "deepseek/deepseek-v4.1-flash-uncensored": {
+  "api.aile.sh": "image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.koscompute.com": "text>text",
   "api.llmgateway.io": "image,text>text",
@@ -193,7 +196,6 @@
  },
  "elevenlabs/voice-changer": {
   "api.venice.ai": "audio>audio",
-  "api.wavespeed.ai": "audio,text>audio",
   "fal.run": "audio,text>audio"
  },
  "google/gemini-3.1-pro": {
@@ -245,7 +247,6 @@
   "ai-gateway.vercel.sh": "text>text",
   "api.inceptionlabs.ai": "text>text",
   "api.trustedrouter.com": "text>text",
-  "api.uberllm.dev": "text>text",
   "llmtr.com": "text>text"
  },
  "inworld/inworld-tts-1.5-max": {
@@ -446,9 +447,6 @@
   "inference.phala.com": "image,text,video>text",
   "kenari.id": "file,text>text"
  },
- "nousresearch/hermes-3-llama-3.1-405b": {
-  "api.opper.ai": "text>text"
- },
  "nvidia/cosmos-predict": {
   "api.uncensored.com": "image,text>video"
  },
@@ -496,6 +494,9 @@
  "openai/sora-2-pro": {
   "api.trustedrouter.com": "image,text>video",
   "api.wavespeed.ai": "image,text>video"
+ },
+ "orcacyber/orcacyber-glm-5.3-flash": {
+  "api.uberllm.dev": "image,text,video>text"
  },
  "pixverse/pixverse-c1": {
   "api.empiriolabs.ai": "image,text>video",
@@ -612,9 +613,6 @@
  "uncensored-ai/uncensored-wan-2.2-ultra-fast": {
   "api.uncensored.com": "text>video"
  },
- "venice/e2ee-deepseek-v4-flash": {
-  "api.uberllm.dev": "text>text"
- },
  "venice/e2ee-gemma-4-26b-a4b-uncensored": {
   "api.uberllm.dev": "text>text",
   "api.venice.ai": "text>text"
@@ -624,6 +622,7 @@
   "api.venice.ai": "text>text"
  },
  "venice/e2ee-qwen3-vl-30b-a3b": {
+  "api.uberllm.dev": "text>text",
   "api.venice.ai": "image,text>text"
  },
  "venice/e2ee-qwen3.6-35b-a3b": {
@@ -656,6 +655,7 @@
   "api.uberllm.dev": "image,text>text"
  },
  "venice/venice-uncensored-role-play": {
+  "api.aile.sh": "image,text>text",
   "api.uberllm.dev": "image,text>text",
   "api.venice.ai": "image,text>text"
  },
@@ -713,6 +713,7 @@
  },
  "z-ai/glm-5.3-flash-uncensored": {
   "api.abliteratedllm.dev": "image,text>text",
+  "api.aile.sh": "image,text>text",
   "api.entrim.ai": "file,image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.koscompute.com": "text>text",
@@ -800,6 +801,7 @@
  "~google/gemini-flash-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
   "ai.hackclub.com": "audio,file,image,text,video>text",
+  "api.aile.sh": "file,image,text>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.opper.ai": "audio,file,image,text,video>text",
   "api.orbio.so": "audio,file,image,text,video>text",
@@ -823,6 +825,7 @@
  "~google/gemini-pro-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
   "ai.hackclub.com": "audio,file,image,text,video>text",
+  "api.aile.sh": "file,image,text>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.llmgateway.io": "audio,image,text>text",
   "api.opper.ai": "audio,file,image,text,video>text",
@@ -917,6 +920,7 @@
   "ai-gateway.kilo.ai": "image,text>text",
   "ai-gateway.vercel.sh": "image,text>text",
   "ai.zenifra.com": "image,text,video>text",
+  "aigrow.gg": "image,text>text",
   "api.abliteratedllm.dev": "image,text>text",
   "api.aile.sh": "image,text>text",
   "api.empiriolabs.ai": "image,text,video>text",

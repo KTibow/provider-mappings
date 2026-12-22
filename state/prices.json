@@ -1393,10 +1393,11 @@
  },
  "deepseek/deepseek-v4-pro": {
   "cheapest": {
-   "host": "api.routing.run",
-   "id": "deepseek-v4-pro",
-   "input": 0.348,
-   "output": 0.696
+   "cache_read": 0.01,
+   "host": "api.trustedrouter.com",
+   "id": "deepseek/deepseek-v4-pro",
+   "input": 0.15825,
+   "output": 0.633
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1444,11 +1445,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.001,
-   "host": "api-global.modular.com",
-   "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.035,
-   "output": 0.22
+   "cache_read": 0.034,
+   "host": "router.huggingface.co",
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "input": 0.04,
+   "output": 0.08
   },
   "official": {
    "cache_read": 0.003,
@@ -1460,11 +1461,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1214-uncensored": {
   "cheapest": {
-   "cache_read": 0.019,
+   "cache_read": 0.015,
    "host": "nano-gpt.com",
-   "id": "openuncensored/deepseek-v4.1-flash-1214-uncensored",
-   "input": 0.12,
-   "output": 0.45
+   "id": "arnict/deepseek-v4.1-flash-1214-uncensored",
+   "input": 0.1,
+   "output": 0.2
   }
  },
  "deepseek/deepseek-v4.1-flash-uncensored": {
@@ -1826,7 +1827,7 @@
    "host": "generativelanguage.googleapis.com",
    "id": "gemini-3.5-flash",
    "input": 1.5,
-   "output": 9
+   "output": 7.5
   }
  },
  "google/gemini-3.5-flash-lite": {
@@ -2117,7 +2118,7 @@
  },
  "google/gemma-3-27b-it": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
+   "host": "api.deepinfra.com",
    "id": "google/gemma-3-27b-it",
    "input": 0.08,
    "output": 0.16
@@ -2292,8 +2293,8 @@
  "inclusionai/ling-3.0-flash": {
   "cheapest": {
    "cache_read": 0.0042,
-   "host": "maas-api.computrix.ai",
-   "id": "ling-3.0-flash",
+   "host": "ai-gateway.kilo.ai",
+   "id": "inclusionai/ling-3.0-flash",
    "input": 0.021,
    "output": 0.063
   },
@@ -3522,6 +3523,16 @@
    "output": 2.8
   }
  },
+ "moonshotai/kimi-k3.2-flash": {
+  "cheapest": {
+   "cache_read": 0.006,
+   "cache_write": 0.3,
+   "host": "opencode.ai",
+   "id": "kimi-k3.2-flash",
+   "input": 0.3,
+   "output": 1.2
+  }
+ },
  "morph/morph-v3-fast": {
   "cheapest": {
    "host": "api.morphllm.com",
@@ -3645,11 +3656,10 @@
  },
  "nvidia/nemotron-3-super-120b-a12b": {
   "cheapest": {
-   "cache_read": 0.025,
-   "host": "nano-gpt.com",
-   "id": "nvidia/nemotron-3-super-120b-a12b",
-   "input": 0.05,
-   "output": 0.25
+   "host": "api.concentrate.ai",
+   "id": "nemotron-3-120b",
+   "input": 0.075,
+   "output": 0.4
   }
  },
  "nvidia/nemotron-3-ultra-550b-a55b": {
@@ -4074,11 +4084,11 @@
  },
  "openai/gpt-5.4-nano": {
   "cheapest": {
-   "cache_read": 0.017,
-   "host": "api.ofox.ai",
-   "id": "openai/gpt-5.4-nano",
-   "input": 0.17,
-   "output": 1.0625
+   "cache_read": 0.01648,
+   "host": "api.saygm.com",
+   "id": "gpt-5.4-nano",
+   "input": 0.1648,
+   "output": 1.03
   },
   "official": {
    "cache_read": 0.02,
@@ -4121,8 +4131,8 @@
   "cheapest": {
    "host": "api.saygm.com",
    "id": "gpt-5.5-pro",
-   "input": 27.192,
-   "output": 163.152
+   "input": 25.956,
+   "output": 155.736
   },
   "official": {
    "host": "api.openai.com",
@@ -4423,12 +4433,12 @@
  },
  "openai/gpt-6.3-astra": {
   "cheapest": {
-   "cache_read": 0.36256,
-   "cache_write": 9.064,
-   "host": "api.saygm.com",
+   "cache_read": 0.4,
+   "cache_write": 2.5,
+   "host": "aigrow.gg",
    "id": "gpt-6.3-astra",
-   "input": 7.2512,
-   "output": 36.256
+   "input": 2,
+   "output": 10
   },
   "official": {
    "cache_read": 0.4,
@@ -4907,8 +4917,8 @@
  },
  "pipecat-ai/phonellm-mini-alpha-2": {
   "cheapest": {
-   "host": "api.cloudflare.com",
-   "id": "@cf/daily-co/phonellm-mini-alpha-2",
+   "host": "api.edenai.run",
+   "id": "phonellm-mini-alpha-2",
    "input": 0.0011,
    "output": 0.0011
   }
@@ -5990,11 +6000,11 @@
  },
  "tencent/hy4-flash": {
   "cheapest": {
-   "cache_read": 0.001025,
+   "cache_read": 0.0015,
    "host": "router.huggingface.co",
    "id": "tencent/Hy4-flash",
-   "input": 0.0195,
-   "output": 0.07175
+   "input": 0.035,
+   "output": 0.1405
   }
  },
  "tencent/hy4-preview": {
@@ -6489,11 +6499,11 @@
  },
  "xiaomi/mimo-v2.6-pro": {
   "cheapest": {
-   "cache_read": 0.00324,
-   "host": "api.deepinfra.com",
-   "id": "XiaomiMiMo/MiMo-V2.6-Pro",
-   "input": 0.387,
-   "output": 0.783
+   "cache_read": 0.0031,
+   "host": "api.inworld.ai",
+   "id": "inworld/models/mimo-v2.6-pro",
+   "input": 0.3655,
+   "output": 0.7395
   },
   "official": {
    "cache_read": 0.0036,

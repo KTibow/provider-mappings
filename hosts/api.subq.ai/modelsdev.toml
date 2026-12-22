@@ -5,3 +5,7 @@
 ["subq-savant-1.4"]
 model = "subquadratic/subq-savant-1.4"
 pin = "pinned"
+
+["subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
+pin = "pinned"

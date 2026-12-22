@@ -13,3 +13,7 @@ pin = "pinned"
 ["summarize"]
 model = "scaledown/summarize"
 pin = "pinned"
+
+["toolcall-fast"]
+model = "scaledown/toolcall-fast"
+pin = "pinned"

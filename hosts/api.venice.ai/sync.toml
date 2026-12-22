@@ -115,6 +115,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
+["deepseek-v4-1-flash-1214-unrestricted"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["deepseek-v4-1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -1401,6 +1405,20 @@ operation = "reference-to-video"
 
 ["seedance-2-5-text-to-video-basic"]
 model = "bytedance/seedance-2.5"
+pin = "pinned"
+
+["seedance-2-6-flash-image-to-video-basic"]
+model = "bytedance/seedance-2.6-flash"
+pin = "pinned"
+operation = "image-to-video"
+
+["seedance-2-6-flash-reference-to-video-basic"]
+model = "bytedance/seedance-2.6-flash"
+pin = "pinned"
+operation = "reference-to-video"
+
+["seedance-2-6-flash-text-to-video-basic"]
+model = "bytedance/seedance-2.6-flash"
 pin = "pinned"
 
 ["seedance-2-6-image-to-video-basic"]

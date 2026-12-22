@@ -535,6 +535,14 @@ pin = "pinned"
 model = "meta-llama/llama-guard-4-12b"
 pin = "pinned"
 
+["meta/llama-4-maverick"]
+model = "meta-llama/llama-4-maverick"
+pin = "pinned"
+
+["meta/llama-4-scout"]
+model = "meta-llama/llama-4-scout"
+pin = "pinned"
+
 ["meta/muse-ember"]
 model = "meta/muse-ember"
 pin = "pinned"
@@ -721,14 +729,6 @@ pin = "pinned"
 
 ["nex-agi/nex-ic"]
 model = "nex-agi/nex-ic"
-pin = "pinned"
-
-["nousresearch/hermes-4-405b"]
-model = "nousresearch/hermes-4-405b"
-pin = "pinned"
-
-["nvidia/nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"]
@@ -1020,6 +1020,11 @@ pin = "pinned"
 ["particle-ai/particle-1"]
 model = "particle-ai/particle-1"
 pin = "pinned"
+
+["particle-ai/particle-1:free"]
+model = "particle-ai/particle-1"
+pin = "pinned"
+free = true
 
 ["particle/particle-1"]
 model = "particle-ai/particle-1"

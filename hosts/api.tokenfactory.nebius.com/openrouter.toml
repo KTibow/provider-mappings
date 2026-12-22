@@ -27,11 +27,6 @@ model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 quant = "fp8"
 
-["google/gemma-3-27b-it"]
-model = "google/gemma-3-27b-it"
-pin = "pinned"
-quant = "fp8"
-
 ["meta-models/muse-spark-open"]
 model = "meta/muse-spark-open"
 pin = "pinned"
@@ -64,11 +59,6 @@ quant = "fp4"
 
 ["thinkingmachines/Inkling-2-Small"]
 model = "thinkingmachines/inkling-2-small"
-pin = "pinned"
-quant = "fp4"
-
-["zai-org/GLM-5.2"]
-model = "z-ai/glm-5.2"
 pin = "pinned"
 quant = "fp4"
 

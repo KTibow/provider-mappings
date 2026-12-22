@@ -56,6 +56,10 @@ pin = "pinned"
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
+["anthropic/claude-opus-4-5"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
 ["anthropic/claude-opus-4-6"]
 model = "anthropic/claude-opus-4.6"
 pin = "pinned"
@@ -1948,11 +1952,6 @@ quant = "fp8"
 
 ["nebius/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-quant = "fp4"
-
-["nebius/glm-5.2"]
-model = "z-ai/glm-5.2"
 pin = "pinned"
 quant = "fp4"
 

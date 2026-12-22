@@ -58,6 +58,10 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["Motif-Technologies/Motif-3"]
+model = "motif-technologies/motif-3"
+pin = "pinned"
+
 ["NousResearch/Hermes-4-405B"]
 model = "nousresearch/hermes-4-405b"
 pin = "pinned"

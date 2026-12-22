@@ -248,6 +248,20 @@ model = "bytedance/seedance-2.5"
 pin = "pinned"
 operation = "edit"
 
+["bytedance/seedance-2.6-flash/image-to-video"]
+model = "bytedance/seedance-2.6-flash"
+pin = "pinned"
+operation = "image-to-video"
+
+["bytedance/seedance-2.6-flash/reference-to-video"]
+model = "bytedance/seedance-2.6-flash"
+pin = "pinned"
+operation = "reference-to-video"
+
+["bytedance/seedance-2.6-flash/text-to-video"]
+model = "bytedance/seedance-2.6-flash"
+pin = "pinned"
+
 ["bytedance/seedance-2.6/image-to-video"]
 model = "bytedance/seedance-2.6"
 pin = "pinned"
@@ -353,20 +367,8 @@ pin = "pinned"
 model = "elevenlabs/music-v2.5"
 pin = "pinned"
 
-["elevenlabs/scribe-v2"]
-model = "elevenlabs/scribe-v2"
-pin = "pinned"
-
-["elevenlabs/scribe-v3"]
-model = "elevenlabs/scribe-v3"
-pin = "pinned"
-
 ["elevenlabs/sound-effects-v2"]
 model = "elevenlabs/sound-effects-v2"
-pin = "pinned"
-
-["elevenlabs/voice-changer"]
-model = "elevenlabs/voice-changer"
 pin = "pinned"
 
 ["google/gemini-2.5-flash-image/edit"]

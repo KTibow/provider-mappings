@@ -1146,7 +1146,7 @@
    "text",
    "video"
   ],
-  "name": "Black Forest Labs: FLUX Video Upscale",
+  "name": "Black Forest Labs: FLUX Video Upscale V2",
   "output": [
    "video"
   ],
@@ -1439,6 +1439,19 @@
   ],
   "permaslug": "bytedance/seedance-2.6-20261218"
  },
+ "bytedance/seedance-2.6-flash": {
+  "input": [
+   "audio",
+   "image",
+   "text",
+   "video"
+  ],
+  "name": "ByteDance: Seedance 2.6 Flash",
+  "output": [
+   "video"
+  ],
+  "permaslug": "bytedance/seedance-2.6-flash-20261222"
+ },
  "bytedance/ui-tars-1.5-7b": {
   "context": 128000,
   "hf": "ByteDance-Seed/UI-TARS-1.5-7B",
@@ -1515,14 +1528,14 @@
    "image",
    "text"
   ],
-  "max_output": 58983,
+  "max_output": 58982,
   "name": "Cloudflare: Clef",
   "output": [
    "decisions"
   ],
   "permaslug": "cloudflare/clef",
   "price": {
-   "input": 0.192,
+   "input": 0.24,
    "output": 0
   }
  },
@@ -2113,8 +2126,8 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.888188,
-   "output": 1.5082
+   "input": 0.7843,
+   "output": 1.5734
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -2180,16 +2193,16 @@
    "image",
    "text"
   ],
-  "max_output": 943718,
+  "max_output": 393216,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.009,
-   "input": 0.034,
-   "output": 0.46
+   "cache_read": 0.003,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3386,15 +3399,16 @@
    "image",
    "text"
   ],
-  "max_output": 16384,
+  "max_output": 117964,
   "name": "Google: Gemma 3 27B",
   "output": [
    "text"
   ],
   "permaslug": "google/gemma-3-27b-it",
   "price": {
+   "cache_read": 0.04,
    "input": 0.08,
-   "output": 0.16
+   "output": 0.45
   }
  },
  "google/gemma-3-4b-it": {
@@ -3431,9 +3445,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.0375,
-   "input": 0.075,
-   "output": 0.225
+   "cache_read": 0.031875,
+   "input": 0.06375,
+   "output": 0.19125
   }
  },
  "google/gemma-4-31b-it": {
@@ -3700,6 +3714,7 @@
  },
  "inclusionai/ling-3.0-flash": {
   "context": 262144,
+  "delisted": "2026-12-22",
   "hf": "inclusionAI/Ling-3.0-flash",
   "input": [
    "text"
@@ -4873,6 +4888,7 @@
   }
  },
  "microsoft/mai-transcribe-1.5": {
+  "delisted": "2026-12-22",
   "input": [
    "audio"
   ],
@@ -5160,9 +5176,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -6390,6 +6406,7 @@
  },
  "nousresearch/hermes-4-405b": {
   "context": 131072,
+  "delisted": "2026-12-22",
   "hf": "NousResearch/Hermes-4-405B",
   "input": [
    "text"
@@ -6453,6 +6470,7 @@
  },
  "nvidia/nemotron-3-nano-30b-a3b": {
   "context": 262144,
+  "delisted": "2026-12-22",
   "hf": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
   "input": [
    "text"
@@ -10336,7 +10354,11 @@
   "output": [
    "text"
   ],
-  "permaslug": "scaledown/toolcall-fast-20261215"
+  "permaslug": "scaledown/toolcall-fast-20261215",
+  "price": {
+   "input": 0.04,
+   "output": 0
+  }
  },
  "sentence-transformers/all-minilm-l12-v2": {
   "context": 512,
@@ -10503,6 +10525,19 @@
    "image"
   ],
   "permaslug": "sourceful/riverflow-v2.6-pro-20261029"
+ },
+ "sourceful/riverflow-v2.7-pro": {
+  "context": 32768,
+  "input": [
+   "image",
+   "text"
+  ],
+  "max_output": 29491,
+  "name": "Sourceful: Riverflow V2.7 Pro",
+  "output": [
+   "image"
+  ],
+  "permaslug": "sourceful/riverflow-v2.7-pro-20261222"
  },
  "speechify/simba-3.5": {
   "input": [
@@ -11778,16 +11813,16 @@
   "input": [
    "text"
   ],
-  "max_output": 128000,
+  "max_output": 65535,
   "name": "Z.ai: GLM 5.1",
   "output": [
    "text"
   ],
   "permaslug": "z-ai/glm-5.1-20260406",
   "price": {
-   "cache_read": 0.1794,
-   "input": 0.966,
-   "output": 3.036
+   "cache_read": 0.2,
+   "input": 1.25,
+   "output": 4
   }
  },
  "z-ai/glm-5.2": {
