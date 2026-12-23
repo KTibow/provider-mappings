@@ -178,7 +178,8 @@
   "rerank-v5.0-pro": {"context":32768}
  },
  "api.confidential.ai": {
-  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":65536}
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":65536},
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":65536}
  },
  "api.darkbloom.dev": {
   "EigenLabs/Qwen3.8-27B-4bit-mtp": {"context":262144,"max_output":131072},
@@ -209,6 +210,7 @@
  },
  "api.eu.doubleword.ai": {
   "Amazon-FMR/Ergo": {"context":1048576,"max_output":131072},
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214:eu": {"context":1048576},
   "moonshotai/Kimi-K3.1-Pro": {"context":1048576},
   "zai-org/GLM-5.3": {"context":1048576}
  },
@@ -288,6 +290,9 @@
   "deepseek-v4.1-flash": {"context":1048576,"max_output":65536},
   "deepseek-v4.1-flash-1214": {"context":1048576,"max_output":131072},
   "glm-5.3-flash": {"context":1048576,"max_output":131072}
+ },
+ "api.inference.alchemy.com": {
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":131072}
  },
  "api.inference.net": {
   "deepseek-v4.1-flash": {"context":1040000,"max_output":943718},
@@ -511,8 +516,7 @@
   "perceptron-mk1.5": {"context":36864,"max_output":8192}
  },
  "api.perplexity.ai": {
-  "perplexity/deepseek-v4.1-flash-1214": {"context":262144,"max_output":65536},
-  "perplexity/glm-5.3-flash": {"context":1000000,"max_output":131072},
+  "perplexity/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":65536},
   "perplexity/guardian-1-decider": {"context":262144},
   "pplx-decider-flash-v1.2": {"context":262144},
   "pplx-decider-v1.2": {"context":262144},
@@ -864,7 +868,8 @@
   "Qwen/Qwen3-32B": {"context":20000,"max_output":16400},
   "Qwen/Qwen3.8-27B": {"context":262144,"max_output":262144},
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":393216},
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211}
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211},
+  "zai-org/GLM-5.3": {"context":1044480,"max_output":131072}
  },
  "dashscope-intl.aliyuncs.com": {
   "qwen-image-2.1-turbo": {"context":65536}
@@ -965,7 +970,7 @@
   "deepseek-v4.1-flash": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1017": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1214": {"context":1048576},
-  "glm-5.2": {"context":262144,"max_output":262144},
+  "glm-5.2": {"context":1048576,"max_output":262144},
   "glm-5.3": {"context":1048576,"max_output":1048576},
   "glm-5.3-flash": {"context":1048576,"max_output":1048576},
   "inkling-2-small": {"context":1048576,"max_output":131072},
@@ -981,7 +986,6 @@
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":943718},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":943718},
   "google/gemma-4-26B-A4B": {"context":262144,"max_output":128000},
-  "moonshotai/Kimi-K3": {"context":1048576,"max_output":1048576},
   "moonshotai/Kimi-K3.1-Pro": {"context":1048576},
   "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":131072}
  },
@@ -1007,6 +1011,7 @@
   "zai-org/GLM-5.1-TEE": {"context":202752,"max_output":65535}
  },
  "llms.krea.ai": {
+  "deepseek/deepseek-v4.1-flash-1017": {"context":1048576,"max_output":393216},
   "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":393216}
  },
  "maas-api.computrix.ai": {
@@ -1039,6 +1044,7 @@
   "Qwen3.8-27B": {"context":262144,"max_output":262144}
  },
  "serve.ornn.com": {
+  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":4096},
   "moonshotai/kimi-k3.1-pro": {"context":1048576}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
@@ -1201,8 +1207,6 @@
   "deepseek-v3": {"context":128000,"max_output":16000},
   "deepseek-v4-flash": {"context":1024000,"max_output":384000},
   "deepseek-v4-flash-0731": {"context":1024000,"max_output":384000},
-  "deepseek-v4-pro": {"context":1024000,"max_output":384000},
-  "deepseek-v4-pro-0813": {"context":1024000,"max_output":384000},
   "deepseek-v4.1-flash-1017": {"context":1024000,"max_output":384000},
   "deepseek-v4.1-flash-1214": {"context":1024000,"max_output":384000},
   "glm-5.1": {"context":200000,"max_output":128000},

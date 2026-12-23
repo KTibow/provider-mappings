@@ -2125,9 +2125,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.2,
-   "input": 0.888188,
-   "output": 1.5082
+   "cache_read": 0.21,
+   "input": 0.74543,
+   "output": 1.5157
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -2193,16 +2193,16 @@
    "image",
    "text"
   ],
-  "max_output": 393216,
+  "max_output": 4096,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0006,
+   "input": 0.019,
+   "output": 0.13
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3443,9 +3443,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.0375,
-   "input": 0.075,
-   "output": 0.225
+   "cache_read": 0.031875,
+   "input": 0.06375,
+   "output": 0.19125
   }
  },
  "google/gemma-4-31b-it": {
@@ -4024,8 +4024,8 @@
   ],
   "permaslug": "juice/juice-1-20261215",
   "price": {
-   "input": 3.2,
-   "output": 17.6
+   "input": 4,
+   "output": 22
   }
  },
  "krea/k3-edit": {
@@ -5175,9 +5175,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -10373,7 +10373,6 @@
  },
  "scaledown/toolcall-fast": {
   "context": 100000,
-  "delisted": "2026-12-23",
   "formerly": [
    "scaledown/toolcall-fast:free"
   ],
@@ -11845,16 +11844,16 @@
   "input": [
    "text"
   ],
-  "max_output": 128000,
+  "max_output": 65535,
   "name": "Z.ai: GLM 5.1",
   "output": [
    "text"
   ],
   "permaslug": "z-ai/glm-5.1-20260406",
   "price": {
-   "cache_read": 0.1794,
-   "input": 0.966,
-   "output": 3.036
+   "cache_read": 0.2,
+   "input": 1.25,
+   "output": 4
   }
  },
  "z-ai/glm-5.2": {

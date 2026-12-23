@@ -8,11 +8,6 @@ model = "baai/bge-base-en-v1.5"
 pin = "pinned"
 free = true
 
-["bge-large-en-v1.5:free"]
-model = "baai/bge-large-en-v1.5"
-pin = "pinned"
-free = true
-
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -97,14 +92,6 @@ pin = "pinned"
 
 ["claude-opus-5"]
 model = "anthropic/claude-opus-5"
-pin = "pinned"
-
-["claude-opus-5-6"]
-model = "anthropic/claude-opus-5.6"
-pin = "pinned"
-
-["claude-opus-5-6[1m]"]
-model = "anthropic/claude-opus-5.6"
 pin = "pinned"
 
 ["claude-opus-5.5"]
@@ -212,6 +199,11 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek-v4.1-flash:free"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+free = true
+
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -226,11 +218,6 @@ pin = "pinned"
 
 ["gemini-3-flash:free"]
 model = "google/gemini-3-flash-preview"
-pin = "pinned"
-free = true
-
-["gemini-3.1-flash-lite:free"]
-model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 free = true
 
@@ -559,6 +546,11 @@ free = true
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
+
+["qwen3.8-flash-next:free"]
+model = "qwen/qwen3.8-flash-next"
+pin = "pinned"
+free = true
 
 ["qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"

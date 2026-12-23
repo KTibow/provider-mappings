@@ -494,6 +494,10 @@ pin = "pinned"
 model = "minimax/minimax-m2.5"
 pin = "pinned"
 
+["auto/minimax-m2.7"]
+model = "minimax/minimax-m2.7"
+pin = "pinned"
+
 ["auto/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
@@ -900,6 +904,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
+["local/deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
 ["local/deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -1012,8 +1020,20 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["local/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
 ["local/muse-glimmer-1.5"]
 model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
+["local/nemotron-3-nano-omni-30b-a3b-reasoning"]
+model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+pin = "pinned"
+
+["local/nemotron-3.5-lightning"]
+model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 
 ["minimax/MiniMax-M3.1-Flash"]
@@ -1507,6 +1527,10 @@ pin = "pinned"
 
 ["orcarouter/minimax/minimax-m2.5"]
 model = "minimax/minimax-m2.5"
+pin = "pinned"
+
+["orcarouter/minimax/minimax-m2.7"]
+model = "minimax/minimax-m2.7"
 pin = "pinned"
 
 ["orcarouter/minimax/minimax-m3"]

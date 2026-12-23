@@ -427,7 +427,6 @@
       "quiver/arrow-2.5-telos",
       "qwen-plus-latest",
       "reka-ai/deepseek-v4.1-flash-latest",
-      "runpod/kimi-k3.1-pro-highspeed",
       "runware/deepseek-v4.1-flash-latest",
       "scx-ai-gp/deepseek-v4.1-flash-latest",
       "scx-ai-gp/glm-5.2-fast",
@@ -676,6 +675,7 @@
     ],
     "api.venice.ai": [
       "abliteration-abliterated-model-large-flash-v2",
+      "arlen-1",
       "claude-opus-5-5-fast",
       "deepseek-v4-1-flash-1017-ultrafast",
       "deepseek-v4-1-flash-1214-unrestricted",
@@ -887,6 +887,7 @@
       "Steelskull/L3.3-Nevoria-R1-70b",
       "TEE/qwen4-35b-a3b-uncensored",
       "abliteration-ai/abliterated-model-large-flash-v2",
+      "abliteration-ai/arlen-1",
       "anthracite-org/magnum-v2-72b",
       "anthropic/claude-fable-latest",
       "anthropic/claude-haiku-latest",

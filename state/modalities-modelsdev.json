@@ -891,6 +891,7 @@
  "moonshotai/kimi-k3.2-flash": {
   "api.kimi.ai": "image,text,video>text",
   "api.kimi.com": "image,text,video>text",
+  "ark.cn-beijing.volces.com": "image,text,video>text",
   "opencode.ai": "image,text,video>text"
  },
  "nex-agi/nex-n2-pro": {

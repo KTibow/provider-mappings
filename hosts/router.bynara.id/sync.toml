@@ -85,6 +85,10 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
+["grok-imagine-video"]
+model = "x-ai/grok-imagine-video"
+pin = "pinned"
+
 ["jev-1.14.0"]
 model = "typesafe/jev-1.14"
 pin = "pinned"
@@ -107,4 +111,12 @@ pin = "pinned"
 
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["seedance-2.5"]
+model = "bytedance/seedance-2.5"
+pin = "pinned"
+
+["veo-3.1"]
+model = "google/veo-3.1"
 pin = "pinned"

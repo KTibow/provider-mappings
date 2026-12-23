@@ -12,15 +12,7 @@
   "failing_since": "2026-12-19"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261223134811189641209qKSXLorw)\",\"type\":\"AgnesAI_error\"}}",
-  "failing_since": "2026-12-23"
- },
- "llm.agent-zero.ai": {
-  "error": "fetch failed",
-  "failing_since": "2026-12-23"
- },
- "llmtr.com": {
-  "error": "fetch failed",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261223200450955797941GpMNsSPJ)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-23"
  }
 }

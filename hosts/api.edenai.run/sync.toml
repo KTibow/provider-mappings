@@ -651,10 +651,6 @@ pin = "pinned"
 model = "nousresearch/hermes-3-llama-3.1-405b"
 pin = "pinned"
 
-["hermes-4-405b"]
-model = "nousresearch/hermes-4-405b"
-pin = "pinned"
-
 ["hy-mt2-lite"]
 model = "tencent/hy-mt2-1.8b"
 pin = "pinned"

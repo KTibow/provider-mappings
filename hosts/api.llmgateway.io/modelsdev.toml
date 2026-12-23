@@ -2538,18 +2538,6 @@ pin = "pinned"
 model = "rekaai/reka-edge"
 pin = "pinned"
 
-["runpod/glm-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
-["runpod/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["runpod/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
 ["runware/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"

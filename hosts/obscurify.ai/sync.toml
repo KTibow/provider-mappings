@@ -59,10 +59,6 @@ pin = "pinned"
 model = "amazon/nova-pro-v1"
 pin = "pinned"
 
-["anthracite-org/magnum-v4-72b"]
-model = "anthracite-org/magnum-v4-72b"
-pin = "pinned"
-
 ["anthropic/claude-fable-5.1"]
 model = "anthropic/claude-fable-5.1"
 pin = "pinned"
@@ -80,10 +76,6 @@ model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
 ["anthropic/claude-opus-4.5"]
-model = "anthropic/claude-opus-4.5"
-pin = "pinned"
-
-["anthropic/claude-opus-4.5:thinking"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
@@ -127,36 +119,12 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["anthropic/claude-sonnet-5.5:thinking"]
-model = "anthropic/claude-sonnet-5.5"
-pin = "pinned"
-
 ["anthropic/claude-sonnet-5.6"]
 model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
-["arnict/deepseek-v4.1-flash-1214-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["arnict/deepseek-v4.1-flash-1214-uncensored:thinking"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["astorias/kimi-k3.1-pro-uncensored"]
-model = "moonshotai/kimi-k3.1-pro-uncensored"
-pin = "pinned"
-
 ["baidu/ernie-light-dt-1.0-intl"]
 model = "baidu/ernie-light-dt-1.0-intl"
-pin = "pinned"
-
-["baselabs/bison-1"]
-model = "baseten/bison-1"
-pin = "pinned"
-
-["baselabs/groundhog-1"]
-model = "baseten/groundhog-1"
 pin = "pinned"
 
 ["baseten/bison-1"]
@@ -181,10 +149,6 @@ pin = "pinned"
 
 ["bytedance-seed/seed-2-1-turbo"]
 model = "bytedance-seed/seed-2-1-turbo"
-pin = "pinned"
-
-["bytedance-seed/seed-2.0-code"]
-model = "bytedance-seed/seed-2.0-code"
 pin = "pinned"
 
 ["bytedance-seed/seed-2.0-lite"]
@@ -223,14 +187,6 @@ pin = "pinned"
 model = "cohere/command-a-plus"
 pin = "pinned"
 
-["dealignai/deepseek-v4.1-flash-1214-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["dealignai/deepseek-v4.1-flash-1214-uncensored:thinking"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
 ["deepseek/deepseek-chat"]
 model = "deepseek/deepseek-chat"
 pin = "pinned"
@@ -255,14 +211,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
-["deepseek/deepseek-v4-flash-0423"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
-["deepseek/deepseek-v4-flash-0423:thinking"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
 ["deepseek/deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -270,10 +218,6 @@ pin = "pinned"
 ["deepseek/deepseek-v4-flash-0731:thinking"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
-
-["deepseek/deepseek-v4-flash-latest"]
-model = "~deepseek/deepseek-v4-flash-latest"
-pin = "floating"
 
 ["deepseek/deepseek-v4-flash-vision-exp"]
 model = "deepseek/deepseek-v4-flash-vision-exp"
@@ -283,15 +227,7 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
-["deepseek/deepseek-v4-pro-0813:thinking"]
-model = "deepseek/deepseek-v4-pro-0813"
-pin = "pinned"
-
 ["deepseek/deepseek-v4-pro-20260423"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
-["deepseek/deepseek-v4-pro-20260423:thinking"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
@@ -301,14 +237,6 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-
-["deepseek/deepseek-v4.1-flash-1017-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
-pin = "pinned"
-
-["deepseek/deepseek-v4.1-flash-1017-abliterated:thinking"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1017-uncensored"]
@@ -349,10 +277,6 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-uncensored:thinking"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
-["deepseek/deepseek-v4.1-flash:thinking"]
-model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
 ["elorian/glimpse"]
@@ -447,10 +371,6 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["heabsy/deepseek-v4.1-flash-1214-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
 ["heygen/heygen-decision-1"]
 model = "heygen/heygen-decision-1"
 pin = "pinned"
@@ -461,18 +381,6 @@ pin = "pinned"
 
 ["ibm-granite/granite-4.2-8b"]
 model = "ibm-granite/granite-4.2-8b"
-pin = "pinned"
-
-["inception/mercury-3"]
-model = "inception/mercury-3"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash-sante"]
-model = "inclusionai/ling-3.0-flash-sante"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash-vl"]
-model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
 ["inclusionai/ling-3.1-flash"]
@@ -533,18 +441,6 @@ pin = "pinned"
 
 ["liquid/lfm-3-1.7b"]
 model = "liquid/lfm-3-1.7b"
-pin = "pinned"
-
-["lyber/deepseek-v4.1-flash-1214-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["lyber/deepseek-v4.1-flash-1214-abliterated:thinking"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["lyber/kimi-k3.1-pro-abliterated"]
-model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["meta-llama/llama-3.1-70b-instruct"]
@@ -655,15 +551,11 @@ pin = "pinned"
 model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
-["mistralai/mistral-large-4"]
+["mistralai/mistral-large-4-0"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
-["mistralai/mistral-medium-3.5"]
-model = "mistralai/mistral-medium-3-5"
-pin = "pinned"
-
-["mistralai/mistral-medium-3.5:thinking"]
+["mistralai/mistral-medium-3-5"]
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
 
@@ -715,10 +607,6 @@ pin = "pinned"
 model = "motif-technologies/motif-3"
 pin = "pinned"
 
-["nace-ai/drex-max-finance"]
-model = "nace-ai/drex-max-finance"
-pin = "pinned"
-
 ["nace-ai/drex-max-v2"]
 model = "nace-ai/drex-max-v2"
 pin = "pinned"
@@ -747,24 +635,12 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 
-["nvidia/nemotron-3.5-lightning:thinking"]
-model = "nvidia/nemotron-3.5-lightning"
-pin = "pinned"
-
 ["nvidia/nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
 ["obliteratus/kimi-k3.1-pro-obliterated"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
-pin = "pinned"
-
-["openai/gpt-4.1"]
-model = "openai/gpt-4.1"
-pin = "pinned"
-
-["openai/gpt-4.1-mini"]
-model = "openai/gpt-4.1-mini"
 pin = "pinned"
 
 ["openai/gpt-4.1-nano"]
@@ -803,10 +679,6 @@ pin = "pinned"
 model = "openai/gpt-5-nano"
 pin = "pinned"
 
-["openai/gpt-5.1"]
-model = "openai/gpt-5.1"
-pin = "pinned"
-
 ["openai/gpt-5.1-codex"]
 model = "openai/gpt-5.1-codex"
 pin = "pinned"
@@ -819,10 +691,6 @@ pin = "pinned"
 model = "openai/gpt-5.1-codex-mini"
 pin = "pinned"
 
-["openai/gpt-5.2"]
-model = "openai/gpt-5.2"
-pin = "pinned"
-
 ["openai/gpt-5.2-codex"]
 model = "openai/gpt-5.2-codex"
 pin = "pinned"
@@ -831,170 +699,12 @@ pin = "pinned"
 model = "openai/gpt-5.2-pro"
 pin = "pinned"
 
-["openai/gpt-5.3-codex"]
-model = "openai/gpt-5.3-codex"
-pin = "pinned"
-
-["openai/gpt-5.4"]
-model = "openai/gpt-5.4"
-pin = "pinned"
-
-["openai/gpt-5.4-mini"]
-model = "openai/gpt-5.4-mini"
-pin = "pinned"
-
-["openai/gpt-5.4-nano"]
-model = "openai/gpt-5.4-nano"
-pin = "pinned"
-
-["openai/gpt-5.5"]
-model = "openai/gpt-5.5"
-pin = "pinned"
-
-["openai/gpt-5.6-luna-pro"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-5.6-sol"]
-model = "openai/gpt-5.6-sol"
-pin = "pinned"
-
-["openai/gpt-5.6-sol-pro"]
-model = "openai/gpt-5.6-sol"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-5.6-terra"]
-model = "openai/gpt-5.6-terra"
-pin = "pinned"
-
-["openai/gpt-5.6-terra-pro"]
-model = "openai/gpt-5.6-terra"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-6-astra"]
-model = "openai/gpt-6-astra"
-pin = "pinned"
-
-["openai/gpt-6-astra-pro"]
-model = "openai/gpt-6-astra"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-6-luna-pro"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-6-sol"]
-model = "openai/gpt-6-sol"
-pin = "pinned"
-
-["openai/gpt-6-sol-pro"]
-model = "openai/gpt-6-sol"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-6.1-sol"]
-model = "openai/gpt-6.1-sol"
-pin = "pinned"
-
-["openai/gpt-6.1-sol-pro"]
-model = "openai/gpt-6.1-sol"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-6.1-terra"]
-model = "openai/gpt-6.1-terra"
-pin = "pinned"
-
-["openai/gpt-6.1-terra-pro"]
-model = "openai/gpt-6.1-terra"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-6.2-astra"]
-model = "openai/gpt-6.2-astra"
-pin = "pinned"
-
-["openai/gpt-6.2-astra-pro"]
-model = "openai/gpt-6.2-astra"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-6.2-sol"]
-model = "openai/gpt-6.2-sol"
-pin = "pinned"
-
-["openai/gpt-6.2-sol-pro"]
-model = "openai/gpt-6.2-sol"
-pin = "pinned"
-mode = "pro"
-
-["openai/gpt-6.3-astra"]
-model = "openai/gpt-6.3-astra"
-pin = "pinned"
-
-["openai/gpt-terra-latest"]
-model = "~openai/gpt-terra-latest"
-pin = "floating"
-
-["openuncensored/deepseek-v4.1-flash-1214-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["orca/orcacyber-flash-1.0"]
-model = "orcacyber/orcacyber-flash-1.0"
-pin = "pinned"
-
-["orca/orcacyber-flash-1.0:thinking"]
-model = "orcacyber/orcacyber-flash-1.0"
-pin = "pinned"
-
-["orca/orcacyber-glm-5.3-flash"]
-model = "orcacyber/orcacyber-glm-5.3-flash"
-pin = "pinned"
-
-["orca/orcacyber-mimo-flash"]
-model = "orcacyber/orcacyber-mimo-flash"
-pin = "pinned"
-
-["orca/orcacyber-minimax-m3.1-flash"]
-model = "orcacyber/orcacyber-minimax-m3.1-flash"
-pin = "pinned"
-
-["orca/orcacyber-qwen3.8-flash-next"]
-model = "orcacyber/orcacyber-qwen3.8-flash-next"
-pin = "pinned"
-
-["orca/orcacyber-ultra-1.0"]
-model = "orcacyber/orcacyber-ultra-1.0"
-pin = "pinned"
-
-["orca/orcacyber-zero-1.0"]
-model = "orcacyber/orcacyber-zero-1.0"
-pin = "pinned"
-
-["orca/orcacyber-zero-1.5"]
-model = "orcacyber/orcacyber-zero-1.5"
-pin = "pinned"
-
 ["particle-ai/particle-1"]
 model = "particle-ai/particle-1"
 pin = "pinned"
 
 ["perceptron/perceptron-mk1.5"]
 model = "perceptron/perceptron-mk1.5"
-pin = "pinned"
-
-["perplexity-ai/pplx-decider-v1.3"]
-model = "perplexity/pplx-decider-v1.3"
 pin = "pinned"
 
 ["perplexity/guardian-1-decider"]
@@ -1077,23 +787,11 @@ pin = "pinned"
 model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"
 
-["qwen/qwen3.5-397b-a17b:thinking"]
-model = "qwen/qwen3.5-397b-a17b"
-pin = "pinned"
-
 ["qwen/qwen3.5-9b"]
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
-["qwen/qwen3.5-plus:thinking"]
-model = "qwen/qwen3.5-plus-02-15"
-pin = "pinned"
-
 ["qwen/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
-pin = "pinned"
-
-["qwen/qwen3.6-27b:thinking"]
 model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
@@ -1133,10 +831,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
-["qwen/qwen3.8-27b:thinking"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
 ["qwen/qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
@@ -1153,10 +847,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-max-prime"
 pin = "pinned"
 
-["qwen/qwen3.8-max:thinking"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
-
 ["qwen/qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
@@ -1169,24 +859,12 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
-["qwen/qwen4-max:thinking"]
-model = "qwen/qwen4-max"
-pin = "pinned"
-
 ["radixark/daisyrose-27b"]
 model = "radixark/daisyrose-27b"
 pin = "pinned"
 
 ["reflection/beam-1.0-501b-a23b"]
 model = "reflection/beam-1.0-501b-a23b"
-pin = "pinned"
-
-["reka/reka-edge-2603"]
-model = "rekaai/reka-edge"
-pin = "pinned"
-
-["reka/reka-flash-3"]
-model = "rekaai/reka-flash-3"
 pin = "pinned"
 
 ["relace/relace-apply-3"]
@@ -1223,10 +901,6 @@ pin = "pinned"
 
 ["stepfun/step-5"]
 model = "stepfun/step-5"
-pin = "pinned"
-
-["stepfun/step-5-preview"]
-model = "stepfun/step-5-preview"
 pin = "pinned"
 
 ["subquadratic/subq-savant-1.5"]
@@ -1345,10 +1019,6 @@ pin = "pinned"
 model = "typesafe/jev-1.16"
 pin = "pinned"
 
-["typesafe/jev-latest"]
-model = "~typesafe/jev-latest"
-pin = "floating"
-
 ["upstage/solar-decide"]
 model = "upstage/solar-decide"
 pin = "pinned"
@@ -1361,23 +1031,7 @@ pin = "pinned"
 model = "upstage/solar-mini-4-5"
 pin = "pinned"
 
-["upstage/solar-mini-4-5:thinking"]
-model = "upstage/solar-mini-4-5"
-pin = "pinned"
-
-["upstage/solar-pro-4-contributor"]
-model = "upstage/solar-pro-4-contributor"
-pin = "pinned"
-
-["upstage/solar-pro-4-contributor:thinking"]
-model = "upstage/solar-pro-4-contributor"
-pin = "pinned"
-
 ["upstage/solar-pro4"]
-model = "upstage/solar-pro4"
-pin = "pinned"
-
-["upstage/solar-pro4:thinking"]
 model = "upstage/solar-pro4"
 pin = "pinned"
 
@@ -1413,20 +1067,8 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
-["xiaomi/mimo-v2.6-flash-abliterated"]
-model = "xiaomi/mimo-v2.6-flash-uncensored"
-pin = "pinned"
-
 ["xiaomi/mimo-v2.6-flash-mopd"]
 model = "xiaomi/mimo-v2.6-flash-mopd"
-pin = "pinned"
-
-["xiaomi/mimo-v2.6-flash-uncensored"]
-model = "xiaomi/mimo-v2.6-flash-uncensored"
-pin = "pinned"
-
-["xiaomi/mimo-v2.6-flash-uncensored:thinking"]
-model = "xiaomi/mimo-v2.6-flash-uncensored"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]
@@ -1435,10 +1077,6 @@ pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro-ultraspeed"]
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
-pin = "pinned"
-
-["yetalabs/kimi-k3.1-pro-abliterated"]
-model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["z-ai/glm-4.6"]
@@ -1455,10 +1093,6 @@ pin = "pinned"
 
 ["z-ai/glm-5"]
 model = "z-ai/glm-5"
-pin = "pinned"
-
-["z-ai/glm-5.1"]
-model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["z-ai/glm-5.3"]
@@ -1481,14 +1115,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flashx-legal"
 pin = "pinned"
 
-["z-ai/glm-5.3:thinking"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
 ["z-ai/glm-5.4"]
-model = "z-ai/glm-5.4"
-pin = "pinned"
-
-["z-ai/glm-5.4:thinking"]
 model = "z-ai/glm-5.4"
 pin = "pinned"

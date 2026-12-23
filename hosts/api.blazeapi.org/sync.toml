@@ -83,12 +83,6 @@ model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 quant = "fp8"
 
-["free/claude-haiku-5-5"]
-model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-quant = "fp16"
-free = true
-
 ["free/claude-opus-4-5"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"

@@ -6,10 +6,6 @@
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["perplexity/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
 ["perplexity/guardian-1-decider"]
 model = "perplexity/guardian-1-decider"
 pin = "pinned"

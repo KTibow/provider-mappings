@@ -6,6 +6,10 @@
 model = "bytedance-seed/coze-2.2-turbo"
 pin = "pinned"
 
+["coze-2.2-turbo"]
+model = "bytedance-seed/coze-2.2-turbo"
+pin = "pinned"
+
 ["deepseek-v4-1-flash-260910"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -86,6 +90,10 @@ pin = "pinned"
 model = "bytedance-seed/seed-2.1-pro"
 pin = "pinned"
 
+["doubao-seed-2.2-turbo"]
+model = "bytedance-seed/seed-2.2-turbo"
+pin = "pinned"
+
 ["doubao-seed-character-251128"]
 model = "bytedance-seed/seed-character-251128"
 pin = "pinned"
@@ -136,4 +144,8 @@ pin = "pinned"
 
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
