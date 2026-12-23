@@ -235,6 +235,10 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
 
+["google/gemini-3.1-pro"]
+model = "google/gemini-3.1-pro"
+pin = "pinned"
+
 ["google/gemini-3.1-pro-preview"]
 model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
@@ -849,18 +853,6 @@ pin = "pinned"
 model = "perceptron/perceptron-mk1.5"
 pin = "pinned"
 
-["perplexity/sonar"]
-model = "perplexity/sonar"
-pin = "pinned"
-
-["perplexity/sonar-deep-research"]
-model = "perplexity/sonar-deep-research"
-pin = "pinned"
-
-["perplexity/sonar-reasoning-pro"]
-model = "perplexity/sonar-reasoning-pro"
-pin = "pinned"
-
 ["qwen/e2ee-qwen-2-5-7b-p"]
 model = "venice/e2ee-qwen2.5-7b"
 pin = "pinned"
@@ -967,14 +959,6 @@ pin = "pinned"
 
 ["qwen/qwen3.5-9b"]
 model = "qwen/qwen3.5-9b"
-pin = "pinned"
-
-["qwen/qwen3.5-flash"]
-model = "qwen/qwen3.5-flash-02-23"
-pin = "pinned"
-
-["qwen/qwen3.5-plus"]
-model = "qwen/qwen3.5-plus-02-15"
 pin = "pinned"
 
 ["qwen/qwen3.6-27b"]

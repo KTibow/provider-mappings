@@ -55,6 +55,10 @@ pin = "pinned"
 model = "google/gemini-helium"
 pin = "pinned"
 
+["glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["gpt-6-astra"]
 model = "openai/gpt-6-astra"
 pin = "pinned"

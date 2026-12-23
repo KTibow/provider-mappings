@@ -1221,10 +1221,6 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
-["scaledown/toolcall-fast"]
-model = "scaledown/toolcall-fast"
-pin = "pinned"
-
 ["stepfun/step-5"]
 model = "stepfun/step-5"
 pin = "pinned"
@@ -1459,6 +1455,10 @@ pin = "pinned"
 
 ["z-ai/glm-5"]
 model = "z-ai/glm-5"
+pin = "pinned"
+
+["z-ai/glm-5.1"]
+model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["z-ai/glm-5.3"]

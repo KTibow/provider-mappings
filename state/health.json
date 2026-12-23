@@ -1,14 +1,10 @@
 {
+ "api.kitani.ai": {
+  "error": "list shrank to 10 entries (had 26 mapped rows)",
+  "failing_since": "2026-12-23"
+ },
  "api.siliconflow.com": {
   "error": "GET https://api.siliconflow.com/v1/models -> HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"}",
   "failing_since": "2026-12-19"
- },
- "api.tryaiflow.io": {
-  "error": "GET https://api.tryaiflow.io/v1/models -> HTTP 403: Forbidden",
-  "failing_since": "2026-12-09"
- },
- "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261222235845174186223CrTqBcZK)\",\"type\":\"AgnesAI_error\"}}",
-  "failing_since": "2026-12-22"
  }
 }

@@ -98,10 +98,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
-["deepseek-v4-1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
 ["deepseek-v4-1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
@@ -304,10 +300,6 @@ pin = "pinned"
 
 ["nvidia-nemotron-3-5-super-vl-120b-a12b"]
 model = "nvidia/nemotron-3.5-super-vl"
-pin = "pinned"
-
-["nvidia-nemotron-3-ultra-550b-a55b"]
-model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
 ["olafangensan-glm-4.7-flash-heretic"]

@@ -1206,11 +1206,6 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
-["scaledown/toolcall-fast:free"]
-model = "scaledown/toolcall-fast"
-pin = "pinned"
-free = true
-
 ["scaledown/toolcall:free"]
 model = "scaledown/toolcall"
 pin = "pinned"

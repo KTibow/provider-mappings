@@ -37,6 +37,11 @@ model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 quant = "fp8"
 
+["google/gemma-4-31b-it"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+quant = "fp8"
+
 ["inference-net/schematron-v2-small"]
 model = "inference-net/schematron-v2-small"
 pin = "pinned"
@@ -67,10 +72,10 @@ model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 quant = "fp8"
 
-["qwen/qwen4-35b-a3b"]
-model = "qwen/qwen4-35b-a3b"
+["thinkingmachines/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
-quant = "fp8"
+quant = "nvfp4"
 
 # ---------------------------------------------------------------------------
 # Rows below need a person to check them, so they are commented out.

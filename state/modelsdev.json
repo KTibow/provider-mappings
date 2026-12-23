@@ -154,6 +154,7 @@
       "topaz/proteus",
       "topaz/starlight-precise-2.6",
       "topaz/wonder-3.5",
+      "upstage/solar-pro-4",
       "voyage/voyage-3-large",
       "voyage/voyage-3.5",
       "voyage/voyage-3.5-lite",
@@ -436,6 +437,7 @@
       "seed-2-0-lite-260428",
       "seed-2-0-mini-260428",
       "seed-2-0-pro-260328",
+      "tencent/deepseek-v4.1-flash-latest",
       "together-ai/deepseek-v4.1-flash-latest",
       "vertex-openai/grok-4-20-non-reasoning",
       "xai/grok-4-20-beta-0309-non-reasoning",
@@ -755,7 +757,9 @@
     ],
     "hyper.charm.land": [
       "deepseek-v4.1-flash-1017-economy",
+      "deepseek-v4.1-flash-1214-economy",
       "glm-5.3-flash-economy",
+      "glm-5.4-economy",
       "kimi-k3.1-pro-economy",
       "prism-core",
       "prism-flash"

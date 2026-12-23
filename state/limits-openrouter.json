@@ -296,13 +296,14 @@
   "glm-5.3": {"context":1048576,"max_output":943718},
   "glm-5.3-flash": {"context":1048576,"max_output":262144},
   "google/gemma-4-26b-a4b-it": {"context":262144,"max_output":235929},
+  "google/gemma-4-31b-it": {"context":262144,"max_output":235929},
   "inference-net/schematron-v2-small": {"context":128000,"max_output":8192},
   "inference-net/schematron-v2-turbo": {"context":128000,"max_output":8192},
   "minimax-m3.1-flash": {"context":1000000,"max_output":524288},
   "moonshotai/kimi-k3": {"context":1048576,"max_output":1048576},
   "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
   "qwen/qwen3.6-35b-a3b": {"context":262144,"max_output":235929},
-  "qwen/qwen4-35b-a3b": {"context":1048576,"max_output":65536}
+  "thinkingmachines/inkling-2-mini": {"context":262144,"max_output":65536}
  },
  "api.inference.wandb.ai": {
   "MiniMaxAI/MiniMax-M3": {"context":262144,"max_output":262144},
@@ -507,7 +508,6 @@
   "perceptron-mk1.5": {"context":36864,"max_output":8192}
  },
  "api.perplexity.ai": {
-  "perplexity/deepseek-v4.1-flash-1214": {"context":262144,"max_output":65536},
   "perplexity/glm-5.3-flash": {"context":1000000,"max_output":131072},
   "perplexity/guardian-1-decider": {"context":262144},
   "pplx-decider-flash-v1.2": {"context":262144},
@@ -953,7 +953,6 @@
   "celeris-1.1-decision": {"context":131072}
  },
  "inference.do-ai.run": {
-  "deepseek-v4-flash-0731": {"context":1048576,"max_output":1048576},
   "deepseek-v4-pro-0813": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1017": {"context":1048576,"max_output":1048576},
@@ -1030,6 +1029,10 @@
   "Kimi-K3": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro": {"context":1048576,"max_output":943718},
   "Qwen3.8-27B": {"context":262144,"max_output":262144}
+ },
+ "serve.ornn.com": {
+  "deepseek/deepseek-v4.1-flash-1214": {"context":131072,"max_output":4096},
+  "moonshotai/kimi-k3.1-pro": {"context":1048576}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
   "hy-image-v3.5-preview": {"context":100000},

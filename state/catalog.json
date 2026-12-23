@@ -927,7 +927,7 @@
   "input": [
    "text"
   ],
-  "max_output": 7372,
+  "max_output": 7374,
   "name": "BAAI: bge-m3",
   "output": [
    "embeddings"
@@ -2125,9 +2125,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.21,
-   "input": 0.66093,
-   "output": 1.5604
+   "cache_read": 0.2,
+   "input": 0.888188,
+   "output": 1.5082
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -2193,16 +2193,16 @@
    "image",
    "text"
   ],
-  "max_output": 393216,
+  "max_output": 4096,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0006,
+   "input": 0.019,
+   "output": 0.13
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3399,16 +3399,15 @@
    "image",
    "text"
   ],
-  "max_output": 117964,
+  "max_output": 16384,
   "name": "Google: Gemma 3 27B",
   "output": [
    "text"
   ],
   "permaslug": "google/gemma-3-27b-it",
   "price": {
-   "cache_read": 0.04,
    "input": 0.08,
-   "output": 0.45
+   "output": 0.16
   }
  },
  "google/gemma-3-4b-it": {
@@ -4512,7 +4511,7 @@
    "text",
    "video"
   ],
-  "max_output": 524288,
+  "max_output": 943718,
   "name": "Meta: Muse Ember",
   "output": [
    "text"
@@ -4520,6 +4519,7 @@
   "permaslug": "meta/muse-ember-20261109",
   "price": {
    "cache_read": 0.004,
+   "cache_write": 0.125,
    "input": 0.1,
    "output": 0.5
   }
@@ -5176,9 +5176,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -6159,9 +6159,9 @@
   ],
   "permaslug": "moonshotai/kimi-k3.1-pro-20261023",
   "price": {
-   "cache_read": 0.17205,
-   "input": 0.2298,
-   "output": 8.991
+   "cache_read": 0.141,
+   "input": 1.41,
+   "output": 7.087
   }
  },
  "morph/morph-v3-fast": {
@@ -7470,10 +7470,10 @@
   ],
   "permaslug": "openai/gpt-5.6-sol-20260709",
   "price": {
-   "cache_read": 0.5,
-   "cache_write": 6.25,
-   "input": 5,
-   "output": 30
+   "cache_read": 0.55,
+   "cache_write": 6.875,
+   "input": 5.5,
+   "output": 33
   }
  },
  "openai/gpt-5.6-sol-pro": {
@@ -9113,15 +9113,14 @@
   "input": [
    "text"
   ],
-  "max_output": 235929,
+  "max_output": 16384,
   "name": "Qwen: Qwen3 Next 80B A3B Instruct",
   "output": [
    "text"
   ],
   "permaslug": "qwen/qwen3-next-80b-a3b-instruct-2509",
   "price": {
-   "cache_read": 0.07,
-   "input": 0.1,
+   "input": 0.09,
    "output": 1.1
   }
  },
@@ -9288,16 +9287,16 @@
    "text",
    "video"
   ],
-  "max_output": 131072,
+  "max_output": 235929,
   "name": "Qwen: Qwen3.5-35B-A3B",
   "output": [
    "text"
   ],
   "permaslug": "qwen/qwen3.5-35b-a3b-20260224",
   "price": {
-   "cache_read": 0.0325,
-   "input": 0.065,
-   "output": 0.75
+   "cache_read": 0.05,
+   "input": 0.15,
+   "output": 1
   }
  },
  "qwen/qwen3.5-397b-a17b": {
@@ -10375,6 +10374,7 @@
  },
  "scaledown/toolcall-fast": {
   "context": 100000,
+  "delisted": "2026-12-23",
   "formerly": [
    "scaledown/toolcall-fast:free"
   ],
@@ -11051,9 +11051,9 @@
   ],
   "permaslug": "thinkingmachines/inkling-2-mini-20261120",
   "price": {
-   "cache_read": 0.01176,
-   "input": 0.02475,
-   "output": 0.099
+   "cache_read": 0.012,
+   "input": 0.06,
+   "output": 0.24
   }
  },
  "thinkingmachines/inkling-2-small": {
@@ -11846,16 +11846,16 @@
   "input": [
    "text"
   ],
-  "max_output": 65535,
+  "max_output": 128000,
   "name": "Z.ai: GLM 5.1",
   "output": [
    "text"
   ],
   "permaslug": "z-ai/glm-5.1-20260406",
   "price": {
-   "cache_read": 0.2,
-   "input": 1.25,
-   "output": 4
+   "cache_read": 0.1794,
+   "input": 0.966,
+   "output": 3.036
   }
  },
  "z-ai/glm-5.2": {
@@ -11909,9 +11909,9 @@
   ],
   "permaslug": "z-ai/glm-5.3-flash-20260826",
   "price": {
-   "cache_read": 0.02,
-   "input": 0.11,
-   "output": 0.6
+   "cache_read": 0.015,
+   "input": 0.075,
+   "output": 0.25
   }
  },
  "z-ai/glm-5.3-flashx": {

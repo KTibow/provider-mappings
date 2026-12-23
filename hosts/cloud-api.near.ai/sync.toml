@@ -141,6 +141,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["google/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["levanto/sage-2"]
 model = "levanto/sage2"
 pin = "pinned"

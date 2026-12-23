@@ -54,6 +54,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
+["ergo-1-0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["gemini-3-8-flash"]
 model = "google/gemini-3.8-flash"
 pin = "pinned"

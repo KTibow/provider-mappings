@@ -627,10 +627,6 @@ pin = "pinned"
 model = "inference-net/schematron-v2-turbo"
 pin = "pinned"
 
-["liquid/lfm-2.5-2.6b"]
-model = "liquid/lfm-2.5-2.6b"
-pin = "pinned"
-
 ["liquid/lfm-2.5-24b-a2b"]
 model = "liquid/lfm-2.5-24b-a2b"
 pin = "pinned"

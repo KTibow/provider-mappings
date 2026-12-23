@@ -687,6 +687,10 @@ pin = "pinned"
 model = "bytedance/seedance-2.6"
 pin = "pinned"
 
+["openrouter/bytedance/seedance-2.6-flash"]
+model = "bytedance/seedance-2.6-flash"
+pin = "pinned"
+
 ["openrouter/bytedance/ui-tars-1.5-7b"]
 model = "bytedance/ui-tars-1.5-7b"
 pin = "pinned"
@@ -1135,10 +1139,6 @@ pin = "pinned"
 model = "ibm-granite/granite-4.2-8b"
 pin = "pinned"
 
-["openrouter/inclusionai/ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
 ["openrouter/inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
 pin = "pinned"
@@ -1533,14 +1533,6 @@ pin = "pinned"
 
 ["openrouter/nex-agi/nex-ic"]
 model = "nex-agi/nex-ic"
-pin = "pinned"
-
-["openrouter/nousresearch/hermes-4-405b"]
-model = "nousresearch/hermes-4-405b"
-pin = "pinned"
-
-["openrouter/nvidia/nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["openrouter/nvidia/nemotron-3-super-120b-a12b"]
@@ -2253,6 +2245,14 @@ pin = "pinned"
 model = "relace/relace-search"
 pin = "pinned"
 
+["openrouter/resembleai/chatterbox-multilingual"]
+model = "resembleai/chatterbox-multilingual"
+pin = "pinned"
+
+["openrouter/resembleai/chatterbox-turbo"]
+model = "resembleai/chatterbox-turbo"
+pin = "pinned"
+
 ["openrouter/ricursiveai/ripple-65b-preview"]
 model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"
@@ -2327,6 +2327,10 @@ pin = "pinned"
 
 ["openrouter/sourceful/riverflow-v2.6-pro"]
 model = "sourceful/riverflow-v2.6-pro"
+pin = "pinned"
+
+["openrouter/sourceful/riverflow-v2.7-pro"]
+model = "sourceful/riverflow-v2.7-pro"
 pin = "pinned"
 
 ["openrouter/speechify/simba-3.5"]
