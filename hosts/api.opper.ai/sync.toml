@@ -2287,6 +2287,10 @@ pin = "pinned"
 model = "~google/gemini-flash-latest"
 pin = "floating"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["gemini-nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
@@ -3269,6 +3273,27 @@ pin = "pinned"
 
 ["llama-nemotron-embed-vl-1b-v2"]
 model = "nvidia/llama-nemotron-embed-vl-1b-v2"
+pin = "pinned"
+
+["lyceum/deepseek/deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
+pin = "pinned"
+
+["lyceum/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["lyceum/moonshotai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["lyceum/z-ai/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+quant = "fp8"
+
+["lyceum/z-ai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["lyria-3-clip-preview"]
@@ -5688,6 +5713,14 @@ pin = "pinned"
 
 ["vertexai:gb/gemini-4-argon"]
 model = "google/gemini-4-argon"
+pin = "pinned"
+
+["vertexai:global/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
+["vertexai:us/gemini-helium"]
+model = "google/gemini-helium"
 pin = "pinned"
 
 ["voxtral-mini-2602"]

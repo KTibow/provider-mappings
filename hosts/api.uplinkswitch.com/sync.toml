@@ -375,6 +375,10 @@ pin = "pinned"
 model = "z-ai/glm-4.7"
 pin = "pinned"
 
+["glm-4.7-flash"]
+model = "z-ai/glm-4.7-flash"
+pin = "pinned"
+
 ["glm-4.7-flash-heretic"]
 model = "olafangensan/glm-4.7-flash-heretic"
 pin = "pinned"
@@ -510,6 +514,10 @@ pin = "pinned"
 
 ["gpt-oss-20b"]
 model = "openai/gpt-oss-20b"
+pin = "pinned"
+
+["gpt-oss-safeguard-20b"]
+model = "openai/gpt-oss-safeguard-20b"
 pin = "pinned"
 
 ["granite-4.2-8b"]
@@ -780,6 +788,10 @@ pin = "pinned"
 model = "meta/muse-ember-1.1"
 pin = "pinned"
 
+["muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
 ["muse-glimmer-30b"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
@@ -848,6 +860,10 @@ pin = "pinned"
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"
 
+["qwen2.5-72b-instruct"]
+model = "qwen/qwen-2.5-72b-instruct"
+pin = "pinned"
+
 ["qwen2.5-vl-72b-instruct"]
 model = "qwen/qwen2.5-vl-72b-instruct"
 pin = "pinned"
@@ -870,6 +886,10 @@ pin = "pinned"
 
 ["qwen3-vl-235b-a22b-instruct"]
 model = "qwen/qwen3-vl-235b-a22b-instruct"
+pin = "pinned"
+
+["qwen3-vl-30b-a3b-instruct"]
+model = "qwen/qwen3-vl-30b-a3b-instruct"
 pin = "pinned"
 
 ["qwen3.5-122b-a10b"]
@@ -958,6 +978,10 @@ pin = "pinned"
 
 ["solar-pro4"]
 model = "upstage/solar-pro4"
+pin = "pinned"
+
+["step-3.7-flash"]
+model = "stepfun/step-3.7-flash"
 pin = "pinned"
 
 ["step-5"]

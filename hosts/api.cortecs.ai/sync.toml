@@ -127,10 +127,6 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
-["gemma-3-27b-it"]
-model = "google/gemma-3-27b-it"
-pin = "pinned"
-
 ["gemma-4-26b-a4b-it"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
@@ -249,10 +245,6 @@ pin = "pinned"
 
 ["gpt-oss-safeguard-120b"]
 model = "openai/gpt-oss-safeguard-120b"
-pin = "pinned"
-
-["hermes-4-405b"]
-model = "nousresearch/hermes-4-405b"
 pin = "pinned"
 
 ["hy4-flash"]

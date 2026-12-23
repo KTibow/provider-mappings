@@ -115,6 +115,14 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
+["claude-opus-5.6[1m]"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["claude-opus-5[1m]"]
 model = "anthropic/claude-opus-5"
 pin = "pinned"
@@ -204,28 +212,13 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["deepseek-v4.1-flash:free"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-free = true
-
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["flint-v1.1:free"]
-model = "recursive/flint-v1.1"
-pin = "pinned"
-free = true
-
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
-
-["gemini-2.5-flash-lite:free"]
-model = "google/gemini-2.5-flash-lite"
-pin = "pinned"
-free = true
 
 ["gemini-3-flash"]
 model = "google/gemini-3-flash-preview"
@@ -233,6 +226,11 @@ pin = "pinned"
 
 ["gemini-3-flash:free"]
 model = "google/gemini-3-flash-preview"
+pin = "pinned"
+free = true
+
+["gemini-3.1-flash-lite:free"]
+model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 free = true
 
@@ -250,11 +248,6 @@ pin = "pinned"
 
 ["gemini-3.5-flash-lite:free"]
 model = "google/gemini-3.5-flash-lite"
-pin = "pinned"
-free = true
-
-["gemini-3.5-transcribe:free"]
-model = "google/gemini-3.5-transcribe"
 pin = "pinned"
 free = true
 
@@ -360,16 +353,6 @@ model = "openai/gpt-4.1"
 pin = "pinned"
 free = true
 
-["gpt-4o-mini:free"]
-model = "openai/gpt-4o-mini"
-pin = "pinned"
-free = true
-
-["gpt-4o:free"]
-model = "openai/gpt-4o"
-pin = "pinned"
-free = true
-
 ["gpt-5.4-mini:free"]
 model = "openai/gpt-5.4-mini"
 pin = "pinned"
@@ -463,11 +446,6 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["grok-4.7:free"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-free = true
-
 ["hy4"]
 model = "tencent/hy4"
 pin = "pinned"
@@ -496,11 +474,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["lfm-3-1.7b:free"]
-model = "liquid/lfm-3-1.7b"
-pin = "pinned"
-free = true
-
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -513,11 +486,6 @@ free = true
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
-
-["minimax-m2.7:free"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-free = true
 
 ["minimax-m3"]
 model = "minimax/minimax-m3"
@@ -591,11 +559,6 @@ free = true
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
-
-["qwen3.8-flash-next:free"]
-model = "qwen/qwen3.8-flash-next"
-pin = "pinned"
-free = true
 
 ["qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"

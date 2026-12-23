@@ -7,6 +7,14 @@
 model = "baai/bge-m3"
 pin = "pinned"
 
+["chatterbox-multilingual"]
+model = "resembleai/chatterbox-multilingual"
+pin = "pinned"
+
+["chatterbox-turbo"]
+model = "resembleai/chatterbox-turbo"
+pin = "pinned"
+
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -124,6 +132,10 @@ model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["deepseek-v4.1-flash-1214-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
@@ -927,6 +939,14 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-decision-8b"
 pin = "pinned"
 
+["nemotron-3.5-embed-1b"]
+model = "nvidia/nemotron-3.5-embed-1b"
+pin = "pinned"
+
+["nemotron-3.5-rerank-8b"]
+model = "nvidia/nemotron-3.5-rerank-8b"
+pin = "pinned"
+
 ["nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
@@ -1223,8 +1243,16 @@ pin = "pinned"
 model = "openai/text-embedding-ada-002"
 pin = "pinned"
 
+["titan-embed-text-v2"]
+model = "amazon/titan-embed-text-v2"
+pin = "pinned"
+
 ["voxtral-mini-transcribe-3-1"]
 model = "mistralai/voxtral-mini-transcribe-3-1"
+pin = "pinned"
+
+["voxtral-mini-tts-3-0"]
+model = "mistralai/voxtral-mini-tts-3-0"
 pin = "pinned"
 
 ["voxtral-mini-tts-3-1"]

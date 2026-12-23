@@ -2193,16 +2193,16 @@
    "image",
    "text"
   ],
-  "max_output": 4096,
+  "max_output": 393216,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.0006,
-   "input": 0.019,
-   "output": 0.13
+   "cache_read": 0.003,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3417,16 +3417,15 @@
    "image",
    "text"
   ],
-  "max_output": 117964,
+  "max_output": 16384,
   "name": "Google: Gemma 3 4B",
   "output": [
    "text"
   ],
   "permaslug": "google/gemma-3-4b-it",
   "price": {
-   "cache_read": 0.02,
-   "input": 0.04,
-   "output": 0.05
+   "input": 0.05,
+   "output": 0.1
   }
  },
  "google/gemma-4-26b-a4b-it": {
@@ -3444,9 +3443,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.031875,
-   "input": 0.06375,
-   "output": 0.19125
+   "cache_read": 0.0375,
+   "input": 0.075,
+   "output": 0.225
   }
  },
  "google/gemma-4-31b-it": {
@@ -6159,9 +6158,9 @@
   ],
   "permaslug": "moonshotai/kimi-k3.1-pro-20261023",
   "price": {
-   "cache_read": 0.141,
-   "input": 1.41,
-   "output": 7.087
+   "cache_read": 0.15,
+   "input": 0.3,
+   "output": 8
   }
  },
  "morph/morph-v3-fast": {

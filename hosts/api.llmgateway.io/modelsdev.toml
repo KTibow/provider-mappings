@@ -814,6 +814,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
+["consensusprotocol/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["consensusprotocol/deepseek-v4.1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -987,6 +991,10 @@ model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["deepseek-v4.1-flash-1214-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
@@ -1638,6 +1646,10 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
+["inference.net/gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
 ["inference.net/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -1646,12 +1658,20 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["inference.net/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
 ["inference.net/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["inference.net/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["inference.net/qwen3.6-35b-a3b"]
+model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
 ["inkling-2-mini"]
@@ -2576,6 +2596,10 @@ pin = "pinned"
 
 ["sakana/sakana-namazu"]
 model = "sakana/sakana-namazu"
+pin = "pinned"
+
+["sciforium/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
 ["scx-ai-gp/deepseek-v4.1-flash"]

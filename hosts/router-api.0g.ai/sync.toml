@@ -83,10 +83,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["deepseek-v4-flash-vision-exp"]
-model = "deepseek/deepseek-v4-flash-vision-exp"
-pin = "pinned"
-
 ["deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -101,10 +97,6 @@ pin = "pinned"
 
 ["deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-
-["deepseek-v4.1-flash-1214-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["eleven_flash_v2"]

@@ -83,6 +83,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["gemini-omni-flash"]
 model = "google/gemini-omni-flash"
 pin = "pinned"

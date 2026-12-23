@@ -690,10 +690,6 @@ pin = "pinned"
 model = "lightonai/lightonocr-2-1b"
 pin = "pinned"
 
-["liquid/lfm-2.5-2.6b"]
-model = "liquid/lfm-2.5-2.6b"
-pin = "pinned"
-
 ["liquid/lfm-2.5-24b-a2b"]
 model = "liquid/lfm-2.5-24b-a2b"
 pin = "pinned"
@@ -1218,10 +1214,6 @@ pin = "pinned"
 
 ["perceptron/perceptron-mk1.5"]
 model = "perceptron/perceptron-mk1.5"
-pin = "pinned"
-
-["phi-4-mini-instruct"]
-model = "microsoft/phi-4-mini"
 pin = "pinned"
 
 ["phi-4-multimodal-instruct"]

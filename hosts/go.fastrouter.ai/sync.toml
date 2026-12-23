@@ -375,6 +375,14 @@ pin = "pinned"
 model = "google/veo-3-fast"
 pin = "pinned"
 
+["inclusionai/ling-3.2-flash"]
+model = "inclusionai/ling-3.2-flash"
+pin = "pinned"
+
+["inclusionai/lingsante-3.1-air-vl"]
+model = "inclusionai/lingsante-3.1-air-vl"
+pin = "pinned"
+
 ["kling-ai/kling-v4"]
 model = "kwaivgi/kling-v4.0"
 pin = "pinned"
@@ -833,6 +841,14 @@ pin = "floating"
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
+["qwen/qwen4-max"]
+model = "qwen/qwen4-max"
+pin = "pinned"
+
+["radixark/daisyrose-27b"]
+model = "radixark/daisyrose-27b"
+pin = "pinned"
+
 ["reflection/beam-1.0-501b-a23b"]
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
@@ -845,6 +861,10 @@ pin = "pinned"
 model = "sentence-transformers/all-minilm-l6-v2"
 pin = "pinned"
 
+["stepfun/step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["tencent/hy4"]
 model = "tencent/hy4"
 pin = "pinned"
@@ -855,6 +875,14 @@ pin = "pinned"
 
 ["thinkingmachines/inkling"]
 model = "thinkingmachines/inkling"
+pin = "pinned"
+
+["thinkingmachines/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
+["thinkingmachines/inkling-2-small"]
+model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
 ["thinkingmachines/inkling-small"]

@@ -37,7 +37,7 @@
   "elevenlabs/eleven-v4-turbo": [{"unit":"input_character","usd":40},{"unit":"input_token","usd":40}],
   "elevenlabs/music-v2": [{"unit":"output_second","usd":0.0025}],
   "elevenlabs/music-v2.5": [{"unit":"output_second","usd":0.0025}],
-  "elevenlabs/scribe-v2": [{"unit":"input_second","usd":0.000061112},{"unit":"input_token","usd":0}],
+  "elevenlabs/scribe-v2": [{"unit":"input_second","usd":0.000055556},{"unit":"input_token","usd":0}],
   "elevenlabs/sound-effects-v2": [{"unit":"output_second","usd":0.002}],
   "fish-audio/drama-3": [{"unit":"input_character","usd":50},{"unit":"input_token","usd":50}],
   "fish-audio/s1": [{"unit":"input_character","usd":15},{"unit":"input_token","usd":15}],

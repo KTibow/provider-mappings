@@ -667,7 +667,6 @@
   "api.githubcopilot.com": "image,text>text"
  },
  "microsoft/phi-4-mini": {
-  "nano-gpt.com": "text>text",
   "{resource}.cognitiveservices.azure.com": "text>text",
   "{resource}.openai.azure.com": "text>text"
  },

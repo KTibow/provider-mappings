@@ -554,6 +554,10 @@ pin = "pinned"
 model = "meta/muse-spark-open"
 pin = "pinned"
 
+["auto/nemotron-3-ultra"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+
 ["auto/nemotron-3.5-lightning-free"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
@@ -682,6 +686,10 @@ pin = "pinned"
 
 ["codex/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["codex/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["codex/gpt-image-2"]
@@ -976,8 +984,28 @@ pin = "pinned"
 model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
+["local/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["local/gpt-oss-20b"]
+model = "openai/gpt-oss-20b"
+pin = "pinned"
+
+["local/grok-4.6"]
+model = "x-ai/grok-4.6"
+pin = "pinned"
+
 ["local/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["local/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
+["local/lfm3-1.7b"]
+model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
 ["local/mimo-v2.6-flash"]
@@ -1104,6 +1132,10 @@ pin = "pinned"
 model = "meta/muse-spark-open"
 pin = "pinned"
 
+["ollama-cloud/nemotron-3-ultra"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+
 ["opencode-go/claude-haiku-5-5"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
@@ -1201,6 +1233,10 @@ model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 free = true
 
+["openrouter/amazon/titan-embed-text-v2"]
+model = "amazon/titan-embed-text-v2"
+pin = "pinned"
+
 ["openrouter/anthropic/claude-fable-5.1"]
 model = "anthropic/claude-fable-5.1"
 pin = "pinned"
@@ -1221,6 +1257,18 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
+["openrouter/baai/bge-base-en-v1.5"]
+model = "baai/bge-base-en-v1.5"
+pin = "pinned"
+
+["openrouter/baai/bge-large-en-v1.5"]
+model = "baai/bge-large-en-v1.5"
+pin = "pinned"
+
+["openrouter/baai/bge-m3"]
+model = "baai/bge-m3"
+pin = "pinned"
+
 ["openrouter/google/gemini-4-carbon"]
 model = "google/gemini-4-carbon"
 pin = "pinned"
@@ -1231,6 +1279,70 @@ pin = "pinned"
 
 ["openrouter/google/gemini-helium"]
 model = "google/gemini-helium"
+pin = "pinned"
+
+["openrouter/intfloat/e5-base-v2"]
+model = "intfloat/e5-base-v2"
+pin = "pinned"
+
+["openrouter/intfloat/e5-large-v2"]
+model = "intfloat/e5-large-v2"
+pin = "pinned"
+
+["openrouter/intfloat/multilingual-e5-large"]
+model = "intfloat/multilingual-e5-large"
+pin = "pinned"
+
+["openrouter/openai/text-embedding-3-small"]
+model = "openai/text-embedding-3-small"
+pin = "pinned"
+
+["openrouter/perplexity/pplx-embed-v1-0.6b"]
+model = "perplexity/pplx-embed-v1-0.6b"
+pin = "pinned"
+
+["openrouter/perplexity/pplx-embed-v1-4b"]
+model = "perplexity/pplx-embed-v1-4b"
+pin = "pinned"
+
+["openrouter/qwen/qwen3-embedding-4b"]
+model = "qwen/qwen3-embedding-4b"
+pin = "pinned"
+
+["openrouter/qwen/qwen3-embedding-8b"]
+model = "qwen/qwen3-embedding-8b"
+pin = "pinned"
+
+["openrouter/sentence-transformers/all-minilm-l12-v2"]
+model = "sentence-transformers/all-minilm-l12-v2"
+pin = "pinned"
+
+["openrouter/sentence-transformers/all-minilm-l6-v2"]
+model = "sentence-transformers/all-minilm-l6-v2"
+pin = "pinned"
+
+["openrouter/sentence-transformers/all-mpnet-base-v2"]
+model = "sentence-transformers/all-mpnet-base-v2"
+pin = "pinned"
+
+["openrouter/sentence-transformers/multi-qa-mpnet-base-dot-v1"]
+model = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
+pin = "pinned"
+
+["openrouter/sentence-transformers/paraphrase-minilm-l6-v2"]
+model = "sentence-transformers/paraphrase-minilm-l6-v2"
+pin = "pinned"
+
+["openrouter/thenlper/gte-base"]
+model = "thenlper/gte-base"
+pin = "pinned"
+
+["openrouter/thenlper/gte-large"]
+model = "thenlper/gte-large"
+pin = "pinned"
+
+["openrouter/voyageai/voyage-4-lite"]
+model = "mongodb/voyage-4-lite"
 pin = "pinned"
 
 ["orcarouter/anthropic/claude-fable-5"]

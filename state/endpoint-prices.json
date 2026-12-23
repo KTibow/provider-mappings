@@ -44,6 +44,14 @@
    "output": 1.4
   }
  ],
+ "aion-labs/aion-rp-llama-3.1-8b": [
+  {
+   "host": "api.aionlabs.ai",
+   "id": "aion-labs/aion-rp-llama-3.1-8b",
+   "input": 0.8,
+   "output": 1.6
+  }
+ ],
  "amazon/ergo-1.0": [
   {
    "cache_read": 0.0285,
@@ -862,11 +870,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.0006,
-   "host": "serve.ornn.com",
+   "cache_read": 0.001,
+   "host": "api-global.modular.com",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.019,
-   "output": 0.13
+   "input": 0.035,
+   "output": 0.22
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -2024,11 +2032,11 @@
  ],
  "moonshotai/kimi-k3.1-pro": [
   {
-   "cache_read": 0.071,
+   "cache_read": 0.077,
    "host": "serve.ornn.com",
    "id": "moonshotai/kimi-k3.1-pro",
-   "input": 0.93,
-   "output": 5.05
+   "input": 0.95,
+   "output": 5
   }
  ],
  "morph/morph-v3-fast": [
