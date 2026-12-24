@@ -63,10 +63,6 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["gemini-3-8-flash"]
-model = "google/gemini-3.8-flash"
-pin = "pinned"
-
 ["gemini-3-8-flash-lite-tts"]
 model = "google/gemini-3.8-flash-lite-tts"
 pin = "pinned"

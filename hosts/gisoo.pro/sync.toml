@@ -2285,6 +2285,10 @@ pin = "pinned"
 model = "scaledown/summarize"
 pin = "pinned"
 
+["openrouter/scaledown/toolcall-fast"]
+model = "scaledown/toolcall-fast"
+pin = "pinned"
+
 ["openrouter/sentence-transformers/all-minilm-l12-v2"]
 model = "sentence-transformers/all-minilm-l12-v2"
 pin = "pinned"
@@ -2391,6 +2395,10 @@ pin = "pinned"
 
 ["openrouter/tencent/hy4-flash"]
 model = "tencent/hy4-flash"
+pin = "pinned"
+
+["openrouter/tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
 pin = "pinned"
 
 ["openrouter/thedrummer/cydonia-24b-v4.1"]

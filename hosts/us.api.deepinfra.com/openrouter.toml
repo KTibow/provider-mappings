@@ -444,6 +444,11 @@ model = "tencent/hy4-flash"
 pin = "pinned"
 quant = "fp8"
 
+["tencent/Hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+quant = "fp4"
+
 ["thenlper/gte-base"]
 model = "thenlper/gte-base"
 pin = "pinned"

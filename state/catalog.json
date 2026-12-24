@@ -2193,16 +2193,16 @@
    "image",
    "text"
   ],
-  "max_output": 4096,
+  "max_output": 943718,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.01,
-   "input": 0.012,
-   "output": 0.12
+   "cache_read": 0.018,
+   "input": 0.02,
+   "output": 0.1
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -5174,9 +5174,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -6534,9 +6534,9 @@
   ],
   "permaslug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
   "price": {
-   "cache_read": 0.1,
-   "input": 0.25,
-   "output": 2
+   "cache_read": 0.06,
+   "input": 0.3,
+   "output": 1.2
   }
  },
  "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b": {
@@ -10897,16 +10897,16 @@
    "image",
    "text"
   ],
-  "max_output": 65536,
+  "max_output": 471859,
   "name": "Tencent: Hy4 flash",
   "output": [
    "text"
   ],
   "permaslug": "tencent/hy4-flash-20261116",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.07,
-   "output": 0.281
+   "cache_read": 0.0015,
+   "input": 0.035,
+   "output": 0.1405
   }
  },
  "tencent/hy4-preview": {
@@ -10924,6 +10924,25 @@
    "cache_read": 0.042,
    "input": 0.834,
    "output": 2.501
+  }
+ },
+ "tencent/hy4.1-flash": {
+  "context": 1048576,
+  "hf": "tencent/Hy4.1-flash",
+  "input": [
+   "image",
+   "text"
+  ],
+  "max_output": 65536,
+  "name": "Tencent: Hy4.1 flash",
+  "output": [
+   "text"
+  ],
+  "permaslug": "tencent/hy4.1-flash-20261224",
+  "price": {
+   "cache_read": 0.0015,
+   "input": 0.035,
+   "output": 0.1405
   }
  },
  "thedrummer/cydonia-24b-v4.1": {

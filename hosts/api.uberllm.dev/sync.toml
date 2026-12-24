@@ -107,24 +107,8 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
-["bytedance-seed/seed-2.0-lite"]
-model = "bytedance-seed/seed-2.0-lite"
-pin = "pinned"
-
-["bytedance-seed/seed-2.0-mini"]
-model = "bytedance-seed/seed-2.0-mini"
-pin = "pinned"
-
-["bytedance/seed-2-0-pro"]
-model = "bytedance-seed/seed-2.0-pro"
-pin = "pinned"
-
 ["bytedance/seed-2-1-turbo"]
 model = "bytedance-seed/seed-2-1-turbo"
-pin = "pinned"
-
-["bytedance/seed-2.0-code"]
-model = "bytedance-seed/seed-2.0-code"
 pin = "pinned"
 
 ["bytedance/ui-tars-1.5-7b"]
@@ -569,10 +553,6 @@ pin = "pinned"
 
 ["moonshotai/kimi-k3"]
 model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["moonshotai/kimi-k3-fast"]
-model = "moonshotai/kimi-k3-fast"
 pin = "pinned"
 
 ["moonshotai/kimi-k3-fast-api"]
@@ -1091,6 +1071,10 @@ pin = "pinned"
 
 ["tencent/hy4-flash"]
 model = "tencent/hy4-flash"
+pin = "pinned"
+
+["tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
 pin = "pinned"
 
 ["thedrummer/cydonia-24b-v4.1"]

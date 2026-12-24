@@ -863,16 +863,16 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["auto/tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["auto/thinkingmachines/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
 ["auto/thinkingmachines/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
-pin = "pinned"
-
-["auto/thinkingmachines/inkling-small"]
-model = "thinkingmachines/inkling-small"
 pin = "pinned"
 
 ["auto/writer/palmyra-vision-7b"]
@@ -1535,16 +1535,16 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["deepinfra/tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["deepinfra/thinkingmachines/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
 ["deepinfra/thinkingmachines/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
-pin = "pinned"
-
-["deepinfra/thinkingmachines/inkling-small"]
-model = "thinkingmachines/inkling-small"
 pin = "pinned"
 
 ["deepinfra/xiaomi/mimo-v2.6-flash"]

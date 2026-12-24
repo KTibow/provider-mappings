@@ -53,6 +53,11 @@ model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 quant = "fp16"
 
+["claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+quant = "fp16"
+
 ["claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -65,6 +70,11 @@ quant = "fp16"
 
 ["claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+quant = "fp16"
+
+["claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 quant = "fp16"
 
@@ -331,6 +341,26 @@ model = "openai/gpt-6.3-astra"
 pin = "pinned"
 quant = "fp16"
 
+["gpt-image-2.5-flare"]
+model = "openai/gpt-image-2.5-flare"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-image-2.5-sunburst"]
+model = "openai/gpt-image-2.5-sunburst"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-image-2.6-flare"]
+model = "openai/gpt-image-2.6-flare"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-image-2.6-sunburst"]
+model = "openai/gpt-image-2.6-sunburst"
+pin = "pinned"
+quant = "fp16"
+
 ["grok-4"]
 model = "x-ai/grok-4"
 pin = "pinned"
@@ -361,6 +391,16 @@ model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 quant = "fp16"
 
+["kling-v4"]
+model = "kwaivgi/kling-v4.0"
+pin = "pinned"
+quant = "fp16"
+
+["kling-v4-flash"]
+model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+quant = "fp16"
+
 ["minimax-m3-1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -371,8 +411,48 @@ model = "minimax/minimax-m4"
 pin = "pinned"
 quant = "fp16"
 
+["nano-banana-2"]
+model = "google/gemini-3.1-flash-image-preview"
+pin = "pinned"
+quant = "fp16"
+
+["nano-banana-2-1"]
+model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+quant = "fp16"
+
+["nano-banana-pro"]
+model = "google/gemini-3-pro-image-preview"
+pin = "pinned"
+quant = "fp16"
+
+["seedance-2.0-fast"]
+model = "bytedance/seedance-2.0-fast"
+pin = "pinned"
+quant = "fp16"
+
+["seedance-2.5"]
+model = "bytedance/seedance-2.5"
+pin = "pinned"
+quant = "fp16"
+
+["seedream-5-0-pro"]
+model = "bytedance-seed/seedream-5-0-pro"
+pin = "pinned"
+quant = "fp16"
+
+["seedream-5-5"]
+model = "bytedance-seed/seedream-5-5"
+pin = "pinned"
+quant = "fp16"
+
 ["step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+quant = "fp16"
+
+["wan-3.0"]
+model = "alibaba/wan-3.0"
 pin = "pinned"
 quant = "fp16"
 

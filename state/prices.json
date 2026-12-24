@@ -1080,8 +1080,8 @@
  "bytedance/ui-tars-1.5-7b": {
   "cheapest": {
    "cache_read": 0.1,
-   "host": "ai-gateway.kilo.ai",
-   "id": "bytedance/ui-tars-1.5-7b",
+   "host": "api.parasail.io",
+   "id": "parasail-ui-tars-1p5-7b",
    "input": 0.1,
    "output": 0.2
   }
@@ -1446,7 +1446,7 @@
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
    "cache_read": 0.01,
-   "host": "serve.ornn.com",
+   "host": "openrouter.ai",
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "input": 0.012,
    "output": 0.12
@@ -6054,10 +6054,10 @@
  },
  "thinkingmachines/inkling-2-mini": {
   "cheapest": {
-   "cache_read": 0.0118,
-   "host": "api.darkbloom.dev",
-   "id": "thinkingmachines/Inkling-2-Mini",
-   "input": 0.0248,
+   "cache_read": 0.01176,
+   "host": "openrouter.ai",
+   "id": "thinkingmachines/inkling-2-mini",
+   "input": 0.02475,
    "output": 0.099
   },
   "official": {
@@ -6500,9 +6500,9 @@
  },
  "xiaomi/mimo-v2.6-pro": {
   "cheapest": {
-   "cache_read": 0.0031,
-   "host": "api.inworld.ai",
-   "id": "inworld/models/mimo-v2.6-pro",
+   "cache_read": 0.00306,
+   "host": "router.huggingface.co",
+   "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
    "input": 0.3655,
    "output": 0.7395
   },

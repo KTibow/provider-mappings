@@ -7,10 +7,6 @@
 model = "minimax/hailuo-3"
 pin = "pinned"
 
-["abliterated-model-large-v2"]
-model = "abliteration-ai/abliterated-model-large-v2"
-pin = "pinned"
-
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -87,17 +83,8 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["deepseek-v4.1-flash-1214-free"]
-model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-free = true
-
 ["deepseek-v4.1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
-["flux-2-klein-4b"]
-model = "black-forest-labs/flux.2-klein-4b"
 pin = "pinned"
 
 ["gemini-3.1-flash-lite-image"]
@@ -122,10 +109,6 @@ pin = "pinned"
 
 ["gemini-4-neon"]
 model = "google/gemini-4-neon"
-pin = "pinned"
-
-["gemini-nano-banana-3"]
-model = "google/gemini-nano-banana-3"
 pin = "pinned"
 
 ["glm-5.3-flash"]
@@ -212,24 +195,8 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["grok-imagine-image"]
-model = "x-ai/grok-imagine-image"
-pin = "pinned"
-
-["grok-imagine-image-2.0"]
-model = "x-ai/grok-imagine-image-2.0"
-pin = "pinned"
-
 ["grok-imagine-video"]
 model = "x-ai/grok-imagine-video"
-pin = "pinned"
-
-["grok-imagine-video-1.5"]
-model = "x-ai/grok-imagine-video-1.5"
-pin = "pinned"
-
-["grok-imagine-video-1.5-lite"]
-model = "x-ai/grok-imagine-video-1.5-lite"
 pin = "pinned"
 
 ["happywan"]
@@ -254,10 +221,6 @@ pin = "pinned"
 
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["kimi-k3.1-pro-abliterated"]
-model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["kling-v4"]

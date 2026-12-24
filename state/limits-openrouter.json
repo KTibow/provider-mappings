@@ -332,6 +332,7 @@
  },
  "api.inworld.ai": {
   "inworld/models/GLM-5.3-Flash": {"context":524288,"max_output":131072},
+  "inworld/models/GLM-5.4": {"context":1048576,"max_output":131072},
   "inworld/models/deepseek-v4-flash-0731": {"context":262144,"max_output":131072},
   "inworld/models/deepseek-v4-pro-0813": {"context":1048576,"max_output":393216},
   "inworld/models/deepseek-v4.1-flash-1017": {"context":524288,"max_output":131072},
@@ -500,6 +501,7 @@
   "parasail-qwen3vl-8b-instruct": {"context":262144,"max_output":262144},
   "parasail-sao10kl3-lunaris-8b": {"context":8192,"max_output":8192},
   "parasail-skyfall-36b-v2-fp8": {"context":32768,"max_output":32768},
+  "parasail-ui-tars-1p5-7b": {"context":128000,"max_output":2048},
   "parasail-unslopnemo-12b": {"context":1024000,"max_output":1024000}
  },
  "api.paretoinference.com": {
@@ -869,6 +871,7 @@
   "zai-org/GLM-5.3": {"context":1044480,"max_output":131072}
  },
  "dashscope-intl.aliyuncs.com": {
+  "qwen-image-2.1-pro": {"context":65536},
   "qwen-image-2.1-turbo": {"context":65536}
  },
  "design-api.sourceful.com": {
@@ -887,6 +890,7 @@
  },
  "external.api.recraft.ai": {
   "recraftv2": {"context":65536},
+  "recraftv3": {"context":65536},
   "recraftv4": {"context":65536},
   "recraftv4_1": {"context":65536},
   "recraftv4_1_flash": {"context":65536},
@@ -968,7 +972,7 @@
   "deepseek-v4.1-flash": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1017": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1214": {"context":1048576},
-  "glm-5.2": {"context":1048576,"max_output":262144},
+  "glm-5.2": {"context":262144,"max_output":262144},
   "glm-5.3": {"context":1048576,"max_output":1048576},
   "glm-5.3-flash": {"context":1048576,"max_output":1048576},
   "inkling-2-small": {"context":1048576,"max_output":131072},
@@ -1042,15 +1046,14 @@
   "Qwen3.8-27B": {"context":262144,"max_output":262144}
  },
  "serve.ornn.com": {
-  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":4096},
   "moonshotai/kimi-k3.1-pro": {"context":1048576}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
   "hy-image-v3.5-preview": {"context":100000},
   "hy-mt2-plus": {"context":8192,"max_output":4096},
   "hy-mt2-pro": {"context":8192,"max_output":4096},
-  "hy4": {"context":1048576,"max_output":65536},
-  "hy4-flash": {"context":1048576,"max_output":65536}
+  "hy-world2-panorama": {"context":4096},
+  "hy4": {"context":1048576,"max_output":65536}
  },
  "us-api.together.ai": {
   "deepseek-ai/DeepSeek-V4.1-Flash": {"context":1048576},
@@ -1143,6 +1146,7 @@
   "sesame/csm-1b": {"context":4096},
   "tencent/Hy4": {"context":1048576,"max_output":131072},
   "tencent/Hy4-flash": {"context":1048576,"max_output":131072},
+  "tencent/Hy4.1-flash": {"context":1048576,"max_output":131072},
   "thenlper/gte-base": {"context":512},
   "thenlper/gte-large": {"context":512},
   "thinkingmachines/Inkling-2-Mini": {"context":1048576},
@@ -1165,8 +1169,6 @@
  "us.api.morphllm.com": {
   "morph-dsv41flash-1214": {"context":1048576,"max_output":1048576},
   "morph-ergo": {"context":1048576,"max_output":131072},
-  "morph-glm52-744b": {"context":1048576,"max_output":1048576},
-  "morph-glm53-744b": {"context":1048576,"max_output":1048576},
   "morph-kimik31": {"context":1048576,"max_output":1048576},
   "morph-qwen4-35b-a3b": {"context":1048576,"max_output":131072},
   "morph-v3-fast": {"context":262144,"max_output":131072},

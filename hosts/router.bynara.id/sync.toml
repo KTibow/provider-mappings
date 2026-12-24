@@ -117,6 +117,10 @@ pin = "pinned"
 model = "bytedance/seedance-2.5"
 pin = "pinned"
 
+["subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
+pin = "pinned"
+
 ["veo-3.1"]
 model = "google/veo-3.1"
 pin = "pinned"

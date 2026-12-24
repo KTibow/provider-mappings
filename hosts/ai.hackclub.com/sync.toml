@@ -1374,6 +1374,10 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["thedrummer/cydonia-24b-v4.1"]
 model = "thedrummer/cydonia-24b-v4.1"
 pin = "pinned"

@@ -1,8 +1,4 @@
 {
- "api.abliteratedllm.dev": {
-  "error": "GET https://api.abliteratedllm.dev/v1/models -> HTTP 523: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-523/\",\"title\":\"Error 523: Ori",
-  "failing_since": "2026-12-23"
- },
  "api.kitani.ai": {
   "error": "list shrank to 10 entries (had 26 mapped rows)",
   "failing_since": "2026-12-23"
@@ -12,11 +8,7 @@
   "failing_since": "2026-12-19"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 202612240024511421799073JqJRYl5)\",\"type\":\"AgnesAI_error\"}}",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261224061442349921574YWYpFyin)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-23"
- },
- "llmtr.com": {
-  "error": "fetch failed",
-  "failing_since": "2026-12-24"
  }
 }

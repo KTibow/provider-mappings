@@ -971,6 +971,7 @@
       "openai/gpt-terra-latest",
       "orca/orcacyber-ergo-1.0",
       "orca/orcacyber-glm-5.3",
+      "orca/orcacyber-glm-5.4",
       "orca/orcacyber-hy4",
       "orca/orcacyber-hy4-flash",
       "orca/orcacyber-inkling-2-mini",

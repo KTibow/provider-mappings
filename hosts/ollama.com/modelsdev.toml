@@ -125,3 +125,7 @@ pin = "pinned"
 ["nemotron-3-ultra"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
+
+["nemotron-3.5-super"]
+model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"

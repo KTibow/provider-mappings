@@ -35,7 +35,12 @@ model = "tencent/hy4"
 pin = "pinned"
 quant = "fp4"
 
-["hy4-flash"]
-model = "tencent/hy4-flash"
-pin = "pinned"
-quant = "fp8"
+# ---------------------------------------------------------------------------
+# Rows below need a person to check them, so they are commented out.
+# Once verified, copy the row (uncommented) into manual.toml.
+
+# needs review: native id is the name of tencent/hy4-flash, not tencent/hy4.1-flash
+# ["hy4-flash"]
+# model = "tencent/hy4.1-flash"
+# pin = "pinned"
+# quant = "fp8"

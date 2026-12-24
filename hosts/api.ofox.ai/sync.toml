@@ -103,6 +103,10 @@ pin = "pinned"
 model = "bytedance/seedance-2.6"
 pin = "pinned"
 
+["bytedance/seedance-2.6-flash"]
+model = "bytedance/seedance-2.6-flash"
+pin = "pinned"
+
 ["deepseek/deepseek-v4-flash-0423"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -209,10 +213,6 @@ pin = "pinned"
 
 ["google/gemini-3.8-flash-tts"]
 model = "google/gemini-3.8-flash-tts"
-pin = "pinned"
-
-["google/gemini-4-argon"]
-model = "google/gemini-4-argon"
 pin = "pinned"
 
 ["google/gemini-4-carbon"]

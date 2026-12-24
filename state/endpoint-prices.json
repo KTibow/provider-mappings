@@ -587,6 +587,15 @@
    "output": 0
   }
  ],
+ "bytedance/ui-tars-1.5-7b": [
+  {
+   "cache_read": 0.1,
+   "host": "api.parasail.io",
+   "id": "parasail-ui-tars-1p5-7b",
+   "input": 0.1,
+   "output": 0.2
+  }
+ ],
  "celeris/celeris-1.1-decision": [
   {
    "host": "inference.celeris.ai",
@@ -870,11 +879,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.01,
-   "host": "serve.ornn.com",
+   "cache_read": 0.001,
+   "host": "api-global.modular.com",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.012,
-   "output": 0.12
+   "input": 0.035,
+   "output": 0.22
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -898,6 +907,14 @@
    "host": "api.elevenlabs.io",
    "id": "eleven_multilingual_v2",
    "input": 80,
+   "output": 0
+  }
+ ],
+ "elevenlabs/eleven-turbo-v2": [
+  {
+   "host": "api.elevenlabs.io",
+   "id": "eleven_turbo_v2",
+   "input": 40,
    "output": 0
   }
  ],
@@ -1478,30 +1495,6 @@
    "output": 0
   }
  ],
- "inworld/inworld-stt-1.5": [
-  {
-   "host": "api.inworld.ai",
-   "id": "inworld/inworld-stt-1.5",
-   "input": 27.7778,
-   "output": 0
-  }
- ],
- "inworld/inworld-tts-2": [
-  {
-   "host": "api.inworld.ai",
-   "id": "inworld-tts-2",
-   "input": 20,
-   "output": 0
-  }
- ],
- "inworld/inworld-tts-2-flash": [
-  {
-   "host": "api.inworld.ai",
-   "id": "inworld-tts-2-flash",
-   "input": 15,
-   "output": 0
-  }
- ],
  "jaredpalmer/kev-4b": [
   {
    "host": "api.siliconflow.com",
@@ -1855,11 +1848,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0075,
-   "host": "api.minimax.io",
-   "id": "MiniMax-M3.1-Flash",
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.0098,
+   "host": "api.venice.ai",
+   "id": "minimax-m3-1-flash",
+   "input": 0.0975,
+   "output": 0.39
   }
  ],
  "minimax/minimax-m4": [
@@ -3003,6 +2996,14 @@
    "output": 1
   }
  ],
+ "qwen/qwen-audio-3.0-tts-flash": [
+  {
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "qwen-audio-3.0-tts-flash",
+   "input": 15,
+   "output": 0
+  }
+ ],
  "qwen/qwen-audio-3.0-tts-plus": [
   {
    "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
@@ -3647,6 +3648,15 @@
    "output": 0.1435
   }
  ],
+ "tencent/hy4.1-flash": [
+  {
+   "cache_read": 0.003,
+   "host": "us.api.deepinfra.com",
+   "id": "tencent/Hy4.1-flash",
+   "input": 0.07,
+   "output": 0.281
+  }
+ ],
  "thedrummer/cydonia-24b-v4.1": [
   {
    "cache_read": 0.15,
@@ -3832,11 +3842,25 @@
  ],
  "xiaomi/mimo-v2.6-flash": [
   {
-   "cache_read": 0.0027,
-   "host": "api.inworld.ai",
-   "id": "inworld/models/mimo-v2.6-flash",
-   "input": 0.126,
-   "output": 0.252
+   "cache_read": 0.0028,
+   "host": "api.venice.ai",
+   "id": "xiaomi-mimo-v2-6-flash",
+   "input": 0.14,
+   "output": 0.28
+  },
+  {
+   "cache_read": 0.0028,
+   "host": "api.xiaomimimo.com",
+   "id": "xiaomi/mimo-v2.6-flash",
+   "input": 0.14,
+   "output": 0.28
+  },
+  {
+   "cache_read": 0.0028,
+   "host": "us.api.deepinfra.com",
+   "id": "XiaomiMiMo/MiMo-V2.6-Flash",
+   "input": 0.14,
+   "output": 0.28
   }
  ],
  "xiaomi/mimo-v2.6-flash-mopd": [
@@ -3850,11 +3874,11 @@
  ],
  "xiaomi/mimo-v2.6-pro": [
   {
-   "cache_read": 0.0031,
-   "host": "api.inworld.ai",
-   "id": "inworld/models/mimo-v2.6-pro",
-   "input": 0.3655,
-   "output": 0.7395
+   "cache_read": 0.0032,
+   "host": "us.api.deepinfra.com",
+   "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+   "input": 0.387,
+   "output": 0.783
   }
  ],
  "xiaomi/mimo-v2.6-pro-ultraspeed": [
