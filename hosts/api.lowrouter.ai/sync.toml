@@ -1575,6 +1575,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["deepinfra/z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["evroc/google/gemma-4-26b-a4b-it"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"

@@ -631,6 +631,10 @@ pin = "pinned"
 model = "tencent/hy4-preview"
 pin = "pinned"
 
+["tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["x-ai/grok-4.3"]
 model = "x-ai/grok-4.3"
 pin = "pinned"

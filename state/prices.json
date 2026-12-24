@@ -1445,11 +1445,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.01,
+   "cache_read": 0.018,
    "host": "openrouter.ai",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.012,
-   "output": 0.12
+   "input": 0.02,
+   "output": 0.1
   },
   "official": {
    "cache_read": 0.003,
@@ -1903,12 +1903,12 @@
  },
  "google/gemini-3.8-flash": {
   "cheapest": {
-   "cache_read": 0.0333,
-   "cache_write": 0.0167,
-   "host": "kenari.id",
-   "id": "gemini-3-8-flash",
-   "input": 0.3333,
-   "output": 1.67
+   "cache_read": 0.0375,
+   "cache_write": 0.46875,
+   "host": "aigrow.gg",
+   "id": "gemini-3.8-flash",
+   "input": 0.375,
+   "output": 1.875
   },
   "official": {
    "cache_read": 0.15,
@@ -5895,8 +5895,8 @@
    "cache_read": 0.036,
    "host": "api.cortecs.ai",
    "id": "orion-pro",
-   "input": 0.147,
-   "output": 1.532
+   "input": 0.148,
+   "output": 1.534
   }
  },
  "swiss-ai/apertus-70b": {
@@ -6002,8 +6002,8 @@
  "tencent/hy4-flash": {
   "cheapest": {
    "cache_read": 0.0015,
-   "host": "router.huggingface.co",
-   "id": "tencent/Hy4-flash",
+   "host": "openrouter.ai",
+   "id": "tencent/hy4-flash",
    "input": 0.035,
    "output": 0.1405
   }
@@ -6015,6 +6015,15 @@
    "id": "hy4-preview",
    "input": 0.67,
    "output": 2
+  }
+ },
+ "tencent/hy4.1-flash": {
+  "cheapest": {
+   "cache_read": 0.0015,
+   "host": "openrouter.ai",
+   "id": "tencent/hy4.1-flash",
+   "input": 0.035,
+   "output": 0.1405
   }
  },
  "thedrummer/cydonia-24b-v4.1": {

@@ -134,3 +134,7 @@ pin = "pinned"
 ["nvidia/llama-nemotron-embed-vl-1b-v2"]
 model = "nvidia/llama-nemotron-embed-vl-1b-v2"
 pin = "pinned"
+
+["zai-org/GLM-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"

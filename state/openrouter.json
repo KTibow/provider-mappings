@@ -124,7 +124,8 @@
     }
   ],
   "empty": {
-    "langchain/raven-1": "2026-12-17"
+    "langchain/raven-1": "2026-12-17",
+    "thinkingmachines/inkling-small": "2026-12-24"
   },
   "unmapped": {}
 }

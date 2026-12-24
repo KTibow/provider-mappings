@@ -2305,7 +2305,7 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
-["thinkingmachines/inkling-small"]
+["thinkingmachines/inkling-small:batch"]
 model = "thinkingmachines/inkling-small"
 pin = "pinned"
 

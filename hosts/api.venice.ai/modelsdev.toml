@@ -508,6 +508,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["z-ai-glm-5-4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["z-ai-glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"

@@ -87,6 +87,11 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek-v4.1-flash-free"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+free = true
+
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
@@ -265,6 +270,10 @@ pin = "pinned"
 
 ["minimax-h3-max"]
 model = "minimax/hailuo-3-max"
+pin = "pinned"
+
+["minimax-m2.7"]
+model = "minimax/minimax-m2.7"
 pin = "pinned"
 
 ["minimax-m3"]

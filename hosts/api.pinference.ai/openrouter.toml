@@ -33,6 +33,11 @@ model = "google/gemma-4-31b-it"
 pin = "pinned"
 quant = "fp8"
 
+["meta-models/muse-glimmer-1.5-30b"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+quant = "fp4"
+
 ["moondream/moondream3-preview"]
 model = "moondream/moondream3-preview"
 pin = "pinned"

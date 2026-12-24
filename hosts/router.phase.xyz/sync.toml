@@ -31,6 +31,18 @@ pin = "pinned"
 model = "baai/bge-m3"
 pin = "pinned"
 
+["c4ai-command-a-03-2025"]
+model = "cohere/command-a"
+pin = "pinned"
+
+["c4ai-command-r-plus-08-2024"]
+model = "cohere/command-r-plus-08-2024"
+pin = "pinned"
+
+["c4ai-command-r7b-12-2024"]
+model = "cohere/command-r7b-12-2024"
+pin = "pinned"
+
 ["chatterbox-multilingual"]
 model = "resembleai/chatterbox-multilingual"
 pin = "pinned"
@@ -179,6 +191,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["devstral-2-123b-instruct-2512"]
 model = "mistralai/devstral-2512"
 pin = "pinned"
@@ -293,10 +309,6 @@ pin = "pinned"
 
 ["glm-4.7-flash"]
 model = "z-ai/glm-4.7-flash"
-pin = "pinned"
-
-["glm-5"]
-model = "z-ai/glm-5"
 pin = "pinned"
 
 ["glm-5.2"]
@@ -455,6 +467,10 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["inkling"]
 model = "thinkingmachines/inkling"
 pin = "pinned"
@@ -469,6 +485,14 @@ pin = "pinned"
 
 ["inkling-small"]
 model = "thinkingmachines/inkling-small"
+pin = "pinned"
+
+["intellect-4"]
+model = "prime-intellect/intellect-4"
+pin = "pinned"
+
+["juice-1"]
+model = "juice/juice-1"
 pin = "pinned"
 
 ["kimi-k2.5"]
@@ -517,18 +541,6 @@ pin = "pinned"
 
 ["lfm-3-1.7b"]
 model = "liquid/lfm-3-1.7b"
-pin = "pinned"
-
-["ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
-["ling-3.0-flash-vl"]
-model = "inclusionai/ling-3.0-flash-vl"
-pin = "pinned"
-
-["ling-3.1-flash"]
-model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
 ["ling-3.2-air"]
@@ -699,6 +711,10 @@ pin = "pinned"
 model = "morph/morph-v3-large"
 pin = "pinned"
 
+["motif-3"]
+model = "motif-technologies/motif-3"
+pin = "pinned"
+
 ["multi-qa-mpnet-base-dot-v1"]
 model = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
 pin = "pinned"
@@ -709,6 +725,18 @@ pin = "pinned"
 
 ["muse-ember"]
 model = "meta/muse-ember"
+pin = "pinned"
+
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
+["muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
+["muse-glimmer-1.5-30b"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["muse-glimmer-30b"]
@@ -747,12 +775,16 @@ pin = "pinned"
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
 
-["nemotron-3-embed-1b-nvfp4"]
-model = "nvidia/nemotron-3-embed-1b"
+["nemochonk-flash-422b-a24b-preview"]
+model = "mistralai/mistral-5-flash"
 pin = "pinned"
 
-["nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
+["nemochonk-nano-95b-a7b-preview"]
+model = "mistralai/mistral-5-nano"
+pin = "pinned"
+
+["nemotron-3-embed-1b-nvfp4"]
+model = "nvidia/nemotron-3-embed-1b"
 pin = "pinned"
 
 ["nemotron-3-super-120b-a12b"]
@@ -777,6 +809,10 @@ pin = "pinned"
 
 ["nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
+["nex-ic"]
+model = "nex-agi/nex-ic"
 pin = "pinned"
 
 ["nova-2-lite-v1"]
@@ -853,14 +889,6 @@ pin = "pinned"
 
 ["pixverse-v5.6"]
 model = "pixverse/pixverse-v5.6"
-pin = "pinned"
-
-["pplx-embed-v1-0.6b"]
-model = "perplexity/pplx-embed-v1-0.6b"
-pin = "pinned"
-
-["pplx-embed-v1-4b"]
-model = "perplexity/pplx-embed-v1-4b"
 pin = "pinned"
 
 ["qwen-2.5-72b-instruct"]
@@ -979,6 +1007,10 @@ pin = "pinned"
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
+["qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
 ["qwen3.6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
@@ -993,10 +1025,6 @@ pin = "pinned"
 
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
-["qwen3.8-flash-next"]
-model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
 
 ["qwen3.8-max"]
@@ -1081,6 +1109,10 @@ pin = "pinned"
 
 ["step-5"]
 model = "stepfun/step-5"
+pin = "pinned"
+
+["subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
 pin = "pinned"
 
 ["titan-embed-text-v1"]

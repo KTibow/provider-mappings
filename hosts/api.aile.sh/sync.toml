@@ -1408,8 +1408,24 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["local/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["local/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["local/deepseek-v4-1-flash-1017-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["local/deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
+["local/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["local/deepseek-v4.1-flash"]
@@ -1432,6 +1448,22 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["local/deepseek/deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
+["local/deepseek/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
+["local/gemini-3.1-pro-preview"]
+model = "google/gemini-3.1-pro-preview"
+pin = "pinned"
+
+["local/gemini-3.8-flash"]
+model = "google/gemini-3.8-flash"
+pin = "pinned"
+
 ["local/gemini-4-argon"]
 model = "google/gemini-4-argon"
 pin = "pinned"
@@ -1448,8 +1480,48 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["local/gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
+["local/gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
+["local/gemma-4-31b-it"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+
 ["local/glm-4.7-flash"]
 model = "z-ai/glm-4.7-flash"
+pin = "pinned"
+
+["local/glm-5"]
+model = "z-ai/glm-5"
+pin = "pinned"
+
+["local/glm-5.1"]
+model = "z-ai/glm-5.1"
+pin = "pinned"
+
+["local/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["local/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["local/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["local/glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
+["local/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["local/gpt-6.2-astra"]
@@ -1460,8 +1532,56 @@ pin = "pinned"
 model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
+["local/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["local/gpt-oss-20b"]
+model = "openai/gpt-oss-20b"
+pin = "pinned"
+
+["local/grok-4.6"]
+model = "x-ai/grok-4.6"
+pin = "pinned"
+
 ["local/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["local/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
+["local/lfm3-1.7b"]
+model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+
+["local/mimo-v2.6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
+["local/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["local/muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
+["local/nemotron-3-nano-omni-30b-a3b-reasoning"]
+model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+pin = "pinned"
+
+["local/nemotron-3.5-lightning"]
+model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+
+["local/qwen3.7-flash"]
+model = "qwen/qwen3.7-flash"
+pin = "pinned"
+
+["local/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["minimax/MiniMax-M3"]

@@ -3443,9 +3443,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.031875,
-   "input": 0.06375,
-   "output": 0.19125
+   "cache_read": 0.0375,
+   "input": 0.075,
+   "output": 0.225
   }
  },
  "google/gemma-4-31b-it": {
@@ -4387,16 +4387,15 @@
   "input": [
    "text"
   ],
-  "max_output": 117964,
+  "max_output": 16384,
   "name": "Meta: Llama 3.1 8B Instruct",
   "output": [
    "text"
   ],
   "permaslug": "meta-llama/llama-3.1-8b-instruct",
   "price": {
-   "cache_read": 0.025,
-   "input": 0.05,
-   "output": 0.08
+   "input": 0.02,
+   "output": 0.04
   }
  },
  "meta-llama/llama-3.2-1b-instruct": {
@@ -11095,6 +11094,9 @@
  },
  "thinkingmachines/inkling-small": {
   "context": 524288,
+  "formerly": [
+   "thinkingmachines/inkling-small:batch"
+  ],
   "hf": "thinkingmachines/Inkling-Small",
   "input": [
    "audio",
@@ -11106,12 +11108,7 @@
   "output": [
    "text"
   ],
-  "permaslug": "thinkingmachines/inkling-small-20260730",
-  "price": {
-   "cache_read": 0.1,
-   "input": 0.45,
-   "output": 1.2
-  }
+  "permaslug": "thinkingmachines/inkling-small-20260730"
  },
  "tngtech/deepseek-r1t2-chimera": {
   "context": 131072,

@@ -58,6 +58,10 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
 
+["inworld/models/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
 ["inworld/models/muse-glimmer-1.5"]
 model = "meta/muse-glimmer-1.5"
 pin = "pinned"

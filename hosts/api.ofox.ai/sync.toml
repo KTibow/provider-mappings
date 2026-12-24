@@ -483,6 +483,10 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["tencent/hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+
 ["typesafe/jev-latest"]
 model = "~typesafe/jev-latest"
 pin = "floating"

@@ -155,6 +155,7 @@
       "topaz/starlight-precise-2.6",
       "topaz/wonder-3.5",
       "upstage/solar-pro-4",
+      "vercel/auto",
       "voyage/voyage-3-large",
       "voyage/voyage-3.5",
       "voyage/voyage-3.5-lite",
@@ -656,7 +657,6 @@
     "api.trustedrouter.com": [
       "deepseek/deepseek-v4.1-flash-1017-fast",
       "deepseek/deepseek-v4.1-flash-1214-fast",
-      "deepseek/deepseek-v4.1-flash-fast",
       "trustedrouter/auto",
       "trustedrouter/cheap",
       "trustedrouter/e2e",
@@ -664,7 +664,6 @@
       "trustedrouter/synth",
       "trustedrouter/synth-code",
       "trustedrouter/zdr",
-      "z-ai/glm-5.2-fast",
       "z-ai/glm-5.3-fast"
     ],
     "api.trustedtokens.eu": [

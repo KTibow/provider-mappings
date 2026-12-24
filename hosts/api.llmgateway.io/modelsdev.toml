@@ -1126,6 +1126,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["flexai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["flexai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
@@ -1136,6 +1140,10 @@ pin = "pinned"
 
 ["flexai/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["flexai/muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["flexai/qwen3.5-9b"]

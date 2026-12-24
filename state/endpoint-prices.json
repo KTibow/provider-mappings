@@ -1607,6 +1607,13 @@
  "meta/muse-glimmer-1.5": [
   {
    "cache_read": 0.04,
+   "host": "api.pinference.ai",
+   "id": "meta-models/muse-glimmer-1.5-30b",
+   "input": 0.3,
+   "output": 1.2
+  },
+  {
+   "cache_read": 0.04,
    "host": "us.api.deepinfra.com",
    "id": "meta-models/Muse-Glimmer-1.5-30B",
    "input": 0.3,
@@ -2062,11 +2069,11 @@
  ],
  "moonshotai/kimi-k3.1-pro": [
   {
-   "cache_read": 0.082,
+   "cache_read": 0.08,
    "host": "serve.ornn.com",
    "id": "moonshotai/kimi-k3.1-pro",
-   "input": 0.95,
-   "output": 4.96
+   "input": 0.94,
+   "output": 4.91
   }
  ],
  "morph/morph-v3-fast": [
@@ -3650,11 +3657,11 @@
  ],
  "tencent/hy4.1-flash": [
   {
-   "cache_read": 0.003,
+   "cache_read": 0.0024,
    "host": "us.api.deepinfra.com",
    "id": "tencent/Hy4.1-flash",
-   "input": 0.07,
-   "output": 0.281
+   "input": 0.056,
+   "output": 0.2248
   }
  ],
  "thedrummer/cydonia-24b-v4.1": [
@@ -4007,11 +4014,11 @@
  ],
  "z-ai/glm-5.4": [
   {
-   "cache_read": 0.22,
-   "host": "api.pinference.ai",
-   "id": "z-ai/glm-5.4",
-   "input": 1.2,
-   "output": 4
+   "cache_read": 0.221,
+   "host": "api.nex-agi.cn",
+   "id": "glm-5.4-for-or",
+   "input": 1.19,
+   "output": 3.74
   }
  ],
  "z-ai/glm-5v-turbo": [

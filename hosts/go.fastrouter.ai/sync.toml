@@ -19,6 +19,10 @@ pin = "pinned"
 model = "alibaba/happyhorse-1.1"
 pin = "pinned"
 
+["alibaba/happywan"]
+model = "alibaba/happywan"
+pin = "pinned"
+
 ["amazon/ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"

@@ -105,8 +105,24 @@ pin = "pinned"
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
+["magi-2"]
+model = "sand-ai/magi-2"
+pin = "pinned"
+
+["minimax-h3"]
+model = "minimax/hailuo-3"
+pin = "pinned"
+
+["minimax-h3-hyper"]
+model = "minimax/hailuo-3-hyper"
+pin = "pinned"
+
 ["minimax-m3"]
 model = "minimax/minimax-m3"
+pin = "pinned"
+
+["muse-video-2"]
+model = "meta/muse-video-2"
 pin = "pinned"
 
 ["qwen3.8-flash"]
@@ -115,6 +131,14 @@ pin = "pinned"
 
 ["seedance-2.5"]
 model = "bytedance/seedance-2.5"
+pin = "pinned"
+
+["seedance-2.6"]
+model = "bytedance/seedance-2.6"
+pin = "pinned"
+
+["seedance-2.6-flash"]
+model = "bytedance/seedance-2.6-flash"
 pin = "pinned"
 
 ["subq-savant-1.5"]
