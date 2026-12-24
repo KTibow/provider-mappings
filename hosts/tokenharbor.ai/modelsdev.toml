@@ -34,6 +34,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -44,6 +48,10 @@ pin = "pinned"
 
 ["claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["deepseek-r1-0528"]
@@ -178,6 +186,10 @@ pin = "pinned"
 
 ["gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["grok-4.5"]

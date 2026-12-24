@@ -178,6 +178,10 @@ pin = "pinned"
 model = "amazon/nova-pro-v1"
 pin = "pinned"
 
+["eu.anthropic.claude-fable-5-2"]
+model = "anthropic/claude-fable-5.2"
+pin = "pinned"
+
 ["eu.anthropic.claude-haiku-4-5-20251001-v1:0"]
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"

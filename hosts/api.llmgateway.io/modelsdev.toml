@@ -1666,6 +1666,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["inference.net/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["inference.net/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"

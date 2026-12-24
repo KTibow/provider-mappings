@@ -998,6 +998,7 @@
       "shisa-ai/shisa-v2.1-llama3.3-70b",
       "synth-2.5-flash",
       "synth-2.5-pro",
+      "uncensoredlabs/mistral-5-nano-abliterated",
       "universal-summarizer",
       "x-ai/grok-latest",
       "xtools-at/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic",
@@ -1081,6 +1082,7 @@
       "deepseek-v4.1-flash-1017-fast",
       "deepseek-v4.1-flash-1017-ultrafast",
       "deepseek-v4.1-flash-1214-fast",
+      "deepseek-v4.1-flash-1214-ultrafast",
       "gemini-4-neon-fast",
       "glm-5.3-fast",
       "gpt-5.6-luna-fast",
@@ -1091,7 +1093,8 @@
       "gpt-6.1-sol-fast",
       "gpt-6.1-terra-fast",
       "gpt-6.2-astra-fast",
-      "gpt-6.2-sol-fast"
+      "gpt-6.2-sol-fast",
+      "gpt-6.3-astra-fast"
     ],
     "tokenhub.tencentmaas.com": [
       "deepseek-v4.1-flash-economy",

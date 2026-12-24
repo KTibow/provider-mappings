@@ -266,6 +266,10 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["tencent/Hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["thinkingmachines/Inkling-2-Mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
@@ -296,4 +300,8 @@ pin = "pinned"
 
 ["zai-org/GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["zai-org/GLM-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"

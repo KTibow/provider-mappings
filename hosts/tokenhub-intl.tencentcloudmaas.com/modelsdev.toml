@@ -31,7 +31,7 @@ model = "tencent/hy4"
 pin = "pinned"
 
 ["hy4-flash"]
-model = "tencent/hy4-flash"
+model = "tencent/hy4.1-flash"
 pin = "pinned"
 
 ["kimi-k2.6"]

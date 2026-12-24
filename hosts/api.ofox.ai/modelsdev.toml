@@ -338,6 +338,10 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["tencent/hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+
 ["volcengine/doubao-seed-2.0-code"]
 model = "bytedance-seed/seed-2.0-code"
 pin = "pinned"

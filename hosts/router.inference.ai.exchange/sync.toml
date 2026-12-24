@@ -850,6 +850,10 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["ideogram-v4.5"]
 model = "ideogram/ideogram-v4.5"
 pin = "pinned"

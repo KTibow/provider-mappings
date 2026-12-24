@@ -1691,6 +1691,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["green-pt/z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["groq/openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"

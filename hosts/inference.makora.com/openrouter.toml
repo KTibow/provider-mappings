@@ -16,10 +16,6 @@ quant = "fp8"
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
-["moonshotai/Kimi-K3.1-Pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
 ["zai-org/GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"

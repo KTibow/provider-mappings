@@ -870,8 +870,7 @@
   "Qwen/Qwen3-32B": {"context":20000,"max_output":16400},
   "Qwen/Qwen3.8-27B": {"context":262144,"max_output":262144},
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":393216},
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211},
-  "zai-org/GLM-5.3": {"context":1044480,"max_output":131072}
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211}
  },
  "dashscope-intl.aliyuncs.com": {
   "qwen-image-2.1-pro": {"context":65536},
@@ -890,6 +889,24 @@
   "moonshotai/Kimi-K2.7-Code": {"context":262144,"max_output":262144},
   "zai-org/GLM-5.3": {"context":1048576,"max_output":1048576},
   "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":1048576}
+ },
+ "eu.api.openai.com": {
+  "gpt-4.1-mini-2025-04-14": {"context":1047576,"max_output":32768},
+  "gpt-4o-mini": {"context":128000,"max_output":16384},
+  "gpt-5.4-mini-2026-03-17": {"context":400000,"max_output":128000},
+  "gpt-5.5-2026-04-23": {"context":1050000,"max_output":128000},
+  "gpt-5.5-pro-2026-04-23": {"context":1050000,"max_output":128000},
+  "gpt-5.6-luna": {"context":1050000,"max_output":128000},
+  "gpt-5.6-sol": {"context":1050000,"max_output":128000},
+  "gpt-5.6-terra": {"context":1050000,"max_output":128000},
+  "gpt-6-astra": {"context":1050000,"max_output":128000},
+  "gpt-6-luna": {"context":1050000,"max_output":128000},
+  "gpt-6-sol": {"context":1050000,"max_output":128000},
+  "gpt-6.1-sol": {"context":1050000,"max_output":128000},
+  "gpt-6.1-terra": {"context":1050000,"max_output":128000},
+  "gpt-6.2-astra": {"context":1050000,"max_output":128000},
+  "gpt-6.2-sol": {"context":1050000,"max_output":128000},
+  "gpt-6.3-astra": {"context":1050000,"max_output":128000}
  },
  "external.api.recraft.ai": {
   "recraftv2": {"context":65536},
@@ -991,7 +1008,6 @@
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":943718},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":943718},
   "google/gemma-4-26B-A4B": {"context":262144,"max_output":128000},
-  "moonshotai/Kimi-K3.1-Pro": {"context":1048576},
   "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":131072}
  },
  "inference.pearlresearch.ai": {
@@ -1014,10 +1030,6 @@
   "moonshotai/Kimi-K3-TEE": {"context":1048576,"max_output":65535},
   "thinkingmachines/Inkling-2-Mini-TEE": {"context":262144,"max_output":65536},
   "zai-org/GLM-5.1-TEE": {"context":202752,"max_output":65535}
- },
- "llms.krea.ai": {
-  "deepseek/deepseek-v4.1-flash-1017": {"context":1048576,"max_output":393216},
-  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":393216}
  },
  "maas-api.computrix.ai": {
   "ling-3.0-flash": {"context":262144,"max_output":32768},
@@ -1044,11 +1056,13 @@
   "GLM-5.2": {"context":1048576,"max_output":1048576},
   "GLM-5.3": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash": {"context":1048576,"max_output":943718},
+  "GLM-5.4": {"context":262144,"max_output":262144},
   "Kimi-K3": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro": {"context":1048576,"max_output":943718},
   "Qwen3.8-27B": {"context":262144,"max_output":262144}
  },
  "serve.ornn.com": {
+  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":262144},
   "moonshotai/kimi-k3.1-pro": {"context":1048576}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
@@ -1178,6 +1192,24 @@
   "morph-v3-large": {"context":262144,"max_output":131072},
   "prism-text": {"context":16384},
   "reflex": {"context":65536}
+ },
+ "us.api.openai.com": {
+  "gpt-4.1-mini-2025-04-14": {"context":1047576,"max_output":32768},
+  "gpt-4o-mini": {"context":128000,"max_output":16384},
+  "gpt-5.4-mini-2026-03-17": {"context":400000,"max_output":128000},
+  "gpt-5.5-2026-04-23": {"context":1050000,"max_output":128000},
+  "gpt-5.5-pro-2026-04-23": {"context":1050000,"max_output":128000},
+  "gpt-5.6-luna": {"context":1050000,"max_output":128000},
+  "gpt-5.6-sol": {"context":1050000,"max_output":128000},
+  "gpt-5.6-terra": {"context":1050000,"max_output":128000},
+  "gpt-6-astra": {"context":1050000,"max_output":128000},
+  "gpt-6-luna": {"context":1050000,"max_output":128000},
+  "gpt-6-sol": {"context":1050000,"max_output":128000},
+  "gpt-6.1-sol": {"context":1050000,"max_output":128000},
+  "gpt-6.1-terra": {"context":1050000,"max_output":128000},
+  "gpt-6.2-astra": {"context":1050000,"max_output":128000},
+  "gpt-6.2-sol": {"context":1050000,"max_output":128000},
+  "gpt-6.3-astra": {"context":1050000,"max_output":128000}
  },
  "us.api.particle.ai": {
   "deepseek-ai/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":1048576},

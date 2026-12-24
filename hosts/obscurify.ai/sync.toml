@@ -147,6 +147,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5"
 pin = "pinned"
 
+["astorias/kimi-k3.1-pro-uncensored"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["baidu/ernie-light-dt-1.0-intl"]
 model = "baidu/ernie-light-dt-1.0-intl"
 pin = "pinned"
@@ -427,6 +431,10 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["gryphe/mythomax-l2-13b"]
+model = "gryphe/mythomax-l2-13b"
+pin = "pinned"
+
 ["heygen/heygen-decision-1"]
 model = "heygen/heygen-decision-1"
 pin = "pinned"
@@ -497,6 +505,18 @@ pin = "pinned"
 
 ["liquid/lfm-3-1.7b"]
 model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+
+["lyber/deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["lyber/deepseek-v4.1-flash-1214-abliterated:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["lyber/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["meta-llama/llama-3.1-70b-instruct"]
@@ -903,6 +923,42 @@ mode = "pro"
 
 ["openai/gpt-6.3-astra"]
 model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
+["orca/orcacyber-flash-1.0"]
+model = "orcacyber/orcacyber-flash-1.0"
+pin = "pinned"
+
+["orca/orcacyber-flash-1.0:thinking"]
+model = "orcacyber/orcacyber-flash-1.0"
+pin = "pinned"
+
+["orca/orcacyber-glm-5.3-flash"]
+model = "orcacyber/orcacyber-glm-5.3-flash"
+pin = "pinned"
+
+["orca/orcacyber-mimo-flash"]
+model = "orcacyber/orcacyber-mimo-flash"
+pin = "pinned"
+
+["orca/orcacyber-minimax-m3.1-flash"]
+model = "orcacyber/orcacyber-minimax-m3.1-flash"
+pin = "pinned"
+
+["orca/orcacyber-qwen3.8-flash-next"]
+model = "orcacyber/orcacyber-qwen3.8-flash-next"
+pin = "pinned"
+
+["orca/orcacyber-ultra-1.0"]
+model = "orcacyber/orcacyber-ultra-1.0"
+pin = "pinned"
+
+["orca/orcacyber-zero-1.0"]
+model = "orcacyber/orcacyber-zero-1.0"
+pin = "pinned"
+
+["orca/orcacyber-zero-1.5"]
+model = "orcacyber/orcacyber-zero-1.5"
 pin = "pinned"
 
 ["particle-ai/particle-1"]

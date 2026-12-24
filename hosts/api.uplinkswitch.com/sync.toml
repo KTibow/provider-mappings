@@ -147,6 +147,10 @@ pin = "pinned"
 model = "deepseek/deepseek-r1"
 pin = "pinned"
 
+["deepseek-r1-0528"]
+model = "deepseek/deepseek-r1-0528"
+pin = "pinned"
+
 ["deepseek-r1t2-chimera"]
 model = "tngtech/deepseek-r1t2-chimera"
 pin = "pinned"
@@ -207,7 +211,15 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["deepseek-v4.1-flash-1214-abliterated:thinking"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
@@ -604,6 +616,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
+["kimi-k3.1-pro-obliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["kimi-k3.1-pro-uncensored"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
@@ -882,6 +898,10 @@ pin = "pinned"
 
 ["qwen3-coder-480b-a35b-instruct"]
 model = "qwen/qwen3-coder"
+pin = "pinned"
+
+["qwen3-coder-480b-a35b-instruct-turbo"]
+model = "qwen/qwen3-coder-turbo"
 pin = "pinned"
 
 ["qwen3-vl-235b-a22b-instruct"]

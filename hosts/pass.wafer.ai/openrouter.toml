@@ -42,6 +42,11 @@ model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "nvfp4"
 
+["GLM-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "fp8"
+
 ["Kimi-K3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

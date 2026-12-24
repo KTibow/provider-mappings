@@ -10,3 +10,7 @@ pin = "pinned"
 ["Kimi-K3.1-Pro-US"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
+
+["Qwen4-35B-A3B"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"

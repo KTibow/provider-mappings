@@ -258,6 +258,10 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"

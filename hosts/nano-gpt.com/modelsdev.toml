@@ -1520,14 +1520,6 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
-["thinkingmachines/Inkling-Small"]
-model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
-["thinkingmachines/Inkling-Small:thinking"]
-model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
 ["thinkingmachines/inkling"]
 model = "thinkingmachines/inkling"
 pin = "pinned"

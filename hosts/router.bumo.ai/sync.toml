@@ -167,6 +167,10 @@ pin = "pinned"
 model = "openai/gpt-image-2.6-sunburst"
 pin = "pinned"
 
+["grok-4.7"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+
 ["mongodb/rerank-3"]
 model = "mongodb/rerank-3"
 pin = "pinned"

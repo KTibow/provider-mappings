@@ -1528,14 +1528,14 @@
    "image",
    "text"
   ],
-  "max_output": 58983,
+  "max_output": 58982,
   "name": "Cloudflare: Clef",
   "output": [
    "decisions"
   ],
   "permaslug": "cloudflare/clef",
   "price": {
-   "input": 0.192,
+   "input": 0.24,
    "output": 0
   }
  },
@@ -2126,8 +2126,8 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.89,
-   "output": 1.5016
+   "input": 0.87894,
+   "output": 1.5146
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -3443,9 +3443,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.0375,
-   "input": 0.075,
-   "output": 0.225
+   "cache_read": 0.031875,
+   "input": 0.06375,
+   "output": 0.19125
   }
  },
  "google/gemma-4-31b-it": {
@@ -5173,9 +5173,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -5185,7 +5185,7 @@
    "text",
    "video"
   ],
-  "max_output": 943718,
+  "max_output": 524288,
   "name": "MiniMax: MiniMax M4",
   "output": [
    "text"

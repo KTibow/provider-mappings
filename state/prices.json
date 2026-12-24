@@ -1445,11 +1445,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.018,
+   "cache_read": 0.01,
    "host": "openrouter.ai",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.02,
-   "output": 0.1
+   "input": 0.012,
+   "output": 0.12
   },
   "official": {
    "cache_read": 0.003,
@@ -2162,11 +2162,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.01,
-   "host": "api.llmgateway.io",
-   "id": "consensusprotocol/gemma-4-31b-it",
-   "input": 0.1,
-   "output": 0.25
+   "cache_read": 0.049,
+   "host": "router.huggingface.co",
+   "id": "google/gemma-4-31B-it",
+   "input": 0.097,
+   "output": 0.163
   }
  },
  "google/gemma-4-31b-it-uncensored": {

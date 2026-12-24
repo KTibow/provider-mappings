@@ -918,10 +918,6 @@ pin = "pinned"
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
 
-["auto/nemotron-3-ultra"]
-model = "nvidia/nemotron-3-ultra-550b-a55b"
-pin = "pinned"
-
 ["auto/nemotron-3-ultra-550b-a55b"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
@@ -1320,8 +1316,20 @@ pin = "pinned"
 model = "google/gemini-3.8-flash-tts"
 pin = "pinned"
 
+["gemini/gemini-4-argon"]
+model = "google/gemini-4-argon"
+pin = "pinned"
+
+["gemini/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["gemini/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["gemini/gemini-4-neon"]
+model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["gh/gpt-4o-2024-11-20"]
@@ -1414,6 +1422,10 @@ pin = "pinned"
 
 ["local/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["local/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["local/deepseek-v4-1-flash-1017-uncensored"]
@@ -1526,6 +1538,10 @@ pin = "pinned"
 
 ["local/gpt-6.2-astra"]
 model = "openai/gpt-6.2-astra"
+pin = "pinned"
+
+["local/gpt-6.2-sol"]
+model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
 ["local/gpt-6.3-astra"]
@@ -1702,10 +1718,6 @@ pin = "pinned"
 
 ["ollama-cloud/muse-spark-open"]
 model = "meta/muse-spark-open"
-pin = "pinned"
-
-["ollama-cloud/nemotron-3-ultra"]
-model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
 ["opencode-go/claude-haiku-5-5"]

@@ -17,3 +17,7 @@ pin = "pinned"
 ["abliterated-model-large-v2"]
 model = "abliteration-ai/abliterated-model-large-v2"
 pin = "pinned"
+
+["arlen-1"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
