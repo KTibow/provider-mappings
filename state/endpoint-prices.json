@@ -834,29 +834,29 @@
  ],
  "deepseek/deepseek-v4-pro": [
   {
-   "cache_read": 0.0617,
-   "host": "api.baiduqianfan.ai",
-   "id": "deepseek-v4-pro",
-   "input": 0.7453,
-   "output": 1.4906
+   "cache_read": 0.2,
+   "host": "models.relace.ai",
+   "id": "deepseek-ai/DeepSeek-V4-Pro",
+   "input": 0.89,
+   "output": 1.5016
   }
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.0175,
-   "host": "api.baiduqianfan.ai",
-   "id": "deepseek-v4-pro-0813-intl",
-   "input": 0.5491,
-   "output": 1.6474
+   "cache_read": 0.3,
+   "host": "models.relace.ai",
+   "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+   "input": 0.55,
+   "output": 2
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.0018,
-   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
-   "id": "deepseek-v4.1-flash",
-   "input": 0.09,
-   "output": 0.36
+   "cache_read": 0.02,
+   "host": "models.relace.ai",
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "input": 0.15,
+   "output": 0.2
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -870,11 +870,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.0006,
+   "cache_read": 0.01,
    "host": "serve.ornn.com",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.019,
-   "output": 0.13
+   "input": 0.012,
+   "output": 0.12
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -941,6 +941,14 @@
    "output": 0
   }
  ],
+ "elevenlabs/scribe-v2": [
+  {
+   "host": "api.elevenlabs.io",
+   "id": "scribe_v2",
+   "input": 61.1111,
+   "output": 0
+  }
+ ],
  "elevenlabs/scribe-v2-medical": [
   {
    "host": "api.elevenlabs.io",
@@ -979,6 +987,14 @@
   {
    "host": "api.fish.audio",
    "id": "s1",
+   "input": 15,
+   "output": 0
+  }
+ ],
+ "fish-audio/s2-pro": [
+  {
+   "host": "api.fish.audio",
+   "id": "s2-pro",
    "input": 15,
    "output": 0
   }
@@ -1586,6 +1602,13 @@
    "id": "muse-ember-1.1",
    "input": 0.07,
    "output": 0.35
+  },
+  {
+   "cache_read": 0.002,
+   "host": "{resource}.services.ai.azure.com",
+   "id": "muse-ember-1.1",
+   "input": 0.07,
+   "output": 0.35
   }
  ],
  "meta/muse-glimmer-1.5": [
@@ -1610,6 +1633,13 @@
   {
    "cache_read": 0.15,
    "host": "api.meta.ai",
+   "id": "muse-spark-1.3",
+   "input": 1.25,
+   "output": 4.25
+  },
+  {
+   "cache_read": 0.15,
+   "host": "{resource}.services.ai.azure.com",
    "id": "muse-spark-1.3",
    "input": 1.25,
    "output": 4.25
@@ -1657,6 +1687,13 @@
   {
    "cache_read": 0.2,
    "host": "api.meta.ai",
+   "id": "muse-wonder-1.0",
+   "input": 4,
+   "output": 20
+  },
+  {
+   "cache_read": 0.2,
+   "host": "{resource}.services.ai.azure.com",
    "id": "muse-wonder-1.0",
    "input": 4,
    "output": 20
@@ -2032,11 +2069,11 @@
  ],
  "moonshotai/kimi-k3.1-pro": [
   {
-   "cache_read": 0.066,
+   "cache_read": 0.082,
    "host": "serve.ornn.com",
    "id": "moonshotai/kimi-k3.1-pro",
-   "input": 0.874,
-   "output": 4.82
+   "input": 0.95,
+   "output": 4.96
   }
  ],
  "morph/morph-v3-fast": [
@@ -2805,6 +2842,20 @@
    "output": 0
   }
  ],
+ "openai/whisper-large-v3-turbo": [
+  {
+   "host": "api.groq.com",
+   "id": "whisper-large-v3-turbo",
+   "input": 11.1111,
+   "output": 0
+  },
+  {
+   "host": "api.pinference.ai",
+   "id": "openai/whisper-large-v3-turbo",
+   "input": 11.1111,
+   "output": 0
+  }
+ ],
  "particle-ai/particle-1": [
   {
    "cache_read": 0.03,
@@ -2812,6 +2863,14 @@
    "id": "particle-ai/particle-1",
    "input": 0.07,
    "output": 0.5
+  }
+ ],
+ "perceptron/perceptron-mk1": [
+  {
+   "host": "api.perceptron.inc",
+   "id": "perceptron-mk1",
+   "input": 0.15,
+   "output": 1.5
   }
  ],
  "perceptron/perceptron-mk1.5": [
@@ -3861,11 +3920,11 @@
  ],
  "z-ai/glm-5.1": [
   {
-   "cache_read": 0.1791,
-   "host": "api.baiduqianfan.ai",
+   "cache_read": 0.1794,
+   "host": "vanchin.streamlake.ai",
    "id": "glm-5.1",
-   "input": 0.9646,
-   "output": 3.0316
+   "input": 0.966,
+   "output": 3.036
   }
  ],
  "z-ai/glm-5.2": [

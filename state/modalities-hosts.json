@@ -91,12 +91,14 @@
   "api.empiriolabs.ai": "file,image,text,video>text",
   "api.lowrouter.ai": "image,text>text",
   "api.opper.ai": "file,image,text,video>text",
+  "api.uberllm.dev": "image,text,video>text",
   "go.fastrouter.ai": "image,text>text"
  },
  "bytedance-seed/seed-2.0-pro": {
   "api.empiriolabs.ai": "file,image,text,video>text",
   "api.lowrouter.ai": "image,text>text",
   "api.opper.ai": "file,image,text,video>text",
+  "api.uberllm.dev": "text>text",
   "go.fastrouter.ai": "image,text,video>text"
  },
  "bytedance-seed/seedream-4.0": {
@@ -198,8 +200,7 @@
   "fal.run": "audio,text>audio"
  },
  "google/gemini-3.1-pro": {
-  "api.lowrouter.ai": "image,text>text",
-  "api.uberllm.dev": "image,text>text"
+  "api.lowrouter.ai": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",

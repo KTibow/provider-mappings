@@ -177,10 +177,6 @@
   "rerank-v5.0-fast": {"context":32768},
   "rerank-v5.0-pro": {"context":32768}
  },
- "api.confidential.ai": {
-  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":65536},
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":65536}
- },
  "api.darkbloom.dev": {
   "EigenLabs/Qwen3.8-27B-4bit-mtp": {"context":262144,"max_output":131072},
   "EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit": {"context":262144,"max_output":65536},
@@ -299,18 +295,14 @@
   "deepseek-v4.1-flash-1017": {"context":1040000,"max_output":943718},
   "deepseek-v4.1-flash-1214": {"context":1040000,"max_output":943718},
   "ergo-1.0": {"context":1048576,"max_output":131072},
-  "glm-5.2": {"context":1048576,"max_output":943718},
   "glm-5.3": {"context":1048576,"max_output":943718},
   "glm-5.3-flash": {"context":1048576,"max_output":262144},
-  "google/gemma-4-26b-a4b-it": {"context":262144,"max_output":235929},
-  "google/gemma-4-31b-it": {"context":262144,"max_output":235929},
+  "glm-5.4": {"context":1048576,"max_output":943718},
   "inference-net/schematron-v2-small": {"context":128000,"max_output":8192},
   "inference-net/schematron-v2-turbo": {"context":128000,"max_output":8192},
   "minimax-m3.1-flash": {"context":1000000,"max_output":524288},
   "moonshotai/kimi-k3": {"context":1048576,"max_output":1048576},
-  "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
-  "qwen/qwen3.6-35b-a3b": {"context":262144,"max_output":235929},
-  "thinkingmachines/inkling-2-mini": {"context":262144,"max_output":65536}
+  "moonshotai/kimi-k3.1-pro": {"context":1048576,"max_output":1048576}
  },
  "api.inference.wandb.ai": {
   "MiniMaxAI/MiniMax-M3": {"context":262144,"max_output":262144},
@@ -354,7 +346,8 @@
  },
  "api.krea.ai": {
   "krea-2/medium": {"context":65536},
-  "krea-2/medium-turbo": {"context":65536}
+  "krea-2/medium-turbo": {"context":65536},
+  "krea-3": {"context":65536}
  },
  "api.meta.ai": {
   "muse-ember-1.0": {"context":1048576},
@@ -479,6 +472,7 @@
   "parasail-glm-52": {"context":1048576,"max_output":1048576},
   "parasail-glm-53": {"context":1048576,"max_output":1048576},
   "parasail-glm-53-flash": {"context":1048576,"max_output":1048576},
+  "parasail-glm-54": {"context":1048576,"max_output":131072},
   "parasail-googlegemma-3-4b-it": {"context":131072,"max_output":131072},
   "parasail-gpt-oss-120b": {"context":131072,"max_output":131072},
   "parasail-gpt-oss-20b": {"context":131072,"max_output":131072},
@@ -513,6 +507,7 @@
   "z-ai/glm-5.3-flash": {"context":1048576,"max_output":131072}
  },
  "api.perceptron.inc": {
+  "perceptron-mk1": {"context":32768,"max_output":8192},
   "perceptron-mk1.5": {"context":36864,"max_output":8192}
  },
  "api.perplexity.ai": {
@@ -711,8 +706,10 @@
  "api.venice.ai": {
   "deepseek-v4-1-flash-1017": {"context":1000000,"max_output":262144},
   "deepseek-v4-1-flash-1214": {"context":1000000,"max_output":262144},
+  "hy4": {"context":1048576,"max_output":64000},
   "minimax-m3-1-flash": {"context":1000000,"max_output":131072},
-  "qwen-4-35b-a3b": {"context":500000,"max_output":65536}
+  "qwen-4-35b-a3b": {"context":500000,"max_output":65536},
+  "xiaomi-mimo-v2-6-flash": {"context":1000000,"max_output":131072}
  },
  "api.x.ai": {
   "grok-4.20-multi-agent-0309": {"context":2000000},
@@ -875,6 +872,7 @@
   "qwen-image-2.1-turbo": {"context":65536}
  },
  "design-api.sourceful.com": {
+  "riverflow-2-fast": {"context":8192},
   "riverflow-2-pro": {"context":8192},
   "riverflow-2.5-fast": {"context":32768},
   "riverflow-2.7-pro": {"context":32768}
@@ -1059,7 +1057,9 @@
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576},
   "meta-models/Muse-Glimmer-30B": {"context":131072},
+  "meta-models/Muse-Spark-Open-816B-A42B": {"context":1048576},
   "moonshotai/Kimi-K3": {"context":1048576},
+  "nvidia/NVIDIA-Nemotron-3.5-Super-VL": {"context":262144},
   "reflection/Beam-1.0-501B-A23B": {"context":1048576},
   "zai-org/GLM-5.3": {"context":1048575},
   "zai-org/GLM-5.3-Flash": {"context":1048575}
@@ -1140,6 +1140,7 @@
   "sentence-transformers/all-MiniLM-L6-v2": {"context":512},
   "sentence-transformers/all-mpnet-base-v2": {"context":512},
   "sentence-transformers/paraphrase-MiniLM-L6-v2": {"context":512},
+  "sesame/csm-1b": {"context":4096},
   "tencent/Hy4": {"context":1048576,"max_output":131072},
   "tencent/Hy4-flash": {"context":1048576,"max_output":131072},
   "thenlper/gte-base": {"context":512},
@@ -1355,6 +1356,9 @@
   "gpt-6-astra": {"context":1050000,"max_output":128000},
   "gpt-6-luna": {"context":1050000,"max_output":128000},
   "gpt-6-sol": {"context":1050000,"max_output":128000},
-  "gpt-6.1-sol": {"context":1050000,"max_output":128000}
+  "gpt-6.1-sol": {"context":1050000,"max_output":128000},
+  "muse-ember-1.1": {"context":1048576},
+  "muse-spark-1.3": {"context":1048576},
+  "muse-wonder-1.0": {"context":1048576}
  }
 }

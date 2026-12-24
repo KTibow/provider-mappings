@@ -107,8 +107,24 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
+["bytedance-seed/seed-2.0-lite"]
+model = "bytedance-seed/seed-2.0-lite"
+pin = "pinned"
+
+["bytedance-seed/seed-2.0-mini"]
+model = "bytedance-seed/seed-2.0-mini"
+pin = "pinned"
+
+["bytedance/seed-2-0-pro"]
+model = "bytedance-seed/seed-2.0-pro"
+pin = "pinned"
+
 ["bytedance/seed-2-1-turbo"]
 model = "bytedance-seed/seed-2-1-turbo"
+pin = "pinned"
+
+["bytedance/seed-2.0-code"]
+model = "bytedance-seed/seed-2.0-code"
 pin = "pinned"
 
 ["bytedance/ui-tars-1.5-7b"]
@@ -233,10 +249,6 @@ pin = "pinned"
 
 ["google/gemini-3.1-flash-lite-preview"]
 model = "google/gemini-3.1-flash-lite-preview"
-pin = "pinned"
-
-["google/gemini-3.1-pro"]
-model = "google/gemini-3.1-pro"
 pin = "pinned"
 
 ["google/gemini-3.1-pro-preview"]
@@ -557,6 +569,10 @@ pin = "pinned"
 
 ["moonshotai/kimi-k3"]
 model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["moonshotai/kimi-k3-fast"]
+model = "moonshotai/kimi-k3-fast"
 pin = "pinned"
 
 ["moonshotai/kimi-k3-fast-api"]
@@ -961,6 +977,14 @@ pin = "pinned"
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
+["qwen/qwen3.5-flash"]
+model = "qwen/qwen3.5-flash-02-23"
+pin = "pinned"
+
+["qwen/qwen3.5-plus"]
+model = "qwen/qwen3.5-plus-02-15"
+pin = "pinned"
+
 ["qwen/qwen3.6-27b"]
 model = "qwen/qwen3.6-27b"
 pin = "pinned"
@@ -1027,6 +1051,10 @@ pin = "pinned"
 
 ["rekaai/reka-edge"]
 model = "rekaai/reka-edge"
+pin = "pinned"
+
+["ricursiveai/ripple-65b-preview"]
+model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"
 
 ["sakana/fugu-max"]

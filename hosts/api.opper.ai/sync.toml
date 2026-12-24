@@ -1501,11 +1501,6 @@ model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 quant = "nvfp4"
 
-["deepinfra/thinkingmachines/Inkling-Small"]
-model = "thinkingmachines/inkling-small"
-pin = "pinned"
-quant = "fp8"
-
 ["deepinfra/zai-org/GLM-4.6"]
 model = "z-ai/glm-4.6"
 pin = "pinned"
@@ -3063,10 +3058,6 @@ pin = "pinned"
 
 ["inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
-pin = "pinned"
-
-["inkling-small"]
-model = "thinkingmachines/inkling-small"
 pin = "pinned"
 
 ["jarvislabs/deepseek-v4.1-flash-1017"]

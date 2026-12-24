@@ -187,6 +187,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["elorian/glimpse"]
+model = "elorian/glimpse"
+pin = "pinned"
+
 ["fireworks/ember-1"]
 model = "fireworks/ember-1"
 pin = "pinned"
@@ -943,6 +947,10 @@ pin = "pinned"
 model = "relace/relace-search"
 pin = "pinned"
 
+["ricursiveai/ripple-65b-preview"]
+model = "ricursiveai/ripple-65b-preview"
+pin = "pinned"
+
 ["sao10k/l3-lunaris-8b"]
 model = "sao10k/l3-lunaris-8b"
 pin = "pinned"
@@ -964,8 +972,8 @@ model = "scaledown/toolcall"
 pin = "pinned"
 free = true
 
-["subquadratic/subq-savant-1.5"]
-model = "subquadratic/subq-savant-1.5"
+["stepfun/step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["tencent/hy4"]

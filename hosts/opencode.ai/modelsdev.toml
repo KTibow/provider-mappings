@@ -697,10 +697,18 @@ model = "stepfun/step-5-preview"
 pin = "pinned"
 free = true
 
+["subq-savant-1.4"]
+model = "subquadratic/subq-savant-1.4"
+pin = "pinned"
+
 ["subq-savant-1.4-free"]
 model = "subquadratic/subq-savant-1.4"
 pin = "pinned"
 free = true
+
+["subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
+pin = "pinned"
 
 ["tinsel-alpha-free"]
 model = "stealth/tinsel-alpha"

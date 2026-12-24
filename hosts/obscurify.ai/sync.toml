@@ -79,6 +79,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
+["anthropic/claude-opus-4.5:thinking"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
 ["anthropic/claude-opus-4.6"]
 model = "anthropic/claude-opus-4.6"
 pin = "pinned"
@@ -116,6 +120,10 @@ model = "anthropic/claude-sonnet-5"
 pin = "pinned"
 
 ["anthropic/claude-sonnet-5.5"]
+model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["anthropic/claude-sonnet-5.5:thinking"]
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
@@ -227,6 +235,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
+["deepseek/deepseek-v4-pro-0813:thinking"]
+model = "deepseek/deepseek-v4-pro-0813"
+pin = "pinned"
+
 ["deepseek/deepseek-v4-pro-20260423"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -237,6 +249,14 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1017-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash-1017-abliterated:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1017-uncensored"]
@@ -277,6 +297,10 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-uncensored:thinking"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
+["deepseek/deepseek-v4.1-flash:thinking"]
+model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
 ["elorian/glimpse"]
@@ -635,6 +659,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 
+["nvidia/nemotron-3.5-lightning:thinking"]
+model = "nvidia/nemotron-3.5-lightning"
+pin = "pinned"
+
 ["nvidia/nemotron-3.5-super-vl"]
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
@@ -787,11 +815,19 @@ pin = "pinned"
 model = "qwen/qwen3.5-397b-a17b"
 pin = "pinned"
 
+["qwen/qwen3.5-397b-a17b:thinking"]
+model = "qwen/qwen3.5-397b-a17b"
+pin = "pinned"
+
 ["qwen/qwen3.5-9b"]
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
 ["qwen/qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
+["qwen/qwen3.6-27b:thinking"]
 model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
@@ -831,6 +867,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
+["qwen/qwen3.8-27b:thinking"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
 ["qwen/qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
@@ -856,6 +896,10 @@ model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["qwen/qwen4-max"]
+model = "qwen/qwen4-max"
+pin = "pinned"
+
+["qwen/qwen4-max:thinking"]
 model = "qwen/qwen4-max"
 pin = "pinned"
 
@@ -1031,7 +1075,15 @@ pin = "pinned"
 model = "upstage/solar-mini-4-5"
 pin = "pinned"
 
+["upstage/solar-mini-4-5:thinking"]
+model = "upstage/solar-mini-4-5"
+pin = "pinned"
+
 ["upstage/solar-pro4"]
+model = "upstage/solar-pro4"
+pin = "pinned"
+
+["upstage/solar-pro4:thinking"]
 model = "upstage/solar-pro4"
 pin = "pinned"
 
@@ -1095,6 +1147,10 @@ pin = "pinned"
 model = "z-ai/glm-5"
 pin = "pinned"
 
+["z-ai/glm-5.1"]
+model = "z-ai/glm-5.1"
+pin = "pinned"
+
 ["z-ai/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -1115,6 +1171,14 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flashx-legal"
 pin = "pinned"
 
+["z-ai/glm-5.3:thinking"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
 ["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["z-ai/glm-5.4:thinking"]
 model = "z-ai/glm-5.4"
 pin = "pinned"

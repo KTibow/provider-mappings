@@ -1445,11 +1445,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.018,
-   "host": "openrouter.ai",
+   "cache_read": 0.01,
+   "host": "serve.ornn.com",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.02,
-   "output": 0.1
+   "input": 0.012,
+   "output": 0.12
   },
   "official": {
    "cache_read": 0.003,
@@ -4827,8 +4827,8 @@
  },
  "perceptron/perceptron-mk1": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
-   "id": "perceptron/perceptron-mk1",
+   "host": "api.perceptron.inc",
+   "id": "perceptron-mk1",
    "input": 0.15,
    "output": 1.5
   }

@@ -8432,7 +8432,9 @@
   "step-5": {"context":1000000,"max_output":65536},
   "step-5-preview": {"context":1000000,"max_output":65536},
   "step-5-preview-free": {"context":1000000,"max_output":65536},
+  "subq-savant-1.4": {"context":4194304,"max_output":4194304},
   "subq-savant-1.4-free": {"context":4194304,"max_output":4194304},
+  "subq-savant-1.5": {"context":4194304,"max_output":4194304},
   "tinsel-alpha-free": {"context":1048576,"max_output":524288},
   "trinity-large-preview-free": {"context":131072,"max_output":131072}
  },

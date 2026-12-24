@@ -232,10 +232,6 @@ pin = "pinned"
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
-["auto/gemini-4-neon"]
-model = "google/gemini-4-neon"
-pin = "pinned"
-
 ["auto/gemini-flash-latest"]
 model = "~google/gemini-flash-latest"
 pin = "floating"
@@ -932,6 +928,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
+["local/deepseek/deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
 ["local/deepseek/deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -1257,26 +1257,6 @@ free = true
 model = "amazon/titan-embed-text-v2"
 pin = "pinned"
 
-["openrouter/anthropic/claude-fable-5.1"]
-model = "anthropic/claude-fable-5.1"
-pin = "pinned"
-
-["openrouter/anthropic/claude-fable-5.2"]
-model = "anthropic/claude-fable-5.2"
-pin = "pinned"
-
-["openrouter/anthropic/claude-opus-5.5"]
-model = "anthropic/claude-opus-5.5"
-pin = "pinned"
-
-["openrouter/anthropic/claude-opus-5.6"]
-model = "anthropic/claude-opus-5.6"
-pin = "pinned"
-
-["openrouter/anthropic/claude-sonnet-5.6"]
-model = "anthropic/claude-sonnet-5.6"
-pin = "pinned"
-
 ["openrouter/baai/bge-base-en-v1.5"]
 model = "baai/bge-base-en-v1.5"
 pin = "pinned"
@@ -1287,18 +1267,6 @@ pin = "pinned"
 
 ["openrouter/baai/bge-m3"]
 model = "baai/bge-m3"
-pin = "pinned"
-
-["openrouter/google/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
-["openrouter/google/gemini-4-neon"]
-model = "google/gemini-4-neon"
-pin = "pinned"
-
-["openrouter/google/gemini-helium"]
-model = "google/gemini-helium"
 pin = "pinned"
 
 ["openrouter/intfloat/e5-base-v2"]
@@ -1847,6 +1815,14 @@ pin = "pinned"
 
 ["surplus/pixtral-large-2502"]
 model = "mistralai/pixtral-large-2502"
+pin = "pinned"
+
+["surplus/qwen3.7-max"]
+model = "qwen/qwen3.7-max"
+pin = "pinned"
+
+["surplus/qwen3.7-plus"]
+model = "qwen/qwen3.7-plus"
 pin = "pinned"
 
 ["surplus/qwen3.8-flash"]

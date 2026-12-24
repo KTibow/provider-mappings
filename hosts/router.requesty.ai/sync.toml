@@ -2392,6 +2392,11 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["tensorx/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "mxfp8"
+
 ["tensorx/kimi-k2.7-code"]
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"

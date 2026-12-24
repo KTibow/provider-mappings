@@ -11,8 +11,3 @@ quant = "fp8"
 model = "moonshotai/kimi-k2"
 pin = "pinned"
 quant = "fp8"
-
-["moonshotai/kimi-k2-thinking"]
-model = "moonshotai/kimi-k2-thinking"
-pin = "pinned"
-quant = "bf16"

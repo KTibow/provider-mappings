@@ -12,6 +12,11 @@ model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 quant = "fp8"
 
+["hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+quant = "fp4"
+
 ["minimax-m3-1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -28,6 +33,11 @@ quant = "fp8"
 
 ["xiaomi-mimo-v2-5"]
 model = "xiaomi/mimo-v2.5"
+pin = "pinned"
+quant = "fp8"
+
+["xiaomi-mimo-v2-6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 quant = "fp8"
 

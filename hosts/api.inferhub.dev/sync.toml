@@ -7,12 +7,12 @@
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
-["ag/gemini-3.8-flash-high"]
-model = "google/gemini-3.8-flash"
+["ag/claude-sonnet-5-5"]
+model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["ag/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
+["ag/gemini-3.8-flash-high"]
+model = "google/gemini-3.8-flash"
 pin = "pinned"
 
 ["ag/gemini-4-hydrogen"]
@@ -311,6 +311,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["az/FW-GLM-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
 ["az/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -514,6 +518,10 @@ pin = "pinned"
 
 ["cc/claude-fable-5"]
 model = "anthropic/claude-fable-5"
+pin = "pinned"
+
+["cc/claude-fable-5-1"]
+model = "anthropic/claude-fable-5.1"
 pin = "pinned"
 
 ["cc/claude-fable-5-2"]
@@ -1264,6 +1272,10 @@ pin = "pinned"
 
 ["mai/muse-spark-1.2"]
 model = "meta/muse-spark-1.2"
+pin = "pinned"
+
+["mai/muse-spark-1.2-contributor"]
+model = "meta/muse-spark-1.2-contributor"
 pin = "pinned"
 
 ["mai/muse-spark-1.3"]

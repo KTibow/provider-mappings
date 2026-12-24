@@ -525,10 +525,6 @@ operation = "edit"
 model = "tencent/hunyuan-image-3.0"
 pin = "pinned"
 
-["hy4"]
-model = "tencent/hy4"
-pin = "pinned"
-
 ["ideogram-v4"]
 model = "ideogram/ideogram-v4"
 pin = "pinned"
@@ -1686,10 +1682,6 @@ operation = "reference-to-video"
 
 ["wan-3-0-text-to-video"]
 model = "alibaba/wan-3.0"
-pin = "pinned"
-
-["xiaomi-mimo-v2-6-flash"]
-model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
 ["z-ai-glm-5-3"]
