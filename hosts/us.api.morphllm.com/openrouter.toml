@@ -12,6 +12,11 @@ model = "amazon/ergo-1.0"
 pin = "pinned"
 quant = "fp4"
 
+["morph-glm54"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "nvfp4"
+
 ["morph-kimik31"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -56,3 +61,9 @@ quant = "bf16"
 # model = "deepseek/deepseek-v4.1-flash-1214"
 # pin = "pinned"
 # quant = "fp8"
+
+# needs review: native id has "fast", which z-ai/glm-5.4 lacks: a tier or variant, not the model itself
+# ["morph-glm54-fast"]
+# model = "z-ai/glm-5.4"
+# pin = "pinned"
+# quant = "nvfp4"

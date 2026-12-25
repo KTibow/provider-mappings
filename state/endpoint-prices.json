@@ -879,11 +879,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.011,
-   "host": "serve.ornn.com",
+   "cache_read": 0.001,
+   "host": "api-global.modular.com",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.02,
-   "output": 0.11
+   "input": 0.035,
+   "output": 0.22
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -2055,11 +2055,11 @@
  ],
  "moonshotai/kimi-k3.1-pro": [
   {
-   "cache_read": 0.0793,
+   "cache_read": 0.0784,
    "host": "serve.ornn.com",
    "id": "moonshotai/kimi-k3.1-pro",
-   "input": 0.92,
-   "output": 4.89
+   "input": 0.91,
+   "output": 4.87
   }
  ],
  "morph/morph-v3-fast": [
@@ -4003,6 +4003,13 @@
    "cache_read": 0.221,
    "host": "api.nex-agi.cn",
    "id": "glm-5.4-for-or",
+   "input": 1.19,
+   "output": 3.74
+  },
+  {
+   "cache_read": 0.221,
+   "host": "us.api.deepinfra.com",
+   "id": "zai-org/GLM-5.4",
    "input": 1.19,
    "output": 3.74
   }

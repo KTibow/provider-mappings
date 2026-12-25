@@ -918,6 +918,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
 
+["auto/nemotron-3-ultra"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+
 ["auto/nemotron-3-ultra-550b-a55b"]
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
@@ -1560,6 +1564,10 @@ pin = "pinned"
 model = "x-ai/grok-4.6"
 pin = "pinned"
 
+["local/groq/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
 ["local/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -1718,6 +1726,10 @@ pin = "pinned"
 
 ["ollama-cloud/muse-spark-open"]
 model = "meta/muse-spark-open"
+pin = "pinned"
+
+["ollama-cloud/nemotron-3-ultra"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
 ["opencode-go/claude-haiku-5-5"]

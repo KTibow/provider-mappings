@@ -870,7 +870,8 @@
   "Qwen/Qwen3-32B": {"context":20000,"max_output":16400},
   "Qwen/Qwen3.8-27B": {"context":262144,"max_output":262144},
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":393216},
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211}
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211},
+  "zai-org/GLM-5.3": {"context":1044480,"max_output":131072}
  },
  "dashscope-intl.aliyuncs.com": {
   "qwen-image-2.1-pro": {"context":65536},
@@ -1031,6 +1032,9 @@
   "thinkingmachines/Inkling-2-Mini-TEE": {"context":262144,"max_output":65536},
   "zai-org/GLM-5.1-TEE": {"context":202752,"max_output":65535}
  },
+ "llms.krea.ai": {
+  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":393216}
+ },
  "maas-api.computrix.ai": {
   "ling-3.0-flash": {"context":262144,"max_output":32768},
   "ling-3.1-flash": {"context":1048576,"max_output":262144}
@@ -1038,7 +1042,6 @@
  "models.relace.ai": {
   "deepseek-ai/DeepSeek-V4-Flash-0731": {"context":1048576,"max_output":1048576},
   "deepseek-ai/DeepSeek-V4-Pro": {"context":1048576,"max_output":393216},
-  "deepseek-ai/DeepSeek-V4-Pro-0813": {"context":1048576,"max_output":393216},
   "deepseek-ai/DeepSeek-V4.1-Flash": {"context":1048576,"max_output":1048576},
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":1048576},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":1048576},
@@ -1173,7 +1176,8 @@
   "zai-org/GLM-4.7": {"context":202752,"max_output":131072},
   "zai-org/GLM-5.2": {"context":1048576,"max_output":163840},
   "zai-org/GLM-5.3": {"context":1048576,"max_output":131072},
-  "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":1048576}
+  "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":1048576},
+  "zai-org/GLM-5.4": {"context":1000000,"max_output":131072}
  },
  "us.api.fireworks.ai": {
   "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us": {"context":1048576},
@@ -1186,6 +1190,7 @@
  "us.api.morphllm.com": {
   "morph-dsv41flash-1214": {"context":1048576,"max_output":1048576},
   "morph-ergo": {"context":1048576,"max_output":131072},
+  "morph-glm54": {"context":1048576,"max_output":1048576},
   "morph-kimik31": {"context":1048576,"max_output":1048576},
   "morph-qwen4-35b-a3b": {"context":1048576,"max_output":131072},
   "morph-v3-fast": {"context":262144,"max_output":131072},
@@ -1231,6 +1236,7 @@
   "GLM-5.2-US": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash-US": {"context":1048576,"max_output":943718},
   "GLM-5.3-US": {"context":1048576,"max_output":1048576},
+  "GLM-5.4-US": {"context":262144,"max_output":262144},
   "Kimi-K3-US": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro-US": {"context":1048576,"max_output":943718}
  },

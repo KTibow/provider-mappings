@@ -79,21 +79,25 @@
   "api.uncensored.com": "text>text"
  },
  "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.vercel.sh": "file,image,text>text"
+  "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.uberllm.dev": "image,text>text"
  },
  "anthropic/claude-opus-5-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text",
+  "api.aile.sh": "file,image,text>text",
   "api.uberllm.dev": "file,image,text>text",
   "api.uncensored.com": "image,text>text",
   "api.venice.ai": "image,text>text"
  },
  "bytedance-seed/seed-2.0-code": {
+  "api.aile.sh": "image,text>text",
   "api.empiriolabs.ai": "file,image,text,video>text",
   "api.lowrouter.ai": "image,text>text",
   "api.opper.ai": "file,image,text,video>text",
   "go.fastrouter.ai": "image,text>text"
  },
  "bytedance-seed/seed-2.0-pro": {
+  "api.aile.sh": "image,text>text",
   "api.empiriolabs.ai": "file,image,text,video>text",
   "api.lowrouter.ai": "image,text>text",
   "api.opper.ai": "file,image,text,video>text",
@@ -121,6 +125,7 @@
  "deepseek/deepseek-r1": {
   "ai-gateway.kilo.ai": "text>text",
   "ai-gateway.vercel.sh": "text>text",
+  "api.aile.sh": "file,text>text",
   "api.trustedrouter.com": "text>text",
   "api.uberllm.dev": "text>text",
   "go.fastrouter.ai": "text>text"
@@ -132,6 +137,7 @@
   "api.venice.ai": "text>text"
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
+  "api.aile.sh": "image,text>text",
   "api.entrim.ai": "file,image,text>text",
   "api.trustedrouter.com": "image,text>text",
   "api.uberllm.dev": "image,text>text",
@@ -154,6 +160,7 @@
   "router-api.0g.ai": "image,text>text"
  },
  "deepseek/deepseek-v4.1-flash-uncensored": {
+  "api.aile.sh": "image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.koscompute.com": "text>text",
   "api.llmgateway.io": "image,text>text",
@@ -198,6 +205,7 @@
   "fal.run": "audio,text>audio"
  },
  "google/gemini-3.1-pro": {
+  "api.aile.sh": "file,image,text>text",
   "api.lowrouter.ai": "image,text>text",
   "api.uberllm.dev": "image,text>text"
  },
@@ -250,8 +258,10 @@
  },
  "inception/mercury-3": {
   "ai-gateway.vercel.sh": "text>text",
+  "api.aile.sh": "text>text",
   "api.inceptionlabs.ai": "text>text",
   "api.trustedrouter.com": "text>text",
+  "api.uberllm.dev": "text>text",
   "llmtr.com": "text>text"
  },
  "inworld/inworld-tts-1.5-max": {
@@ -382,6 +392,7 @@
  "minimax/minimax-m2.1": {
   "ai-gateway.kilo.ai": "text>text",
   "ai-gateway.vercel.sh": "text>text",
+  "api.aile.sh": "text>text",
   "api.cortecs.ai": "text>text",
   "api.jiekou.ai": "text>text",
   "api.llmgateway.io": "text>text",
@@ -435,6 +446,7 @@
   "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text",
   "api.abliteratedllm.dev": "image,text>text",
+  "api.aile.sh": "file,image,text>text",
   "api.inference.net": "image,text>text",
   "api.llmgateway.io": "image,text>text",
   "api.trustedrouter.com": "image,text>text",
@@ -460,6 +472,7 @@
  "nvidia/nemotron-nano-12b-v2-vl": {
   "ai-gateway.kilo.ai": "image,text>text",
   "ai-gateway.vercel.sh": "image,text>text",
+  "api.aile.sh": "image,text>text",
   "api.lowrouter.ai": "image,text>text",
   "api.opper.ai": "image,text>text",
   "api.runcrate.ai": "image,text>text",
@@ -469,6 +482,7 @@
  "nvidia/nemotron-nano-9b-v2": {
   "ai-gateway.kilo.ai": "text>text",
   "ai-gateway.vercel.sh": "text>text",
+  "api.aile.sh": "text>text",
   "api.lowrouter.ai": "text>text",
   "api.opper.ai": "text>text",
   "api.trustedrouter.com": "text>text",
@@ -488,6 +502,7 @@
  "openai/gpt-oss-safeguard-120b": {
   "ai-gateway.kilo.ai": "text>text",
   "ai-gateway.vercel.sh": "text>text",
+  "api.aile.sh": "text>text",
   "api.cortecs.ai": "text>text",
   "api.lowrouter.ai": "text>text",
   "api.runcrate.ai": "text>text",
@@ -662,6 +677,7 @@
   "api.uberllm.dev": "image,text>text"
  },
  "venice/venice-uncensored-role-play": {
+  "api.aile.sh": "image,text>text",
   "api.uberllm.dev": "image,text>text",
   "api.venice.ai": "image,text>text"
  },
@@ -719,6 +735,7 @@
  },
  "z-ai/glm-5.3-flash-uncensored": {
   "api.abliteratedllm.dev": "image,text>text",
+  "api.aile.sh": "image,text>text",
   "api.entrim.ai": "file,image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.koscompute.com": "text>text",
@@ -806,6 +823,7 @@
  "~google/gemini-flash-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
   "ai.hackclub.com": "audio,file,image,text,video>text",
+  "api.aile.sh": "file,image,text>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.opper.ai": "audio,file,image,text,video>text",
   "api.orbio.so": "audio,file,image,text,video>text",
@@ -828,6 +846,7 @@
  "~google/gemini-pro-latest": {
   "ai-gateway.kilo.ai": "audio,file,image,text,video>text",
   "ai.hackclub.com": "audio,file,image,text,video>text",
+  "api.aile.sh": "file,image,text>text",
   "api.hubris.pw": "audio,file,image,text,video>text",
   "api.llmgateway.io": "audio,image,text>text",
   "api.opper.ai": "audio,file,image,text,video>text",
@@ -864,6 +883,7 @@
  "~moonshotai/kimi-pro-latest": {
   "ai-gateway.kilo.ai": "image,text,video>text",
   "ai.hackclub.com": "image,text,video>text",
+  "api.aile.sh": "image,text>text",
   "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
   "inference.phala.com": "image,text,video>text",
@@ -924,7 +944,7 @@
   "ai.zenifra.com": "image,text,video>text",
   "aigrow.gg": "image,text>text",
   "api.abliteratedllm.dev": "image,text>text",
-  "api.aile.sh": "image,text>text",
+  "api.aile.sh": "file,image,text>text",
   "api.empiriolabs.ai": "image,text,video>text",
   "api.impossibl.com": "image,text>text",
   "api.jiekou.ai": "image,text,video>text",

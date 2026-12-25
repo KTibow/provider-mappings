@@ -500,8 +500,8 @@ pin = "pinned"
 model = "morph/reflex"
 pin = "pinned"
 
-["nace/drex-max-finance"]
-model = "nace-ai/drex-max-finance"
+["nace/drex-max-v2"]
+model = "nace-ai/drex-max-v2"
 pin = "pinned"
 
 ["nvidia/nemotron-3-ultra-550b-a55b"]

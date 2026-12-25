@@ -9076,6 +9076,7 @@
   "input": [
    "text"
   ],
+  "max_output": 29491,
   "name": "Qwen: Qwen3 Embedding 4B",
   "output": [
    "embeddings"
@@ -11901,9 +11902,8 @@
   ],
   "permaslug": "z-ai/glm-5.3-20260816",
   "price": {
-   "cache_read": 0.0765,
-   "input": 0.0774,
-   "output": 1.554
+   "input": 0.45,
+   "output": 2
   }
  },
  "z-ai/glm-5.3-flash": {

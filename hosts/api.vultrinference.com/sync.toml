@@ -48,6 +48,11 @@ model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "nvfp4"
 
+["glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "nvfp4"
+
 ["inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"

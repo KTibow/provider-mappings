@@ -1,22 +1,14 @@
 {
- "api.kitani.ai": {
-  "error": "list shrank to 10 entries (had 26 mapped rows)",
-  "failing_since": "2026-12-23"
+ "api.infersia.com": {
+  "error": "The operation was aborted due to timeout",
+  "failing_since": "2026-12-25"
  },
  "api.siliconflow.com": {
   "error": "GET https://api.siliconflow.com/v1/models -> HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"}",
   "failing_since": "2026-12-19"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261224200619585274513qJp0s2s5)\",\"type\":\"AgnesAI_error\"}}",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 20261225001925980767700UvVEjBId)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-23"
- },
- "llm.agent-zero.ai": {
-  "error": "fetch failed",
-  "failing_since": "2026-12-24"
- },
- "llmtr.com": {
-  "error": "fetch failed",
-  "failing_since": "2026-12-24"
  }
 }
