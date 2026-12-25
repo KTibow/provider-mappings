@@ -15,6 +15,22 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["TEE/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["TEE/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["TEE/deepseek-v4.1-flash-1214:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["TEE/ergo-1.0"]
+model = "amazon/ergo-1.0"
+pin = "pinned"
+
 ["TEE/gemma-4-26b-a4b-uncensored"]
 model = "google/gemma-4-26b-a4b-it-uncensored"
 pin = "pinned"
@@ -29,6 +45,14 @@ pin = "pinned"
 
 ["TEE/gemma4-31b:thinking"]
 model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["TEE/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["TEE/glm-5.2:thinking"]
+model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["TEE/glm-5.3"]
@@ -57,6 +81,10 @@ pin = "pinned"
 
 ["TEE/kimi-k3.1-pro-uncensored"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
+["TEE/qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
 ["TEE/qwen3.6-35b-a3b"]

@@ -54,11 +54,11 @@
  ],
  "amazon/ergo-1.0": [
   {
-   "cache_read": 0.0285,
-   "host": "llm.chutes.ai",
-   "id": "Amazon-FMR/Ergo-TEE",
-   "input": 0.85,
-   "output": 2.65
+   "cache_read": 0.03,
+   "host": "api.inference.net",
+   "id": "ergo-1.0",
+   "input": 0.9,
+   "output": 2.1
   }
  ],
  "amazon/nova-2-lite-v1": [
@@ -852,20 +852,20 @@
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.022,
-   "host": "api.deepseek.com",
-   "id": "deepseek-v4-pro",
-   "input": 0.66,
-   "output": 1.98
+   "cache_read": 0.0581,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4-pro-0813",
+   "input": 0.5808,
+   "output": 1.7424
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.02,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "input": 0.15,
-   "output": 0.2
+   "cache_read": 0.0018,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4.1-flash",
+   "input": 0.09,
+   "output": 0.36
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -3300,6 +3300,7 @@
  ],
  "qwen/qwen3.5-plus-20260420": [
   {
+   "cache_read": 0.03,
    "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
    "id": "qwen3.5-plus-2026-04-20",
    "input": 0.3,
@@ -3326,6 +3327,7 @@
  ],
  "qwen/qwen3.6-flash": [
   {
+   "cache_read": 0.0188,
    "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
    "id": "qwen3.6-flash",
    "input": 0.1875,
@@ -3334,6 +3336,7 @@
  ],
  "qwen/qwen3.6-plus": [
   {
+   "cache_read": 0.0325,
    "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
    "id": "qwen3.6-plus",
    "input": 0.325,
@@ -3973,11 +3976,11 @@
  ],
  "z-ai/glm-5.3-flash": [
   {
-   "cache_read": 0.041,
-   "host": "api.openinference.ai",
-   "id": "zai-org/GLM-5.3-Flash",
-   "input": 0.042,
-   "output": 0.184
+   "cache_read": 0.0156,
+   "host": "api.paretoinference.com",
+   "id": "z-ai/glm-5.3-flash",
+   "input": 0.0585,
+   "output": 0.235
   }
  ],
  "z-ai/glm-5.3-flashx": [

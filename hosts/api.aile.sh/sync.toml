@@ -1456,6 +1456,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
+["local/codex/gpt-6-luna"]
+model = "openai/gpt-6-luna"
+pin = "pinned"
+
 ["local/deepseek-v4-1-flash-1017-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
@@ -1598,6 +1602,10 @@ pin = "pinned"
 
 ["local/groq/gpt-oss-20b"]
 model = "openai/gpt-oss-20b"
+pin = "pinned"
+
+["local/groq/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["local/kimi-k3.1-pro"]
@@ -3575,10 +3583,6 @@ pin = "pinned"
 
 ["vercel-ai-gateway/moonshotai/kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["vercel-ai-gateway/moonshotai/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
 ["vercel-ai-gateway/moonshotai/kimi-k3"]

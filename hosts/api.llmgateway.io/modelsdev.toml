@@ -1022,6 +1022,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["entrim/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["entrim/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -1632,6 +1636,10 @@ pin = "pinned"
 
 ["hy4-preview"]
 model = "tencent/hy4-preview"
+pin = "pinned"
+
+["hy4.1-flash"]
+model = "tencent/hy4.1-flash"
 pin = "pinned"
 
 ["inference.net/deepseek-v4-flash"]
@@ -2734,12 +2742,12 @@ pin = "pinned"
 model = "tencent/hy4"
 pin = "pinned"
 
-["tencent/hy4-flash"]
-model = "tencent/hy4-flash"
-pin = "pinned"
-
 ["tencent/hy4-preview"]
 model = "tencent/hy4-preview"
+pin = "pinned"
+
+["tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
 pin = "pinned"
 
 ["tencent/kimi-k2.6"]
@@ -2780,6 +2788,10 @@ pin = "pinned"
 
 ["tencent/step-5-preview"]
 model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["thaumic-ai/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["together-ai/deepseek-v4.1-flash"]

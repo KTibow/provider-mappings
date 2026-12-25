@@ -252,6 +252,10 @@ pin = "pinned"
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
+["nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
 ["nano-banana-pro"]
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"

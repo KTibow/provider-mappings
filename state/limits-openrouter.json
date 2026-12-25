@@ -122,6 +122,7 @@
   "deepseek-v4-pro": {"context":1048576,"max_output":393216},
   "deepseek-v4-pro-0813-intl": {"context":1048576,"max_output":393216},
   "deepseek-v4.1-flash-1017-intl": {"context":1048576,"max_output":393216},
+  "deepseek-v4.1-flash-1214": {"context":1048576,"max_output":393216},
   "ernie-5.5-flash-preview-intl": {"context":1024000,"max_output":1024000},
   "ernie-light-dt-1.0-intl": {"context":1024000,"max_output":131072},
   "glm-5": {"context":202752,"max_output":131072},
@@ -458,8 +459,7 @@
   "text-embedding-ada-002": {"context":8192}
  },
  "api.openinference.ai": {
-  "google/gemma-4-31B-it": {"context":65536,"max_output":65024},
-  "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":1048576}
+  "google/gemma-4-31B-it": {"context":65536,"max_output":65024}
  },
  "api.parallel.ai": {
   "decisions-fast": {"context":32000}
@@ -881,6 +881,18 @@
   "qwen-image-2.1-pro": {"context":65536},
   "qwen-image-2.1-turbo": {"context":65536}
  },
+ "dashscope-us.aliyuncs.com": {
+  "deepseek-v4-flash-0731": {"context":1000000,"max_output":393216},
+  "deepseek-v4-pro": {"context":1000000,"max_output":393216},
+  "deepseek-v4-pro-0813": {"context":1000000,"max_output":393216},
+  "glm-5.2": {"context":1000000,"max_output":131072},
+  "qwen3.7-flash": {"context":1000000,"max_output":65536},
+  "qwen3.7-max": {"context":1000000,"max_output":131072},
+  "qwen3.7-plus": {"context":1000000,"max_output":131072},
+  "qwen3.8-flash": {"context":1000000,"max_output":131072},
+  "qwen3.8-max": {"context":1000000,"max_output":131072},
+  "qwen4-max": {"context":1000000,"max_output":131072}
+ },
  "design-api.sourceful.com": {
   "riverflow-2-fast": {"context":8192},
   "riverflow-2-pro": {"context":8192},
@@ -1063,10 +1075,11 @@
   "GLM-5.2": {"context":1048576,"max_output":1048576},
   "GLM-5.3": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash": {"context":1048576,"max_output":943718},
-  "GLM-5.4": {"context":262144,"max_output":262144},
+  "GLM-5.4": {"context":1048576,"max_output":262144},
   "Kimi-K3": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro": {"context":1048576,"max_output":943718},
-  "Qwen3.8-27B": {"context":262144,"max_output":262144}
+  "Qwen3.8-27B": {"context":262144,"max_output":262144},
+  "Qwen4-35B-A3B": {"context":262144,"max_output":131072}
  },
  "serve.ornn.com": {
   "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":262144},
@@ -1240,7 +1253,7 @@
   "GLM-5.2-US": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash-US": {"context":1048576,"max_output":943718},
   "GLM-5.3-US": {"context":1048576,"max_output":1048576},
-  "GLM-5.4-US": {"context":262144,"max_output":262144},
+  "GLM-5.4-US": {"context":1048576,"max_output":262144},
   "Kimi-K3-US": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro-US": {"context":1048576,"max_output":943718}
  },
@@ -1296,13 +1309,12 @@
   "qwen3.6-27b": {"context":262144,"max_output":65536},
   "qwen3.6-flash": {"context":1000000,"max_output":65536},
   "qwen3.6-plus": {"context":1000000,"max_output":65536},
-  "qwen3.7-flash": {"context":1000000,"max_output":65536},
+  "qwen3.7-flash": {"context":1000000,"max_output":131072},
   "qwen3.7-max": {"context":1000000,"max_output":131072},
   "qwen3.7-plus": {"context":1000000,"max_output":131072},
   "qwen3.8-2.4t-a95b": {"context":1000000,"max_output":131072},
   "qwen3.8-27b": {"context":1000000,"max_output":131072},
   "qwen3.8-flash": {"context":1000000,"max_output":131072},
-  "qwen3.8-max": {"context":1000000,"max_output":131072},
   "qwen3.8-max-0902": {"context":1000000,"max_output":131072},
   "qwen3.8-max-prime": {"context":1000000,"max_output":131072},
   "qwen3.8-omni-flash": {"context":1000000,"max_output":131072},

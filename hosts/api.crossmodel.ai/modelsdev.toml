@@ -182,16 +182,12 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
-["tencent/hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
 ["tencent/hy4"]
 model = "tencent/hy4"
 pin = "pinned"
 
-["tencent/hy4-flash"]
-model = "tencent/hy4-flash"
+["tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
 pin = "pinned"
 
 ["x-ai/grok-4.3"]

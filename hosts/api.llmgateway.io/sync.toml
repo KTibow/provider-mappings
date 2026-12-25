@@ -91,6 +91,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
+["clef-2"]
+model = "cloudflare/clef-2"
+pin = "pinned"
+
 ["codestral-2508"]
 model = "mistralai/codestral-2508"
 pin = "pinned"
@@ -677,6 +681,10 @@ pin = "pinned"
 
 ["hy4-preview"]
 model = "tencent/hy4-preview"
+pin = "pinned"
+
+["hy4.1-flash"]
+model = "tencent/hy4.1-flash"
 pin = "pinned"
 
 ["inkling-2-mini"]

@@ -610,6 +610,9 @@
  "inclusionai/ring-2.6-1t": {
   "opencode.ai": "text>text"
  },
+ "krea/krea-3": {
+  "kenari.id": "image,text>image"
+ },
  "lightonai/lightonocr-2-1b": {
   "llm.stoney-cloud.com": "image,text>text",
   "nano-gpt.com": "image,text>text"
@@ -821,8 +824,6 @@
   "ai-gateway.vercel.sh": "text>text"
  },
  "moonshotai/kimi-k2.7-code-highspeed": {
-  "ai-gateway.kilo.ai": "file,image,text,video>text",
-  "ai-gateway.vercel.sh": "file,image,text>text",
   "aihubmix.com": "image,text,video>text",
   "api-gateway.merge.dev": "image,text>text",
   "api.commandcode.ai": "image,text,video>text",
@@ -1143,7 +1144,8 @@
  },
  "qwen/qwen-image": {
   "api.regolo.ai": "text>image",
-  "integrate.api.nvidia.com": "text>image"
+  "integrate.api.nvidia.com": "text>image",
+  "kenari.id": "text>image"
  },
  "qwen/qwen-image-2": {
   "token-plan.maas.qianwenaiapi.com": "image,text>image",

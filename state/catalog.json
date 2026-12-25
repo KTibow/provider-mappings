@@ -3443,9 +3443,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.031875,
-   "input": 0.06375,
-   "output": 0.19125
+   "cache_read": 0.0375,
+   "input": 0.075,
+   "output": 0.225
   }
  },
  "google/gemma-4-31b-it": {
@@ -9387,6 +9387,7 @@
   ],
   "permaslug": "qwen/qwen3.5-plus-20260420",
   "price": {
+   "cache_read": 0.03,
    "cache_write": 0.375,
    "input": 0.3,
    "output": 1.8
@@ -9446,6 +9447,7 @@
   ],
   "permaslug": "qwen/qwen3.6-flash",
   "price": {
+   "cache_read": 0.01875,
    "cache_write": 0.234375,
    "input": 0.1875,
    "output": 1.125
@@ -9465,6 +9467,7 @@
   ],
   "permaslug": "qwen/qwen3.6-plus-04-02",
   "price": {
+   "cache_read": 0.0325,
    "cache_write": 0.40625,
    "input": 0.325,
    "output": 1.95
@@ -9477,7 +9480,7 @@
    "text",
    "video"
   ],
-  "max_output": 65536,
+  "max_output": 131072,
   "name": "Qwen: Qwen3.7 Flash",
   "output": [
    "text"

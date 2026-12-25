@@ -35,7 +35,7 @@ quant = "fp4"
 ["glm-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
-quant = "fp8"
+quant = "fp4"
 
 ["inference-net/schematron-v2-small"]
 model = "inference-net/schematron-v2-small"

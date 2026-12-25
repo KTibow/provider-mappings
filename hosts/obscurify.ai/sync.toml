@@ -187,10 +187,6 @@ pin = "pinned"
 model = "bytedance-seed/seed-2.0-mini"
 pin = "pinned"
 
-["celeris/celeris-1.1-decision"]
-model = "celeris/celeris-1.1-decision"
-pin = "pinned"
-
 ["cloudflare/clef"]
 model = "cloudflare/clef"
 pin = "pinned"
@@ -215,6 +211,14 @@ pin = "pinned"
 model = "cohere/command-a-plus"
 pin = "pinned"
 
+["deepseek-ai/deepseek-v3.1"]
+model = "deepseek/deepseek-chat-v3.1"
+pin = "pinned"
+
+["deepseek-ai/deepseek-v3.1:thinking"]
+model = "deepseek/deepseek-chat-v3.1"
+pin = "pinned"
+
 ["deepseek/deepseek-chat"]
 model = "deepseek/deepseek-chat"
 pin = "pinned"
@@ -223,16 +227,8 @@ pin = "pinned"
 model = "deepseek/deepseek-chat-v3.1"
 pin = "pinned"
 
-["deepseek/deepseek-v3.1-terminus"]
-model = "deepseek/deepseek-v3.1-terminus"
-pin = "pinned"
-
 ["deepseek/deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-
-["deepseek/deepseek-v3.2-exp"]
-model = "deepseek/deepseek-v3.2-exp"
 pin = "pinned"
 
 ["deepseek/deepseek-v3.2:thinking"]
@@ -397,10 +393,6 @@ pin = "pinned"
 
 ["google/gemini-omni-1.1-flash"]
 model = "google/gemini-omni-1.1-flash"
-pin = "pinned"
-
-["google/gemini-omni-1.2-flash"]
-model = "google/gemini-omni-1.2-flash"
 pin = "pinned"
 
 ["google/gemma-2-27b-it"]
@@ -583,10 +575,6 @@ pin = "pinned"
 model = "microsoft/phi-4"
 pin = "pinned"
 
-["minimax/minimax-m2.1"]
-model = "minimax/minimax-m2.1"
-pin = "pinned"
-
 ["minimax/minimax-m2.7"]
 model = "minimax/minimax-m2.7"
 pin = "pinned"
@@ -655,6 +643,14 @@ pin = "pinned"
 model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
+["mistralai/mistral-small-4-119b-2603"]
+model = "mistralai/mistral-small-2603"
+pin = "pinned"
+
+["mistralai/mistral-small-4-119b-2603:thinking"]
+model = "mistralai/mistral-small-2603"
+pin = "pinned"
+
 ["mistralai/pixtral-large-2502"]
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"
@@ -683,6 +679,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["moonshotai/kimi-latest"]
+model = "~moonshotai/kimi-latest"
+pin = "floating"
+
 ["morph/morph-v3-fast"]
 model = "morph/morph-v3-fast"
 pin = "pinned"
@@ -697,10 +697,6 @@ pin = "pinned"
 
 ["nace-ai/drex-max-v2"]
 model = "nace-ai/drex-max-v2"
-pin = "pinned"
-
-["nex-agi/nex-ic"]
-model = "nex-agi/nex-ic"
 pin = "pinned"
 
 ["nvidia/nemotron-3-nano-30b-a3b"]
@@ -1009,12 +1005,12 @@ pin = "pinned"
 model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 
-["qwen/qwen3-30b-a3b"]
-model = "qwen/qwen3-30b-a3b"
+["qwen/qwen3-235b-a22b-instruct-2507"]
+model = "qwen/qwen3-235b-a22b-2507"
 pin = "pinned"
 
-["qwen/qwen3-30b-a3b-instruct-2507"]
-model = "qwen/qwen3-30b-a3b-instruct-2507"
+["qwen/qwen3-30b-a3b"]
+model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
 
 ["qwen/qwen3-coder"]
@@ -1153,10 +1149,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
-["qwen/qwen3.8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
-
 ["qwen/qwen3.8-max-0902"]
 model = "qwen/qwen3.8-max-0902"
 pin = "pinned"
@@ -1227,14 +1219,6 @@ pin = "pinned"
 
 ["stepfun/step-5"]
 model = "stepfun/step-5"
-pin = "pinned"
-
-["subquadratic/subq-savant-1.5"]
-model = "subquadratic/subq-savant-1.5"
-pin = "pinned"
-
-["subquadratic/subq-snap-1.3"]
-model = "subquadratic/subq-snap-1.3"
 pin = "pinned"
 
 ["tee/deepseek-v4.1-flash-1017"]
@@ -1309,10 +1293,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
-["tencent/hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
 ["tencent/hy4"]
 model = "tencent/hy4"
 pin = "pinned"
@@ -1353,6 +1333,18 @@ pin = "pinned"
 model = "typesafe/jev-1.16"
 pin = "pinned"
 
+["unsloth/gemma-3-12b-it"]
+model = "google/gemma-3-12b-it"
+pin = "pinned"
+
+["unsloth/gemma-3-27b-it"]
+model = "google/gemma-3-27b-it"
+pin = "pinned"
+
+["unsloth/gemma-3-4b-it"]
+model = "google/gemma-3-4b-it"
+pin = "pinned"
+
 ["upstage/solar-decide"]
 model = "upstage/solar-decide"
 pin = "pinned"
@@ -1367,10 +1359,6 @@ pin = "pinned"
 
 ["upstage/solar-mini-4-5:thinking"]
 model = "upstage/solar-mini-4-5"
-pin = "pinned"
-
-["upstage/solar-pro-4-contributor"]
-model = "upstage/solar-pro-4-contributor"
 pin = "pinned"
 
 ["upstage/solar-pro4"]
@@ -1408,6 +1396,10 @@ pin = "pinned"
 ["x-ai/grok-4.7"]
 model = "x-ai/grok-4.7"
 pin = "pinned"
+
+["x-ai/grok-latest"]
+model = "~x-ai/grok-latest"
+pin = "floating"
 
 ["xiaomi/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
@@ -1500,3 +1492,7 @@ pin = "pinned"
 ["z-ai/glm-5v-turbo:thinking"]
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
+
+["z-ai/glm-latest"]
+model = "~z-ai/glm-latest"
+pin = "floating"

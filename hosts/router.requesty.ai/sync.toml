@@ -2290,6 +2290,10 @@ model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "fp4"
 
+["sference/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["sference/mammoth-1"]
 model = "baseten/mammoth-1"
 pin = "pinned"

@@ -889,10 +889,6 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
-["thinkingmachines/inkling-small"]
-model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
 ["typesafe/jev-latest"]
 model = "~typesafe/jev-latest"
 pin = "floating"
