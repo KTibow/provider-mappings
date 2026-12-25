@@ -1007,6 +1007,7 @@
       "z-ai/glm-5.3-flash-apex",
       "z-ai/glm-5.3-flash-apex-abliterated",
       "z-ai/glm-5.3-flash-cybersecurity",
+      "z-ai/glm-5.4-abliterated",
       "z-ai/glm-latest"
     ],
     "oai.endpoints.kepler.ai.cloud.ovh.net": [

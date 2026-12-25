@@ -2126,8 +2126,8 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.87894,
-   "output": 1.5146
+   "input": 0.89,
+   "output": 1.5069
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -2143,9 +2143,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260813",
   "price": {
-   "cache_read": 0.022,
-   "input": 0.66,
-   "output": 1.98
+   "cache_read": 0.044,
+   "input": 1.32,
+   "output": 3.96
   }
  },
  "deepseek/deepseek-v4.1-flash": {
@@ -2193,16 +2193,16 @@
    "image",
    "text"
   ],
-  "max_output": 943718,
+  "max_output": 262144,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.018,
-   "input": 0.02,
-   "output": 0.1
+   "cache_read": 0.006,
+   "input": 0.013,
+   "output": 0.21
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3463,8 +3463,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "input": 0.2,
-   "output": 0.4
+   "cache_read": 0.034,
+   "input": 0.069,
+   "output": 0.115
   }
  },
  "google/lyria-3-clip-preview": {
@@ -5173,9 +5174,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {

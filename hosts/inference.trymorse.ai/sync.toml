@@ -334,3 +334,7 @@ pin = "pinned"
 ["z-ai/glm-5.3-uncensored"]
 model = "z-ai/glm-5.3-uncensored"
 pin = "pinned"
+
+["z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"

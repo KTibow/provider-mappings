@@ -1445,10 +1445,10 @@
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.01,
+   "cache_read": 0.09,
    "host": "openrouter.ai",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.012,
+   "input": 0.01,
    "output": 0.12
   },
   "official": {
@@ -2162,11 +2162,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.049,
-   "host": "router.huggingface.co",
-   "id": "google/gemma-4-31B-it",
-   "input": 0.097,
-   "output": 0.163
+   "cache_read": 0.034,
+   "host": "api.pinference.ai",
+   "id": "google/gemma-4-31b-it",
+   "input": 0.069,
+   "output": 0.115
   }
  },
  "google/gemma-4-31b-it-uncensored": {
@@ -4937,8 +4937,8 @@
  "prism-ml/ternary-bonsai-2-27b": {
   "cheapest": {
    "cache_read": 0.0375,
-   "host": "ai-gateway.kilo.ai",
-   "id": "prism-ml/ternary-bonsai-2-27b",
+   "host": "api.darkbloom.dev",
+   "id": "ternary-bonsai-2-27b",
    "input": 0.075,
    "output": 0.5
   }
@@ -5058,8 +5058,8 @@
  },
  "qwen/qwen3-30b-a3b-instruct-2507": {
   "cheapest": {
-   "host": "api.siliconflow.com",
-   "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "host": "ai-gateway.kilo.ai",
+   "id": "qwen/qwen3-30b-a3b-instruct-2507",
    "input": 0.09,
    "output": 0.3
   }
@@ -6020,7 +6020,7 @@
  "tencent/hy4.1-flash": {
   "cheapest": {
    "cache_read": 0.0015,
-   "host": "openrouter.ai",
+   "host": "nano-gpt.com",
    "id": "tencent/hy4.1-flash",
    "input": 0.035,
    "output": 0.1405

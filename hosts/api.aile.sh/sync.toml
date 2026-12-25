@@ -360,6 +360,10 @@ pin = "pinned"
 model = "~google/gemini-pro-latest"
 pin = "floating"
 
+["auto/gemma-3-4b-it"]
+model = "google/gemma-3-4b-it"
+pin = "pinned"
+
 ["auto/gemma-4-26B-A4B"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
@@ -830,6 +834,10 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
+["auto/ministral-3b-2512"]
+model = "mistralai/ministral-3b-2512"
+pin = "pinned"
+
 ["auto/mistral-5-flash"]
 model = "mistralai/mistral-5-flash"
 pin = "pinned"
@@ -910,6 +918,10 @@ pin = "pinned"
 model = "meta/muse-spark-open"
 pin = "pinned"
 
+["auto/mythomax-l2-13b"]
+model = "gryphe/mythomax-l2-13b"
+pin = "pinned"
+
 ["auto/namazu"]
 model = "sakana/sakana-namazu"
 pin = "pinned"
@@ -968,6 +980,10 @@ pin = "pinned"
 model = "amazon/nova-micro-v1"
 pin = "pinned"
 
+["auto/nova-micro-v1"]
+model = "amazon/nova-micro-v1"
+pin = "pinned"
+
 ["auto/nova-pro"]
 model = "amazon/nova-pro-v1"
 pin = "pinned"
@@ -978,6 +994,10 @@ pin = "pinned"
 
 ["auto/particle-1"]
 model = "particle-ai/particle-1"
+pin = "pinned"
+
+["auto/phi-4"]
+model = "microsoft/phi-4"
 pin = "pinned"
 
 ["auto/pixtral-large-2502"]
@@ -1090,6 +1110,10 @@ pin = "pinned"
 
 ["auto/qwen4-max"]
 model = "qwen/qwen4-max"
+pin = "pinned"
+
+["auto/reka-edge"]
+model = "rekaai/reka-edge"
 pin = "pinned"
 
 ["auto/ripple-65b-preview"]
@@ -1568,6 +1592,14 @@ pin = "pinned"
 model = "z-ai/glm-5.2"
 pin = "pinned"
 
+["local/groq/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["local/groq/gpt-oss-20b"]
+model = "openai/gpt-oss-20b"
+pin = "pinned"
+
 ["local/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -1837,6 +1869,14 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
+["openrouter/amazon/nova-micro-v1"]
+model = "amazon/nova-micro-v1"
+pin = "pinned"
+
+["openrouter/amazon/titan-embed-image-v1"]
+model = "amazon/titan-embed-image-v1"
+pin = "pinned"
+
 ["openrouter/amazon/titan-embed-text-v1"]
 model = "amazon/titan-embed-text-v1"
 pin = "pinned"
@@ -1905,6 +1945,14 @@ pin = "pinned"
 model = "google/gemini-embedding-2-preview"
 pin = "pinned"
 
+["openrouter/google/gemma-3-4b-it"]
+model = "google/gemma-3-4b-it"
+pin = "pinned"
+
+["openrouter/gryphe/mythomax-l2-13b"]
+model = "gryphe/mythomax-l2-13b"
+pin = "pinned"
+
 ["openrouter/inclusionai/ling-3.2-air"]
 model = "inclusionai/ling-3.2-air"
 pin = "pinned"
@@ -1957,6 +2005,10 @@ pin = "pinned"
 model = "meta/muse-spark-open"
 pin = "pinned"
 
+["openrouter/microsoft/phi-4"]
+model = "microsoft/phi-4"
+pin = "pinned"
+
 ["openrouter/minimax/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -1969,6 +2021,10 @@ pin = "pinned"
 model = "mistralai/codestral-embed-2505"
 pin = "pinned"
 
+["openrouter/mistralai/ministral-3b-2512"]
+model = "mistralai/ministral-3b-2512"
+pin = "pinned"
+
 ["openrouter/mistralai/mistral-5-flash"]
 model = "mistralai/mistral-5-flash"
 pin = "pinned"
@@ -1979,6 +2035,10 @@ pin = "pinned"
 
 ["openrouter/mistralai/mistral-embed-2312"]
 model = "mistralai/mistral-embed-2312"
+pin = "pinned"
+
+["openrouter/mistralai/mistral-nemo"]
+model = "mistralai/mistral-nemo"
 pin = "pinned"
 
 ["openrouter/mistralai/pixtral-large-2502"]
@@ -2045,6 +2105,10 @@ pin = "pinned"
 model = "qwen/qwen3-embedding-8b"
 pin = "pinned"
 
+["openrouter/qwen/qwen3.7-flash"]
+model = "qwen/qwen3.7-flash"
+pin = "pinned"
+
 ["openrouter/qwen/qwen4-35b-a3b"]
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
@@ -2063,6 +2127,10 @@ pin = "pinned"
 
 ["openrouter/reflection/beam-1.0-501b-a23b"]
 model = "reflection/beam-1.0-501b-a23b"
+pin = "pinned"
+
+["openrouter/rekaai/reka-edge"]
+model = "rekaai/reka-edge"
 pin = "pinned"
 
 ["openrouter/ricursiveai/ripple-65b-preview"]

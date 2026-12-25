@@ -26,6 +26,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["accounts/fireworks/models/glm-5p4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["accounts/fireworks/models/hy4-flash"]
 model = "tencent/hy4-flash"
 pin = "pinned"

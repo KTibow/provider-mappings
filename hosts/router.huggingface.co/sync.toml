@@ -15,6 +15,10 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
+["CohereLabs/c4ai-command-r-08-2024"]
+model = "cohere/command-r-08-2024"
+pin = "pinned"
+
 ["CohereLabs/c4ai-command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -85,10 +89,6 @@ pin = "pinned"
 
 ["Qwen/Qwen3-30B-A3B"]
 model = "qwen/qwen3-30b-a3b"
-pin = "pinned"
-
-["Qwen/Qwen3-30B-A3B-Instruct-2507"]
-model = "qwen/qwen3-30b-a3b-instruct-2507"
 pin = "pinned"
 
 ["Qwen/Qwen3-32B"]

@@ -34,6 +34,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["morph-glm54"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["morph-kimik3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

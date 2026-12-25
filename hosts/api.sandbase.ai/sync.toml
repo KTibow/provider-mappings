@@ -448,6 +448,10 @@ pin = "pinned"
 model = "tencent/hy4-preview"
 pin = "pinned"
 
+["tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["typesafe/jev-1.13"]
 model = "typesafe/jev-1.13"
 pin = "pinned"

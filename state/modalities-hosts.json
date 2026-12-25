@@ -79,8 +79,7 @@
   "api.uncensored.com": "text>text"
  },
  "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.vercel.sh": "file,image,text>text",
-  "api.uberllm.dev": "image,text>text"
+  "ai-gateway.vercel.sh": "file,image,text>text"
  },
  "anthropic/claude-opus-5-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text",
@@ -219,7 +218,6 @@
   "inference.phala.com": "image,text>text"
  },
  "google/gemma-4-31b-it-uncensored": {
-  "api.trustedrouter.com": "image,text>text",
   "llm.chutes.ai": "image,text>text"
  },
  "google/gemma-4-E2B-it": {
@@ -261,7 +259,6 @@
   "api.aile.sh": "text>text",
   "api.inceptionlabs.ai": "text>text",
   "api.trustedrouter.com": "text>text",
-  "api.uberllm.dev": "text>text",
   "llmtr.com": "text>text"
  },
  "inworld/inworld-tts-1.5-max": {

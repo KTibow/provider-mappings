@@ -846,26 +846,26 @@
    "cache_read": 0.2,
    "host": "models.relace.ai",
    "id": "deepseek-ai/DeepSeek-V4-Pro",
-   "input": 0.8789,
-   "output": 1.5146
+   "input": 0.89,
+   "output": 1.5069
   }
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.0175,
-   "host": "api.baiduqianfan.ai",
-   "id": "deepseek-v4-pro-0813-intl",
-   "input": 0.5491,
-   "output": 1.6474
+   "cache_read": 0.022,
+   "host": "api.deepseek.com",
+   "id": "deepseek-v4-pro",
+   "input": 0.66,
+   "output": 1.98
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.0018,
-   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
-   "id": "deepseek-v4.1-flash",
-   "input": 0.09,
-   "output": 0.36
+   "cache_read": 0.02,
+   "host": "models.relace.ai",
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "input": 0.15,
+   "output": 0.2
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -879,11 +879,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.001,
-   "host": "api-global.modular.com",
+   "cache_read": 0.006,
+   "host": "serve.ornn.com",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.035,
-   "output": 0.22
+   "input": 0.013,
+   "output": 0.21
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -1355,11 +1355,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.049,
+   "cache_read": 0.034,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.097,
-   "output": 0.163
+   "input": 0.069,
+   "output": 0.115
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -1841,11 +1841,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0075,
-   "host": "api.minimax.io",
-   "id": "MiniMax-M3.1-Flash",
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.0098,
+   "host": "api.venice.ai",
+   "id": "minimax-m3-1-flash",
+   "input": 0.0975,
+   "output": 0.39
   }
  ],
  "minimax/minimax-m4": [
@@ -2055,11 +2055,11 @@
  ],
  "moonshotai/kimi-k3.1-pro": [
   {
-   "cache_read": 0.0784,
+   "cache_read": 0.0793,
    "host": "serve.ornn.com",
    "id": "moonshotai/kimi-k3.1-pro",
    "input": 0.91,
-   "output": 4.87
+   "output": 4.925
   }
  ],
  "morph/morph-v3-fast": [
@@ -2962,6 +2962,15 @@
    "id": "PrimeIntellect/INTELLECT-4",
    "input": 0.1,
    "output": 0.4
+  }
+ ],
+ "prism-ml/ternary-bonsai-2-27b": [
+  {
+   "cache_read": 0.0375,
+   "host": "api.darkbloom.dev",
+   "id": "ternary-bonsai-2-27b",
+   "input": 0.075,
+   "output": 0.5
   }
  ],
  "prism-ml/ternary-bonsai-2-9b": [
@@ -3964,11 +3973,11 @@
  ],
  "z-ai/glm-5.3-flash": [
   {
-   "cache_read": 0.0156,
-   "host": "api.paretoinference.com",
-   "id": "z-ai/glm-5.3-flash",
-   "input": 0.0585,
-   "output": 0.235
+   "cache_read": 0.041,
+   "host": "api.openinference.ai",
+   "id": "zai-org/GLM-5.3-Flash",
+   "input": 0.042,
+   "output": 0.184
   }
  ],
  "z-ai/glm-5.3-flashx": [

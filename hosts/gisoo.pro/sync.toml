@@ -2449,10 +2449,6 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
-["openrouter/thinkingmachines/inkling-small"]
-model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
 ["openrouter/tngtech/deepseek-r1t2-chimera"]
 model = "tngtech/deepseek-r1t2-chimera"
 pin = "pinned"

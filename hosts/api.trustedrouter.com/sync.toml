@@ -207,10 +207,6 @@ pin = "pinned"
 model = "cloudflare/clef-omni"
 pin = "pinned"
 
-["coder3101/gemma-4-31b-it-heretic"]
-model = "google/gemma-4-31b-it-uncensored"
-pin = "pinned"
-
 ["cognitivecomputations/dolphin-mistral-24b-venice-edition"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"

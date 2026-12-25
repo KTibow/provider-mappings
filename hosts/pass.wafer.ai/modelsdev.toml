@@ -42,6 +42,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["GLM-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["Kimi-K3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
@@ -56,4 +60,8 @@ pin = "pinned"
 
 ["Qwen3.8-27B"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["Qwen4-35B-A3B"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"

@@ -83,6 +83,11 @@ model = "deepseek/deepseek-chat-v3.1"
 pin = "pinned"
 quant = "fp16"
 
+["deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+quant = "fp16"
+
 ["deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -241,6 +246,11 @@ pin = "pinned"
 quant = "fp16"
 free = true
 
+["gemini-3-5-flash-lite"]
+model = "google/gemini-3.5-flash-lite"
+pin = "pinned"
+quant = "fp16"
+
 ["gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
@@ -248,6 +258,11 @@ quant = "fp16"
 
 ["gemini-3.1-flash-lite"]
 model = "google/gemini-3.1-flash-lite"
+pin = "pinned"
+quant = "fp16"
+
+["gemini-3.1-pro"]
+model = "google/gemini-3.1-pro"
 pin = "pinned"
 quant = "fp16"
 
@@ -271,6 +286,11 @@ model = "google/gemini-4-neon"
 pin = "pinned"
 quant = "fp16"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+quant = "fp16"
+
 ["glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -291,6 +311,61 @@ model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 quant = "fp8"
 
+["gpt-4.1"]
+model = "openai/gpt-4.1"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-4.1-mini"]
+model = "openai/gpt-4.1-mini"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-4.1-nano"]
+model = "openai/gpt-4.1-nano"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-4o"]
+model = "openai/gpt-4o"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-4o-mini"]
+model = "openai/gpt-4o-mini"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-5.1"]
+model = "openai/gpt-5.1"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-5.2"]
+model = "openai/gpt-5.2"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-5.4"]
+model = "openai/gpt-5.4"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-5.4-mini"]
+model = "openai/gpt-5.4-mini"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-5.4-nano"]
+model = "openai/gpt-5.4-nano"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-5.5"]
+model = "openai/gpt-5.5"
+pin = "pinned"
+quant = "fp16"
+
 ["gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
@@ -308,6 +383,11 @@ quant = "fp16"
 
 ["gpt-6-astra"]
 model = "openai/gpt-6-astra"
+pin = "pinned"
+quant = "fp16"
+
+["gpt-6-luna"]
+model = "openai/gpt-6-luna"
 pin = "pinned"
 quant = "fp16"
 
@@ -381,6 +461,31 @@ model = "x-ai/grok-4.7"
 pin = "pinned"
 quant = "fp16"
 
+["hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+quant = "fp16"
+
+["kimi-k2.5"]
+model = "moonshotai/kimi-k2.5"
+pin = "pinned"
+quant = "fp16"
+
+["kimi-k2.6"]
+model = "moonshotai/kimi-k2.6"
+pin = "pinned"
+quant = "fp16"
+
+["kimi-k2.7-code"]
+model = "moonshotai/kimi-k2.7-code"
+pin = "pinned"
+quant = "fp16"
+
+["kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+quant = "fp16"
+
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -393,6 +498,11 @@ quant = "fp16"
 
 ["kling-v4-flash"]
 model = "kwaivgi/kling-v4.0-flash"
+pin = "pinned"
+quant = "fp16"
+
+["minimax-m2.5"]
+model = "minimax/minimax-m2.5"
 pin = "pinned"
 quant = "fp16"
 
@@ -418,6 +528,26 @@ quant = "fp16"
 
 ["nano-banana-pro"]
 model = "google/gemini-3-pro-image-preview"
+pin = "pinned"
+quant = "fp16"
+
+["o3-mini"]
+model = "openai/o3-mini"
+pin = "pinned"
+quant = "fp16"
+
+["qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+quant = "fp16"
+
+["qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
+quant = "fp16"
+
+["qwen4-max"]
+model = "qwen/qwen4-max"
 pin = "pinned"
 quant = "fp16"
 
