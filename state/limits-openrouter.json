@@ -399,7 +399,8 @@
   "kimi-k2.6": {"context":262144},
   "kimi-k2.7-code": {"context":262144},
   "kimi-k3": {"context":1048576},
-  "kimi-k3.1-pro": {"context":1048576}
+  "kimi-k3.1-pro": {"context":1048576},
+  "kimi-k3.2-flash": {"context":1048576}
  },
  "api.nex-agi.cn": {
   "deepseek-v4-1-flash-261214": {"context":1048576,"max_output":393216},
@@ -980,7 +981,6 @@
   "lyria-4": {"context":1048576,"max_output":65536}
  },
  "inference.anyscale.com": {
-  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":1048576},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":1048576}
  },
  "inference.baseten.co": {
@@ -1075,14 +1075,13 @@
   "GLM-5.2": {"context":1048576,"max_output":1048576},
   "GLM-5.3": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash": {"context":1048576,"max_output":943718},
-  "GLM-5.4": {"context":1048576,"max_output":262144},
+  "GLM-5.4": {"context":450000,"max_output":262144},
   "Kimi-K3": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro": {"context":1048576,"max_output":943718},
   "Qwen3.8-27B": {"context":262144,"max_output":262144},
   "Qwen4-35B-A3B": {"context":262144,"max_output":131072}
  },
  "serve.ornn.com": {
-  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":262144},
   "moonshotai/kimi-k3.1-pro": {"context":1048576}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
@@ -1253,7 +1252,7 @@
   "GLM-5.2-US": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash-US": {"context":1048576,"max_output":943718},
   "GLM-5.3-US": {"context":1048576,"max_output":1048576},
-  "GLM-5.4-US": {"context":1048576,"max_output":262144},
+  "GLM-5.4-US": {"context":450000,"max_output":262144},
   "Kimi-K3-US": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro-US": {"context":1048576,"max_output":943718}
  },

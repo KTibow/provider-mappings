@@ -19,6 +19,10 @@ model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 quant = "mxfp4"
 
+["kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 # ---------------------------------------------------------------------------
 # Rows below need a person to check them, so they are commented out.
 # Once verified, copy the row (uncommented) into manual.toml.

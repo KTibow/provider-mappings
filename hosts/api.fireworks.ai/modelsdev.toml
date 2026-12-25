@@ -34,6 +34,10 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["accounts/fireworks/models/hy4p1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["accounts/fireworks/models/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"

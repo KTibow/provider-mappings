@@ -278,10 +278,6 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
-["thinkingmachines/Inkling-Small"]
-model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
 ["zai-org/GLM-4.6"]
 model = "z-ai/glm-4.6"
 pin = "pinned"

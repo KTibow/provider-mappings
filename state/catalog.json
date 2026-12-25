@@ -2162,9 +2162,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20260910",
   "price": {
-   "cache_read": 0.002,
-   "input": 0.13,
-   "output": 0.59
+   "cache_read": 0.018,
+   "input": 0.05,
+   "output": 0.24
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -2174,16 +2174,16 @@
    "image",
    "text"
   ],
-  "max_output": 393216,
+  "max_output": 943718,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.0029,
-   "input": 0.098,
-   "output": 0.294
+   "cache_read": 0.0111,
+   "input": 0.04,
+   "output": 0.3
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {
@@ -2193,16 +2193,16 @@
    "image",
    "text"
   ],
-  "max_output": 262144,
+  "max_output": 943718,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.006,
-   "input": 0.013,
-   "output": 0.21
+   "cache_read": 0.018,
+   "input": 0.02,
+   "output": 0.1
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3443,9 +3443,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.0375,
-   "input": 0.075,
-   "output": 0.225
+   "cache_read": 0.028125,
+   "input": 0.05625,
+   "output": 0.16875
   }
  },
  "google/gemma-4-31b-it": {
@@ -4719,7 +4719,7 @@
    "text",
    "video"
   ],
-  "max_output": 943718,
+  "max_output": 262144,
   "name": "Meta: Muse Spark Open",
   "output": [
    "text"
@@ -5174,9 +5174,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -6160,6 +6160,25 @@
    "cache_read": 0.15,
    "input": 0.3,
    "output": 8
+  }
+ },
+ "moonshotai/kimi-k3.2-flash": {
+  "context": 1048576,
+  "input": [
+   "image",
+   "text",
+   "video"
+  ],
+  "max_output": 943718,
+  "name": "MoonshotAI: Kimi K3.2 Flash",
+  "output": [
+   "text"
+  ],
+  "permaslug": "moonshotai/kimi-k3.2-flash-20261221",
+  "price": {
+   "cache_read": 0.006,
+   "input": 0.3,
+   "output": 1.2
   }
  },
  "morph/morph-v3-fast": {

@@ -15,14 +15,17 @@ quant = "fp4"
 ["deepseek-ai/DeepSeek-V4.1-Flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
+quant = "fp8"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
+quant = "fp8"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+quant = "fp8"
 
 ["moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
@@ -48,20 +51,11 @@ quant = "fp4"
 # Rows below need a person to check them, so they are commented out.
 # Once verified, copy the row (uncommented) into manual.toml.
 
-# needs review: native id has "prime", which deepseek/deepseek-v4.1-flash-1017 lacks: a tier or variant, not the model itself
-# ["deepseek-ai/DeepSeek-V4.1-Flash-1017-prime"]
-# model = "deepseek/deepseek-v4.1-flash-1017"
-# pin = "pinned"
-
 # needs review: native id has "prime", which deepseek/deepseek-v4.1-flash-1214 lacks: a tier or variant, not the model itself
 # ["deepseek-ai/DeepSeek-V4.1-Flash-1214-prime"]
 # model = "deepseek/deepseek-v4.1-flash-1214"
 # pin = "pinned"
-
-# needs review: native id has "prime", which deepseek/deepseek-v4.1-flash lacks: a tier or variant, not the model itself
-# ["deepseek-ai/DeepSeek-V4.1-Flash-prime"]
-# model = "deepseek/deepseek-v4.1-flash"
-# pin = "pinned"
+# quant = "fp8"
 
 # needs review: native id has "prime", which moonshotai/kimi-k3.1-pro lacks: a tier or variant, not the model itself
 # ["moonshotai/kimi-k3.1-pro-prime"]

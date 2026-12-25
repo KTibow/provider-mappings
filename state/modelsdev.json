@@ -336,6 +336,9 @@
       "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
       "accounts/fireworks/routers/qwen4-max-spot"
     ],
+    "api.fortytwo.network": [
+      "fortytwo/laser-blue"
+    ],
     "api.greenpt.ai": [
       "glm-5.2-caveman-lite",
       "glm-5.2-caveman-ultra",
@@ -703,7 +706,8 @@
       "grok-4-1-fast-non-reasoning"
     ],
     "ark.ap-southeast.bytepluses.com": [
-      "deepseek-v4-1-flash-economy-261017"
+      "deepseek-v4-1-flash-economy-261017",
+      "deepseek-v4-1-flash-economy-261214"
     ],
     "ark.cn-beijing.volces.com": [
       "deepseek-v4-1-flash-economy-261017",
@@ -713,7 +717,9 @@
     "dashscope-intl.aliyuncs.com": [
       "glm-5.2-fast-preview",
       "kimi-k3.1-pro-prime",
+      "mindlab/macaron-v1.1-venti-max",
       "mindlab/macaron-v1.1-venti-pro",
+      "mindlab/macaron-v1.1-venti-ultra",
       "qwen-flash",
       "qwen-flash-character",
       "qwen-max",
@@ -779,6 +785,7 @@
       "infer/gemini-4-hydrogen:low-cost",
       "infer/gemini-4-neon:low-cost",
       "infer/gpt-5.5:low-cost",
+      "infer/gpt-5.6-luna:low-cost",
       "infer/gpt-5.6-sol:low-cost",
       "infer/gpt-5.6-terra:low-cost",
       "infer/gpt-6-astra:low-cost",
@@ -943,6 +950,7 @@
       "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
       "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
       "hyperresearch/ousia-1",
+      "inclusionai/ling-3.3-flash",
       "inflatebot/MN-12B-Mag-Mell-R1",
       "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
       "lyber/cyberseek-1214",

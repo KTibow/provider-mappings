@@ -10,6 +10,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["deepseek-v4-1-flash-261214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["deepseek-v4-flash-260425"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -36,6 +40,10 @@ pin = "pinned"
 
 ["glm-5-3-flash-260828"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["glm-5-4-261123"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["seed-2-0-code-preview-260328"]

@@ -1608,6 +1608,14 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["local/groq/minimax-m2.7"]
+model = "minimax/minimax-m2.7"
+pin = "pinned"
+
+["local/groq/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
 ["local/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"

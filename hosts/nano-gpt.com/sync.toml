@@ -19,10 +19,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["TEE/deepseek-v4.1-flash-1214-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
 ["TEE/deepseek-v4.1-flash-1214:thinking"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
@@ -825,6 +821,10 @@ pin = "pinned"
 
 ["moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["moonshotai/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
 ["moonshotai/kimi-latest"]

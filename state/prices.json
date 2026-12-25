@@ -1418,11 +1418,11 @@
  },
  "deepseek/deepseek-v4.1-flash": {
   "cheapest": {
-   "cache_read": 0.00315826,
-   "host": "api.ezkielyna.store",
-   "id": "deepseek-v4.1-flash",
-   "input": 0.0233945,
-   "output": 0.20888
+   "cache_read": 0.01,
+   "host": "api.trustedrouter.com",
+   "id": "deepseek/deepseek-v4.1-flash",
+   "input": 0.01055,
+   "output": 0.2532
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -1446,8 +1446,8 @@
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
    "cache_read": 0.018,
-   "host": "router.huggingface.co",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "host": "openrouter.ai",
+   "id": "deepseek/deepseek-v4.1-flash-1214",
    "input": 0.02,
    "output": 0.1
   },
@@ -1903,12 +1903,11 @@
  },
  "google/gemini-3.8-flash": {
   "cheapest": {
-   "cache_read": 0.0375,
-   "cache_write": 0.46875,
-   "host": "aigrow.gg",
+   "cache_read": 0.0162917,
+   "host": "api.ezkielyna.store",
    "id": "gemini-3.8-flash",
-   "input": 0.375,
-   "output": 1.875
+   "input": 0.162917,
+   "output": 0.814584
   },
   "official": {
    "cache_read": 0.15,
@@ -3517,8 +3516,7 @@
  "moonshotai/kimi-k3.2-flash": {
   "cheapest": {
    "cache_read": 0.006,
-   "cache_write": 0.3,
-   "host": "opencode.ai",
+   "host": "api.moonshot.ai",
    "id": "kimi-k3.2-flash",
    "input": 0.3,
    "output": 1.2
@@ -5290,6 +5288,7 @@
  },
  "qwen/qwen3.5-plus-20260420": {
   "cheapest": {
+   "cache_read": 0.03,
    "cache_write": 0.375,
    "host": "ai-gateway.kilo.ai",
    "id": "qwen/qwen3.5-plus-20260420",
@@ -5440,11 +5439,11 @@
  },
  "qwen/qwen3.8-flash": {
   "cheapest": {
-   "cache_read": 0.0181,
-   "host": "ai.zenifra.com",
-   "id": "zenifra/qwen3.8-flash",
-   "input": 0.1088,
-   "output": 0.3627
+   "cache_read": 0.00792,
+   "host": "api.ezkielyna.store",
+   "id": "qwen3.8-flash",
+   "input": 0.0396,
+   "output": 0.13365
   },
   "official": {
    "cache_read": 0.014,

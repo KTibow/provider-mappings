@@ -83,10 +83,6 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
-["c4ai-command-r-08-2024"]
-model = "cohere/command-r-08-2024"
-pin = "pinned"
-
 ["c4ai-command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -874,14 +870,6 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
-["inkling-small"]
-model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
-["inkling-small:thinking"]
-model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
 ["inkling:thinking"]
 model = "thinkingmachines/inkling"
 pin = "pinned"
@@ -952,10 +940,6 @@ pin = "pinned"
 
 ["lfm3-1.7b"]
 model = "liquid/lfm-3-1.7b"
-pin = "pinned"
-
-["ling-3.0-flash-sante"]
-model = "inclusionai/ling-3.0-flash-sante"
 pin = "pinned"
 
 ["ling-3.0-flash-vl"]

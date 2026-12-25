@@ -879,11 +879,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.006,
-   "host": "serve.ornn.com",
+   "cache_read": 0.001,
+   "host": "api-global.modular.com",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.013,
-   "output": 0.21
+   "input": 0.035,
+   "output": 0.22
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -1841,11 +1841,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0098,
-   "host": "api.venice.ai",
-   "id": "minimax-m3-1-flash",
-   "input": 0.0975,
-   "output": 0.39
+   "cache_read": 0.0075,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3.1-Flash",
+   "input": 0.075,
+   "output": 0.3
   }
  ],
  "minimax/minimax-m4": [
@@ -2055,11 +2055,20 @@
  ],
  "moonshotai/kimi-k3.1-pro": [
   {
-   "cache_read": 0.0793,
+   "cache_read": 0.082,
    "host": "serve.ornn.com",
    "id": "moonshotai/kimi-k3.1-pro",
-   "input": 0.91,
-   "output": 4.925
+   "input": 0.92,
+   "output": 5
+  }
+ ],
+ "moonshotai/kimi-k3.2-flash": [
+  {
+   "cache_read": 0.006,
+   "host": "api.moonshot.ai",
+   "id": "kimi-k3.2-flash",
+   "input": 0.3,
+   "output": 1.2
   }
  ],
  "morph/morph-v3-fast": [
@@ -3958,20 +3967,20 @@
  ],
  "z-ai/glm-5.2": [
   {
-   "cache_read": 0.105,
-   "host": "us.api.deepinfra.com",
-   "id": "zai-org/GLM-5.2",
-   "input": 0.5625,
-   "output": 1.8
+   "cache_read": 0.1032,
+   "host": "vanchin.streamlake.ai",
+   "id": "glm-5.2",
+   "input": 0.5555,
+   "output": 1.7459
   }
  ],
  "z-ai/glm-5.3": [
   {
-   "cache_read": 0.0703,
-   "host": "models.relace.ai",
-   "id": "z-ai/glm-5.3",
-   "input": 0.0698,
-   "output": 1.32
+   "cache_read": 0.03,
+   "host": "console.tenstorrent.com",
+   "id": "zai-org/GLM-5.3",
+   "input": 0.4,
+   "output": 0.8
   }
  ],
  "z-ai/glm-5.3-flash": [

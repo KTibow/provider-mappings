@@ -62,10 +62,6 @@ pin = "pinned"
 model = "motif-technologies/motif-3"
 pin = "pinned"
 
-["NousResearch/Hermes-4-405B"]
-model = "nousresearch/hermes-4-405b"
-pin = "pinned"
-
 ["PrimeIntellect/INTELLECT-4"]
 model = "prime-intellect/intellect-4"
 pin = "pinned"
@@ -362,10 +358,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
-pin = "pinned"
-
 ["nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
@@ -420,10 +412,6 @@ pin = "pinned"
 
 ["thinkingmachines/Inkling-2-Small"]
 model = "thinkingmachines/inkling-2-small"
-pin = "pinned"
-
-["thinkingmachines/Inkling-Small"]
-model = "thinkingmachines/inkling-small"
 pin = "pinned"
 
 ["tngtech/DeepSeek-TNG-R1T2-Chimera"]

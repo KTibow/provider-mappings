@@ -918,6 +918,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-highspeed"
 pin = "pinned"
 
+["moonshotai/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["nvidia/Llama-3.1-Nemotron-70B-Instruct-HF"]
 model = "nvidia/llama-3.1-nemotron-70b-instruct"
 pin = "pinned"

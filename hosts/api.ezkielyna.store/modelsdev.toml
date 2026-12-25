@@ -14,6 +14,18 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["gemini-3.8-flash"]
+model = "google/gemini-3.8-flash"
+pin = "pinned"
+
 ["gemini-4-carbon"]
 model = "google/gemini-4-carbon"
 pin = "pinned"
@@ -40,6 +52,10 @@ pin = "pinned"
 
 ["qwen3.7-plus"]
 model = "qwen/qwen3.7-plus"
+pin = "pinned"
+
+["qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
 ["qwen4-max"]

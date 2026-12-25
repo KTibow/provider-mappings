@@ -352,6 +352,14 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["seedance-2.0-fast"]
+model = "bytedance/seedance-2.0-fast"
+pin = "pinned"
+
+["seedance-2.0-mini"]
+model = "bytedance/seedance-2.0-mini"
+pin = "pinned"
+
 ["seedream-4.0"]
 model = "bytedance-seed/seedream-4.0"
 pin = "pinned"
