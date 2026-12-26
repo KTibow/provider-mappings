@@ -6854,11 +6854,11 @@
  },
  "z-ai/glm-5.4": {
   "cheapest": {
-   "cache_read": 0.0417,
-   "host": "kenari.id",
-   "id": "glm-5-4",
-   "input": 0.2778,
-   "output": 3.33
+   "cache_read": 0.18,
+   "host": "serve.ornn.com",
+   "id": "zai-org/GLM-5.4",
+   "input": 0.5,
+   "output": 1.9
   },
   "official": {
    "cache_read": 0.26,

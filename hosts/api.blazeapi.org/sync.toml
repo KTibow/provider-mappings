@@ -110,14 +110,20 @@ pin = "pinned"
 quant = "fp16"
 free = true
 
-["free/glm-5"]
-model = "z-ai/glm-5"
+["free/gemini-3.8-flash"]
+model = "google/gemini-3.8-flash"
 pin = "pinned"
 quant = "fp16"
 free = true
 
-["free/glm-5.1"]
-model = "z-ai/glm-5.1"
+["free/gemini-4-hydrogen"]
+model = "google/gemini-4-hydrogen"
+pin = "pinned"
+quant = "fp16"
+free = true
+
+["free/gemini-helium"]
+model = "google/gemini-helium"
 pin = "pinned"
 quant = "fp16"
 free = true
@@ -140,6 +146,24 @@ pin = "pinned"
 quant = "fp16"
 free = true
 
+["free/gpt-6.2-astra"]
+model = "openai/gpt-6.2-astra"
+pin = "pinned"
+quant = "fp16"
+free = true
+
+["free/gpt-6.2-sol"]
+model = "openai/gpt-6.2-sol"
+pin = "pinned"
+quant = "fp16"
+free = true
+
+["free/gpt-image-1.5"]
+model = "openai/gpt-image-1.5"
+pin = "pinned"
+quant = "fp16"
+free = true
+
 ["free/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
@@ -151,20 +175,14 @@ model = "openai/gpt-oss-20b"
 pin = "pinned"
 free = true
 
-["free/kimi-k2.5"]
-model = "moonshotai/kimi-k2.5"
+["free/grok-4.6"]
+model = "x-ai/grok-4.6"
 pin = "pinned"
 quant = "fp16"
 free = true
 
-["free/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-quant = "fp16"
-free = true
-
-["free/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
+["free/grok-4.7"]
+model = "x-ai/grok-4.7"
 pin = "pinned"
 quant = "fp16"
 free = true
@@ -180,32 +198,8 @@ model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 free = true
 
-["free/minimax-m2.1"]
-model = "minimax/minimax-m2.1"
-pin = "pinned"
-quant = "fp16"
-free = true
-
-["free/minimax-m2.5"]
-model = "minimax/minimax-m2.5"
-pin = "pinned"
-quant = "fp16"
-free = true
-
-["free/minimax-m2.7"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-quant = "fp16"
-free = true
-
 ["free/minimax-m3"]
 model = "minimax/minimax-m3"
-pin = "pinned"
-quant = "fp16"
-free = true
-
-["free/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 quant = "fp16"
 free = true
@@ -216,32 +210,14 @@ pin = "pinned"
 quant = "fp16"
 free = true
 
+["free/nano-banana-3"]
+model = "google/gemini-nano-banana-3"
+pin = "pinned"
+quant = "fp16"
+free = true
+
 ["free/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-quant = "fp16"
-free = true
-
-["free/qwen3.8-flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-quant = "fp16"
-free = true
-
-["free/qwen3.8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
-quant = "fp16"
-free = true
-
-["free/qwen4-35b-a3b"]
-model = "qwen/qwen4-35b-a3b"
-pin = "pinned"
-quant = "fp16"
-free = true
-
-["free/qwen4-max"]
-model = "qwen/qwen4-max"
 pin = "pinned"
 quant = "fp16"
 free = true

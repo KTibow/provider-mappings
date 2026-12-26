@@ -15,10 +15,6 @@ pin = "pinned"
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
 
-["Qwen/Qwen3-Embedding-8B"]
-model = "qwen/qwen3-embedding-8b"
-pin = "pinned"
-
 ["Qwen/Qwen3.5-9B"]
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
@@ -81,10 +77,6 @@ pin = "pinned"
 
 ["meta-models/Muse-Glimmer-30B"]
 model = "meta/muse-glimmer-30b"
-pin = "pinned"
-
-["moonshotai/Kimi-K3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["openai/gpt-oss-120b"]

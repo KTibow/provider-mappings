@@ -178,6 +178,9 @@
   "rerank-v5.0-fast": {"context":32768},
   "rerank-v5.0-pro": {"context":32768}
  },
+ "api.confidential.ai": {
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":65536}
+ },
  "api.darkbloom.dev": {
   "EigenLabs/Qwen3.8-27B-4bit-mtp": {"context":262144,"max_output":131072},
   "EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit": {"context":262144,"max_output":65536},
@@ -1082,7 +1085,8 @@
   "Qwen4-35B-A3B": {"context":262144,"max_output":131072}
  },
  "serve.ornn.com": {
-  "moonshotai/kimi-k3.1-pro": {"context":1048576}
+  "moonshotai/kimi-k3.1-pro": {"context":1048576},
+  "zai-org/GLM-5.4": {"context":1048576}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
   "hy-image-v3.5-preview": {"context":100000},
@@ -1099,7 +1103,6 @@
   "meta-models/Muse-Spark-Open-816B-A42B": {"context":1048576},
   "moonshotai/Kimi-K3": {"context":1048576},
   "nvidia/NVIDIA-Nemotron-3.5-Super-VL": {"context":262144},
-  "reflection/Beam-1.0-501B-A23B": {"context":1048576},
   "zai-org/GLM-5.3": {"context":1048575},
   "zai-org/GLM-5.3-Flash": {"context":1048575}
  },

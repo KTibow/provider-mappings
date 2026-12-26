@@ -741,6 +741,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["auto/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["auto/kimi-pro-latest"]
 model = "~moonshotai/kimi-pro-latest"
 pin = "floating"
@@ -1614,6 +1618,14 @@ pin = "pinned"
 
 ["local/groq/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["local/groq/openai/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["local/groq/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["local/kimi-k3.1-pro"]
@@ -2999,6 +3011,10 @@ pin = "pinned"
 
 ["surplus/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
+["surplus/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
 ["surplus/minimax-m4"]

@@ -112,6 +112,7 @@
       "cb/kimi-k3.2-flash": "kimi-k3.2-flash",
       "cb/minimax-m3": "minimax-m3",
       "cb/minimax-m3.1-flash": "minimax-m3.1-flash",
+      "cb/qwen4-max": "qwen4-max",
       "cbcn/deepseek-v4-flash": "deepseek-v4-flash",
       "cbcn/deepseek-v4-pro": "deepseek-v4-pro",
       "cbcn/deepseek-v4.1-flash": "deepseek-v4.1-flash",
@@ -137,6 +138,8 @@
       "cbcn/qwen4-max": "qwen4-max",
       "cbcn/step-5": "step-5",
       "cbcn/step-5-preview": "step-5-preview",
+      "cc/claude-fable-5": "claude-fable-5",
+      "cc/claude-fable-5-1": "claude-fable-5.1",
       "cc/claude-fable-5-2": "claude-fable-5.2",
       "cc/claude-haiku-4-5": "claude-haiku-4.5",
       "cc/claude-haiku-5-5": "claude-haiku-5.5",
@@ -162,8 +165,13 @@
       "cmc/zai-org/GLM-5.2": "glm-5.2",
       "cmc/zai-org/GLM-5.3": "glm-5.3",
       "cx/gpt-5.6-luna": "gpt-5.6-luna",
+      "cx/gpt-5.6-sol": "gpt-5.6-sol",
       "cx/gpt-5.6-terra": "gpt-5.6-terra",
+      "cx/gpt-6-astra": "gpt-6-astra",
       "cx/gpt-6-luna": "gpt-6-luna",
+      "cx/gpt-6-sol": "gpt-6-sol",
+      "cx/gpt-6.1-sol": "gpt-6.1-sol",
+      "cx/gpt-6.1-terra": "gpt-6.1-terra",
       "cx/gpt-6.2-astra": "gpt-6.2-astra",
       "cx/gpt-6.2-sol": "gpt-6.2-sol",
       "cx/gpt-6.3-astra": "gpt-6.3-astra",
@@ -194,7 +202,6 @@
       "mai/muse-spark-1.1": "muse-spark-1.1",
       "mai/muse-spark-1.2": "muse-spark-1.2",
       "mai/muse-spark-1.3": "muse-spark-1.3",
-      "mai/muse-spark-1.3-contributor": "muse-spark-1.3-contributor",
       "mai/muse-video-2.0": "muse-video-2.0",
       "mai/muse-wonder-1.0": "muse-wonder-1.0",
       "mimotp/mimo-v2.6-flash": "mimo-v2.6-flash",
@@ -351,8 +358,8 @@
       "deepseek-ai/DeepSeek-R1-0528",
       "deepseek-ai/DeepSeek-V3-0324",
       "deepseek-ai/DeepSeek-V3.2",
-      "inclusionAI/Ling-3.2-air",
       "stepfun-ai/Step-5-Preview",
+      "tencent/Hy4-flash",
       "tngtech/DeepSeek-TNG-R1T2-Chimera",
       "zai-org/GLM-5.2"
     ],
@@ -1246,6 +1253,7 @@
     "api.unorouter.com": [
       "deepseek-v4-flash:free",
       "gemma-4-31b-it:free",
+      "glm-4.5-flash:free",
       "minimax-m2.7",
       "nemotron-3-ultra-550b-a55b:free",
       "step-3.7-flash:free"
@@ -1313,7 +1321,6 @@
       "qwen/qwen3.5-397b-a17b"
     ],
     "nano-gpt.com": [
-      "TEE/deepseek-v4.1-flash-1214-uncensored",
       "TEE/kimi-k3",
       "TEE/qwen3.8-27b-uncensored-fp8"
     ],
@@ -1435,7 +1442,8 @@
       "CohereLabs/c4ai-command-r-08-2024",
       "Qwen/Qwen3-30B-A3B-Instruct-2507",
       "Qwen/Qwen3-Embedding-4B",
-      "Qwen/Qwen3-Embedding-8B"
+      "Qwen/Qwen3-Embedding-8B",
+      "XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
     ],
     "router.requesty.ai": [
       "claude-fable-5",
@@ -3151,7 +3159,6 @@
       "free/z-glm-5.2",
       "free/z-glm-5.3",
       "free/z-glm-5.3-flash",
-      "free/z-glm-5.3-flashx",
       "free/z-glm-5.4",
       "grok-video-1.5",
       "muse-video",
@@ -3897,11 +3904,13 @@
     "api.featherless.ai": [
       "Blackfrost-Research/Muse-Glimmer-1.5-30B-DERISKED",
       "DavidAU/Muse-Glimmer-1.5-30B-Dystopia-2-UNCENSORED-Turbo-Brilliance-V2.0-200x",
+      "Eas00000n/RepressedMouse",
       "HauhauCS/Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-BF16",
       "LumineResearch/Lumine2",
       "OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED",
       "OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
       "Qwen/Qwen3-0.6B",
+      "Qwen/Qwen3-4B-Instruct-2507",
       "Qwen/Qwen3-8B",
       "Qwen/Qwen3.5-4B",
       "ResembleAI/chatterbox",
@@ -6771,6 +6780,7 @@
       "phala/qwen4-35b-a3b-uncensored",
       "pocketdoc/dans-personalityengine-v1.3.0-24b",
       "poolside/laguna-s-2.1",
+      "poolside/laguna-xs-2.1",
       "prism-ml/ternary-bonsai-27b",
       "qwen/qwen-agentworld-35b-a3b",
       "qwen/qwen-flash",
@@ -7191,8 +7201,6 @@
       "gemma-4-26b-a4b-it-meromero:free",
       "gemma-4-26b-a4b-it-moonlight:free",
       "gemma-4-26b:free",
-      "glm-4.1v-thinking-flash:free",
-      "glm-4.5-flash:free",
       "glm-4.7-thinking",
       "gpt-6:free",
       "gpt-image-2.5",
@@ -7246,7 +7254,6 @@
       "qwen-sea-lion-v5-27b:free",
       "qwen-sea-lion-v5-397b-a17b-plus-nvfp4:free",
       "qwen2.5-coder-32b:free",
-      "qwen2.5-vl-7b-instruct-awq:free",
       "rev-animated:free",
       "riva-translate-4b-instruct-v2:free",
       "sea-lion-e5-embedding-600m:free",
@@ -10156,6 +10163,7 @@
       "websearch"
     ],
     "inference.trymorse.ai": [
+      "inclusionai/ling-3.3-flash",
       "prism-ml/ternary-bonsai-2.5-27b-uncensored",
       "qwen/qwen-2.5-7b-instruct",
       "qwen/qwen4-35b-a3b-uncensored"

@@ -30,10 +30,6 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
-["reflection/Beam-1.0-501B-A23B"]
-model = "reflection/beam-1.0-501b-a23b"
-pin = "pinned"
-
 ["zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"

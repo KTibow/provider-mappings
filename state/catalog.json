@@ -3463,9 +3463,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.034,
-   "input": 0.069,
-   "output": 0.115
+   "cache_read": 0.044,
+   "input": 0.089,
+   "output": 0.148
   }
  },
  "google/lyria-3-clip-preview": {
@@ -9324,16 +9324,16 @@
    "text",
    "video"
   ],
-  "max_output": 81920,
+  "max_output": 235929,
   "name": "Qwen: Qwen3.5 397B A17B",
   "output": [
    "text"
   ],
   "permaslug": "qwen/qwen3.5-397b-a17b-20260216",
   "price": {
-   "cache_read": 0.22,
-   "input": 0.45,
-   "output": 3
+   "cache_read": 0.3,
+   "input": 0.5,
+   "output": 3.6
   }
  },
  "qwen/qwen3.5-9b": {

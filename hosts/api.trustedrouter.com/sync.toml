@@ -1659,10 +1659,6 @@ pin = "pinned"
 model = "sao10k/l3-lunaris-8b"
 pin = "pinned"
 
-["scaledown/extract"]
-model = "scaledown/extract"
-pin = "pinned"
-
 ["scaledown/summarize"]
 model = "scaledown/summarize"
 pin = "pinned"

@@ -267,6 +267,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-highspeed"
 pin = "pinned"
 
+["kimi-k3-2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["kimi-k3-fast-api"]
 model = "moonshotai/kimi-k3-fast"
 pin = "pinned"

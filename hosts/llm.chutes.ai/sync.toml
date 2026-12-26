@@ -62,10 +62,20 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
+["moonshotai/Kimi-K3.1-Pro-TEE"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+quant = "mxfp4"
+
 ["orcarouter/Qwen3.8-27B-Uncensored-TEE"]
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 quant = "fp8"
+
+["tencent/Hy4.1-Flash-TEE"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+quant = "int4"
 
 ["zai-org/GLM-5.2-TEE"]
 model = "z-ai/glm-5.2"

@@ -651,10 +651,6 @@ pin = "pinned"
 model = "openai/gpt-4o-mini"
 pin = "pinned"
 
-["gpt-5-mini"]
-model = "openai/gpt-5-mini"
-pin = "pinned"
-
 ["gpt-5.1"]
 model = "openai/gpt-5.1"
 pin = "pinned"
@@ -914,6 +910,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
+["kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["kimi-latest"]
 model = "~moonshotai/kimi-latest"
 pin = "floating"
@@ -1044,10 +1044,6 @@ pin = "pinned"
 
 ["mimo-v2.6-flash-abliterated"]
 model = "xiaomi/mimo-v2.6-flash-uncensored"
-pin = "pinned"
-
-["mimo-v2.6-flash-mopd"]
-model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["mimo-v2.6-flash-rl"]
