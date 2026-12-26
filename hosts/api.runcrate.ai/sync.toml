@@ -268,6 +268,10 @@ pin = "pinned"
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
 
+["mistralai/mistral-small-4"]
+model = "mistralai/mistral-small-2603"
+pin = "pinned"
+
 ["moonshotai/Kimi-K2.6"]
 model = "moonshotai/kimi-k2.6"
 pin = "pinned"

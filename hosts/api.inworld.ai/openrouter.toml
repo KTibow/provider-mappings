@@ -46,10 +46,6 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["inworld/models/inkling-2-mini"]
-model = "thinkingmachines/inkling-2-mini"
-pin = "pinned"
-
 ["inworld/models/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"

@@ -249,12 +249,6 @@
   "fal.run": "image,text>image",
   "routellm.abacus.ai": "text>image"
  },
- "inception/mercury-2": {
-  "api.inceptionlabs.ai": "text>text"
- },
- "inception/mercury-2.5": {
-  "api.inceptionlabs.ai": "text>text"
- },
  "inception/mercury-3": {
   "ai-gateway.vercel.sh": "text>text",
   "api.aile.sh": "text>text",

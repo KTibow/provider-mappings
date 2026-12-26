@@ -159,14 +159,6 @@ pin = "pinned"
 model = "elorian/glimpse"
 pin = "pinned"
 
-["evren/gemma-4-31b"]
-model = "google/gemma-4-31b-it"
-pin = "pinned"
-
-["evren/glm-5.3-fp8"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
 ["evren/qwen3.8-flash-next"]
 model = "qwen/qwen3.8-flash-next"
 pin = "pinned"
@@ -910,6 +902,10 @@ pin = "pinned"
 
 ["tencent/hy4-preview"]
 model = "tencent/hy4-preview"
+pin = "pinned"
+
+["tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
 pin = "pinned"
 
 ["thinkingmachines/inkling"]

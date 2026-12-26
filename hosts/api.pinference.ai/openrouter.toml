@@ -53,6 +53,11 @@ model = "moondream/parakeet-ultra"
 pin = "pinned"
 quant = "bf16"
 
+["nvidia/nemotron-3.5-decision-8b"]
+model = "nvidia/nemotron-3.5-decision-8b"
+pin = "pinned"
+quant = "bf16"
+
 ["nvidia/nemotron-3.5-transcribe-30b-a4b"]
 model = "nvidia/nemotron-3.5-transcribe"
 pin = "pinned"

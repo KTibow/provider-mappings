@@ -75,6 +75,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
+["TEE/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
 ["TEE/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"

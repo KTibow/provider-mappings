@@ -1668,6 +1668,10 @@ pin = "pinned"
 model = "z-ai/glm-5.2"
 pin = "pinned"
 
+["local/groq/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
 ["local/groq/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"

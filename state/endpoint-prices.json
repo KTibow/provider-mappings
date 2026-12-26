@@ -879,10 +879,10 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.006,
-   "host": "serve.ornn.com",
+   "cache_read": 0.001,
+   "host": "api-global.modular.com",
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.02,
+   "input": 0.035,
    "output": 0.22
   }
  ],
@@ -2017,6 +2017,14 @@
    "output": 0
   }
  ],
+ "moondream/parakeet-ultra": [
+  {
+   "host": "api.pinference.ai",
+   "id": "moondream/parakeet-ultra",
+   "input": 16.6667,
+   "output": 0
+  }
+ ],
  "moonshotai/kimi-k2.5": [
   {
    "cache_read": 0.15,
@@ -2157,6 +2165,12 @@
   }
  ],
  "nvidia/nemotron-3.5-decision-8b": [
+  {
+   "host": "api.pinference.ai",
+   "id": "nvidia/nemotron-3.5-decision-8b",
+   "input": 0.042,
+   "output": 0
+  },
   {
    "host": "us.api.deepinfra.com",
    "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
@@ -3976,11 +3990,11 @@
  ],
  "z-ai/glm-5.3": [
   {
-   "cache_read": 0.03,
-   "host": "console.tenstorrent.com",
-   "id": "zai-org/GLM-5.3",
-   "input": 0.4,
-   "output": 0.8
+   "cache_read": 0.1976,
+   "host": "pass.wafer.ai",
+   "id": "GLM-5.3",
+   "input": 0.1987,
+   "output": 1.554
   }
  ],
  "z-ai/glm-5.3-flash": [

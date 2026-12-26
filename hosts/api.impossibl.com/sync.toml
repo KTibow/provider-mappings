@@ -663,6 +663,10 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["thinkingmachines/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
