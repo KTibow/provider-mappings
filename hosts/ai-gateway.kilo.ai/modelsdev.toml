@@ -651,6 +651,10 @@ pin = "pinned"
 model = "mistralai/mistral-nemo"
 pin = "pinned"
 
+["mistralai/mistral-nemo:tee"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
 ["mistralai/mistral-small-24b-instruct-2501"]
 model = "mistralai/mistral-small-24b-instruct-2501"
 pin = "pinned"
@@ -1107,6 +1111,10 @@ pin = "pinned"
 model = "qwen/qwen3-30b-a3b-instruct-2507"
 pin = "pinned"
 
+["qwen/qwen3-30b-a3b-instruct-2507:tee"]
+model = "qwen/qwen3-30b-a3b-instruct-2507"
+pin = "pinned"
+
 ["qwen/qwen3-32b"]
 model = "qwen/qwen3-32b"
 pin = "pinned"
@@ -1127,6 +1135,10 @@ pin = "pinned"
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
 
+["qwen/qwen3-coder-next:tee"]
+model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
 ["qwen/qwen3-next-80b-a3b-instruct"]
 model = "qwen/qwen3-next-80b-a3b-instruct"
 pin = "pinned"
@@ -1136,6 +1148,10 @@ model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"
 
 ["qwen/qwen3-vl-30b-a3b-instruct"]
+model = "qwen/qwen3-vl-30b-a3b-instruct"
+pin = "pinned"
+
+["qwen/qwen3-vl-30b-a3b-instruct:tee"]
 model = "qwen/qwen3-vl-30b-a3b-instruct"
 pin = "pinned"
 

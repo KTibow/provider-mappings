@@ -467,6 +467,11 @@ model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 quant = "fp16"
 
+["kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+quant = "fp16"
+
 ["kling-v4"]
 model = "kwaivgi/kling-v4.0"
 pin = "pinned"

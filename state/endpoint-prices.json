@@ -2063,11 +2063,11 @@
  ],
  "moonshotai/kimi-k3.1-pro": [
   {
-   "cache_read": 0.081,
-   "host": "us.api.morphllm.com",
-   "id": "morph-kimik31",
-   "input": 0.65,
-   "output": 4.234
+   "cache_read": 0.059,
+   "host": "serve.ornn.com",
+   "id": "moonshotai/kimi-k3.1-pro",
+   "input": 0.66,
+   "output": 4.01
   }
  ],
  "moonshotai/kimi-k3.2-flash": [

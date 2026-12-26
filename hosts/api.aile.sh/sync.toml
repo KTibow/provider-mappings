@@ -1744,8 +1744,20 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
+["local/minimax-m3"]
+model = "minimax/minimax-m3"
+pin = "pinned"
+
 ["local/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["local/minimax/claude-opus-4-5"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
+["local/minimax/claude-opus-4.5"]
+model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
 ["local/muse-glimmer-1.5"]

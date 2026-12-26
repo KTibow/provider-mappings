@@ -950,7 +950,6 @@
       "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
       "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
       "hyperresearch/ousia-1",
-      "inclusionai/ling-3.3-flash",
       "inflatebot/MN-12B-Mag-Mell-R1",
       "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
       "lyber/cyberseek-1214",
@@ -976,6 +975,7 @@
       "nanogpt/coding-router:medium",
       "nodecode/cyber-v1",
       "nothingiisreal/L3.1-70B-Celeste-V0.1-BF16",
+      "obliteratus/glm-5.4-obliterated",
       "openai/gpt-astra-latest",
       "openai/gpt-chat-latest",
       "openai/gpt-latest",
@@ -1023,6 +1023,7 @@
       "z-ai/glm-5.3-flash-apex-abliterated",
       "z-ai/glm-5.3-flash-cybersecurity",
       "z-ai/glm-5.4-abliterated",
+      "z-ai/glm-5.4-uncensored:free",
       "z-ai/glm-latest"
     ],
     "oai.endpoints.kepler.ai.cloud.ovh.net": [

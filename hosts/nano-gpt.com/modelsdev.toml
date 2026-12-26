@@ -74,6 +74,10 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
+["TEE/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["TEE/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
@@ -92,6 +96,18 @@ pin = "pinned"
 
 ["TEE/llama3-3-70b"]
 model = "meta-llama/llama-3.3-70b-instruct"
+pin = "pinned"
+
+["TEE/mistral-nemo-instruct-2407"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
+["TEE/qwen3-coder-next"]
+model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
+["TEE/qwen3-vl-30b-a3b-instruct"]
+model = "qwen/qwen3-vl-30b-a3b-instruct"
 pin = "pinned"
 
 ["TEE/qwen3.6-27b"]
@@ -530,10 +546,6 @@ pin = "pinned"
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
 
-["gemma-4-12b-it"]
-model = "google/gemma-4-12b-it"
-pin = "pinned"
-
 ["google/gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
@@ -668,6 +680,10 @@ pin = "pinned"
 
 ["inclusionai/ling-3.2-flash"]
 model = "inclusionai/ling-3.2-flash"
+pin = "pinned"
+
+["inclusionai/ling-3.3-flash"]
+model = "inclusionai/ling-3.3-flash"
 pin = "pinned"
 
 ["inclusionai/lingsante-3.1-air-vl"]

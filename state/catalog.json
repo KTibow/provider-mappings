@@ -2181,9 +2181,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.0025,
-   "input": 0.045,
-   "output": 0.25
+   "cache_read": 0.0111,
+   "input": 0.04,
+   "output": 0.3
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {

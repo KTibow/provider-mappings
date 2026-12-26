@@ -3,11 +3,6 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
-["Qwen/Qwen3-VL-30B-A3B-Instruct-TEE"]
-model = "qwen/qwen3-vl-30b-a3b-instruct"
-pin = "pinned"
-quant = "fp4"
-
 ["Qwen/Qwen3.8-2.4T-A95B"]
 model = "qwen/qwen3.8-2.4t-a95b"
 pin = "pinned"
@@ -71,6 +66,11 @@ pin = "pinned"
 ["moonshotai/Kimi-K2.7-Code"]
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
+
+["moonshotai/Kimi-K3-TEE"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+quant = "mxfp4"
 
 ["orcarouter/Qwen3.8-27B-Uncensored-TEE"]
 model = "qwen/qwen3.8-27b-uncensored"

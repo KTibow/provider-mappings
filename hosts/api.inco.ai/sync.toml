@@ -10,7 +10,3 @@ pin = "pinned"
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
-
-["minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"

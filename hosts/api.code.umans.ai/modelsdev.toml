@@ -3,7 +3,7 @@
 # and additions in manual.toml next to it.
 
 ["umans-coder"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["umans-deepseek-v4-flash-0731"]
@@ -11,11 +11,11 @@ model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
 ["umans-deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["umans-deepseek-v4.1-flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["umans-ergo"]
@@ -23,7 +23,7 @@ model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["umans-flash"]
-model = "deepseek/deepseek-v4.1-flash-1017"
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["umans-glm-5.3"]
@@ -32,6 +32,10 @@ pin = "pinned"
 
 ["umans-glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["umans-glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["umans-kimi-k3"]

@@ -2382,6 +2382,15 @@
    "output": 0.9
   }
  },
+ "inclusionai/ling-3.3-flash": {
+  "cheapest": {
+   "cache_read": 0.06,
+   "host": "api.deepinfra.com",
+   "id": "inclusionAI/Ling-3.3-flash",
+   "input": 0.3,
+   "output": 0.9
+  }
+ },
  "inclusionai/lingsante-3.1-air-vl": {
   "cheapest": {
    "cache_read": 0.024,
@@ -5973,11 +5982,11 @@
  },
  "tencent/hy3": {
   "cheapest": {
-   "cache_read": 0.029,
-   "host": "nano-gpt.com",
-   "id": "tencent/hy3",
-   "input": 0.066,
-   "output": 0.26
+   "cache_read": 0.033,
+   "host": "api.edenai.run",
+   "id": "hy3",
+   "input": 0.13,
+   "output": 0.53
   }
  },
  "tencent/hy3-preview": {

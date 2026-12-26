@@ -523,8 +523,7 @@
   "api.eu.munito.ai": "audio,text>text",
   "api.kitani.ai": "text>text",
   "api.munito.ai": "audio,text>text",
-  "api.siliconflow.com": "image,text>text",
-  "nano-gpt.com": "text>text"
+  "api.siliconflow.com": "image,text>text"
  },
  "google/gemma-4-26b-a4b-it-uncensored": {
   "inference.phala.com": "image,text>text",
@@ -606,6 +605,10 @@
   "ai-gateway.vercel.sh": "text>text",
   "api.novita.ai": "text>text",
   "tokenharbor.ai": "text>text"
+ },
+ "inclusionai/ling-3.3-flash": {
+  "api.deepinfra.com": "image,text,video>text",
+  "nano-gpt.com": "image,text>text"
  },
  "inclusionai/ring-2.6-1t": {
   "opencode.ai": "text>text"

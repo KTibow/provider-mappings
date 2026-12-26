@@ -243,6 +243,10 @@ pin = "pinned"
 model = "tngtech/deepseek-r1t2-chimera"
 pin = "pinned"
 
+["deepseek-v3"]
+model = "deepseek/deepseek-chat"
+pin = "pinned"
+
 ["deepseek-v3-0324"]
 model = "deepseek/deepseek-chat-v3-0324"
 pin = "pinned"

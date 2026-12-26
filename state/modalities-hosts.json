@@ -78,9 +78,6 @@
   "api.llmgateway.io": "text>text",
   "api.uncensored.com": "text>text"
  },
- "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.vercel.sh": "file,image,text>text"
- },
  "anthropic/claude-opus-5-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text",
   "api.aile.sh": "file,image,text>text",
@@ -405,7 +402,6 @@
  "minimax/minimax-m2.7-highspeed": {
   "api.jiekou.ai": "text>text",
   "api.llmgateway.io": "text>text",
-  "api.uberllm.dev": "text>text",
   "go.fastrouter.ai": "text>text",
   "kenari.id": "file,text>text",
   "llmtr.com": "text>text",

@@ -201,6 +201,10 @@ pin = "pinned"
 model = "z-ai/glm-5"
 pin = "pinned"
 
+["glm-5-4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["glm-5.1"]
 model = "z-ai/glm-5.1"
 pin = "pinned"
@@ -408,6 +412,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["kimi-k3-2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["llama-3.2-3b-instruct"]
 model = "meta-llama/llama-3.2-3b-instruct"
 pin = "pinned"
@@ -436,7 +444,7 @@ pin = "pinned"
 model = "minimax/minimax-m2.7"
 pin = "pinned"
 
-["minimax-m3.1-flash"]
+["minimax-m3-1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
@@ -498,12 +506,12 @@ operation = "edit"
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
 
-["nvidia-nemotron-3-5-lightning-30b-a3b"]
-model = "nvidia/nemotron-3.5-lightning"
+["nemotron-3.5-super-vl"]
+model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
-["nvidia-nemotron-3-5-super-vl-120b-a12b"]
-model = "nvidia/nemotron-3.5-super-vl"
+["nvidia-nemotron-3-5-lightning-30b-a3b"]
+model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 
 ["nvidia-nemotron-3-nano-30b-a3b"]
@@ -601,6 +609,11 @@ pin = "pinned"
 ["seedance-2.5-t2v"]
 model = "bytedance/seedance-2.5"
 pin = "pinned"
+
+["seedance-2.6"]
+model = "bytedance/seedance-2.6"
+pin = "pinned"
+operation = "image-to-video"
 
 ["seedream-v4.5"]
 model = "bytedance-seed/seedream-4.5"

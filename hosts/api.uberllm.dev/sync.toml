@@ -395,10 +395,6 @@ pin = "pinned"
 model = "minimax/minimax-m2.7"
 pin = "pinned"
 
-["minimax/minimax-m2.7-highspeed"]
-model = "minimax/minimax-m2.7-highspeed"
-pin = "pinned"
-
 ["minimax/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
