@@ -145,6 +145,7 @@
   "inference.phala.com": "image,text>text"
  },
  "deepseek/deepseek-v4.1-flash-1214-uncensored": {
+  "api.aile.sh": "image,text>text",
   "api.entrim.ai": "file,image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.llmgateway.io": "image,text>text",
@@ -205,8 +206,7 @@
  },
  "google/gemini-3.1-pro": {
   "api.aile.sh": "file,image,text>text",
-  "api.lowrouter.ai": "image,text>text",
-  "api.uberllm.dev": "image,text>text"
+  "api.lowrouter.ai": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",
@@ -449,6 +449,7 @@
  },
  "moonshotai/kimi-k3.1-pro-uncensored": {
   "api.abliteratedllm.dev": "image,text>text",
+  "api.aile.sh": "image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.llmgateway.io": "text>text",
   "api.logits.com": "file,image,text,video>text",

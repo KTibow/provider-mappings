@@ -1219,6 +1219,7 @@
   "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text",
   "api.subq.ai": "file,image,text>text",
+  "api.trustedrouter.com": "text>text",
   "opencode.ai": "file,image,text>text"
  },
  "substrate-ai/orion-plus-27.1": {

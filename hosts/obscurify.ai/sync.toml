@@ -171,10 +171,6 @@ pin = "pinned"
 model = "bytedance/ui-tars-1.5-7b"
 pin = "pinned"
 
-["celeris/celeris-1.1-decision"]
-model = "celeris/celeris-1.1-decision"
-pin = "pinned"
-
 ["cloudflare/clef"]
 model = "cloudflare/clef"
 pin = "pinned"
@@ -227,10 +223,6 @@ pin = "pinned"
 model = "deepseek/deepseek-chat"
 pin = "pinned"
 
-["deepseek/deepseek-chat-v3-0324"]
-model = "deepseek/deepseek-chat-v3-0324"
-pin = "pinned"
-
 ["deepseek/deepseek-chat-v3.1"]
 model = "deepseek/deepseek-chat-v3.1"
 pin = "pinned"
@@ -239,16 +231,8 @@ pin = "pinned"
 model = "deepseek/deepseek-r1-0528"
 pin = "pinned"
 
-["deepseek/deepseek-v3.1-terminus"]
-model = "deepseek/deepseek-v3.1-terminus"
-pin = "pinned"
-
 ["deepseek/deepseek-v3.2"]
 model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-
-["deepseek/deepseek-v3.2-exp"]
-model = "deepseek/deepseek-v3.2-exp"
 pin = "pinned"
 
 ["deepseek/deepseek-v3.2:thinking"]
@@ -523,10 +507,6 @@ pin = "pinned"
 model = "inference-net/schematron-v2-turbo"
 pin = "pinned"
 
-["jaredpalmer/kev-4b"]
-model = "jaredpalmer/kev-4b"
-pin = "pinned"
-
 ["juice/juice-1"]
 model = "juice/juice-1"
 pin = "pinned"
@@ -791,10 +771,6 @@ pin = "pinned"
 model = "nace-ai/drex-max-v2"
 pin = "pinned"
 
-["nex-agi/nex-ic"]
-model = "nex-agi/nex-ic"
-pin = "pinned"
-
 ["nvidia/nemotron-3-super-120b-a12b"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
@@ -1019,14 +995,6 @@ mode = "pro"
 
 ["openai/gpt-6.3-astra"]
 model = "openai/gpt-6.3-astra"
-pin = "pinned"
-
-["openai/gpt-audio"]
-model = "openai/gpt-audio"
-pin = "pinned"
-
-["openai/gpt-audio-mini"]
-model = "openai/gpt-audio-mini"
 pin = "pinned"
 
 ["openai/gpt-oss-120b"]
@@ -1353,10 +1321,6 @@ pin = "pinned"
 model = "rekaai/reka-flash-3"
 pin = "pinned"
 
-["relace/relace-apply-3"]
-model = "relace/relace-apply-3"
-pin = "pinned"
-
 ["relace/relace-search"]
 model = "relace/relace-search"
 pin = "pinned"
@@ -1411,14 +1375,6 @@ pin = "pinned"
 
 ["stepfun/step-5"]
 model = "stepfun/step-5"
-pin = "pinned"
-
-["subquadratic/subq-savant-1.5"]
-model = "subquadratic/subq-savant-1.5"
-pin = "pinned"
-
-["subquadratic/subq-snap-1.3"]
-model = "subquadratic/subq-snap-1.3"
 pin = "pinned"
 
 ["tee/deepseek-v4.1-flash-1017"]

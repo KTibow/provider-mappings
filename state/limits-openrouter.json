@@ -680,15 +680,18 @@
   "Qwen/Qwen3-Embedding-8B": {"context":40960,"max_output":32000},
   "Qwen/Qwen3.8-27B": {"context":1000000},
   "deepseek-ai/DeepSeek-V4-Pro-0813": {"context":1048576},
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576},
   "meta-models/muse-spark-open": {"context":1048576},
   "moonshotai/Kimi-K3": {"context":1048576},
+  "moonshotai/Kimi-K3.1-Pro": {"context":1048576},
   "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B": {"context":262144},
   "nvidia/Nemotron-3.5-Super-VL": {"context":1048576},
   "openai/gpt-oss-120b": {"context":131072},
   "reflection/beam": {"context":1048576,"max_output":131072},
   "thinkingmachines/Inkling-2-Small": {"context":1048576},
   "zai-org/GLM-5.3": {"context":1048576},
-  "zai-org/GLM-5.3-Flash": {"context":1048576}
+  "zai-org/GLM-5.3-Flash": {"context":1048576},
+  "zai-org/GLM-5.4": {"context":1048576}
  },
  "api.tryjuice.ai": {
   "juice-1": {"context":32000}
@@ -879,7 +882,8 @@
   "Qwen/Qwen3-32B": {"context":20000,"max_output":16400},
   "Qwen/Qwen3.8-27B": {"context":262144,"max_output":262144},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211},
-  "moonshotai/Kimi-K3.1-Pro": {"context":1048576,"max_output":1048576}
+  "moonshotai/Kimi-K3.1-Pro": {"context":1048576,"max_output":1048576},
+  "zai-org/GLM-5.3": {"context":1044480,"max_output":131072}
  },
  "dashscope-intl.aliyuncs.com": {
   "qwen-image-2.1-pro": {"context":65536},
@@ -1043,13 +1047,17 @@
  },
  "llm.chutes.ai": {
   "Amazon-FMR/Ergo-TEE": {"context":1048576,"max_output":131072},
+  "Qwen/Qwen3-30B-A3B-Instruct-2507-TEE": {"context":262144,"max_output":65536},
+  "Qwen/Qwen3-Coder-Next-TEE": {"context":262144,"max_output":65536},
   "Qwen/Qwen3.5-27B-TEE": {"context":262144,"max_output":262144},
   "Qwen/Qwen3.6-27B-TEE": {"context":262144,"max_output":65536},
   "Qwen/Qwen3.8-27B-TEE": {"context":262144,"max_output":65536},
   "Qwen/Qwen4-35B-A3B-TEE": {"context":1048576,"max_output":65536},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE": {"context":1048576,"max_output":393216},
   "google/gemma-4-26B-A4B-it-TEE": {"context":262144,"max_output":65536},
+  "mistralai/Mistral-Nemo-Instruct-2407-TEE": {"context":131072,"max_output":65536},
   "moonshotai/Kimi-K3-TEE": {"context":1048576,"max_output":65535},
+  "moonshotai/Kimi-K3.1-Pro-TEE": {"context":1048576,"max_output":65535},
   "tencent/Hy4.1-Flash-TEE": {"context":1048576,"max_output":65536},
   "thinkingmachines/Inkling-2-Mini-TEE": {"context":262144,"max_output":65536},
   "zai-org/GLM-5.1-TEE": {"context":202752,"max_output":65535}
@@ -1088,7 +1096,6 @@
   "Qwen4-35B-A3B": {"context":262144,"max_output":131072}
  },
  "serve.ornn.com": {
-  "moonshotai/kimi-k3.1-pro": {"context":1048576},
   "zai-org/GLM-5.4": {"context":1048576}
  },
  "tokenhub-intl.tencentcloudmaas.com": {

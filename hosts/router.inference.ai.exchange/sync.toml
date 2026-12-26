@@ -83,10 +83,6 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
-["c4ai-command-r-08-2024"]
-model = "cohere/command-r-08-2024"
-pin = "pinned"
-
 ["c4ai-command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -245,10 +241,6 @@ pin = "pinned"
 
 ["deepseek-tng-r1t2-chimera"]
 model = "tngtech/deepseek-r1t2-chimera"
-pin = "pinned"
-
-["deepseek-v3"]
-model = "deepseek/deepseek-chat"
 pin = "pinned"
 
 ["deepseek-v3-0324"]
@@ -946,6 +938,10 @@ pin = "pinned"
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
+["ling-3.0-flash"]
+model = "inclusionai/ling-3.0-flash"
+pin = "pinned"
+
 ["ling-3.0-flash-vl"]
 model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
@@ -1048,6 +1044,10 @@ pin = "pinned"
 
 ["mimo-v2.6-flash-abliterated"]
 model = "xiaomi/mimo-v2.6-flash-uncensored"
+pin = "pinned"
+
+["mimo-v2.6-flash-mopd"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["mimo-v2.6-flash-rl"]

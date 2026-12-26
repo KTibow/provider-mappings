@@ -23,10 +23,6 @@ pin = "pinned"
 model = "anthropic/claude-fable-5"
 pin = "pinned"
 
-["auto/claude-fable-5-2"]
-model = "anthropic/claude-fable-5.2"
-pin = "pinned"
-
 ["auto/claude-fable-5.1"]
 model = "anthropic/claude-fable-5.1"
 pin = "pinned"
@@ -143,10 +139,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
 
-["auto/deepseek-v4-1-flash-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
 ["auto/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -191,8 +183,16 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["auto/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
 ["auto/deepseek-v4.1-flash-1214:tee"]
 model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["auto/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
 ["auto/deepseek-v4.1-flash-free"]
@@ -761,6 +761,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["auto/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["auto/kimi-k3.1-pro:tee"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -1264,6 +1268,10 @@ pin = "pinned"
 model = "venice/venice-uncensored-role-play"
 pin = "pinned"
 
+["auto/voxtral-mini-3b-2507"]
+model = "mistralai/voxtral-mini-3b-2507"
+pin = "pinned"
+
 ["cloudflare-ai/@cf/black-forest-labs/flux-2-klein-4b"]
 model = "black-forest-labs/flux.2-klein-4b"
 pin = "pinned"
@@ -1476,8 +1484,16 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["inferhub/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["inferhub/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["inferhub/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["inferhub/deepseek-v4.1-flash"]
@@ -1680,6 +1696,10 @@ pin = "pinned"
 model = "openai/gpt-oss-20b"
 pin = "pinned"
 
+["local/groq/kimi-k3"]
+model = "moonshotai/kimi-k3"
+pin = "pinned"
+
 ["local/groq/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -1702,6 +1722,10 @@ pin = "pinned"
 
 ["local/groq/qwen4-35b-a3b"]
 model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["local/kimi-k3"]
+model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["local/kimi-k3.1-pro"]
@@ -2049,18 +2073,6 @@ pin = "pinned"
 model = "elorian/glimpse"
 pin = "pinned"
 
-["openrouter/google/gemini-embedding-001"]
-model = "google/gemini-embedding-001"
-pin = "pinned"
-
-["openrouter/google/gemini-embedding-2"]
-model = "google/gemini-embedding-2"
-pin = "pinned"
-
-["openrouter/google/gemini-embedding-2-preview"]
-model = "google/gemini-embedding-2-preview"
-pin = "pinned"
-
 ["openrouter/google/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
 pin = "pinned"
@@ -2227,18 +2239,6 @@ pin = "pinned"
 
 ["openrouter/openai/gpt-oss-20b"]
 model = "openai/gpt-oss-20b"
-pin = "pinned"
-
-["openrouter/openai/text-embedding-3-large"]
-model = "openai/text-embedding-3-large"
-pin = "pinned"
-
-["openrouter/openai/text-embedding-3-small"]
-model = "openai/text-embedding-3-small"
-pin = "pinned"
-
-["openrouter/openai/text-embedding-ada-002"]
-model = "openai/text-embedding-ada-002"
 pin = "pinned"
 
 ["openrouter/particle-ai/particle-1"]
@@ -2473,6 +2473,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["orcarouter/anthropic/claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["orcarouter/anthropic/claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -2483,6 +2487,10 @@ pin = "pinned"
 
 ["orcarouter/anthropic/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["orcarouter/anthropic/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["orcarouter/deepseek/deepseek-chat"]
@@ -3085,6 +3093,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["surplus/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["surplus/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["surplus/ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -3141,8 +3157,20 @@ pin = "pinned"
 model = "z-ai/glm-5.4"
 pin = "pinned"
 
+["surplus/gpt-5.6-luna"]
+model = "openai/gpt-5.6-luna"
+pin = "pinned"
+
 ["surplus/gpt-6-astra"]
 model = "openai/gpt-6-astra"
+pin = "pinned"
+
+["surplus/gpt-6-luna"]
+model = "openai/gpt-6-luna"
+pin = "pinned"
+
+["surplus/gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
 pin = "pinned"
 
 ["surplus/gpt-6.3-astra"]
@@ -3185,6 +3213,10 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
 
+["surplus/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["surplus/kimi-k3.2-flash"]
 model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
@@ -3217,6 +3249,10 @@ pin = "pinned"
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"
 
+["surplus/qwen3.5-9b"]
+model = "qwen/qwen3.5-9b"
+pin = "pinned"
+
 ["surplus/qwen3.7-max"]
 model = "qwen/qwen3.7-max"
 pin = "pinned"
@@ -3245,6 +3281,14 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
+["surplus/reka-edge"]
+model = "rekaai/reka-edge"
+pin = "pinned"
+
+["surplus/step-5"]
+model = "stepfun/step-5"
+pin = "pinned"
+
 ["surplus/venice-uncensored-1.2"]
 model = "venice/venice-uncensored-1.2"
 pin = "pinned"
@@ -3253,20 +3297,8 @@ pin = "pinned"
 model = "venice/venice-uncensored-role-play"
 pin = "pinned"
 
-["venice/claude-fable-5-2"]
-model = "anthropic/claude-fable-5.2"
-pin = "pinned"
-
-["venice/deepseek-v4-1-flash-1017-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
-pin = "pinned"
-
-["venice/deepseek-v4-1-flash-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
-["venice/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
+["surplus/voxtral-mini-3b-2507"]
+model = "mistralai/voxtral-mini-3b-2507"
 pin = "pinned"
 
 ["vercel-ai-gateway/alibaba/qwen-3-14b"]

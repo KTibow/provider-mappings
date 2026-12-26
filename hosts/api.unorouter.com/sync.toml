@@ -210,11 +210,6 @@ pin = "pinned"
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
 
-["gemini-3.1-flash-lite:free"]
-model = "google/gemini-3.1-flash-lite"
-pin = "pinned"
-free = true
-
 ["gemini-3.1-pro"]
 model = "google/gemini-3.1-pro"
 pin = "pinned"
@@ -264,6 +259,11 @@ pin = "pinned"
 ["gemma-4-31b"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
+
+["gemma-4-31b:free"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+free = true
 
 ["glm-4.6"]
 model = "z-ai/glm-4.6"
@@ -523,6 +523,11 @@ model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 free = true
 
+["nova-3:free"]
+model = "deepgram/nova-3"
+pin = "pinned"
+free = true
+
 ["particle-1"]
 model = "particle-ai/particle-1"
 pin = "pinned"
@@ -552,11 +557,6 @@ pin = "floating"
 ["qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
-
-["qwen4-35b-a3b:free"]
-model = "qwen/qwen4-35b-a3b"
-pin = "pinned"
-free = true
 
 ["qwen4-max"]
 model = "qwen/qwen4-max"

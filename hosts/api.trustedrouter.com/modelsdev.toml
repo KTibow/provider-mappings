@@ -802,6 +802,14 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
+["subquadratic/subq-savant-1.4"]
+model = "subquadratic/subq-savant-1.4"
+pin = "pinned"
+
+["subquadratic/subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
+pin = "pinned"
+
 ["tencent/hy3"]
 model = "tencent/hy3"
 pin = "pinned"
