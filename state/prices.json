@@ -2162,10 +2162,10 @@
  "google/gemma-4-31b-it": {
   "cheapest": {
    "cache_read": 0.034,
-   "host": "openrouter.ai",
+   "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
    "input": 0.069,
-   "output": 0.115
+   "output": 0.116
   }
  },
  "google/gemma-4-31b-it-uncensored": {
@@ -6855,7 +6855,7 @@
  "z-ai/glm-5.4": {
   "cheapest": {
    "cache_read": 0.18,
-   "host": "serve.ornn.com",
+   "host": "router.huggingface.co",
    "id": "zai-org/GLM-5.4",
    "input": 0.5,
    "output": 1.9

@@ -1523,6 +1523,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["openrouter/moonshotai/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["openrouter/moonshotai/kimi-k3:tee"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

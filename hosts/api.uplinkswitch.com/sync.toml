@@ -67,6 +67,10 @@ pin = "pinned"
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
+["claude-haiku-4.5"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
 ["claude-haiku-5-5"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
@@ -548,10 +552,6 @@ pin = "pinned"
 model = "nousresearch/hermes-4-405b"
 pin = "pinned"
 
-["hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
 ["hy4"]
 model = "tencent/hy4"
 pin = "pinned"
@@ -934,10 +934,6 @@ pin = "pinned"
 
 ["step-5"]
 model = "stepfun/step-5"
-pin = "pinned"
-
-["step-5-preview"]
-model = "stepfun/step-5-preview"
 pin = "pinned"
 
 ["ui-tars-1.5-7b"]

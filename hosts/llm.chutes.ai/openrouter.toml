@@ -42,6 +42,11 @@ model = "moonshotai/kimi-k3"
 pin = "pinned"
 quant = "mxfp4"
 
+["tencent/Hy4.1-Flash-TEE"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+quant = "int4"
+
 ["thinkingmachines/Inkling-2-Mini-TEE"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"

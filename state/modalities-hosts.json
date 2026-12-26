@@ -205,7 +205,8 @@
  },
  "google/gemini-3.1-pro": {
   "api.aile.sh": "file,image,text>text",
-  "api.lowrouter.ai": "image,text>text"
+  "api.lowrouter.ai": "image,text>text",
+  "api.uberllm.dev": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",
@@ -217,6 +218,7 @@
   "inference.phala.com": "image,text>text"
  },
  "google/gemma-4-31b-it-uncensored": {
+  "api.trustedrouter.com": "image,text>text",
   "llm.chutes.ai": "image,text>text"
  },
  "google/gemma-4-E2B-it": {
@@ -802,6 +804,7 @@
  "~deepseek/deepseek-v4-flash-latest": {
   "ai-gateway.kilo.ai": "text>text",
   "ai.hackclub.com": "text>text",
+  "api.aile.sh": "image,text>text",
   "api.cortecs.ai": "image,text>text",
   "api.hubris.pw": "text>text",
   "api.orbio.so": "text>text",

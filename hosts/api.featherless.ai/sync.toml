@@ -7,10 +7,6 @@
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["OBLITERATUS/Qwen3.8-27B-OBLITERATED"]
-model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-
 ["Qwen/Qwen3-Coder-Next"]
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
@@ -29,10 +25,6 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4-Flash"]
 model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
-["deepseek-ai/DeepSeek-V4-Pro"]
-model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash"]
@@ -77,6 +69,10 @@ pin = "pinned"
 
 ["meta-models/Muse-Glimmer-30B"]
 model = "meta/muse-glimmer-30b"
+pin = "pinned"
+
+["moonshotai/Kimi-K3"]
+model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["openai/gpt-oss-120b"]

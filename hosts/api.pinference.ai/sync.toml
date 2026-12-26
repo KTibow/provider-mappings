@@ -185,6 +185,11 @@ pin = "pinned"
 model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
+["nvidia/nemotron-3.5-decision-8b"]
+model = "nvidia/nemotron-3.5-decision-8b"
+pin = "pinned"
+quant = "bf16"
+
 ["nvidia/nemotron-3.5-lightning"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"

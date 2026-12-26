@@ -2181,9 +2181,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.0111,
-   "input": 0.04,
-   "output": 0.3
+   "cache_read": 0.0025,
+   "input": 0.045,
+   "output": 0.25
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {
@@ -3463,9 +3463,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.044,
-   "input": 0.089,
-   "output": 0.148
+   "cache_read": 0.034,
+   "input": 0.069,
+   "output": 0.116
   }
  },
  "google/lyria-3-clip-preview": {
@@ -5174,9 +5174,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {

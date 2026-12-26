@@ -1046,6 +1046,10 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash-uncensored"
 pin = "pinned"
 
+["mimo-v2.6-flash-mopd"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
+pin = "pinned"
+
 ["mimo-v2.6-flash-rl"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -1328,10 +1332,6 @@ pin = "pinned"
 
 ["perplexity-sonar-reasoning-pro"]
 model = "perplexity/sonar-reasoning-pro"
-pin = "pinned"
-
-["phi-4"]
-model = "microsoft/phi-4"
 pin = "pinned"
 
 ["pixverse-c1"]
