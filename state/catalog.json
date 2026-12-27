@@ -2193,16 +2193,16 @@
    "image",
    "text"
   ],
-  "max_output": 943718,
+  "max_output": 393216,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.018,
-   "input": 0.02,
-   "output": 0.1
+   "cache_read": 0.003,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3464,8 +3464,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "input": 0.2,
-   "output": 0.4
+   "cache_read": 0.034,
+   "input": 0.069,
+   "output": 0.116
   }
  },
  "google/lyria-3-clip-preview": {
@@ -4719,7 +4720,7 @@
    "text",
    "video"
   ],
-  "max_output": 262144,
+  "max_output": 943718,
   "name": "Meta: Muse Spark Open",
   "output": [
    "text"
@@ -5174,9 +5175,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {

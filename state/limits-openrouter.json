@@ -248,6 +248,7 @@
   "inclusionAI/Ling-3.2-air": {"context":262144,"max_output":32768},
   "moonshotai/Kimi-K3.1-Pro": {"context":262144,"max_output":32768},
   "tencent/Hy4-flash": {"context":262144,"max_output":32768},
+  "tencent/Hy4.1-flash": {"context":262144,"max_output":32768},
   "tngtech/DeepSeek-TNG-R1T2-Chimera": {"context":131072,"max_output":32768},
   "zai-org/GLM-5.2": {"context":262144,"max_output":32768}
  },
@@ -1019,7 +1020,7 @@
   "deepseek-v4.1-flash": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1017": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1214": {"context":1048576},
-  "glm-5.2": {"context":1048576,"max_output":262144},
+  "glm-5.2": {"context":262144,"max_output":262144},
   "glm-5.3": {"context":1048576,"max_output":1048576},
   "glm-5.3-flash": {"context":1048576,"max_output":1048576},
   "inkling-2-small": {"context":1048576,"max_output":131072},
@@ -1105,6 +1106,7 @@
  },
  "tokenhub-intl.tencentcloudmaas.com": {
   "hy-image-v3.5-preview": {"context":100000},
+  "hy-mt2-lite": {"context":8192,"max_output":4096},
   "hy-mt2-plus": {"context":8192,"max_output":4096},
   "hy-mt2-pro": {"context":8192,"max_output":4096},
   "hy-world2-panorama": {"context":4096},

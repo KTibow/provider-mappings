@@ -531,6 +531,14 @@
    "output": 0
   }
  ],
+ "assemblyai/universal-3-6-pro": [
+  {
+   "host": "sync.assemblyai.com",
+   "id": "universal-3-6-pro",
+   "input": 83.3333,
+   "output": 0
+  }
+ ],
  "baai/bge-m3": [
   {
    "host": "api.parasail.io",
@@ -880,10 +888,10 @@
  "deepseek/deepseek-v4.1-flash-1214": [
   {
    "cache_read": 0.001,
-   "host": "api-global.modular.com",
-   "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.035,
-   "output": 0.22
+   "host": "us.api.morphllm.com",
+   "id": "morph-dsv41flash-1214",
+   "input": 0.034,
+   "output": 0.201
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -1355,11 +1363,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.049,
+   "cache_read": 0.034,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.098,
-   "output": 0.164
+   "input": 0.069,
+   "output": 0.116
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -1848,11 +1856,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0098,
-   "host": "api.venice.ai",
-   "id": "minimax-m3-1-flash",
-   "input": 0.0975,
-   "output": 0.39
+   "cache_read": 0.0075,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3.1-Flash",
+   "input": 0.075,
+   "output": 0.3
   }
  ],
  "minimax/minimax-m4": [
@@ -2822,6 +2830,14 @@
    "output": 0.36
   }
  ],
+ "openai/gpt-transcribe": [
+  {
+   "host": "api.openai.com",
+   "id": "gpt-transcribe",
+   "input": 75,
+   "output": 0
+  }
+ ],
  "openai/text-embedding-3-large": [
   {
    "host": "api.openai.com",
@@ -3649,6 +3665,14 @@
    "output": 0
   }
  ],
+ "tencent/hy-mt2-1.8b": [
+  {
+   "host": "tokenhub-intl.tencentcloudmaas.com",
+   "id": "hy-mt2-lite",
+   "input": 0.044,
+   "output": 0.177
+  }
+ ],
  "tencent/hy-mt2-30b-a3b": [
   {
    "host": "tokenhub-intl.tencentcloudmaas.com",
@@ -4005,11 +4029,11 @@
  ],
  "z-ai/glm-5.3": [
   {
-   "cache_read": 0.03,
-   "host": "console.tenstorrent.com",
-   "id": "zai-org/GLM-5.3",
-   "input": 0.4,
-   "output": 0.8
+   "cache_read": 0.1976,
+   "host": "pass.wafer.ai",
+   "id": "GLM-5.3",
+   "input": 0.1987,
+   "output": 1.554
   }
  ],
  "z-ai/glm-5.3-flash": [

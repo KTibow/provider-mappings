@@ -102,6 +102,10 @@ pin = "pinned"
 model = "mistralai/mistral-nemo"
 pin = "pinned"
 
+["TEE/qwen3-30b-a3b-instruct-2507"]
+model = "qwen/qwen3-30b-a3b-instruct-2507"
+pin = "pinned"
+
 ["TEE/qwen3-coder-next"]
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
@@ -496,10 +500,6 @@ pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-1214:thinking"]
 model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-
-["deepseek/deepseek-v4.1-flash-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
 ["deepseek/deepseek-v4.1-flash-uncensored"]

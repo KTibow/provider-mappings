@@ -1122,10 +1122,6 @@ pin = "pinned"
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
-["flexai/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
 ["flexai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
@@ -1136,6 +1132,10 @@ pin = "pinned"
 
 ["flexai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["flexai/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
 ["flexai/mimo-v2.6-flash"]

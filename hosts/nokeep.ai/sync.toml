@@ -15,6 +15,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
+["kimi-k3.1-pro-uncensored"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["krea-2-turbo"]
 model = "krea/krea-2-turbo"
 pin = "pinned"
