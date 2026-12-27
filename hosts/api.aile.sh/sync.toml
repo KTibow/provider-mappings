@@ -135,6 +135,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
+["auto/deepseek-v3.2-exp"]
+model = "deepseek/deepseek-v3.2-exp"
+pin = "pinned"
+
 ["auto/deepseek-v4-1-flash-1017-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
 pin = "pinned"
@@ -206,6 +210,10 @@ pin = "pinned"
 
 ["auto/deepseek-v4.1-flash:1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["auto/dolphin-mistral-24b-venice-edition"]
+model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"
 
 ["auto/ember-1"]
@@ -363,6 +371,10 @@ pin = "pinned"
 ["auto/gemini-pro-latest"]
 model = "~google/gemini-pro-latest"
 pin = "floating"
+
+["auto/gemma-3-27b-it"]
+model = "google/gemma-3-27b-it"
+pin = "pinned"
 
 ["auto/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
@@ -685,6 +697,10 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
+["auto/hy-mt2-1.8b"]
+model = "tencent/hy-mt2-1.8b"
+pin = "pinned"
+
 ["auto/hy-mt2-30b-a3b"]
 model = "tencent/hy-mt2-30b-a3b"
 pin = "pinned"
@@ -807,6 +823,10 @@ pin = "pinned"
 
 ["auto/llama-3.1-8b-instruct"]
 model = "meta-llama/llama-3.1-8b-instruct"
+pin = "pinned"
+
+["auto/llama-3.2-3b-instruct"]
+model = "meta-llama/llama-3.2-3b-instruct"
 pin = "pinned"
 
 ["auto/llama-4-maverick"]
@@ -1064,12 +1084,24 @@ pin = "pinned"
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"
 
+["auto/qwen-2.5-72b-instruct"]
+model = "qwen/qwen-2.5-72b-instruct"
+pin = "pinned"
+
 ["auto/qwen-3-14b"]
 model = "qwen/qwen3-14b"
 pin = "pinned"
 
 ["auto/qwen-3-32b"]
 model = "qwen/qwen3-32b"
+pin = "pinned"
+
+["auto/qwen3-14b"]
+model = "qwen/qwen3-14b"
+pin = "pinned"
+
+["auto/qwen3-30b-a3b-instruct-2507"]
+model = "qwen/qwen3-30b-a3b-instruct-2507"
 pin = "pinned"
 
 ["auto/qwen3-coder-next"]
@@ -1260,6 +1292,10 @@ pin = "pinned"
 model = "bytedance/ui-tars-1.5-7b"
 pin = "pinned"
 
+["auto/unslopnemo-12b"]
+model = "thedrummer/unslopnemo-12b"
+pin = "pinned"
+
 ["auto/venice-uncensored-1.2"]
 model = "venice/venice-uncensored-1.2"
 pin = "pinned"
@@ -1270,6 +1306,10 @@ pin = "pinned"
 
 ["auto/voxtral-mini-3b-2507"]
 model = "mistralai/voxtral-mini-3b-2507"
+pin = "pinned"
+
+["auto/voxtral-small-24b-2507"]
+model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"
 
 ["cloudflare-ai/@cf/black-forest-labs/flux-2-klein-4b"]
@@ -1628,18 +1668,6 @@ pin = "pinned"
 model = "z-ai/glm-4.7-flash"
 pin = "pinned"
 
-["local/glm-5"]
-model = "z-ai/glm-5"
-pin = "pinned"
-
-["local/glm-5.1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-
-["local/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
 ["local/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -1650,10 +1678,6 @@ pin = "pinned"
 
 ["local/glm-5.3-flash-uncensored"]
 model = "z-ai/glm-5.3-flash-uncensored"
-pin = "pinned"
-
-["local/glm-5.4"]
-model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["local/gpt-6.2-astra"]
@@ -1668,64 +1692,28 @@ pin = "pinned"
 model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
-["local/gpt-oss-120b"]
-model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["local/gpt-oss-20b"]
-model = "openai/gpt-oss-20b"
-pin = "pinned"
-
 ["local/grok-4.6"]
 model = "x-ai/grok-4.6"
-pin = "pinned"
-
-["local/groq/glm-5.2"]
-model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["local/groq/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
-["local/groq/gpt-oss-120b"]
-model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["local/groq/gpt-oss-20b"]
-model = "openai/gpt-oss-20b"
-pin = "pinned"
-
-["local/groq/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["local/groq/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["local/groq/minimax-m2.7"]
-model = "minimax/minimax-m2.7"
-pin = "pinned"
-
-["local/groq/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
+["local/groq/minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["local/groq/openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
-["local/groq/qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["local/groq/qwen4-35b-a3b"]
-model = "qwen/qwen4-35b-a3b"
-pin = "pinned"
-
-["local/kimi-k3"]
-model = "moonshotai/kimi-k3"
+["local/groq/qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
 ["local/kimi-k3.1-pro"]
@@ -1744,20 +1732,12 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
 
-["local/minimax-m3"]
-model = "minimax/minimax-m3"
+["local/minimax/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["local/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
-["local/minimax/claude-opus-4-5"]
-model = "anthropic/claude-opus-4.5"
-pin = "pinned"
-
-["local/minimax/claude-opus-4.5"]
-model = "anthropic/claude-opus-4.5"
+["local/minimax/glm-5.3"]
+model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["local/muse-glimmer-1.5"]
@@ -1774,10 +1754,6 @@ pin = "pinned"
 
 ["local/qwen3.7-flash"]
 model = "qwen/qwen3.7-flash"
-pin = "pinned"
-
-["local/qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["minimax/MiniMax-M3"]
@@ -2049,8 +2025,16 @@ pin = "pinned"
 model = "baidu/ernie-light-dt-1.0-intl"
 pin = "pinned"
 
+["openrouter/bytedance-seed/seed-2.0-mini"]
+model = "bytedance-seed/seed-2.0-mini"
+pin = "pinned"
+
 ["openrouter/bytedance/ui-tars-1.5-7b"]
 model = "bytedance/ui-tars-1.5-7b"
+pin = "pinned"
+
+["openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition"]
+model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"
 
 ["openrouter/cohere/command-r7b-12-2024"]
@@ -2063,6 +2047,14 @@ pin = "pinned"
 
 ["openrouter/cohere/embed-5-pro"]
 model = "cohere/embed-5-pro"
+pin = "pinned"
+
+["openrouter/deepseek/deepseek-v3.2-exp"]
+model = "deepseek/deepseek-v3.2-exp"
+pin = "pinned"
+
+["openrouter/deepseek/deepseek-v4-flash-0731"]
+model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
 ["openrouter/deepseek/deepseek-v4.1-flash-1017"]
@@ -2085,8 +2077,16 @@ pin = "pinned"
 model = "elorian/glimpse"
 pin = "pinned"
 
+["openrouter/google/gemma-3-27b-it"]
+model = "google/gemma-3-27b-it"
+pin = "pinned"
+
 ["openrouter/google/gemma-3-4b-it"]
 model = "google/gemma-3-4b-it"
+pin = "pinned"
+
+["openrouter/google/gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 
 ["openrouter/google/gemma-4-26b-a4b-it:tee"]
@@ -2145,8 +2145,16 @@ pin = "pinned"
 model = "meta-llama/llama-3.1-8b-instruct"
 pin = "pinned"
 
+["openrouter/meta-llama/llama-3.2-3b-instruct"]
+model = "meta-llama/llama-3.2-3b-instruct"
+pin = "pinned"
+
 ["openrouter/meta-llama/llama-4-maverick"]
 model = "meta-llama/llama-4-maverick"
+pin = "pinned"
+
+["openrouter/meta-llama/llama-4-scout"]
+model = "meta-llama/llama-4-scout"
 pin = "pinned"
 
 ["openrouter/meta-llama/llama-guard-4-12b"]
@@ -2225,6 +2233,10 @@ pin = "pinned"
 model = "mistralai/pixtral-large-2502"
 pin = "pinned"
 
+["openrouter/mistralai/voxtral-small-24b-2507"]
+model = "mistralai/voxtral-small-24b-2507"
+pin = "pinned"
+
 ["openrouter/moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -2241,6 +2253,14 @@ pin = "pinned"
 model = "nex-agi/nex-ic"
 pin = "pinned"
 
+["openrouter/nvidia/nemotron-3-super-120b-a12b"]
+model = "nvidia/nemotron-3-super-120b-a12b"
+pin = "pinned"
+
+["openrouter/nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"]
+model = "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
+pin = "pinned"
+
 ["openrouter/nvidia/nemotron-3.5-lightning"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
@@ -2251,6 +2271,14 @@ pin = "pinned"
 
 ["openrouter/openai/gpt-oss-20b"]
 model = "openai/gpt-oss-20b"
+pin = "pinned"
+
+["openrouter/openai/gpt-oss-safeguard-20b"]
+model = "openai/gpt-oss-safeguard-20b"
+pin = "pinned"
+
+["openrouter/openai/whisper-large-v3-turbo"]
+model = "openai/whisper-large-v3-turbo"
 pin = "pinned"
 
 ["openrouter/particle-ai/particle-1"]
@@ -2271,6 +2299,18 @@ pin = "pinned"
 
 ["openrouter/prism-ml/ternary-bonsai-2-9b"]
 model = "prism-ml/ternary-bonsai-2-9b"
+pin = "pinned"
+
+["openrouter/qwen/qwen-2.5-72b-instruct"]
+model = "qwen/qwen-2.5-72b-instruct"
+pin = "pinned"
+
+["openrouter/qwen/qwen3-14b"]
+model = "qwen/qwen3-14b"
+pin = "pinned"
+
+["openrouter/qwen/qwen3-30b-a3b-instruct-2507"]
+model = "qwen/qwen3-30b-a3b-instruct-2507"
 pin = "pinned"
 
 ["openrouter/qwen/qwen3-embedding-4b"]
@@ -2361,6 +2401,10 @@ pin = "pinned"
 model = "subquadratic/subq-savant-1.5"
 pin = "pinned"
 
+["openrouter/tencent/hy-mt2-1.8b"]
+model = "tencent/hy-mt2-1.8b"
+pin = "pinned"
+
 ["openrouter/tencent/hy-mt2-30b-a3b"]
 model = "tencent/hy-mt2-30b-a3b"
 pin = "pinned"
@@ -2379,6 +2423,10 @@ pin = "pinned"
 
 ["openrouter/tencent/hy4.1-flash"]
 model = "tencent/hy4.1-flash"
+pin = "pinned"
+
+["openrouter/thedrummer/unslopnemo-12b"]
+model = "thedrummer/unslopnemo-12b"
 pin = "pinned"
 
 ["openrouter/thenlper/gte-base"]
@@ -2431,6 +2479,10 @@ pin = "pinned"
 
 ["openrouter/xiaomi/mimo-v2.6-flash-mopd"]
 model = "xiaomi/mimo-v2.6-flash-mopd"
+pin = "pinned"
+
+["openrouter/z-ai/glm-4.7-flash"]
+model = "z-ai/glm-4.7-flash"
 pin = "pinned"
 
 ["openrouter/z-ai/glm-5.3-flashx-legal"]
@@ -2615,6 +2667,10 @@ pin = "pinned"
 
 ["orcarouter/kimi/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["orcarouter/kimi/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
 ["orcarouter/minimax/minimax-m2.5"]

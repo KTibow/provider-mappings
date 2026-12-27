@@ -208,9 +208,6 @@
   "ai-gateway.helicone.ai": "image,text>text",
   "api.poe.com": "file,image,text>text"
  },
- "anthropic/claude-opus-4.8-fast": {
-  "ai-gateway.vercel.sh": "file,image,text>text"
- },
  "anthropic/claude-opus-5-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text",
   "api.venice.ai": "image,text>text",
@@ -523,7 +520,8 @@
   "api.eu.munito.ai": "audio,text>text",
   "api.kitani.ai": "text>text",
   "api.munito.ai": "audio,text>text",
-  "api.siliconflow.com": "image,text>text"
+  "api.siliconflow.com": "image,text>text",
+  "nano-gpt.com": "text>text"
  },
  "google/gemma-4-26b-a4b-it-uncensored": {
   "inference.phala.com": "image,text>text",

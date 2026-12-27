@@ -3399,15 +3399,16 @@
    "image",
    "text"
   ],
-  "max_output": 16384,
+  "max_output": 117964,
   "name": "Google: Gemma 3 27B",
   "output": [
    "text"
   ],
   "permaslug": "google/gemma-3-27b-it",
   "price": {
+   "cache_read": 0.04,
    "input": 0.08,
-   "output": 0.16
+   "output": 0.45
   }
  },
  "google/gemma-3-4b-it": {
@@ -5174,9 +5175,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -5439,7 +5440,6 @@
   ],
   "permaslug": "mistralai/mistral-large-2512",
   "price": {
-   "cache_read": 0.05,
    "input": 0.5,
    "output": 1.5
   }
@@ -9581,9 +9581,9 @@
   ],
   "permaslug": "qwen/qwen3.8-27b-20260814",
   "price": {
-   "cache_read": 0.059,
-   "input": 0.06,
-   "output": 1.96
+   "cache_read": 0.02,
+   "input": 0.04,
+   "output": 2.3
   }
  },
  "qwen/qwen3.8-flash": {

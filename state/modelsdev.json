@@ -75,7 +75,6 @@
       "z-ai/glm-5.2-fast",
       "z-ai/glm-5.3-fast",
       "~deepseek/deepseek-flash-latest:tee",
-      "~moonshotai/kimi-latest:tee",
       "~moonshotai/kimi-pro-latest:tee",
       "~recursive/flint-latest:free",
       "~z-ai/glm-flash-latest:tee",
@@ -1065,7 +1064,6 @@
       "openrouter/fusion",
       "openrouter/pareto-code",
       "~deepseek/deepseek-flash-latest:tee",
-      "~moonshotai/kimi-latest:tee",
       "~moonshotai/kimi-pro-latest:tee",
       "~z-ai/glm-flash-latest:tee",
       "~z-ai/glm-latest:tee"

@@ -358,10 +358,6 @@ pin = "pinned"
 model = "cohere/command-a-reasoning-08-2025"
 pin = "pinned"
 
-["coralbricks/deepseek-v4.1-flash-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
 ["dealignai/deepseek-v4.1-flash-1214-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
@@ -544,6 +540,10 @@ pin = "pinned"
 
 ["gemini-3-pro-image-preview"]
 model = "google/gemini-3-pro-image-preview"
+pin = "pinned"
+
+["gemma-4-12b-it"]
+model = "google/gemma-4-12b-it"
 pin = "pinned"
 
 ["google/gemini-3-flash-preview"]

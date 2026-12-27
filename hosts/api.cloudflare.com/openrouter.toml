@@ -29,6 +29,7 @@ pin = "pinned"
 ["@cf/deepseek-ai/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
+quant = "fp8"
 
 ["@cf/google/gemma-4-26b-a4b-it"]
 model = "google/gemma-4-26b-a4b-it"

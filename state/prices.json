@@ -672,16 +672,6 @@
    "output": 25
   }
  },
- "anthropic/claude-opus-4.8-fast": {
-  "cheapest": {
-   "cache_read": 1,
-   "cache_write": 12.5,
-   "host": "ai-gateway.vercel.sh",
-   "id": "anthropic/claude-opus-4.8-fast",
-   "input": 10,
-   "output": 50
-  }
- },
  "anthropic/claude-opus-5": {
   "cheapest": {
    "cache_read": 0.1168,
@@ -2117,7 +2107,7 @@
  },
  "google/gemma-3-27b-it": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
+   "host": "api.deepinfra.com",
    "id": "google/gemma-3-27b-it",
    "input": 0.08,
    "output": 0.16
@@ -2161,11 +2151,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.034,
-   "host": "openrouter.ai",
-   "id": "google/gemma-4-31b-it",
-   "input": 0.069,
-   "output": 0.116
+   "cache_read": 0.025,
+   "host": "router.huggingface.co",
+   "id": "google/gemma-4-31B-it",
+   "input": 0.049,
+   "output": 0.082
   }
  },
  "google/gemma-4-31b-it-uncensored": {
@@ -3481,10 +3471,10 @@
  },
  "moonshotai/kimi-k3.1-pro": {
   "cheapest": {
-   "cache_read": 0.1899,
+   "cache_read": 0.1266,
    "host": "api.trustedrouter.com",
    "id": "moonshotai/kimi-k3.1-pro",
-   "input": 0.199395,
+   "input": 0.2532,
    "output": 4.1567
   },
   "official": {
@@ -4065,11 +4055,11 @@
  },
  "openai/gpt-5.4-mini": {
   "cheapest": {
-   "cache_read": 0.0375,
-   "host": "www.xpersona.co",
+   "cache_read": 0.038625,
+   "host": "api.saygm.com",
    "id": "gpt-5.4-mini",
-   "input": 0.375,
-   "output": 4
+   "input": 0.38625,
+   "output": 2.3175
   },
   "official": {
    "cache_read": 0.075,
@@ -4081,11 +4071,11 @@
  },
  "openai/gpt-5.4-nano": {
   "cheapest": {
-   "cache_read": 0.017,
-   "host": "api.ofox.ai",
-   "id": "openai/gpt-5.4-nano",
-   "input": 0.17,
-   "output": 1.0625
+   "cache_read": 0.0103,
+   "host": "api.saygm.com",
+   "id": "gpt-5.4-nano",
+   "input": 0.103,
+   "output": 0.64375
   },
   "official": {
    "cache_read": 0.02,
@@ -4128,8 +4118,8 @@
   "cheapest": {
    "host": "api.saygm.com",
    "id": "gpt-5.5-pro",
-   "input": 27.192,
-   "output": 163.152
+   "input": 15.45,
+   "output": 92.7
   },
   "official": {
    "host": "api.openai.com",

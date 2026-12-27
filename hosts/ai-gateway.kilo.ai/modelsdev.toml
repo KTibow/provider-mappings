@@ -218,6 +218,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
+["deepseek/deepseek-v3.2:tee"]
+model = "deepseek/deepseek-v3.2"
+pin = "pinned"
+
 ["deepseek/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -715,10 +719,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
-["moonshotai/kimi-k3:tee"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["morph/morph-v3-fast"]
 model = "morph/morph-v3-fast"
 pin = "pinned"
@@ -998,6 +998,10 @@ model = "openai/gpt-audio-mini"
 pin = "pinned"
 
 ["openai/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
+["openai/gpt-oss-120b:tee"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 

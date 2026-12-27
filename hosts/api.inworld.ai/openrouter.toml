@@ -22,10 +22,6 @@ pin = "pinned"
 model = "z-ai/glm-5.4"
 pin = "pinned"
 
-["inworld/models/deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
-pin = "pinned"
-
 ["inworld/models/deepseek-v4-pro-0813"]
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
