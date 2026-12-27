@@ -1355,11 +1355,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.034,
+   "cache_read": 0.049,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.069,
-   "output": 0.116
+   "input": 0.098,
+   "output": 0.164
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -1595,6 +1595,13 @@
    "cache_read": 0.04,
    "host": "api.pinference.ai",
    "id": "meta-models/muse-glimmer-1.5-30b",
+   "input": 0.3,
+   "output": 1.2
+  },
+  {
+   "cache_read": 0.039,
+   "host": "llm.chutes.ai",
+   "id": "meta/Muse-Glimmer-1.5-30B-TEE",
    "input": 0.3,
    "output": 1.2
   },
@@ -3998,20 +4005,20 @@
  ],
  "z-ai/glm-5.3": [
   {
-   "cache_read": 0.1976,
-   "host": "pass.wafer.ai",
-   "id": "GLM-5.3",
-   "input": 0.1987,
-   "output": 1.554
+   "cache_read": 0.03,
+   "host": "console.tenstorrent.com",
+   "id": "zai-org/GLM-5.3",
+   "input": 0.4,
+   "output": 0.8
   }
  ],
  "z-ai/glm-5.3-flash": [
   {
-   "cache_read": 0.041,
-   "host": "api.openinference.ai",
-   "id": "zai-org/GLM-5.3-Flash",
-   "input": 0.042,
-   "output": 0.184
+   "cache_read": 0.0156,
+   "host": "api.paretoinference.com",
+   "id": "z-ai/glm-5.3-flash",
+   "input": 0.0585,
+   "output": 0.235
   }
  ],
  "z-ai/glm-5.3-flashx": [

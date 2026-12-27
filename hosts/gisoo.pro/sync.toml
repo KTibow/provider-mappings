@@ -799,6 +799,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2-exp"
 pin = "pinned"
 
+["openrouter/deepseek/deepseek-v3.2:tee"]
+model = "deepseek/deepseek-v3.2"
+pin = "pinned"
+
 ["openrouter/deepseek/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -1411,6 +1415,10 @@ pin = "pinned"
 model = "mistralai/mistral-nemo"
 pin = "pinned"
 
+["openrouter/mistralai/mistral-nemo:tee"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
 ["openrouter/mistralai/mistral-small-24b-instruct-2501"]
 model = "mistralai/mistral-small-24b-instruct-2501"
 pin = "pinned"
@@ -1525,10 +1533,6 @@ pin = "pinned"
 
 ["openrouter/moonshotai/kimi-k3.2-flash"]
 model = "moonshotai/kimi-k3.2-flash"
-pin = "pinned"
-
-["openrouter/moonshotai/kimi-k3:tee"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["openrouter/morph/morph-v3-fast"]
@@ -1821,6 +1825,10 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
+["openrouter/openai/gpt-oss-120b:tee"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
 ["openrouter/openai/gpt-oss-20b"]
 model = "openai/gpt-oss-20b"
 pin = "pinned"
@@ -1993,6 +2001,10 @@ pin = "pinned"
 model = "qwen/qwen3-30b-a3b-instruct-2507"
 pin = "pinned"
 
+["openrouter/qwen/qwen3-30b-a3b-instruct-2507:tee"]
+model = "qwen/qwen3-30b-a3b-instruct-2507"
+pin = "pinned"
+
 ["openrouter/qwen/qwen3-32b"]
 model = "qwen/qwen3-32b"
 pin = "pinned"
@@ -2021,6 +2033,10 @@ pin = "pinned"
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
 
+["openrouter/qwen/qwen3-coder-next:tee"]
+model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
 ["openrouter/qwen/qwen3-embedding-4b"]
 model = "qwen/qwen3-embedding-4b"
 pin = "pinned"
@@ -2042,6 +2058,10 @@ model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"
 
 ["openrouter/qwen/qwen3-vl-30b-a3b-instruct"]
+model = "qwen/qwen3-vl-30b-a3b-instruct"
+pin = "pinned"
+
+["openrouter/qwen/qwen3-vl-30b-a3b-instruct:tee"]
 model = "qwen/qwen3-vl-30b-a3b-instruct"
 pin = "pinned"
 
@@ -2410,6 +2430,10 @@ model = "tencent/hy4-flash"
 pin = "pinned"
 
 ["openrouter/tencent/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
+["openrouter/tencent/hy4.1-flash:tee"]
 model = "tencent/hy4.1-flash"
 pin = "pinned"
 

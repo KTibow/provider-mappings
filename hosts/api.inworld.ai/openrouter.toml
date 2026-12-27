@@ -22,6 +22,10 @@ pin = "pinned"
 model = "z-ai/glm-5.4"
 pin = "pinned"
 
+["inworld/models/deepseek-v4-pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
 ["inworld/models/deepseek-v4-pro-0813"]
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
@@ -48,10 +52,6 @@ pin = "pinned"
 
 ["inworld/models/mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
-["inworld/models/minimax-m3.1-flash"]
-model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
 ["inworld/models/muse-glimmer-1.5"]

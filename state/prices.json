@@ -2151,11 +2151,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.025,
+   "cache_read": 0.049,
    "host": "router.huggingface.co",
    "id": "google/gemma-4-31B-it",
-   "input": 0.049,
-   "output": 0.082
+   "input": 0.098,
+   "output": 0.164
   }
  },
  "google/gemma-4-31b-it-uncensored": {

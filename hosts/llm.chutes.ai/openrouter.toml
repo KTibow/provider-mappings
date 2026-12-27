@@ -57,6 +57,11 @@ model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 quant = "fp4"
 
+["meta/Muse-Glimmer-1.5-30B-TEE"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+quant = "fp4"
+
 ["mistralai/Mistral-Nemo-Instruct-2407-TEE"]
 model = "mistralai/mistral-nemo"
 pin = "pinned"

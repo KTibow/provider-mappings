@@ -228,12 +228,24 @@ pin = "pinned"
 model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
+["gpt-image-2"]
+model = "openai/gpt-image-2"
+pin = "pinned"
+
 ["gpt-image-2.5-flare"]
 model = "openai/gpt-image-2.5-flare"
 pin = "pinned"
 
 ["gpt-image-2.5-sunburst"]
 model = "openai/gpt-image-2.5-sunburst"
+pin = "pinned"
+
+["gpt-image-2.6-flare"]
+model = "openai/gpt-image-2.6-flare"
+pin = "pinned"
+
+["gpt-image-2.6-sunburst"]
+model = "openai/gpt-image-2.6-sunburst"
 pin = "pinned"
 
 ["grok-4.5"]

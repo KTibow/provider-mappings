@@ -339,6 +339,10 @@ pin = "pinned"
 model = "~google/gemini-flash-latest"
 pin = "floating"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["gemini-pro-latest"]
 model = "~google/gemini-pro-latest"
 pin = "floating"
@@ -620,8 +624,16 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
+["kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["l3-lunaris-8b"]
 model = "sao10k/l3-lunaris-8b"
+pin = "pinned"
+
+["l3.1-euryale-70b"]
+model = "sao10k/l3.1-euryale-70b"
 pin = "pinned"
 
 ["lfm-2.5-24b-a2b"]

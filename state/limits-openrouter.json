@@ -294,9 +294,6 @@
   "deepseek-v4.1-flash-1214": {"context":1048576,"max_output":131072},
   "glm-5.3-flash": {"context":1048576,"max_output":131072}
  },
- "api.inference.alchemy.com": {
-  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":131072}
- },
  "api.inference.net": {
   "deepseek-v4.1-flash": {"context":1040000,"max_output":943718},
   "deepseek-v4.1-flash-1017": {"context":1040000,"max_output":943718},
@@ -340,6 +337,7 @@
  "api.inworld.ai": {
   "inworld/models/GLM-5.3-Flash": {"context":524288,"max_output":131072},
   "inworld/models/GLM-5.4": {"context":1048576,"max_output":131072},
+  "inworld/models/deepseek-v4-pro": {"context":1048576,"max_output":131072},
   "inworld/models/deepseek-v4-pro-0813": {"context":1048576,"max_output":393216},
   "inworld/models/deepseek-v4.1-flash-1017": {"context":524288,"max_output":393216},
   "inworld/models/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":943718},
@@ -347,7 +345,6 @@
   "inworld/models/gemma-4-31b-it": {"context":262144},
   "inworld/models/mimo-v2.6-flash": {"context":524288,"max_output":131072},
   "inworld/models/mimo-v2.6-pro": {"context":524288,"max_output":131072},
-  "inworld/models/minimax-m3.1-flash": {"context":1048576,"max_output":524288},
   "inworld/models/muse-glimmer-1.5": {"context":1048576},
   "inworld/models/qwen4-35b-a3b": {"context":983040,"max_output":131072}
  },
@@ -881,7 +878,8 @@
   "Qwen/Qwen3-32B": {"context":20000,"max_output":16400},
   "Qwen/Qwen3.8-27B": {"context":262144,"max_output":262144},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393211},
-  "moonshotai/Kimi-K3.1-Pro": {"context":1048576,"max_output":1048576}
+  "moonshotai/Kimi-K3.1-Pro": {"context":1048576,"max_output":1048576},
+  "zai-org/GLM-5.3": {"context":1044480,"max_output":131072}
  },
  "dashscope-intl.aliyuncs.com": {
   "qwen-image-2.1-pro": {"context":65536},
@@ -906,6 +904,9 @@
   "riverflow-2-pro": {"context":8192},
   "riverflow-2.5-fast": {"context":32768},
   "riverflow-2.7-pro": {"context":32768}
+ },
+ "edge-api.inference.alchemy.com": {
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":131072}
  },
  "eu.api.inceptron.io": {
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":1048576},
@@ -1057,6 +1058,7 @@
   "deepseek-ai/DeepSeek-V3.2-TEE": {"context":163840,"max_output":65536},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE": {"context":1048576,"max_output":393216},
   "google/gemma-4-26B-A4B-it-TEE": {"context":262144,"max_output":65536},
+  "meta/Muse-Glimmer-1.5-30B-TEE": {"context":1048576,"max_output":65536},
   "mistralai/Mistral-Nemo-Instruct-2407-TEE": {"context":131072,"max_output":65536},
   "moonshotai/Kimi-K3.1-Pro-TEE": {"context":1048576,"max_output":65535},
   "openai/gpt-oss-120b-TEE": {"context":131072,"max_output":65536},

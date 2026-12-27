@@ -606,6 +606,7 @@
  },
  "inclusionai/ling-3.3-flash": {
   "api.deepinfra.com": "image,text,video>text",
+  "api.trustedrouter.com": "image,text>text",
   "nano-gpt.com": "image,text>text"
  },
  "inclusionai/ring-2.6-1t": {

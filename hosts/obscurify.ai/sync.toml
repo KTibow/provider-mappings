@@ -671,10 +671,6 @@ pin = "pinned"
 model = "microsoft/phi-4"
 pin = "pinned"
 
-["minimax/minimax-m2.1"]
-model = "minimax/minimax-m2.1"
-pin = "pinned"
-
 ["minimax/minimax-m2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"
@@ -831,10 +827,6 @@ pin = "pinned"
 model = "nace-ai/drex-max-v2"
 pin = "pinned"
 
-["nvidia/nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
-pin = "pinned"
-
 ["nvidia/nemotron-3-super-120b-a12b"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
@@ -955,6 +947,10 @@ pin = "pinned"
 model = "openai/gpt-5.4"
 pin = "pinned"
 
+["openai/gpt-5.4-image-2"]
+model = "openai/gpt-5.4-image-2"
+pin = "pinned"
+
 ["openai/gpt-5.4-mini"]
 model = "openai/gpt-5.4-mini"
 pin = "pinned"
@@ -969,6 +965,10 @@ pin = "pinned"
 
 ["openai/gpt-5.5"]
 model = "openai/gpt-5.5"
+pin = "pinned"
+
+["openai/gpt-5.5-pro"]
+model = "openai/gpt-5.5-pro"
 pin = "pinned"
 
 ["openai/gpt-5.6-luna-pro"]
@@ -1533,6 +1533,10 @@ pin = "pinned"
 model = "tencent/hy-mt2-1.8b"
 pin = "pinned"
 
+["tencent/hy-mt2-30b-a3b"]
+model = "tencent/hy-mt2-30b-a3b"
+pin = "pinned"
+
 ["tencent/hy-mt2-7b"]
 model = "tencent/hy-mt2-7b"
 pin = "pinned"
@@ -1667,6 +1671,10 @@ pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash-abliterated"]
 model = "xiaomi/mimo-v2.6-flash-uncensored"
+pin = "pinned"
+
+["xiaomi/mimo-v2.6-flash-mopd"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["xiaomi/mimo-v2.6-flash-uncensored"]

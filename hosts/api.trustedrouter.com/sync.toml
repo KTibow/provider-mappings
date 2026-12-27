@@ -691,6 +691,10 @@ pin = "pinned"
 model = "lightricks/ltx-2.3-fast"
 pin = "pinned"
 
+["liquid/lfm2.5-24b-a2b"]
+model = "liquid/lfm-2.5-24b-a2b"
+pin = "pinned"
+
 ["liquid/lfm3-1.7b"]
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
@@ -753,6 +757,10 @@ pin = "pinned"
 
 ["meta/muse-ember-1.1"]
 model = "meta/muse-ember-1.1"
+pin = "pinned"
+
+["meta/muse-glimmer-1.5-30b"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["meta/muse-spark-1.1"]
@@ -1303,6 +1311,10 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
+["particle-ai/particle-1"]
+model = "particle-ai/particle-1"
+pin = "pinned"
+
 ["perceptron/perceptron-mk1.5"]
 model = "perceptron/perceptron-mk1.5"
 pin = "pinned"
@@ -1717,6 +1729,10 @@ pin = "pinned"
 
 ["tencent/hy-image-v3.5-preview"]
 model = "tencent/hy-image-v3.5-preview"
+pin = "pinned"
+
+["tencent/hy-mt2-plus"]
+model = "tencent/hy-mt2-7b"
 pin = "pinned"
 
 ["tencent/hy3"]

@@ -1996,11 +1996,6 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 quant = "bf16"
 
-["flexai:eu/bge-m3"]
-model = "baai/bge-m3"
-pin = "pinned"
-quant = "fp32"
-
 ["flexai:eu/gemma-4-26B-A4B-it"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
@@ -2105,11 +2100,6 @@ quant = "bf16"
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 quant = "fp8"
-
-["flexai:global/bge-m3"]
-model = "baai/bge-m3"
-pin = "pinned"
-quant = "fp32"
 
 ["flexai:global/gemma-4-26B-A4B-it"]
 model = "google/gemma-4-26b-a4b-it"
