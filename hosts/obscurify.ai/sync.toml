@@ -47,43 +47,15 @@ pin = "pinned"
 model = "amazon/nova-2-lite-v1"
 pin = "pinned"
 
-["amazon/nova-lite-v1"]
-model = "amazon/nova-lite-v1"
-pin = "pinned"
-
 ["amazon/nova-micro-v1"]
 model = "amazon/nova-micro-v1"
-pin = "pinned"
-
-["amazon/nova-pro-v1"]
-model = "amazon/nova-pro-v1"
-pin = "pinned"
-
-["anthropic/claude-fable-5"]
-model = "anthropic/claude-fable-5"
-pin = "pinned"
-
-["anthropic/claude-fable-5.1"]
-model = "anthropic/claude-fable-5.1"
-pin = "pinned"
-
-["anthropic/claude-fable-5.2"]
-model = "anthropic/claude-fable-5.2"
 pin = "pinned"
 
 ["anthropic/claude-haiku-4.5"]
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
-["anthropic/claude-haiku-5.5"]
-model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-
 ["anthropic/claude-opus-4.5"]
-model = "anthropic/claude-opus-4.5"
-pin = "pinned"
-
-["anthropic/claude-opus-4.5:thinking"]
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
@@ -95,15 +67,7 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.7"
 pin = "pinned"
 
-["anthropic/claude-opus-4.7:thinking"]
-model = "anthropic/claude-opus-4.7"
-pin = "pinned"
-
 ["anthropic/claude-opus-4.8"]
-model = "anthropic/claude-opus-4.8"
-pin = "pinned"
-
-["anthropic/claude-opus-4.8:thinking"]
 model = "anthropic/claude-opus-4.8"
 pin = "pinned"
 
@@ -115,19 +79,11 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
-["anthropic/claude-opus-5.6"]
-model = "anthropic/claude-opus-5.6"
-pin = "pinned"
-
 ["anthropic/claude-sonnet-4.5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
 ["anthropic/claude-sonnet-4.6"]
-model = "anthropic/claude-sonnet-4.6"
-pin = "pinned"
-
-["anthropic/claude-sonnet-4.6:thinking"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
 
@@ -139,16 +95,8 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["anthropic/claude-sonnet-5.5:thinking"]
-model = "anthropic/claude-sonnet-5.5"
-pin = "pinned"
-
 ["anthropic/claude-sonnet-5.6"]
 model = "anthropic/claude-sonnet-5.6"
-pin = "pinned"
-
-["anthropic/claude-sonnet-5:thinking"]
-model = "anthropic/claude-sonnet-5"
 pin = "pinned"
 
 ["arnict/deepseek-v4.1-flash-1214-uncensored"]
@@ -161,10 +109,6 @@ pin = "pinned"
 
 ["astorias/kimi-k3.1-pro-uncensored"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
-pin = "pinned"
-
-["baidu/ernie-light-dt-1.0-intl"]
-model = "baidu/ernie-light-dt-1.0-intl"
 pin = "pinned"
 
 ["baseten/bison-1"]
@@ -185,10 +129,6 @@ pin = "pinned"
 
 ["baseten/mammoth-1"]
 model = "baseten/mammoth-1"
-pin = "pinned"
-
-["bytedance-seed/seed-2-1-turbo"]
-model = "bytedance-seed/seed-2-1-turbo"
 pin = "pinned"
 
 ["bytedance-seed/seed-2.0-lite"]
@@ -499,10 +439,6 @@ pin = "pinned"
 model = "google/gemini-nano-banana-3"
 pin = "pinned"
 
-["google/gemini-omni-1.2-flash"]
-model = "google/gemini-omni-1.2-flash"
-pin = "pinned"
-
 ["google/gemma-2-27b-it"]
 model = "google/gemma-2-27b-it"
 pin = "pinned"
@@ -767,10 +703,6 @@ pin = "pinned"
 model = "mistralai/mistral-small-24b-instruct-2501"
 pin = "pinned"
 
-["mistralai/mistral-small-3.1-24b-instruct"]
-model = "mistralai/mistral-small-3.1-24b-instruct"
-pin = "pinned"
-
 ["mistralai/mistral-small-3.2-24b-instruct"]
 model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
@@ -817,10 +749,6 @@ pin = "pinned"
 
 ["moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["moonshotai/kimi-k3.2-flash"]
-model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
 ["moonshotai/kimi-latest"]
@@ -1003,11 +931,6 @@ mode = "pro"
 ["openai/gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
-
-["openai/gpt-5.6-sol-pro"]
-model = "openai/gpt-5.6-sol"
-pin = "pinned"
-mode = "pro"
 
 ["openai/gpt-5.6-terra"]
 model = "openai/gpt-5.6-terra"
@@ -1573,20 +1496,12 @@ pin = "pinned"
 model = "tencent/hy-mt2-1.8b"
 pin = "pinned"
 
-["tencent/hy-mt2-30b-a3b"]
-model = "tencent/hy-mt2-30b-a3b"
-pin = "pinned"
-
 ["tencent/hy-mt2-7b"]
 model = "tencent/hy-mt2-7b"
 pin = "pinned"
 
 ["tencent/hy3"]
 model = "tencent/hy3"
-pin = "pinned"
-
-["tencent/hy4"]
-model = "tencent/hy4"
 pin = "pinned"
 
 ["tencent/hy4-flash"]
@@ -1665,18 +1580,6 @@ pin = "pinned"
 model = "upstage/solar-mini-4-5"
 pin = "pinned"
 
-["upstage/solar-mini-4-5:thinking"]
-model = "upstage/solar-mini-4-5"
-pin = "pinned"
-
-["upstage/solar-pro4"]
-model = "upstage/solar-pro4"
-pin = "pinned"
-
-["upstage/solar-pro4:thinking"]
-model = "upstage/solar-pro4"
-pin = "pinned"
-
 ["writer/palmyra-x5"]
 model = "writer/palmyra-x5"
 pin = "pinned"
@@ -1731,10 +1634,6 @@ pin = "pinned"
 
 ["xiaomi/mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
-["xiaomi/mimo-v2.6-pro-ultraspeed"]
-model = "xiaomi/mimo-v2.6-pro-ultraspeed"
 pin = "pinned"
 
 ["yetalabs/kimi-k3.1-pro-abliterated"]

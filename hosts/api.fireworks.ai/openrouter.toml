@@ -150,11 +150,6 @@ pin = "pinned"
 # model = "z-ai/glm-5.3"
 # pin = "pinned"
 
-# needs review: native id has "spot", which z-ai/glm-5.3 lacks: a tier or variant, not the model itself
-# ["accounts/fireworks/routers/glm-5p3-spot"]
-# model = "z-ai/glm-5.3"
-# pin = "pinned"
-
 # needs review: native id has "spot", which tencent/hy4-flash lacks: a tier or variant, not the model itself
 # ["accounts/fireworks/routers/hy4-flash-spot"]
 # model = "tencent/hy4-flash"

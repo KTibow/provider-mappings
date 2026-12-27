@@ -344,7 +344,6 @@
   "inworld/models/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":943718},
   "inworld/models/gemma-4-26b-a4b-it": {"context":262144},
   "inworld/models/gemma-4-31b-it": {"context":262144},
-  "inworld/models/mimo-v2.6-flash": {"context":524288,"max_output":131072},
   "inworld/models/mimo-v2.6-pro": {"context":524288,"max_output":131072},
   "inworld/models/muse-glimmer-1.5": {"context":1048576},
   "inworld/models/qwen4-35b-a3b": {"context":983040,"max_output":131072}
@@ -1020,7 +1019,7 @@
   "deepseek-v4.1-flash": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1017": {"context":1048576,"max_output":1048576},
   "deepseek-v4.1-flash-1214": {"context":1048576},
-  "glm-5.2": {"context":262144,"max_output":262144},
+  "glm-5.2": {"context":1048576,"max_output":262144},
   "glm-5.3": {"context":1048576,"max_output":1048576},
   "glm-5.3-flash": {"context":1048576,"max_output":1048576},
   "inkling-2-small": {"context":1048576,"max_output":131072},
@@ -1045,7 +1044,8 @@
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":1048576},
   "tencent/Hy4-flash": {"context":1048576,"max_output":1048576},
   "zai-org/GLM-5.3": {"context":1048576,"max_output":1048576},
-  "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":1048576}
+  "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":1048576},
+  "zai-org/GLM-5.4": {"context":1048576,"max_output":1048576}
  },
  "llm.chutes.ai": {
   "Amazon-FMR/Ergo-TEE": {"context":1048576,"max_output":131072},

@@ -275,10 +275,6 @@ pin = "pinned"
 model = "tencent/hunyuan-image-3.0"
 pin = "pinned"
 
-["kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

@@ -888,10 +888,10 @@
  "deepseek/deepseek-v4.1-flash-1214": [
   {
    "cache_read": 0.001,
-   "host": "us.api.morphllm.com",
-   "id": "morph-dsv41flash-1214",
-   "input": 0.034,
-   "output": 0.201
+   "host": "api-global.modular.com",
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "input": 0.035,
+   "output": 0.22
   }
  ],
  "elevenlabs/eleven-flash-v2": [

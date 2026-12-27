@@ -120,6 +120,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
+["deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["ergo-1-0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -217,12 +221,20 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
+["glm-5.3-abliterated"]
+model = "z-ai/glm-5.3-uncensored"
+pin = "pinned"
+
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["glm-5.3-flash-uncensored"]
 model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
+["glm-5.3-uncensored"]
+model = "z-ai/glm-5.3-uncensored"
 pin = "pinned"
 
 ["gpt-4o"]
@@ -414,6 +426,10 @@ pin = "pinned"
 
 ["kimi-k3-2-flash"]
 model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
+["kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["llama-3.2-3b-instruct"]

@@ -243,6 +243,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["gemma-4-26b-a4b-it-free"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"

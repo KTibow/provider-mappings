@@ -31,6 +31,10 @@ pin = "pinned"
 model = "anthropic/claude-fable-5.2"
 pin = "pinned"
 
+["auto/claude-haiku-4-5-20251001"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
 ["auto/claude-haiku-4.5"]
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
@@ -41,6 +45,22 @@ pin = "pinned"
 
 ["auto/claude-haiku-5.5"]
 model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
+["auto/claude-opus-4-5-20251101"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
+["auto/claude-opus-4-6"]
+model = "anthropic/claude-opus-4.6"
+pin = "pinned"
+
+["auto/claude-opus-4-7"]
+model = "anthropic/claude-opus-4.7"
+pin = "pinned"
+
+["auto/claude-opus-4-8"]
+model = "anthropic/claude-opus-4.8"
 pin = "pinned"
 
 ["auto/claude-opus-4.5"]
@@ -63,6 +83,14 @@ pin = "pinned"
 model = "anthropic/claude-opus-5"
 pin = "pinned"
 
+["auto/claude-opus-5-5"]
+model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["auto/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["auto/claude-opus-5-fast"]
 model = "anthropic/claude-opus-5-fast"
 pin = "pinned"
@@ -75,6 +103,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.6"
 pin = "pinned"
 
+["auto/claude-sonnet-4-6"]
+model = "anthropic/claude-sonnet-4.6"
+pin = "pinned"
+
 ["auto/claude-sonnet-4.5"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -85,6 +117,14 @@ pin = "pinned"
 
 ["auto/claude-sonnet-5"]
 model = "anthropic/claude-sonnet-5"
+pin = "pinned"
+
+["auto/claude-sonnet-5-5"]
+model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["auto/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["auto/claude-sonnet-5.5"]
@@ -1292,6 +1332,58 @@ pin = "pinned"
 model = "mistralai/voxtral-small-24b-2507"
 pin = "pinned"
 
+["cc/claude-haiku-4-5-20251001"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
+["cc/claude-haiku-5-5"]
+model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
+["cc/claude-opus-4-5-20251101"]
+model = "anthropic/claude-opus-4.5"
+pin = "pinned"
+
+["cc/claude-opus-4-6"]
+model = "anthropic/claude-opus-4.6"
+pin = "pinned"
+
+["cc/claude-opus-4-7"]
+model = "anthropic/claude-opus-4.7"
+pin = "pinned"
+
+["cc/claude-opus-4-8"]
+model = "anthropic/claude-opus-4.8"
+pin = "pinned"
+
+["cc/claude-opus-5"]
+model = "anthropic/claude-opus-5"
+pin = "pinned"
+
+["cc/claude-opus-5-5"]
+model = "anthropic/claude-opus-5.5"
+pin = "pinned"
+
+["cc/claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
+["cc/claude-sonnet-4-6"]
+model = "anthropic/claude-sonnet-4.6"
+pin = "pinned"
+
+["cc/claude-sonnet-5"]
+model = "anthropic/claude-sonnet-5"
+pin = "pinned"
+
+["cc/claude-sonnet-5-5"]
+model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["cc/claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
 ["cloudflare-ai/@cf/black-forest-labs/flux-2-klein-4b"]
 model = "black-forest-labs/flux.2-klein-4b"
 pin = "pinned"
@@ -1810,6 +1902,22 @@ pin = "pinned"
 
 ["local/ollama-cloud/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["local/ollama-cloud/deepseek-v4.1-flash:1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
+["local/ollama-cloud/deepseek-v4.1-flash:1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["local/ollama-cloud/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["local/ollama-cloud/glm-5.3"]
+model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["local/qwen3.7-flash"]
@@ -3193,26 +3301,6 @@ pin = "pinned"
 model = "z-ai/glm-5.4"
 pin = "pinned"
 
-["surplus/gpt-5.6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
-["surplus/gpt-6-astra"]
-model = "openai/gpt-6-astra"
-pin = "pinned"
-
-["surplus/gpt-6-luna"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-
-["surplus/gpt-6.1-terra"]
-model = "openai/gpt-6.1-terra"
-pin = "pinned"
-
-["surplus/gpt-6.3-astra"]
-model = "openai/gpt-6.3-astra"
-pin = "pinned"
-
 ["surplus/grok-4.20-beta"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
@@ -3255,6 +3343,10 @@ pin = "pinned"
 
 ["surplus/kimi-k3.2-flash"]
 model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
+["surplus/mimo-v2.6-flash-mopd"]
+model = "xiaomi/mimo-v2.6-flash-mopd"
 pin = "pinned"
 
 ["surplus/minimax-m4"]

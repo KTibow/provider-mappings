@@ -39,16 +39,6 @@ pin = "pinned"
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
-["claude-haiku-5-5:free"]
-model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-free = true
-
-["claude-haiku-5-5:free[1m]"]
-model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-free = true
-
 ["claude-haiku-5-5[1m]"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
@@ -202,11 +192,6 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["flint-v1.1:free"]
-model = "recursive/flint-v1.1"
-pin = "pinned"
-free = true
-
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
@@ -264,11 +249,6 @@ pin = "pinned"
 ["gemma-4-31b"]
 model = "google/gemma-4-31b-it"
 pin = "pinned"
-
-["gemma-4-31b:free"]
-model = "google/gemma-4-31b-it"
-pin = "pinned"
-free = true
 
 ["glm-4.6"]
 model = "z-ai/glm-4.6"
@@ -459,11 +439,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
-["lfm-3-1.7b:free"]
-model = "liquid/lfm-3-1.7b"
-pin = "pinned"
-free = true
-
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -544,6 +519,11 @@ free = true
 ["qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
+
+["qwen3.8-flash-next:free"]
+model = "qwen/qwen3.8-flash-next"
+pin = "pinned"
+free = true
 
 ["qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"

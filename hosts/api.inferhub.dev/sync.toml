@@ -7,6 +7,10 @@
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["ag/claude-sonnet-5-5"]
+model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
 ["ag/gemini-3.8-flash-high"]
 model = "google/gemini-3.8-flash"
 pin = "pinned"
@@ -481,10 +485,6 @@ pin = "pinned"
 
 ["cb/minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
-pin = "pinned"
-
-["cb/qwen4-max"]
-model = "qwen/qwen4-max"
 pin = "pinned"
 
 ["cbcn/deepseek-v4-flash"]

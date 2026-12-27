@@ -779,7 +779,7 @@
   "api.novita.ai": "text>text",
   "api.orcarouter.ai": "text>text",
   "go.fastrouter.ai": "text>text",
-  "kenari.id": "text>text",
+  "kenari.id": "file,text>text",
   "zenmux.ai": "text>text"
  },
  "mistralai/devstral-small-2507": {
@@ -1357,7 +1357,7 @@
  "z-ai/glm-4.6v-flash": {
   "api.empiriolabs.ai": "file,image,text,video>text",
   "api.z.ai": "image,text,video>text",
-  "kenari.id": "image,text,video>text",
+  "kenari.id": "file,image,text,video>text",
   "open.bigmodel.cn": "image,text,video>text",
   "zenmux.ai": "file,image,text,video>text"
  },

@@ -2193,16 +2193,16 @@
    "image",
    "text"
   ],
-  "max_output": 393216,
+  "max_output": 943718,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.018,
+   "input": 0.02,
+   "output": 0.1
   }
  },
  "dots-studio/dots-3-note-preview": {
