@@ -158,12 +158,20 @@ pin = "pinned"
 model = "google/gemini-4-argon"
 pin = "pinned"
 
+["google/gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["google/gemini-4-helium"]
 model = "google/gemini-helium"
 pin = "pinned"
 
 ["google/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
+pin = "pinned"
+
+["google/gemini-4-neon"]
+model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["minimax/minimax-m2.5"]

@@ -27,6 +27,11 @@ model = "mistralai/mistral-nemo"
 pin = "pinned"
 quant = "int4"
 
+["muse:glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+quant = "fp4"
+
 ["qwen3:14b"]
 model = "qwen/qwen3-14b"
 pin = "pinned"

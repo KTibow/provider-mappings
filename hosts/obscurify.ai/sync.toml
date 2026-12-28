@@ -247,10 +247,6 @@ pin = "pinned"
 model = "deepseek/deepseek-chat"
 pin = "pinned"
 
-["deepseek/deepseek-chat-v3-0324"]
-model = "deepseek/deepseek-chat-v3-0324"
-pin = "pinned"
-
 ["deepseek/deepseek-chat-v3.1"]
 model = "deepseek/deepseek-chat-v3.1"
 pin = "pinned"
@@ -403,16 +399,8 @@ pin = "pinned"
 model = "google/gemini-3-pro-image"
 pin = "pinned"
 
-["google/gemini-3-pro-image-preview"]
-model = "google/gemini-3-pro-image-preview"
-pin = "pinned"
-
 ["google/gemini-3.1-flash-image"]
 model = "google/gemini-3.1-flash-image"
-pin = "pinned"
-
-["google/gemini-3.1-flash-image-preview"]
-model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-flash-lite"]
@@ -421,10 +409,6 @@ pin = "pinned"
 
 ["google/gemini-3.1-flash-lite-image"]
 model = "google/gemini-3.1-flash-lite-image"
-pin = "pinned"
-
-["google/gemini-3.1-flash-lite-preview"]
-model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-pro-preview"]
@@ -485,6 +469,10 @@ pin = "pinned"
 
 ["google/gemini-nano-banana-3"]
 model = "google/gemini-nano-banana-3"
+pin = "pinned"
+
+["google/gemini-omni-1.2-flash"]
+model = "google/gemini-omni-1.2-flash"
 pin = "pinned"
 
 ["google/gemma-2-27b-it"]
@@ -1141,10 +1129,6 @@ pin = "pinned"
 model = "perplexity/guardian-1-decider"
 pin = "pinned"
 
-["perplexity/pplx-decider-flash-v1.2"]
-model = "perplexity/pplx-decider-flash-v1.2"
-pin = "pinned"
-
 ["perplexity/pplx-decider-v1.2"]
 model = "perplexity/pplx-decider-v1.2"
 pin = "pinned"
@@ -1345,14 +1329,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
-["qwen/qwen3.8-27b-uncensored"]
-model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-
-["qwen/qwen3.8-27b-uncensored:thinking"]
-model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-
 ["qwen/qwen3.8-27b:thinking"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
@@ -1533,18 +1509,6 @@ pin = "pinned"
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
-["tee/qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["tee/qwen3.8-27b-uncensored"]
-model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-
-["tee/qwen3.8-27b-uncensored:thinking"]
-model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-
 ["tencent/hy-mt2-1.8b"]
 model = "tencent/hy-mt2-1.8b"
 pin = "pinned"
@@ -1647,10 +1611,6 @@ pin = "pinned"
 
 ["upstage/solar-pro4:thinking"]
 model = "upstage/solar-pro4"
-pin = "pinned"
-
-["writer/palmyra-x5"]
-model = "writer/palmyra-x5"
 pin = "pinned"
 
 ["x-ai/grok-4.20"]

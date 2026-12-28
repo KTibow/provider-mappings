@@ -251,16 +251,8 @@ pin = "pinned"
 model = "google/gemini-3-pro-image"
 pin = "pinned"
 
-["google/gemini-3-pro-image-preview"]
-model = "google/gemini-3-pro-image-preview"
-pin = "pinned"
-
 ["google/gemini-3.1-flash-image"]
 model = "google/gemini-3.1-flash-image"
-pin = "pinned"
-
-["google/gemini-3.1-flash-image-preview"]
-model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-flash-lite"]
@@ -269,10 +261,6 @@ pin = "pinned"
 
 ["google/gemini-3.1-flash-lite-image"]
 model = "google/gemini-3.1-flash-lite-image"
-pin = "pinned"
-
-["google/gemini-3.1-flash-lite-preview"]
-model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-pro-preview"]

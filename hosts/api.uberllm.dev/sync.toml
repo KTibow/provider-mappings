@@ -869,10 +869,6 @@ pin = "pinned"
 model = "perceptron/perceptron-mk1.5"
 pin = "pinned"
 
-["perplexity/sonar"]
-model = "perplexity/sonar"
-pin = "pinned"
-
 ["qwen/e2ee-qwen-2-5-7b-p"]
 model = "venice/e2ee-qwen2.5-7b"
 pin = "pinned"

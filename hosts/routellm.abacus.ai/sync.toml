@@ -335,6 +335,10 @@ pin = "pinned"
 model = "~typesafe/jev-latest"
 pin = "floating"
 
+["kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["meta_muse_image"]
 model = "meta/muse-image"
 pin = "pinned"

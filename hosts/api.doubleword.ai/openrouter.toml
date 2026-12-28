@@ -12,6 +12,11 @@ model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 quant = "nvfp4"
 
+["Qwen/Qwen3.8-27B-FP8"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+quant = "fp8"
+
 ["deepseek-ai/DeepSeek-V4-Flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -32,6 +37,11 @@ model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 quant = "mxfp4"
 
+["zai-org/GLM-5.2-FP8"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+quant = "fp8"
+
 ["zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -41,3 +51,13 @@ quant = "nvfp4"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 quant = "fp4"
+
+# ---------------------------------------------------------------------------
+# Rows below need a person to check them, so they are commented out.
+# Once verified, copy the row (uncommented) into manual.toml.
+
+# needs review: native id has "fast", which deepseek/deepseek-v4.1-flash-1214 lacks: a tier or variant, not the model itself
+# ["deepseek-ai/DeepSeek-V4.1-Flash-1214-fast"]
+# model = "deepseek/deepseek-v4.1-flash-1214"
+# pin = "pinned"
+# quant = "fp8"

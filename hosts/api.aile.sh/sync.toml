@@ -897,10 +897,6 @@ pin = "pinned"
 model = "meituan/longcat-2.0"
 pin = "pinned"
 
-["auto/mercury-3"]
-model = "inception/mercury-3"
-pin = "pinned"
-
 ["auto/midm-k-3.0-pro"]
 model = "kt/midm-k-3.0-pro"
 pin = "pinned"
@@ -1072,6 +1068,10 @@ pin = "pinned"
 
 ["auto/nemotron-3-super-120b-a12b"]
 model = "nvidia/nemotron-3-super-120b-a12b"
+pin = "pinned"
+
+["auto/nemotron-3-ultra"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
 ["auto/nemotron-3-ultra-550b-a55b"]
@@ -1680,8 +1680,16 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.6"
 pin = "pinned"
 
+["inferhub/claude-sonnet-4.6"]
+model = "anthropic/claude-sonnet-4.6"
+pin = "pinned"
+
 ["inferhub/claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["inferhub/claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["inferhub/deepseek-v4-flash"]
@@ -1732,6 +1740,18 @@ pin = "pinned"
 model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
+["inferhub/grok-4.5"]
+model = "x-ai/grok-4.5"
+pin = "pinned"
+
+["inferhub/grok-4.6"]
+model = "x-ai/grok-4.6"
+pin = "pinned"
+
+["inferhub/grok-4.7"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+
 ["inferhub/kimi-k2.7-code"]
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
@@ -1772,6 +1792,10 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["inferhub/minimax-m3.1-flash"]
+model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
 ["inferhub/mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
@@ -1787,6 +1811,10 @@ pin = "pinned"
 ["inferhub/qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
+
+["inferhub/qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
 
 ["inferhub/step-5-preview"]
 model = "stepfun/step-5-preview"
@@ -2056,6 +2084,18 @@ pin = "pinned"
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
+["local/opencode-go/claude-haiku-5-5"]
+model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
+["local/opencode-go/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["local/opencode-go/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
 ["local/qwen3.7-flash"]
 model = "qwen/qwen3.7-flash"
 pin = "pinned"
@@ -2182,6 +2222,10 @@ pin = "pinned"
 
 ["ollama-cloud/muse-spark-open"]
 model = "meta/muse-spark-open"
+pin = "pinned"
+
+["ollama-cloud/nemotron-3-ultra"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
 ["opencode-go/claude-haiku-5-5"]
@@ -4063,10 +4107,6 @@ pin = "pinned"
 
 ["vercel-ai-gateway/google/gemma-4-31b-it"]
 model = "google/gemma-4-31b-it"
-pin = "pinned"
-
-["vercel-ai-gateway/inception/mercury-3"]
-model = "inception/mercury-3"
 pin = "pinned"
 
 ["vercel-ai-gateway/inclusionai/ling-3.1-flash"]

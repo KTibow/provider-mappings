@@ -747,6 +747,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
+["kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["kling-v3-0-pro"]
 model = "kwaivgi/kling-v3.0-pro"
 pin = "pinned"

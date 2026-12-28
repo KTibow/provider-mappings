@@ -76,7 +76,3 @@ quant = "int4"
 model = "tngtech/deepseek-r1t2-chimera"
 pin = "pinned"
 quant = "fp4"
-
-["zai-org/GLM-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"

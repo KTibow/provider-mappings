@@ -83,10 +83,6 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
-["c4ai-command-r-08-2024"]
-model = "cohere/command-r-08-2024"
-pin = "pinned"
-
 ["c4ai-command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -116,10 +112,6 @@ model = "~anthropic/claude-fable-latest"
 pin = "floating"
 
 ["claude-haiku-4-5"]
-model = "anthropic/claude-haiku-4.5"
-pin = "pinned"
-
-["claude-haiku-4-5:thinking"]
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
@@ -245,6 +237,10 @@ pin = "pinned"
 
 ["deepseek-tng-r1t2-chimera"]
 model = "tngtech/deepseek-r1t2-chimera"
+pin = "pinned"
+
+["deepseek-v3"]
+model = "deepseek/deepseek-chat"
 pin = "pinned"
 
 ["deepseek-v3-0324"]

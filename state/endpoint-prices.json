@@ -860,20 +860,20 @@
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.043,
-   "host": "inference.pearlresearch.ai",
-   "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-   "input": 1.05,
-   "output": 3.2
+   "cache_read": 0.0184,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4-pro-0813-intl",
+   "input": 0.5795,
+   "output": 1.7384
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.02,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "input": 0.15,
-   "output": 0.2
+   "cache_read": 0.0018,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4.1-flash",
+   "input": 0.09,
+   "output": 0.36
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -887,11 +887,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.001,
-   "host": "api-global.modular.com",
-   "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.035,
-   "output": 0.22
+   "cache_read": 0.0008,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4.1-flash-1214",
+   "input": 0.0375,
+   "output": 0.15
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -1090,14 +1090,6 @@
    "output": 3
   }
  ],
- "google/gemini-3.1-flash-image-preview": [
-  {
-   "host": "generativelanguage.googleapis.com",
-   "id": "gemini-3.1-flash-image-preview",
-   "input": 0.5,
-   "output": 3
-  }
- ],
  "google/gemini-3.1-flash-lite": [
   {
    "cache_read": 0.025,
@@ -1111,15 +1103,6 @@
   {
    "host": "generativelanguage.googleapis.com",
    "id": "gemini-3.1-flash-lite-image",
-   "input": 0.25,
-   "output": 1.5
-  }
- ],
- "google/gemini-3.1-flash-lite-preview": [
-  {
-   "cache_read": 0.025,
-   "host": "generativelanguage.googleapis.com",
-   "id": "gemini-3.1-flash-lite-preview",
    "input": 0.25,
    "output": 1.5
   }
@@ -1363,11 +1346,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.045,
+   "cache_read": 0.056,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.089,
-   "output": 0.149
+   "input": 0.113,
+   "output": 0.189
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -1600,25 +1583,11 @@
  ],
  "meta/muse-glimmer-1.5": [
   {
-   "cache_read": 0.04,
-   "host": "api.pinference.ai",
-   "id": "meta-models/muse-glimmer-1.5-30b",
-   "input": 0.3,
-   "output": 1.2
-  },
-  {
-   "cache_read": 0.039,
-   "host": "llm.chutes.ai",
-   "id": "meta/Muse-Glimmer-1.5-30B-TEE",
-   "input": 0.3,
-   "output": 1.2
-  },
-  {
-   "cache_read": 0.04,
-   "host": "us.api.deepinfra.com",
-   "id": "meta-models/Muse-Glimmer-1.5-30B",
-   "input": 0.3,
-   "output": 1.2
+   "cache_read": 0.036,
+   "host": "api.nextbit256.com",
+   "id": "muse:glimmer-1.5",
+   "input": 0.27,
+   "output": 1.08
   }
  ],
  "meta/muse-glimmer-30b": [
@@ -1856,11 +1825,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0098,
-   "host": "api.venice.ai",
-   "id": "minimax-m3-1-flash",
-   "input": 0.0975,
-   "output": 0.39
+   "cache_read": 0.0075,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3.1-Flash",
+   "input": 0.075,
+   "output": 0.3
   }
  ],
  "minimax/minimax-m4": [
@@ -2918,14 +2887,6 @@
    "host": "api.perplexity.ai",
    "id": "perplexity/guardian-1-decider",
    "input": 0.02,
-   "output": 0
-  }
- ],
- "perplexity/pplx-decider-flash-v1.2": [
-  {
-   "host": "api.perplexity.ai",
-   "id": "pplx-decider-flash-v1.2",
-   "input": 0.01,
    "output": 0
   }
  ],

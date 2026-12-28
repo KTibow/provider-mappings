@@ -619,10 +619,6 @@ pin = "pinned"
 model = "google/gemini-2.5-flash-tts"
 pin = "pinned"
 
-["google/gemini-2.5-pro-preview"]
-model = "google/gemini-2.5-pro-preview"
-pin = "pinned"
-
 ["google/gemini-2.5-pro-tts"]
 model = "google/gemini-2.5-pro-tts"
 pin = "pinned"
@@ -635,16 +631,8 @@ pin = "pinned"
 model = "google/gemini-3-pro-image"
 pin = "pinned"
 
-["google/gemini-3-pro-image-preview"]
-model = "google/gemini-3-pro-image-preview"
-pin = "pinned"
-
 ["google/gemini-3.1-flash-image"]
 model = "google/gemini-3.1-flash-image"
-pin = "pinned"
-
-["google/gemini-3.1-flash-image-preview"]
-model = "google/gemini-3.1-flash-image-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-flash-lite"]
@@ -653,10 +641,6 @@ pin = "pinned"
 
 ["google/gemini-3.1-flash-lite-image"]
 model = "google/gemini-3.1-flash-lite-image"
-pin = "pinned"
-
-["google/gemini-3.1-flash-lite-preview"]
-model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-flash-tts-preview"]
@@ -1705,10 +1689,6 @@ pin = "pinned"
 model = "perplexity/guardian-1-decider"
 pin = "pinned"
 
-["perplexity/pplx-decider-flash-v1.2"]
-model = "perplexity/pplx-decider-flash-v1.2"
-pin = "pinned"
-
 ["perplexity/pplx-decider-v1.2"]
 model = "perplexity/pplx-decider-v1.2"
 pin = "pinned"
@@ -2567,10 +2547,6 @@ pin = "floating"
 
 ["~perplexity/guardian-decider-latest"]
 model = "~perplexity/guardian-decider-latest"
-pin = "floating"
-
-["~perplexity/pplx-decider-flash-latest"]
-model = "~perplexity/pplx-decider-flash-latest"
 pin = "floating"
 
 ["~perplexity/pplx-decider-latest"]

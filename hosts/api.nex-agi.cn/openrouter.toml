@@ -6,11 +6,6 @@
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["glm-5.4-for-or"]
-model = "z-ai/glm-5.4"
-pin = "pinned"
-quant = "mxfp8"
-
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"

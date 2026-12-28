@@ -663,6 +663,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["lfm-2.5-2.6b-free"]
 model = "liquid/lfm-2.5-2.6b"
 pin = "pinned"

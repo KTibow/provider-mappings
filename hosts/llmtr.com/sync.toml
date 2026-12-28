@@ -888,6 +888,10 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
+["subq/savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
+pin = "pinned"
+
 ["subq/snap-1.3"]
 model = "subquadratic/subq-snap-1.3"
 pin = "pinned"

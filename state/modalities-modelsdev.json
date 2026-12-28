@@ -603,6 +603,8 @@
  },
  "inclusionai/ling-3.3-flash": {
   "api.deepinfra.com": "image,text,video>text",
+  "api.llmgateway.io": "image,text,video>text",
+  "api.novita.ai": "image,text,video>text",
   "api.trustedrouter.com": "image,text>text",
   "nano-gpt.com": "image,text>text"
  },
