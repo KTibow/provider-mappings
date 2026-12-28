@@ -47,6 +47,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["claude-opus-5-6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["claude-sonnet-4-5-20250929"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -61,6 +65,10 @@ pin = "pinned"
 
 ["claude-sonnet-5-5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["claude-sonnet-5-6"]
+model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
 ["deepseek/deepseek-v4-flash-0731"]
@@ -133,10 +141,6 @@ pin = "pinned"
 
 ["gemini-3.8-flash"]
 model = "google/gemini-3.8-flash"
-pin = "pinned"
-
-["gemini-helium"]
-model = "google/gemini-helium"
 pin = "pinned"
 
 ["gemini-nano-banana-2.1"]

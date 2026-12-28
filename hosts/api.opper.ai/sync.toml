@@ -3601,6 +3601,10 @@ pin = "pinned"
 model = "mistralai/mistral-medium-3-5"
 pin = "pinned"
 
+["mistral:eu/voxtral-mini-tts-3-1"]
+model = "mistralai/voxtral-mini-tts-3-1"
+pin = "pinned"
+
 ["mistral:global/codestral-2508"]
 model = "mistralai/codestral-2508"
 pin = "pinned"
@@ -3667,6 +3671,10 @@ pin = "pinned"
 
 ["mistral:global/voxtral-mini-tts-3-0"]
 model = "mistralai/voxtral-mini-tts-3-0"
+pin = "pinned"
+
+["mistral:global/voxtral-mini-tts-3-1"]
+model = "mistralai/voxtral-mini-tts-3-1"
 pin = "pinned"
 
 ["mistral:global/voxtral-small-2507"]
@@ -5709,6 +5717,10 @@ pin = "pinned"
 
 ["voxtral-mini-tts-3-0"]
 model = "mistralai/voxtral-mini-tts-3-0"
+pin = "pinned"
+
+["voxtral-mini-tts-3-1"]
+model = "mistralai/voxtral-mini-tts-3-1"
 pin = "pinned"
 
 ["voxtral-small-2507"]

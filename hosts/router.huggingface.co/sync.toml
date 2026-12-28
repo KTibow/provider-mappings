@@ -15,6 +15,10 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
+["CohereLabs/c4ai-command-r-08-2024"]
+model = "cohere/command-r-08-2024"
+pin = "pinned"
+
 ["CohereLabs/c4ai-command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -181,10 +185,6 @@ pin = "pinned"
 
 ["deepseek-ai/DeepSeek-R1-0528"]
 model = "deepseek/deepseek-r1-0528"
-pin = "pinned"
-
-["deepseek-ai/DeepSeek-V3"]
-model = "deepseek/deepseek-chat"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V3-0324"]

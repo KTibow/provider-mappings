@@ -2,11 +2,6 @@
 # Do not edit: this file is rewritten every hour. Put fixes and additions in
 # manual.toml next to it, which takes precedence.
 
-["google/gemma-4-31B-it"]
-model = "google/gemma-4-31b-it"
-pin = "pinned"
-quant = "bf16"
-
 ["zai-org/GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"

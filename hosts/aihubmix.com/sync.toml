@@ -179,11 +179,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["dots-3-note-preview-free"]
-model = "dots-studio/dots-3-note-preview"
-pin = "pinned"
-free = true
-
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"

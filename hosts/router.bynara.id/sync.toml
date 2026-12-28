@@ -43,6 +43,14 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
+["gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
 ["glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"

@@ -915,6 +915,7 @@
       "deepseek/deepseek-latest",
       "deepseek/deepseek-v4.1-flash-0910-uncensored",
       "deepseek/deepseek-v4.1-flash-0910-uncensored:thinking",
+      "deepseek/deepseek-v4.1-flash-abliterated-fast",
       "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
       "fastgpt",
       "gemma-4-26b-a4b-it-chimerax",

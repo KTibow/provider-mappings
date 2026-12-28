@@ -860,20 +860,20 @@
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.0581,
-   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
-   "id": "deepseek-v4-pro-0813",
-   "input": 0.5808,
-   "output": 1.7424
+   "cache_read": 0.043,
+   "host": "inference.pearlresearch.ai",
+   "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+   "input": 1.05,
+   "output": 3.2
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.0018,
-   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
-   "id": "deepseek-v4.1-flash",
-   "input": 0.09,
-   "output": 0.36
+   "cache_read": 0.02,
+   "host": "models.relace.ai",
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "input": 0.15,
+   "output": 0.2
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -1363,11 +1363,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.025,
+   "cache_read": 0.045,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.049,
-   "output": 0.082
+   "input": 0.089,
+   "output": 0.149
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -1429,11 +1429,11 @@
  ],
  "inclusionai/ling-3.1-flash": [
   {
-   "cache_read": 0.015,
+   "cache_read": 0.08,
    "host": "maas-api.computrix.ai",
    "id": "ling-3.1-flash",
-   "input": 0.075,
-   "output": 0.225
+   "input": 0.4,
+   "output": 1.2
   }
  ],
  "inclusionai/ling-3.2-air": [
@@ -1856,11 +1856,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0075,
-   "host": "api.minimax.io",
-   "id": "MiniMax-M3.1-Flash",
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.0098,
+   "host": "api.venice.ai",
+   "id": "minimax-m3-1-flash",
+   "input": 0.0975,
+   "output": 0.39
   }
  ],
  "minimax/minimax-m4": [
@@ -4020,11 +4020,11 @@
  ],
  "z-ai/glm-5.2": [
   {
-   "cache_read": 0.1032,
-   "host": "vanchin.streamlake.ai",
-   "id": "glm-5.2",
-   "input": 0.5555,
-   "output": 1.7459
+   "cache_read": 0.105,
+   "host": "us.api.deepinfra.com",
+   "id": "zai-org/GLM-5.2",
+   "input": 0.5625,
+   "output": 1.8
   }
  ],
  "z-ai/glm-5.3": [

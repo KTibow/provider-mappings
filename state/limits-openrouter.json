@@ -343,8 +343,7 @@
   "inworld/models/gemma-4-26b-a4b-it": {"context":262144},
   "inworld/models/gemma-4-31b-it": {"context":262144},
   "inworld/models/mimo-v2.6-pro": {"context":524288,"max_output":131072},
-  "inworld/models/muse-glimmer-1.5": {"context":1048576},
-  "inworld/models/qwen4-35b-a3b": {"context":983040,"max_output":131072}
+  "inworld/models/muse-glimmer-1.5": {"context":1048576}
  },
  "api.krea.ai": {
   "krea-2/medium": {"context":65536},
@@ -456,7 +455,6 @@
   "text-embedding-ada-002": {"context":8192}
  },
  "api.openinference.ai": {
-  "google/gemma-4-31B-it": {"context":65536,"max_output":65024},
   "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":1048576}
  },
  "api.parallel.ai": {

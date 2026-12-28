@@ -3,6 +3,16 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["bge-base-en-v1.5:free"]
+model = "baai/bge-base-en-v1.5"
+pin = "pinned"
+free = true
+
+["bge-large-en-v1.5:free"]
+model = "baai/bge-large-en-v1.5"
+pin = "pinned"
+free = true
+
 ["claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -179,10 +189,9 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
-["deepseek-v4-flash-0731:free"]
+["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
-free = true
 
 ["deepseek-v4-pro"]
 model = "deepseek/deepseek-v4-pro"
@@ -204,11 +213,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["deepseek-v4.1-flash:free"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-free = true
-
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
@@ -222,24 +226,9 @@ free = true
 model = "google/gemini-2.5-flash"
 pin = "pinned"
 
-["gemini-2.5-flash-lite:free"]
-model = "google/gemini-2.5-flash-lite"
-pin = "pinned"
-free = true
-
-["gemini-2.5-flash:free"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-free = true
-
 ["gemini-3-flash"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
-
-["gemini-3.1-flash-lite:free"]
-model = "google/gemini-3.1-flash-lite"
-pin = "pinned"
-free = true
 
 ["gemini-3.1-pro"]
 model = "google/gemini-3.1-pro"
@@ -484,6 +473,11 @@ pin = "pinned"
 ["kimi-k3.2-flash"]
 model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
+
+["lfm-3-1.7b:free"]
+model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+free = true
 
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"

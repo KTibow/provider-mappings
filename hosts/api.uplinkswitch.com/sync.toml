@@ -351,6 +351,10 @@ pin = "floating"
 model = "google/gemma-3-27b-it"
 pin = "pinned"
 
+["gemma-4-26b-a4b-heretic"]
+model = "google/gemma-4-26b-a4b-it-uncensored"
+pin = "pinned"
+
 ["gemma-4-26b-a4b-it"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
@@ -838,6 +842,10 @@ pin = "pinned"
 
 ["pixtral-large-2502"]
 model = "mistralai/pixtral-large-2502"
+pin = "pinned"
+
+["qwen-3.6-plus-uncensored"]
+model = "venice/qwen3.6-plus-uncensored"
 pin = "pinned"
 
 ["qwen2.5-72b-instruct"]

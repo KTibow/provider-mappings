@@ -339,6 +339,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["moonshotai/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["openai/gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"
@@ -505,10 +509,6 @@ pin = "pinned"
 
 ["openai/text-embedding-3-small"]
 model = "openai/text-embedding-3-small"
-pin = "pinned"
-
-["pixverse/c1"]
-model = "pixverse/pixverse-c1"
 pin = "pinned"
 
 ["qwen/qwen-audio-3.0-tts-plus"]

@@ -1608,8 +1608,8 @@
   ],
   "permaslug": "venice/uncensored",
   "price": {
-   "input": 0.1,
-   "output": 0.45
+   "input": 0.2,
+   "output": 0.9
   }
  },
  "cohere/command-a": {
@@ -3444,9 +3444,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.028125,
-   "input": 0.05625,
-   "output": 0.16875
+   "cache_read": 0.0375,
+   "input": 0.075,
+   "output": 0.225
   }
  },
  "google/gemma-4-31b-it": {
@@ -3464,9 +3464,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.025,
-   "input": 0.049,
-   "output": 0.082
+   "cache_read": 0.045,
+   "input": 0.089,
+   "output": 0.149
   }
  },
  "google/lyria-3-clip-preview": {
@@ -3802,9 +3802,9 @@
   ],
   "permaslug": "inclusionai/ling-3.1-flash-20261002",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.075,
-   "output": 0.225
+   "cache_read": 0.08,
+   "input": 0.4,
+   "output": 1.2
   }
  },
  "inclusionai/ling-3.2-air": {
@@ -5175,9 +5175,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -9699,8 +9699,9 @@
   ],
   "permaslug": "qwen/qwen4-35b-a3b-20261203",
   "price": {
-   "input": 0.02,
-   "output": 0.15
+   "cache_read": 0.003,
+   "input": 0.06,
+   "output": 0.36
   }
  },
  "qwen/qwen4-max": {

@@ -19,20 +19,12 @@ pin = "pinned"
 model = "qwen/qwen3.5-9b"
 pin = "pinned"
 
-["Qwen/Qwen3.6-35B-A3B"]
-model = "qwen/qwen3.6-35b-a3b"
-pin = "pinned"
-
 ["Qwen/Qwen3.8-27B"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4-Flash"]
 model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
-["deepseek-ai/DeepSeek-V4-Pro"]
-model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash"]
@@ -97,4 +89,8 @@ pin = "pinned"
 
 ["zai-org/GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["zai-org/GLM-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
