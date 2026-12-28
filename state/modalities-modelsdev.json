@@ -431,7 +431,6 @@
   "pass.wafer.ai": "text>text"
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
-  "api.entrim.ai": "image,text>text",
   "api.eu.munito.ai": "image,text>text",
   "api.munito.ai": "image,text>text",
   "api.venice.ai": "image,text>text",
@@ -587,7 +586,6 @@
  },
  "inception/mercury-3": {
   "ai-gateway.vercel.sh": "text>text",
-  "api.concentrate.ai": "text>text",
   "api.inceptionlabs.ai": "text>text",
   "api.trustedrouter.com": "text>text",
   "nano-gpt.com": "text>text"

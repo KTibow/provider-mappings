@@ -2174,16 +2174,16 @@
    "image",
    "text"
   ],
-  "max_output": 943718,
+  "max_output": 393216,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
   "price": {
-   "cache_read": 0.0111,
-   "input": 0.04,
-   "output": 0.3
+   "cache_read": 0.0029,
+   "input": 0.098,
+   "output": 0.294
   }
  },
  "deepseek/deepseek-v4.1-flash-1214": {
@@ -3464,9 +3464,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.034,
-   "input": 0.069,
-   "output": 0.116
+   "cache_read": 0.025,
+   "input": 0.049,
+   "output": 0.082
   }
  },
  "google/lyria-3-clip-preview": {
@@ -6656,9 +6656,9 @@
   ],
   "permaslug": "nvidia/nemotron-3.5-lightning-20260807",
   "price": {
-   "cache_read": 0.005,
-   "input": 0.025,
-   "output": 0.1
+   "cache_read": 0.01,
+   "input": 0.05,
+   "output": 0.16
   }
  },
  "nvidia/nemotron-3.5-rerank-8b": {
@@ -9581,9 +9581,9 @@
   ],
   "permaslug": "qwen/qwen3.8-27b-20260814",
   "price": {
-   "cache_read": 0.02,
-   "input": 0.04,
-   "output": 2.3
+   "cache_read": 0.059,
+   "input": 0.06,
+   "output": 1.96
   }
  },
  "qwen/qwen3.8-flash": {

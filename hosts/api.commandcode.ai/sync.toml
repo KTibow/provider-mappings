@@ -295,10 +295,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
 
-["moonshotai/Kimi-K2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
 ["moonshotai/Kimi-K2.7-Code"]
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
@@ -309,6 +305,10 @@ pin = "pinned"
 
 ["moonshotai/Kimi-K3.1-Pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["moonshotai/Kimi-K3.2-Flash"]
+model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
 ["nvidia/nemotron-3-ultra-550b-a55b"]

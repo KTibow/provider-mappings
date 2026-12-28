@@ -75,10 +75,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
-["phala/qwen3.8-27b-uncensored"]
-model = "qwen/qwen3.8-27b-uncensored"
-pin = "pinned"
-
 ["qwen/qwen3-asr-0.6b"]
 model = "qwen/qwen3-asr-0.6b"
 pin = "pinned"

@@ -571,10 +571,6 @@ pin = "pinned"
 model = "baseten/mammoth-1"
 pin = "pinned"
 
-["mercury-3"]
-model = "inception/mercury-3"
-pin = "pinned"
-
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"

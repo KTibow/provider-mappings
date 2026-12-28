@@ -1731,11 +1731,6 @@ model = "qwen/qwen3.8-27b"
 pin = "pinned"
 quant = "fp8"
 
-["entrim/deepseek-ai/DeepSeek-V4.1-Flash-1017"]
-model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-quant = "fp8"
-
 ["entrim/deepseek-ai/DeepSeek-V4.1-Flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
@@ -4594,10 +4589,6 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
-["perplexity/pplx-decider-flash-v1.2"]
-model = "perplexity/pplx-decider-flash-v1.2"
-pin = "pinned"
-
 ["perplexity/pplx-decider-flash-v1.3"]
 model = "perplexity/pplx-decider-flash-v1.3"
 pin = "pinned"
@@ -4632,10 +4623,6 @@ pin = "pinned"
 
 ["pixtral-large-2502"]
 model = "mistralai/pixtral-large-2502"
-pin = "pinned"
-
-["pplx-decider-flash-v1.2"]
-model = "perplexity/pplx-decider-flash-v1.2"
 pin = "pinned"
 
 ["pplx-decider-flash-v1.3"]

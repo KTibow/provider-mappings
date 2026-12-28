@@ -1436,8 +1436,8 @@
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
    "cache_read": 0.018,
-   "host": "router.huggingface.co",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "host": "openrouter.ai",
+   "id": "deepseek/deepseek-v4.1-flash-1214",
    "input": 0.02,
    "output": 0.1
   },
@@ -2151,11 +2151,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.034,
+   "cache_read": 0.025,
    "host": "openrouter.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.069,
-   "output": 0.116
+   "input": 0.049,
+   "output": 0.082
   }
  },
  "google/gemma-4-31b-it-uncensored": {
@@ -5697,14 +5697,6 @@
    "host": "ai-gateway.kilo.ai",
    "id": "scaledown/summarize",
    "input": 0.04,
-   "output": 0
-  }
- },
- "scaledown/toolcall": {
-  "cheapest": {
-   "host": "nano-gpt.com",
-   "id": "scaledown/toolcall",
-   "input": 0.05,
    "output": 0
   }
  },

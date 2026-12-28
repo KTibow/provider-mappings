@@ -1516,10 +1516,6 @@ pin = "pinned"
 model = "sarvam/sarvam-105b"
 pin = "pinned"
 
-["scaledown/toolcall"]
-model = "scaledown/toolcall"
-pin = "pinned"
-
 ["stepfun/step-3.7-flash:thinking"]
 model = "stepfun/step-3.7-flash"
 pin = "pinned"

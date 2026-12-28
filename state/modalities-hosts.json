@@ -203,8 +203,7 @@
  },
  "google/gemini-3.1-pro": {
   "api.aile.sh": "file,image,text>text",
-  "api.lowrouter.ai": "image,text>text",
-  "api.uberllm.dev": "image,text>text"
+  "api.lowrouter.ai": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",
@@ -408,6 +407,7 @@
   "zenmux.ai": "text>text"
  },
  "minimax/minimax-m2.7-highspeed": {
+  "api.aile.sh": "text>text",
   "api.jiekou.ai": "text>text",
   "api.llmgateway.io": "text>text",
   "go.fastrouter.ai": "text>text",
@@ -568,7 +568,6 @@
   "api.saygm.com": "image,text>text",
   "api.trustedrouter.com": "image,text>text",
   "cloud-api.near.ai": "image,text>text",
-  "inference.phala.com": "image,text,video>text",
   "llm.chutes.ai": "image,text>text"
  },
  "resemble-ai/chatterbox-hd": {
@@ -998,6 +997,7 @@
  "~z-ai/glm-flash-latest": {
   "ai-gateway.kilo.ai": "image,text,video>text",
   "ai.hackclub.com": "image,text,video>text",
+  "api.aile.sh": "image,text>text",
   "api.hubris.pw": "image,text,video>text",
   "api.orbio.so": "image,text,video>text",
   "inference.phala.com": "image,text,video>text",

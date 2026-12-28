@@ -1363,11 +1363,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.034,
+   "cache_read": 0.025,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.069,
-   "output": 0.116
+   "input": 0.049,
+   "output": 0.082
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -4074,11 +4074,11 @@
  ],
  "z-ai/glm-5.4": [
   {
-   "cache_read": 0.22,
-   "host": "serve.ornn.com",
-   "id": "zai-org/GLM-5.4",
-   "input": 1,
-   "output": 3.5
+   "cache_read": 0.19,
+   "host": "api.inference.net",
+   "id": "glm-5.4",
+   "input": 0.9,
+   "output": 2.4
   }
  ],
  "z-ai/glm-5v-turbo": [
