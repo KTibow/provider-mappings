@@ -19,3 +19,7 @@
 # OpenRouter calls inference.net at its own "or" hostnames, with the same ids as
 # api.inference.net's list. models.dev gives https://inference.net/v1, which is the website.
 "api.inference.net" = ["api.or.inference.net", "us-api.or.inference.net", "inference.net"]
+
+# UberLLM renamed itself MartLLM (2026-12): uberllm.dev redirects to martllm.com, and both
+# APIs answer with the same list. MartLLM's docs give the name on the left.
+"api.martllm.com" = ["api.uberllm.dev"]
