@@ -1582,10 +1582,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["digitalocean/deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
-pin = "pinned"
-
 ["digitalocean/deepseek-v4-pro-0813"]
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
@@ -3192,10 +3188,6 @@ pin = "pinned"
 model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 
-["llama-4-maverick-17b-128e-instruct-fp8"]
-model = "meta-llama/llama-4-maverick"
-pin = "pinned"
-
 ["llama-4-scout-17b-16e-instruct"]
 model = "meta-llama/llama-4-scout"
 pin = "pinned"
@@ -3239,10 +3231,6 @@ pin = "pinned"
 
 ["lyria-4"]
 model = "google/lyria-4"
-pin = "pinned"
-
-["melious/amazon-ergo"]
-model = "amazon/ergo-1.0"
 pin = "pinned"
 
 ["melious/clef"]
@@ -3672,6 +3660,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["modal:eu/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["moonshot/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
@@ -3963,10 +3955,6 @@ pin = "pinned"
 model = "google/gemma-3-12b-it"
 pin = "pinned"
 
-["nextbit:eu/gemma3:27b"]
-model = "google/gemma-3-27b-it"
-pin = "pinned"
-
 ["nextbit:eu/gemma4:26b-a4b"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
@@ -4082,11 +4070,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["novita/meta-llama/llama-4-maverick-17b-128e-instruct-fp8"]
-model = "meta-llama/llama-4-maverick"
-pin = "pinned"
-quant = "fp8"
-
 ["novita/meta-llama/llama-4-scout-17b-16e-instruct"]
 model = "meta-llama/llama-4-scout"
 pin = "pinned"
@@ -4141,6 +4124,10 @@ pin = "pinned"
 ["novita/qwen/qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
+
+["novita/qwen/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
 
 ["novita/qwen/qwen4-max"]
 model = "qwen/qwen4-max"

@@ -247,8 +247,7 @@
  },
  "inception/mercury-3": {
   "api.inceptionlabs.ai": "text>text",
-  "api.trustedrouter.com": "text>text",
-  "llmtr.com": "text>text"
+  "api.trustedrouter.com": "text>text"
  },
  "inworld/inworld-tts-1.5-max": {
   "api.venice.ai": "text>audio"

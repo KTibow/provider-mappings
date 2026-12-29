@@ -83,10 +83,6 @@ pin = "pinned"
 model = "anthropic/claude-opus-4.5"
 pin = "pinned"
 
-["anthropic/claude-opus-4.5:thinking"]
-model = "anthropic/claude-opus-4.5"
-pin = "pinned"
-
 ["anthropic/claude-opus-4.6"]
 model = "anthropic/claude-opus-4.6"
 pin = "pinned"
@@ -116,10 +112,6 @@ model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
 ["anthropic/claude-sonnet-4.6"]
-model = "anthropic/claude-sonnet-4.6"
-pin = "pinned"
-
-["anthropic/claude-sonnet-4.6:thinking"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
 
@@ -1527,10 +1519,6 @@ pin = "pinned"
 
 ["tencent/hy-mt2-7b"]
 model = "tencent/hy-mt2-7b"
-pin = "pinned"
-
-["tencent/hy3"]
-model = "tencent/hy3"
 pin = "pinned"
 
 ["tencent/hy4"]

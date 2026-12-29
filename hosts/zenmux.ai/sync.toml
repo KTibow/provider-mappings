@@ -667,26 +667,6 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro-ultraspeed"
 pin = "pinned"
 
-["z-ai/glm-4.5"]
-model = "z-ai/glm-4.5"
-pin = "pinned"
-
-["z-ai/glm-4.5-air"]
-model = "z-ai/glm-4.5-air"
-pin = "pinned"
-
-["z-ai/glm-4.6"]
-model = "z-ai/glm-4.6"
-pin = "pinned"
-
-["z-ai/glm-4.6v"]
-model = "z-ai/glm-4.6v"
-pin = "pinned"
-
-["z-ai/glm-4.7"]
-model = "z-ai/glm-4.7"
-pin = "pinned"
-
 ["z-ai/glm-4.7-flash-free"]
 model = "z-ai/glm-4.7-flash"
 pin = "pinned"

@@ -401,7 +401,7 @@
  },
  "api.nex-agi.cn": {
   "deepseek-v4-1-flash-261214": {"context":1048576,"max_output":393216},
-  "kimi-k3.1-pro": {"context":1048576,"max_output":943718},
+  "kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
   "nex-agi/Nex-IC": {"context":262144,"max_output":262144}
  },
  "api.nextbit256.com": {
@@ -563,6 +563,7 @@
   "ergo": {"context":1048576,"max_output":131072},
   "glm5.3": {"context":1048576,"max_output":262144},
   "glm5.3-flash": {"context":1048576,"max_output":131072},
+  "glm5.4": {"context":1048576,"max_output":262144},
   "inkling-2-small": {"context":1048576,"max_output":131072},
   "kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
   "qwen3.6-27b": {"context":262144,"max_output":32768},
@@ -702,6 +703,7 @@
   "solar-pro4": {"context":524288,"max_output":131072}
  },
  "api.us.bfl.ai": {
+  "flux-2-flex": {"context":67344},
   "flux-2-max": {"context":46864}
  },
  "api.us.doubleword.ai": {
@@ -946,6 +948,7 @@
   "recraftv4_styles": {"context":65536},
   "recraftv4_styles_pro": {"context":65536},
   "recraftv4_styles_pro_vector": {"context":65536},
+  "recraftv4_styles_vector": {"context":65536},
   "recraftv4_vector": {"context":65536}
  },
  "generativelanguage.googleapis.com": {
@@ -1099,8 +1102,7 @@
  "serve.ornn.com": {
   "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":262144},
   "moonshotai/kimi-k3.1-pro": {"context":1048576},
-  "zai-org/GLM-5.3-Flash": {"context":1048576},
-  "zai-org/GLM-5.4": {"context":1048576}
+  "zai-org/GLM-5.3-Flash": {"context":1048576}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
   "hy-image-v3.5-preview": {"context":100000},
@@ -1225,6 +1227,7 @@
   "accounts/fireworks/routers/kimi-k3p1-pro-us": {"context":1048576}
  },
  "us.api.morphllm.com": {
+  "morph-dsv41flash-1017": {"context":1048576,"max_output":1048576},
   "morph-dsv41flash-1214": {"context":1048576,"max_output":1048576},
   "morph-ergo": {"context":1048576,"max_output":131072},
   "morph-glm54": {"context":1048576,"max_output":1048576},

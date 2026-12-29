@@ -1383,11 +1383,10 @@
  },
  "deepseek/deepseek-v4-pro": {
   "cheapest": {
-   "cache_read": 0.01,
-   "host": "api.trustedrouter.com",
-   "id": "deepseek/deepseek-v4-pro",
-   "input": 0.15825,
-   "output": 0.633
+   "host": "api.routing.run",
+   "id": "deepseek-v4-pro",
+   "input": 0.348,
+   "output": 0.696
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1435,11 +1434,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.018,
-   "host": "openrouter.ai",
-   "id": "deepseek/deepseek-v4.1-flash-1214",
-   "input": 0.02,
-   "output": 0.1
+   "cache_read": 0.0003,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4.1-flash-1214",
+   "input": 0.015,
+   "output": 0.06
   },
   "official": {
    "cache_read": 0.003,
@@ -2140,11 +2139,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.04,
+   "cache_read": 0.032,
    "host": "openrouter.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.08,
-   "output": 0.133
+   "input": 0.063,
+   "output": 0.106
   }
  },
  "google/gemma-4-31b-it-uncensored": {

@@ -887,11 +887,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.0006,
+   "cache_read": 0.0003,
    "host": "api.baiduqianfan.ai",
    "id": "deepseek-v4.1-flash-1214",
-   "input": 0.03,
-   "output": 0.12
+   "input": 0.015,
+   "output": 0.06
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -1346,11 +1346,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.04,
+   "cache_read": 0.042,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.08,
-   "output": 0.133
+   "input": 0.083,
+   "output": 0.139
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -3722,11 +3722,67 @@
  ],
  "thinkingmachines/inkling-2-small": [
   {
+   "cache_read": 0.0001,
+   "host": "api.cloudflare.com",
+   "id": "@cf/thinkingmachines/inkling-2-small",
+   "input": 0.3,
+   "output": 1
+  },
+  {
+   "cache_read": 0.03,
+   "host": "api.fireworks.ai",
+   "id": "accounts/fireworks/models/inkling-2-small",
+   "input": 0.3,
+   "output": 1
+  },
+  {
+   "cache_read": 0.029,
+   "host": "api.inference.wandb.ai",
+   "id": "thinkingmachines/Inkling-2-Small",
+   "input": 0.3,
+   "output": 1
+  },
+  {
    "cache_read": 0.03,
    "host": "api.pinference.ai",
    "id": "thinkingmachines/inkling-2-small",
-   "input": 0.15,
-   "output": 0.5
+   "input": 0.3,
+   "output": 1
+  },
+  {
+   "cache_read": 0.03,
+   "host": "api.reka.ai",
+   "id": "inkling-2-small",
+   "input": 0.3,
+   "output": 1
+  },
+  {
+   "cache_read": 0.03,
+   "host": "api.together.xyz",
+   "id": "thinkingmachines/Inkling-2-Small",
+   "input": 0.3,
+   "output": 1
+  },
+  {
+   "cache_read": 0.06,
+   "host": "api.tokenfactory.nebius.com",
+   "id": "thinkingmachines/Inkling-2-Small",
+   "input": 0.3,
+   "output": 1
+  },
+  {
+   "cache_read": 0.03,
+   "host": "inference.do-ai.run",
+   "id": "inkling-2-small",
+   "input": 0.3,
+   "output": 1
+  },
+  {
+   "cache_read": 0.03,
+   "host": "us.api.deepinfra.com",
+   "id": "thinkingmachines/Inkling-2-Small",
+   "input": 0.3,
+   "output": 1
   }
  ],
  "thinkingmachines/inkling-small": [

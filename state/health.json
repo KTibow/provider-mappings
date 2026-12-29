@@ -6,21 +6,5 @@
  "api.siliconflow.com": {
   "error": "GET https://api.siliconflow.com/v1/models -> HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"}",
   "failing_since": "2026-12-19"
- },
- "api.subq.ai": {
-  "error": "GET https://api.subq.ai/v1/models -> HTTP 403: <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n",
-  "failing_since": "2026-12-29"
- },
- "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 2026122905341213550883YrX9LYdv)\",\"type\":\"AgnesAI_error\"}}",
-  "failing_since": "2026-12-28"
- },
- "llm.agent-zero.ai": {
-  "error": "fetch failed",
-  "failing_since": "2026-12-29"
- },
- "llmtr.com": {
-  "error": "fetch failed",
-  "failing_since": "2026-12-29"
  }
 }
