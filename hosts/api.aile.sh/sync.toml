@@ -2112,6 +2112,14 @@ pin = "floating"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
+["local/orcarouter/google/gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
+["local/orcarouter/google/gemma-4-31b-it"]
+model = "google/gemma-4-31b-it"
+pin = "pinned"
+
 ["local/qwen3.7-flash"]
 model = "qwen/qwen3.7-flash"
 pin = "pinned"

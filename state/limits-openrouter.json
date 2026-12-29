@@ -609,7 +609,6 @@
   "deepseek-ai/DeepSeek-V4-Pro": {"context":1048576,"max_output":393216},
   "deepseek-ai/DeepSeek-V4-Pro-0813": {"context":1048576,"max_output":393216},
   "deepseek-ai/DeepSeek-V4.1-Flash": {"context":1048576,"max_output":393216},
-  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":393216},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":393216},
   "google/gemma-4-26B-A4B-it": {"context":262144,"max_output":262144},
   "google/gemma-4-31B-it": {"context":262144,"max_output":262144},
@@ -1100,6 +1099,7 @@
  "serve.ornn.com": {
   "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":262144},
   "moonshotai/kimi-k3.1-pro": {"context":1048576},
+  "zai-org/GLM-5.3-Flash": {"context":1048576},
   "zai-org/GLM-5.4": {"context":1048576}
  },
  "tokenhub-intl.tencentcloudmaas.com": {

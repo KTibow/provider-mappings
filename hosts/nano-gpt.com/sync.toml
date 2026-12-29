@@ -19,10 +19,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["TEE/deepseek-v4.1-flash-1214-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
 ["TEE/deepseek-v4.1-flash-1214:thinking"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
@@ -113,10 +109,6 @@ pin = "pinned"
 
 ["TEE/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
-pin = "pinned"
-
-["TEE/qwen3.8-27b-uncensored-fp8"]
-model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["abliteration-ai/abliterated-model"]

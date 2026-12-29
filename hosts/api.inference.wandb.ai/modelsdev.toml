@@ -86,6 +86,10 @@ pin = "pinned"
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
+["thinkingmachines/Inkling-2-Small"]
+model = "thinkingmachines/inkling-2-small"
+pin = "pinned"
+
 ["zai-org/GLM-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"

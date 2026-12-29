@@ -274,10 +274,6 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
-["inclusionai/ling-3.2-flash"]
-model = "inclusionai/ling-3.2-flash"
-pin = "pinned"
-
 ["inclusionai/ling-3.3-flash"]
 model = "inclusionai/ling-3.3-flash"
 pin = "pinned"
@@ -436,6 +432,10 @@ pin = "pinned"
 
 ["moonshotai/kimi-k3.1-pro-highspeed"]
 model = "moonshotai/kimi-k3.1-pro-highspeed"
+pin = "pinned"
+
+["moonshotai/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
 ["nousresearch/hermes-2-pro-llama-3-8b"]

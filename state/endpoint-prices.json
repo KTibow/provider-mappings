@@ -860,20 +860,20 @@
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.043,
-   "host": "inference.pearlresearch.ai",
-   "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-   "input": 1.05,
-   "output": 3.2
+   "cache_read": 0.0581,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4-pro-0813",
+   "input": 0.5808,
+   "output": 1.7424
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.02,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "input": 0.15,
-   "output": 0.2
+   "cache_read": 0.0018,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4.1-flash",
+   "input": 0.09,
+   "output": 0.36
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -887,11 +887,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.0008,
+   "cache_read": 0.0006,
    "host": "api.baiduqianfan.ai",
    "id": "deepseek-v4.1-flash-1214",
-   "input": 0.0375,
-   "output": 0.15
+   "input": 0.03,
+   "output": 0.12
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -4007,11 +4007,11 @@
  ],
  "z-ai/glm-5.3-flash": [
   {
-   "cache_read": 0.0156,
-   "host": "api.paretoinference.com",
-   "id": "z-ai/glm-5.3-flash",
-   "input": 0.0585,
-   "output": 0.235
+   "cache_read": 0.013,
+   "host": "serve.ornn.com",
+   "id": "zai-org/GLM-5.3-Flash",
+   "input": 0.058,
+   "output": 0.2
   }
  ],
  "z-ai/glm-5.3-flashx": [

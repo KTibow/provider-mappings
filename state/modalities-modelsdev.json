@@ -837,7 +837,7 @@
   "api.moonshot.ai": "image,text,video>text",
   "api.moonshot.cn": "image,text,video>text",
   "api.ofox.ai": "image,text,video>text",
-  "api.trustedrouter.com": "text>text",
+  "api.trustedrouter.com": "image,text>text",
   "nano-gpt.com": "image,text>text",
   "tokenhub.tencentmaas.com": "image,text,video>text",
   "zenmux.ai": "image,text,video>text"
