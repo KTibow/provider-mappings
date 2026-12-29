@@ -3787,11 +3787,6 @@ model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 quant = "fp8"
 
-["munito/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-quant = "nvfp4"
-
 ["munito/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
@@ -3816,11 +3811,6 @@ quant = "fp8"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 quant = "fp8"
-
-["munito:global/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-quant = "nvfp4"
 
 ["munito:global/inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"

@@ -391,6 +391,7 @@
       "arrow-2.5",
       "arrow-2.5-telos",
       "auto",
+      "baidu/deepseek-v4.1-flash-latest",
       "bytedance/seed-2-0-code-preview-260328",
       "bytedance/seed-2-0-lite-260428",
       "bytedance/seed-2-0-mini-260428",
@@ -1025,7 +1026,7 @@
       "z-ai/glm-5.3-flash-apex-abliterated",
       "z-ai/glm-5.3-flash-cybersecurity",
       "z-ai/glm-5.4-abliterated",
-      "z-ai/glm-5.4-uncensored:free",
+      "z-ai/glm-5.4-uncensored",
       "z-ai/glm-latest"
     ],
     "oai.endpoints.kepler.ai.cloud.ovh.net": [

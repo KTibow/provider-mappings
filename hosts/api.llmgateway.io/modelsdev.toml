@@ -602,6 +602,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
 
+["baidu/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["baidu/ernie-5.5-flash-preview"]
 model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
@@ -888,6 +892,10 @@ pin = "pinned"
 
 ["deepinfra/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["deepinfra/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["deepinfra/hy4"]
@@ -2392,6 +2400,10 @@ pin = "pinned"
 
 ["prime-intellect/intellect-4"]
 model = "prime-intellect/intellect-4"
+pin = "pinned"
+
+["prime-intellect/muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
 ["prime-intellect/qwen3.5-9b"]

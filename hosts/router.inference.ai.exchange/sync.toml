@@ -115,6 +115,10 @@ pin = "floating"
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
+["claude-haiku-4-5:thinking"]
+model = "anthropic/claude-haiku-4.5"
+pin = "pinned"
+
 ["claude-haiku-5-5"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
@@ -237,10 +241,6 @@ pin = "pinned"
 
 ["deepseek-tng-r1t2-chimera"]
 model = "tngtech/deepseek-r1t2-chimera"
-pin = "pinned"
-
-["deepseek-v3"]
-model = "deepseek/deepseek-chat"
 pin = "pinned"
 
 ["deepseek-v3-0324"]

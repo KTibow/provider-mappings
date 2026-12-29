@@ -860,20 +860,20 @@
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.0184,
-   "host": "api.baiduqianfan.ai",
-   "id": "deepseek-v4-pro-0813-intl",
-   "input": 0.5795,
-   "output": 1.7384
+   "cache_read": 0.043,
+   "host": "inference.pearlresearch.ai",
+   "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+   "input": 1.05,
+   "output": 3.2
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.0018,
-   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
-   "id": "deepseek-v4.1-flash",
-   "input": 0.09,
-   "output": 0.36
+   "cache_read": 0.02,
+   "host": "models.relace.ai",
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "input": 0.15,
+   "output": 0.2
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -1346,11 +1346,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.056,
+   "cache_read": 0.04,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.113,
-   "output": 0.189
+   "input": 0.08,
+   "output": 0.133
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -1825,11 +1825,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0075,
-   "host": "api.minimax.io",
-   "id": "MiniMax-M3.1-Flash",
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.009,
+   "host": "api.doubleword.ai",
+   "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+   "input": 0.09,
+   "output": 0.38
   }
  ],
  "minimax/minimax-m4": [
@@ -2159,6 +2159,14 @@
    "host": "us.api.deepinfra.com",
    "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
    "input": 0.042,
+   "output": 0
+  }
+ ],
+ "nvidia/nemotron-3.5-embed-1b": [
+  {
+   "host": "us.api.deepinfra.com",
+   "id": "nvidia/Nemotron-3.5-Embed-1B-BF16",
+   "input": 0.015,
    "output": 0
   }
  ],

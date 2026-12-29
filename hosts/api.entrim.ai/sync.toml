@@ -8,10 +8,10 @@ model = "qwen/qwen3-embedding-8b"
 pin = "pinned"
 quant = "bf16"
 
-["Qwen/Qwen3.8-27B"]
-model = "qwen/qwen3.8-27b"
+["Qwen/Qwen4-35B-A3B"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
-quant = "fp8"
+quant = "fp4"
 
 ["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"

@@ -247,6 +247,10 @@ pin = "pinned"
 model = "deepseek/deepseek-chat"
 pin = "pinned"
 
+["deepseek/deepseek-chat-v3-0324"]
+model = "deepseek/deepseek-chat-v3-0324"
+pin = "pinned"
+
 ["deepseek/deepseek-chat-v3.1"]
 model = "deepseek/deepseek-chat-v3.1"
 pin = "pinned"
@@ -1613,6 +1617,10 @@ pin = "pinned"
 model = "upstage/solar-pro4"
 pin = "pinned"
 
+["writer/palmyra-x5"]
+model = "writer/palmyra-x5"
+pin = "pinned"
+
 ["x-ai/grok-4.20"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
@@ -1636,10 +1644,6 @@ pin = "pinned"
 ["x-ai/grok-4.7"]
 model = "x-ai/grok-4.7"
 pin = "pinned"
-
-["x-ai/grok-latest"]
-model = "~x-ai/grok-latest"
-pin = "floating"
 
 ["xiaomi/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"

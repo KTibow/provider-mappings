@@ -201,8 +201,7 @@
  },
  "google/gemini-3.1-pro": {
   "api.aile.sh": "file,image,text>text",
-  "api.lowrouter.ai": "image,text>text",
-  "api.uberllm.dev": "image,text>text"
+  "api.lowrouter.ai": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",
@@ -345,12 +344,6 @@
  "lodestones/chroma": {
   "api.venice.ai": "text>image",
   "nokeep.ai": "text>image"
- },
- "luma/uni-1": {
-  "api.venice.ai": "image,text>image"
- },
- "luma/uni-1-max": {
-  "api.venice.ai": "image,text>image"
  },
  "meituan/longcat-video": {
   "api.venice.ai": "image,text>video"
@@ -553,6 +546,7 @@
   "api.venice.ai": "text>audio"
  },
  "qwen/qwen3.8-27b-uncensored": {
+  "api.kitani.ai": "image,text>text",
   "api.opper.ai": "text>text",
   "api.saygm.com": "image,text>text",
   "api.trustedrouter.com": "image,text>text",
@@ -726,6 +720,7 @@
   "api.aile.sh": "image,text>text",
   "api.entrim.ai": "file,image,text>text",
   "api.impossibl.com": "image,text>text",
+  "api.kitani.ai": "image,text>text",
   "api.koscompute.com": "text>text",
   "api.opper.ai": "image,text>text",
   "api.saygm.com": "text>text",

@@ -7,16 +7,8 @@
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
-["ag/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
-pin = "pinned"
-
-["ag/gemini-4-neon"]
-model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["ag/gemini-helium"]
@@ -423,16 +415,8 @@ pin = "pinned"
 model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
-["cb/claude-opus-4.6"]
-model = "anthropic/claude-opus-4.6"
-pin = "pinned"
-
 ["cb/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
-["cb/gemini-4-argon"]
-model = "google/gemini-4-argon"
 pin = "pinned"
 
 ["cb/glm-5.2"]

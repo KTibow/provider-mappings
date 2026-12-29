@@ -154,6 +154,11 @@ model = "cohere/command-a"
 pin = "pinned"
 free = true
 
+["command-a-plus-05-2026:free"]
+model = "cohere/command-a-plus"
+pin = "pinned"
+free = true
+
 ["deepseek-v3-0324"]
 model = "deepseek/deepseek-chat-v3-0324"
 pin = "pinned"
@@ -194,14 +199,14 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["deepseek-v4.1-flash:free"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-free = true
-
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
+
+["flint-v1.1:free"]
+model = "recursive/flint-v1.1"
+pin = "pinned"
+free = true
 
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
@@ -326,6 +331,11 @@ model = "openai/gpt-4.1"
 pin = "pinned"
 free = true
 
+["gpt-4o-mini:free"]
+model = "openai/gpt-4o-mini"
+pin = "pinned"
+free = true
+
 ["gpt-5.4-mini:free"]
 model = "openai/gpt-5.4-mini"
 pin = "pinned"
@@ -419,17 +429,8 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["grok-4.7:free"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-free = true
-
 ["hy4"]
 model = "tencent/hy4"
-pin = "pinned"
-
-["hy4-flash"]
-model = "tencent/hy4-flash"
 pin = "pinned"
 
 ["jev-1.13"]
@@ -455,6 +456,11 @@ pin = "pinned"
 ["kimi-k3.2-flash"]
 model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
+
+["lfm-3-1.7b:free"]
+model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+free = true
 
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"

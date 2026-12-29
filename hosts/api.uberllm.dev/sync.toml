@@ -163,10 +163,6 @@ pin = "pinned"
 model = "venice/e2ee-gemma-4-26b-a4b-uncensored"
 pin = "pinned"
 
-["google/gemini-2.5-flash"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-
 ["google/gemini-2.5-flash-lite"]
 model = "google/gemini-2.5-flash-lite"
 pin = "pinned"
@@ -179,16 +175,8 @@ pin = "pinned"
 model = "google/gemini-3.6-flash"
 pin = "pinned"
 
-["google/gemini-3-flash"]
-model = "google/gemini-3-flash-preview"
-pin = "pinned"
-
 ["google/gemini-3-flash-preview"]
 model = "google/gemini-3-flash-preview"
-pin = "pinned"
-
-["google/gemini-3-pro-image-preview"]
-model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
 
 ["google/gemini-3.1-flash-image-preview"]
@@ -205,10 +193,6 @@ pin = "pinned"
 
 ["google/gemini-3.1-flash-lite-preview"]
 model = "google/gemini-3.1-flash-lite-preview"
-pin = "pinned"
-
-["google/gemini-3.1-pro"]
-model = "google/gemini-3.1-pro"
 pin = "pinned"
 
 ["google/gemini-3.1-pro-preview"]
@@ -249,10 +233,6 @@ pin = "pinned"
 
 ["google/gemini-helium"]
 model = "google/gemini-helium"
-pin = "pinned"
-
-["google/gemini-nano-banana-2.1"]
-model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
 
 ["google/gemini-omni-1.2-flash"]
@@ -867,6 +847,26 @@ pin = "pinned"
 
 ["perceptron/perceptron-mk1.5"]
 model = "perceptron/perceptron-mk1.5"
+pin = "pinned"
+
+["perplexity/sonar"]
+model = "perplexity/sonar"
+pin = "pinned"
+
+["perplexity/sonar-deep-research"]
+model = "perplexity/sonar-deep-research"
+pin = "pinned"
+
+["perplexity/sonar-pro"]
+model = "perplexity/sonar-pro"
+pin = "pinned"
+
+["perplexity/sonar-pro-search"]
+model = "perplexity/sonar-pro-search"
+pin = "pinned"
+
+["perplexity/sonar-reasoning-pro"]
+model = "perplexity/sonar-reasoning-pro"
 pin = "pinned"
 
 ["qwen/e2ee-qwen-2-5-7b-p"]

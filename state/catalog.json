@@ -1528,14 +1528,14 @@
    "image",
    "text"
   ],
-  "max_output": 58982,
+  "max_output": 58983,
   "name": "Cloudflare: Clef",
   "output": [
    "decisions"
   ],
   "permaslug": "cloudflare/clef",
   "price": {
-   "input": 0.24,
+   "input": 0.192,
    "output": 0
   }
  },
@@ -1608,8 +1608,8 @@
   ],
   "permaslug": "venice/uncensored",
   "price": {
-   "input": 0.2,
-   "output": 0.9
+   "input": 0.1,
+   "output": 0.45
   }
  },
  "cohere/command-a": {
@@ -2126,7 +2126,7 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.87894,
+   "input": 0.89,
    "output": 1.5069
   }
  },
@@ -3448,9 +3448,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.0375,
-   "input": 0.075,
-   "output": 0.225
+   "cache_read": 0.031875,
+   "input": 0.06375,
+   "output": 0.19125
   }
  },
  "google/gemma-4-31b-it": {
@@ -3468,8 +3468,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "input": 0.2,
-   "output": 0.4
+   "cache_read": 0.04,
+   "input": 0.08,
+   "output": 0.133
   }
  },
  "google/lyria-3-clip-preview": {
@@ -5178,9 +5179,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -8917,16 +8918,15 @@
   "input": [
    "text"
   ],
-  "max_output": 235929,
+  "max_output": 16384,
   "name": "Qwen: Qwen3 235B A22B Instruct 2507",
   "output": [
    "text"
   ],
   "permaslug": "qwen/qwen3-235b-a22b-07-25",
   "price": {
-   "cache_read": 0.05,
-   "input": 0.14,
-   "output": 0.8
+   "input": 0.09,
+   "output": 0.55
   }
  },
  "qwen/qwen3-235b-a22b-thinking-2507": {
@@ -10662,7 +10662,7 @@
    "text",
    "video"
   ],
-  "max_output": 64000,
+  "max_output": 943718,
   "name": "StepFun: Step 5",
   "output": [
    "text"

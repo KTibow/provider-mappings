@@ -59,6 +59,42 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
+["eleven-flash-v2"]
+model = "elevenlabs/eleven-flash-v2"
+pin = "pinned"
+
+["eleven-flash-v2-5"]
+model = "elevenlabs/eleven-flash-v2.5"
+pin = "pinned"
+
+["eleven-multilingual-v2"]
+model = "elevenlabs/eleven-multilingual-v2"
+pin = "pinned"
+
+["eleven-turbo-v2"]
+model = "elevenlabs/eleven-turbo-v2"
+pin = "pinned"
+
+["eleven-turbo-v2.5"]
+model = "elevenlabs/eleven-turbo-v2.5"
+pin = "pinned"
+
+["eleven-v3"]
+model = "elevenlabs/eleven-v3"
+pin = "pinned"
+
+["eleven-v3-conversational"]
+model = "elevenlabs/eleven-v3-conversational"
+pin = "pinned"
+
+["eleven-v4"]
+model = "elevenlabs/eleven-v4"
+pin = "pinned"
+
+["eleven-v4-turbo"]
+model = "elevenlabs/eleven-v4-turbo"
+pin = "pinned"
+
 ["ergo-1-0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"

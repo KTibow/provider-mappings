@@ -155,6 +155,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["doubao-seed-2-0-code-preview"]
 model = "bytedance-seed/seed-2.0-code"
 pin = "pinned"
@@ -288,6 +292,10 @@ pin = "pinned"
 
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["glm-5v-turbo"]
@@ -617,8 +625,16 @@ free = true
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
 
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["step-3.7-flash"]
 model = "stepfun/step-3.7-flash"
+pin = "pinned"
+
+["step-5"]
+model = "stepfun/step-5"
 pin = "pinned"
 
 ["step-5-preview"]

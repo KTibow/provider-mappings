@@ -1935,6 +1935,10 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["nextbit/meta/muse-glimmer-1.5-30b"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
 ["nextbit/mistralai/mistral-nemo-instruct-2407"]
 model = "mistralai/mistral-nemo"
 pin = "pinned"

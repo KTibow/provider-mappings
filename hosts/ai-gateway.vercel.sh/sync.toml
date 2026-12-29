@@ -446,6 +446,10 @@ pin = "pinned"
 model = "elevenlabs/scribe-v2"
 pin = "pinned"
 
+["elevenlabs/scribe-v3"]
+model = "elevenlabs/scribe-v3"
+pin = "pinned"
+
 ["elevenlabs/sound-effects-v2"]
 model = "elevenlabs/sound-effects-v2"
 pin = "pinned"
@@ -1138,10 +1142,6 @@ pin = "pinned"
 
 ["particle/particle-1"]
 model = "particle-ai/particle-1"
-pin = "pinned"
-
-["perplexity/pplx-decider-flash-v1.2"]
-model = "perplexity/pplx-decider-flash-v1.2"
 pin = "pinned"
 
 ["perplexity/pplx-decider-flash-v1.3"]

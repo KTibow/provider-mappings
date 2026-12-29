@@ -6,8 +6,3 @@
 model = "moonshotai/kimi-k2-0905"
 pin = "pinned"
 quant = "fp8"
-
-["moonshotai/kimi-k2-instruct"]
-model = "moonshotai/kimi-k2"
-pin = "pinned"
-quant = "fp8"
