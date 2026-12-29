@@ -417,7 +417,7 @@ model = "openai/gpt-oss-120b"
 pin = "pinned"
 
 ["qwen-3-6-plus"]
-model = "venice/qwen3.6-plus-uncensored"
+model = "qwen/qwen3.6-plus"
 pin = "pinned"
 
 ["qwen-3-7-max"]

@@ -1383,10 +1383,11 @@
  },
  "deepseek/deepseek-v4-pro": {
   "cheapest": {
-   "host": "api.routing.run",
-   "id": "deepseek-v4-pro",
-   "input": 0.348,
-   "output": 0.696
+   "cache_read": 0.01,
+   "host": "api.trustedrouter.com",
+   "id": "deepseek/deepseek-v4-pro",
+   "input": 0.15825,
+   "output": 0.633
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1450,7 +1451,7 @@
  },
  "deepseek/deepseek-v4.1-flash-1214-uncensored": {
   "cheapest": {
-   "cache_read": 0.015,
+   "cache_read": 0.01,
    "host": "nano-gpt.com",
    "id": "arnict/deepseek-v4.1-flash-1214-uncensored",
    "input": 0.1,
@@ -2139,11 +2140,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.032,
+   "cache_read": 0.042,
    "host": "openrouter.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.063,
-   "output": 0.106
+   "input": 0.083,
+   "output": 0.139
   }
  },
  "google/gemma-4-31b-it-uncensored": {
@@ -3502,12 +3503,12 @@
  },
  "moonshotai/kimi-k3.2-flash": {
   "cheapest": {
-   "cache_read": 0.006,
-   "cache_write": 0.2991,
-   "host": "api.moonshot.cn",
-   "id": "kimi-k3.2-flash",
-   "input": 0.2991,
-   "output": 1.1966
+   "cache_read": 0.00598,
+   "cache_write": 0.29888,
+   "host": "ark.cn-beijing.volces.com",
+   "id": "kimi-k3-2-flash-261221",
+   "input": 0.29888,
+   "output": 1.19553
   },
   "official": {
    "cache_read": 0.006,
@@ -5873,7 +5874,7 @@
    "cache_read": 0.003,
    "host": "api.cortecs.ai",
    "id": "orion-plus-27.1",
-   "input": 0.055,
+   "input": 0.056,
    "output": 0.333
   }
  },
@@ -5882,8 +5883,8 @@
    "cache_read": 0.036,
    "host": "api.cortecs.ai",
    "id": "orion-pro",
-   "input": 0.147,
-   "output": 1.532
+   "input": 0.148,
+   "output": 1.534
   }
  },
  "swiss-ai/apertus-70b": {
@@ -6200,16 +6201,6 @@
    "id": "solar-pro4",
    "input": 0.3,
    "output": 1.2
-  }
- },
- "venice/qwen3.6-plus-uncensored": {
-  "cheapest": {
-   "cache_read": 0.03125,
-   "cache_write": 0.39,
-   "host": "api.venice.ai",
-   "id": "qwen-3-6-plus",
-   "input": 0.3125,
-   "output": 1.875
   }
  },
  "venice/venice-uncensored-1.2": {

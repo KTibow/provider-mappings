@@ -155,10 +155,6 @@ pin = "pinned"
 model = "qwen/qwen3.5-plus-02-15"
 pin = "pinned"
 
-["Qwen3.6-35B-A3B"]
-model = "qwen/qwen3.6-35b-a3b"
-pin = "pinned"
-
 ["Qwen3.6-Flash"]
 model = "qwen/qwen3.6-flash"
 pin = "pinned"

@@ -264,6 +264,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
+["kimi-k3-2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["krea-3"]
 model = "krea/k3-edit"
 pin = "pinned"

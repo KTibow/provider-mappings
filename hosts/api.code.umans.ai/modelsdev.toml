@@ -6,10 +6,6 @@
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["umans-deepseek-v4-flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
-pin = "pinned"
-
 ["umans-deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
@@ -30,10 +26,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
-["umans-glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
 ["umans-glm-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
@@ -44,8 +36,4 @@ pin = "pinned"
 
 ["umans-kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["umans-qwen3.6-35b-a3b"]
-model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"

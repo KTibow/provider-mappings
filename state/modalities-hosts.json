@@ -712,16 +712,12 @@
  "xiaohongshu/firered-image-edit": {
   "api.venice.ai": "image,text>image"
  },
- "xiaomi/mimo-v2.6-flash-uncensored": {
-  "api.koscompute.com": "text>text"
- },
  "z-ai/glm-5.3-flash-uncensored": {
   "api.abliteratedllm.dev": "image,text>text",
   "api.aile.sh": "image,text>text",
   "api.entrim.ai": "file,image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.kitani.ai": "image,text>text",
-  "api.koscompute.com": "text>text",
   "api.martllm.com": "text>text",
   "api.opper.ai": "image,text>text",
   "api.saygm.com": "text>text",

@@ -339,8 +339,7 @@
   "api.cohere.com": "image,text>text"
  },
  "cohere/command-a-reasoning-08-2025": {
-  "api.cohere.com": "text>text",
-  "nano-gpt.com": "text>text"
+  "api.cohere.com": "text>text"
  },
  "cohere/command-a-translate-08-2025": {
   "api.cohere.com": "text>text",
@@ -1250,9 +1249,6 @@
  },
  "trendyol/asure-12b": {
   "llmtr.com": "image,text>text"
- },
- "venice/qwen3.6-plus-uncensored": {
-  "api.venice.ai": "image,text,video>text"
  },
  "venice/venice-uncensored-1.2": {
   "api.venice.ai": "image,text>text"

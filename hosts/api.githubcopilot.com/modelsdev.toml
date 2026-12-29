@@ -110,10 +110,6 @@ pin = "pinned"
 model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
-["grok-4.5"]
-model = "x-ai/grok-4.5"
-pin = "pinned"
-
 ["grok-4.7"]
 model = "x-ai/grok-4.7"
 pin = "pinned"

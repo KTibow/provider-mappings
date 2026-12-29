@@ -854,17 +854,17 @@
    "cache_read": 0.2,
    "host": "models.relace.ai",
    "id": "deepseek-ai/DeepSeek-V4-Pro",
-   "input": 0.89,
+   "input": 0.8789,
    "output": 1.5069
   }
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.0581,
-   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
-   "id": "deepseek-v4-pro-0813",
-   "input": 0.5808,
-   "output": 1.7424
+   "cache_read": 0.0184,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4-pro-0813-intl",
+   "input": 0.5795,
+   "output": 1.7384
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
@@ -1825,11 +1825,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.009,
-   "host": "api.doubleword.ai",
-   "id": "MiniMaxAI/MiniMax-M3.1-Flash",
-   "input": 0.09,
-   "output": 0.38
+   "cache_read": 0.0075,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3.1-Flash",
+   "input": 0.075,
+   "output": 0.3
   }
  ],
  "minimax/minimax-m4": [
@@ -3678,11 +3678,11 @@
  ],
  "tencent/hy4.1-flash": [
   {
-   "cache_read": 0.0024,
-   "host": "us.api.deepinfra.com",
+   "cache_read": 0.0017,
+   "host": "api.featherless.ai",
    "id": "tencent/Hy4.1-flash",
-   "input": 0.056,
-   "output": 0.2248
+   "input": 0.055,
+   "output": 0.165
   }
  ],
  "thedrummer/cydonia-24b-v4.1": [

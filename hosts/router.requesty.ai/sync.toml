@@ -1589,6 +1589,11 @@ model = "moonshotai/kimi-k2.6"
 pin = "pinned"
 quant = "fp4"
 
+["deepinfra/muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+quant = "fp4"
+
 ["deepinfra/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
@@ -1942,6 +1947,10 @@ quant = "mxfp4"
 
 ["moonshot/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["moonshot/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
 ["nebius/beam-1.0-501b-a23b"]
