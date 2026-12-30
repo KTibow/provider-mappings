@@ -79,7 +79,6 @@
  },
  "anthropic/claude-opus-5-fast": {
   "ai-gateway.vercel.sh": "file,image,text>text",
-  "api.aile.sh": "file,image,text>text",
   "api.uncensored.com": "image,text>text",
   "api.venice.ai": "image,text>text"
  },
@@ -120,7 +119,6 @@
  "deepseek/deepseek-r1": {
   "ai-gateway.kilo.ai": "text>text",
   "ai-gateway.vercel.sh": "text>text",
-  "api.aile.sh": "file,text>text",
   "api.martllm.com": "text>text",
   "api.trustedrouter.com": "text>text",
   "go.fastrouter.ai": "text>text"
@@ -136,8 +134,7 @@
   "api.martllm.com": "image,text>text",
   "api.trustedrouter.com": "image,text>text",
   "api.venice.ai": "image,text>text",
-  "cloud-api.near.ai": "image,text>text",
-  "inference.phala.com": "image,text>text"
+  "cloud-api.near.ai": "image,text>text"
  },
  "deepseek/deepseek-v4.1-flash-1214-uncensored": {
   "api.aile.sh": "image,text>text",
@@ -201,8 +198,7 @@
  },
  "google/gemini-3.1-pro": {
   "api.aile.sh": "file,image,text>text",
-  "api.lowrouter.ai": "image,text>text",
-  "api.martllm.com": "image,text>text"
+  "api.lowrouter.ai": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",
@@ -246,8 +242,7 @@
   "routellm.abacus.ai": "text>image"
  },
  "inception/mercury-3": {
-  "api.inceptionlabs.ai": "text>text",
-  "api.trustedrouter.com": "text>text"
+  "api.inceptionlabs.ai": "text>text"
  },
  "inworld/inworld-tts-1.5-max": {
   "api.venice.ai": "text>audio"
@@ -393,6 +388,7 @@
   "api.aile.sh": "text>text",
   "api.jiekou.ai": "text>text",
   "api.llmgateway.io": "text>text",
+  "api.martllm.com": "text>text",
   "go.fastrouter.ai": "text>text",
   "kenari.id": "file,text>text",
   "llmtr.com": "text>text",
@@ -426,7 +422,6 @@
   "ai-gateway.kilo.ai": "file,image,text>text",
   "ai-gateway.vercel.sh": "file,image,text>text",
   "api.abliteratedllm.dev": "image,text>text",
-  "api.aile.sh": "file,image,text>text",
   "api.inference.net": "image,text>text",
   "api.llmgateway.io": "image,text>text",
   "api.martllm.com": "image,text>text",
@@ -454,7 +449,6 @@
  "nvidia/nemotron-nano-12b-v2-vl": {
   "ai-gateway.kilo.ai": "image,text>text",
   "ai-gateway.vercel.sh": "image,text>text",
-  "api.aile.sh": "image,text>text",
   "api.lowrouter.ai": "image,text>text",
   "api.martllm.com": "image,text>text",
   "api.opper.ai": "image,text>text",
@@ -464,7 +458,6 @@
  "nvidia/nemotron-nano-9b-v2": {
   "ai-gateway.kilo.ai": "text>text",
   "ai-gateway.vercel.sh": "text>text",
-  "api.aile.sh": "text>text",
   "api.lowrouter.ai": "text>text",
   "api.martllm.com": "text>text",
   "api.opper.ai": "text>text",
@@ -484,7 +477,6 @@
  "openai/gpt-oss-safeguard-120b": {
   "ai-gateway.kilo.ai": "text>text",
   "ai-gateway.vercel.sh": "text>text",
-  "api.aile.sh": "text>text",
   "api.cortecs.ai": "text>text",
   "api.lowrouter.ai": "text>text",
   "api.martllm.com": "text>text",

@@ -115,6 +115,15 @@
    "output": 0.48
   }
  },
+ "aleph-alpha/bienenelfe-1": {
+  "cheapest": {
+   "cache_read": 0.021,
+   "host": "inference.hetzner.com",
+   "id": "Aleph-Alpha/Bienenelfe-1",
+   "input": 0.08,
+   "output": 0.33
+  }
+ },
  "aleph-alpha/kolibri-1": {
   "cheapest": {
    "cache_read": 0.021,
@@ -719,12 +728,12 @@
  },
  "anthropic/claude-opus-5.6": {
   "cheapest": {
-   "cache_read": 0.103,
-   "cache_write": 2.575,
-   "host": "api.saygm.com",
-   "id": "claude-opus-5-6",
-   "input": 2.06,
-   "output": 10.3
+   "cache_read": 0.2,
+   "cache_write": 2.5,
+   "host": "aigrow.gg",
+   "id": "claude-opus-5.6",
+   "input": 2,
+   "output": 10
   },
   "official": {
    "cache_read": 0.2,
@@ -806,12 +815,12 @@
  },
  "anthropic/claude-sonnet-5.6": {
   "cheapest": {
-   "cache_read": 0.0515,
-   "cache_write": 1.2875,
-   "host": "api.saygm.com",
-   "id": "claude-sonnet-5-6",
-   "input": 1.03,
-   "output": 5.15
+   "cache_read": 0.075,
+   "cache_write": 1.25,
+   "host": "aigrow.gg",
+   "id": "claude-sonnet-5.6",
+   "input": 1,
+   "output": 5
   },
   "official": {
    "cache_read": 0.1,
@@ -2007,11 +2016,12 @@
  },
  "google/gemini-helium": {
   "cheapest": {
-   "cache_read": 0.075,
-   "host": "generativelanguage.googleapis.com",
+   "cache_read": 0.0375,
+   "cache_write": 0.9375,
+   "host": "aigrow.gg",
    "id": "gemini-helium",
-   "input": 1.5,
-   "output": 7.5
+   "input": 0.75,
+   "output": 3.75
   },
   "official": {
    "cache_read": 0.075,
@@ -2990,11 +3000,12 @@
  },
  "minimax/minimax-m4": {
   "cheapest": {
-   "cache_read": 0.0375,
-   "host": "api.empiriolabs.ai",
+   "cache_read": 0.03,
+   "cache_write": 0.6,
+   "host": "aigrow.gg",
    "id": "minimax-m4",
-   "input": 0.6,
-   "output": 2.325
+   "input": 0.48,
+   "output": 1.86
   },
   "official": {
    "cache_read": 0.05,
@@ -5514,12 +5525,12 @@
  },
  "qwen/qwen4-max": {
   "cheapest": {
-   "cache_read": 0.06,
-   "cache_write": 1.5,
-   "host": "proxystacks.com",
+   "cache_read": 0.045,
+   "cache_write": 1.125,
+   "host": "aigrow.gg",
    "id": "qwen4-max",
-   "input": 1.2,
-   "output": 3.6
+   "input": 0.9,
+   "output": 2.7
   },
   "official": {
    "cache_read": 0.071,
@@ -6454,10 +6465,11 @@
  },
  "xiaomi/mimo-v2.6-flash": {
   "cheapest": {
-   "host": "api.vultrinference.com",
-   "id": "mimo-v2.6-flash-rl",
-   "input": 0.1,
-   "output": 0.25
+   "cache_read": 0.0014,
+   "host": "api.venice.ai",
+   "id": "xiaomi-mimo-v2-6-flash",
+   "input": 0.07,
+   "output": 0.14
   },
   "official": {
    "cache_read": 0.0028,

@@ -427,24 +427,8 @@ pin = "pinned"
 model = "openai/gpt-6.2-sol"
 pin = "pinned"
 
-["cb/glm-5.4"]
-model = "z-ai/glm-5.4"
-pin = "pinned"
-
-["cb/hy4.1-flash"]
-model = "tencent/hy4.1-flash"
-pin = "pinned"
-
-["cb/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["cb/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["cb/kimi-k3.2-flash"]
-model = "moonshotai/kimi-k3.2-flash"
+["az/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["cbcn/deepseek-v4-flash"]
@@ -692,6 +676,10 @@ pin = "pinned"
 model = "qwen/qwen3.7-plus"
 pin = "pinned"
 
+["cmc/Qwen/Qwen3.8-Flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
 ["cmc/deepseek/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -714,6 +702,18 @@ pin = "pinned"
 
 ["cmc/moonshotai/Kimi-K3.1-Pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["cmc/xai/grok-4.7"]
+model = "x-ai/grok-4.7"
+pin = "pinned"
+
+["cmc/xiaomi/mimo-v2.6-flash"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
+["cmc/xiaomi/mimo-v2.6-pro"]
+model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
 
 ["cmc/z-ai/glm-5.3-flash"]
@@ -1490,18 +1490,6 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
-["moon/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["moon/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["moon/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["muse-ember-1.0"]
 model = "meta/muse-ember"
 pin = "pinned"
@@ -1892,10 +1880,6 @@ pin = "pinned"
 
 ["vtp/zai/glm-5.3"]
 model = "z-ai/glm-5.3"
-pin = "pinned"
-
-["vtp/zai/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["vtp/zai/glm-5.4"]

@@ -274,6 +274,10 @@ pin = "pinned"
 model = "meta/muse-ember"
 pin = "pinned"
 
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
+pin = "pinned"
+
 ["muse-spark-1-3"]
 model = "meta/muse-spark-1.3"
 pin = "pinned"
@@ -322,6 +326,14 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
 ["qwen4-max"]
 model = "qwen/qwen4-max"
+pin = "pinned"
+
+["subq-savant-1.5"]
+model = "subquadratic/subq-savant-1.5"
 pin = "pinned"

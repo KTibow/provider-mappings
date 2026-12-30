@@ -55,10 +55,6 @@ pin = "pinned"
 model = "openai/whisper-large-v3"
 pin = "pinned"
 
-["phala/deepseek-v4.1-flash-1017-uncensored"]
-model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
-pin = "pinned"
-
 ["phala/deepseek-v4.1-flash-1214-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"

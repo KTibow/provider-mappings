@@ -830,11 +830,17 @@
   "claude-fable-5.2": {"context":1000000,"max_output":128000},
   "claude-haiku-5.5": {"context":1000000,"max_output":128000},
   "claude-opus-5.5": {"context":1000000,"max_output":128000},
+  "claude-opus-5.6": {"context":1000000,"max_output":128000},
   "claude-sonnet-5.5": {"context":1000000,"max_output":128000},
+  "claude-sonnet-5.6": {"context":1000000,"max_output":128000},
+  "deepseek-v4.1-flash": {"context":1048576,"max_output":393216},
   "gemini-3.8-flash": {"context":1048576,"max_output":65536},
   "gemini-4-argon": {"context":1048576,"max_output":32768},
+  "gemini-4-carbon": {"context":1048576,"max_output":32768},
   "gemini-4-hydrogen": {"context":1048576,"max_output":65536},
   "gemini-4-neon": {"context":1048576,"max_output":65536},
+  "gemini-helium": {"context":1048576,"max_output":65536},
+  "glm-5.4": {"context":1000000,"max_output":131072},
   "gpt-6-astra": {"context":1050000,"max_output":128000},
   "gpt-6-luna": {"context":1050000,"max_output":128000},
   "gpt-6.1-sol": {"context":1050000,"max_output":128000},
@@ -844,7 +850,9 @@
   "gpt-6.3-astra": {"context":1050000,"max_output":128000},
   "grok-4.7": {"context":500000,"max_output":500000},
   "kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
-  "qwen3.8-max": {"context":1000000,"max_output":131072}
+  "minimax-m4": {"context":1000000,"max_output":256000},
+  "qwen3.8-max": {"context":1000000,"max_output":131072},
+  "qwen4-max": {"context":1000000,"max_output":262144}
  },
  "aihubmix.com": {
   "claude-fable-5": {"context":1000000,"max_output":128000},
@@ -966,6 +974,8 @@
   "mimo-v2.6-pro-ultraspeed": {"context":1048576,"max_output":131072},
   "minimax-m2.7": {"context":204800,"max_output":128000},
   "minimax-m3": {"context":1000000,"max_output":524288},
+  "minimax-m4": {"context":1000000,"max_output":262144},
+  "muse-ember-1.1": {"context":1048576,"max_output":524288},
   "muse-spark-1.1": {"context":1048576,"max_output":131072},
   "muse-spark-1.2": {"context":1048576,"max_output":131072},
   "muse-spark-1.3": {"context":1048576,"max_output":131072},
@@ -6295,7 +6305,8 @@
   "nemotron-3-nano-omni-30b-a3b-reasoning": {"context":262144,"max_output":65536},
   "nemotron-3.5-content-safety": {"context":131072,"max_output":8192},
   "qwen3.8-27b": {"context":262144,"max_output":131072},
-  "qwen3.8-flash-next": {"context":262144,"max_output":131072}
+  "qwen3.8-flash-next": {"context":262144,"max_output":131072},
+  "qwen4-35b-a3b": {"context":1048576,"max_output":262144}
  },
  "api.wallabytoken.com": {
   "moonshotai/kimi-k3": {"context":1048576,"max_output":1048576},
@@ -7365,6 +7376,7 @@
   "xai.grok-4.7": {"context":500000,"max_output":500000}
  },
  "inference.hetzner.com": {
+  "Aleph-Alpha/Bienenelfe-1": {"context":262144,"max_output":262144},
   "Aleph-Alpha/Kolibri-1": {"context":262144,"max_output":262144},
   "Qwen/Qwen4-35B-A3B": {"context":1048576,"max_output":65536},
   "zai-org/GLM-5.3": {"context":1048576,"max_output":131072},
@@ -8245,6 +8257,7 @@
   "oathbreaker-glm-5.3": {"context":1048576,"max_output":32768},
   "oathbreaker-glm-5.3-flash": {"context":1048576,"max_output":32768},
   "oathbreaker-glm-5.4": {"context":1048576,"max_output":32768},
+  "oathbreaker-hy4.1-flash": {"context":356882,"max_output":32768},
   "oathbreaker-kimi-k3.1-pro": {"context":524288,"max_output":24576},
   "oathbreaker-qwen4-35b-a3b": {"context":524288,"max_output":24576}
  },
@@ -9609,6 +9622,7 @@
   "mistral-large-2512": {"context":262144,"max_output":128000},
   "mistral-large-4": {"context":1048576,"max_output":128000},
   "muse-ember": {"context":1048576,"max_output":128000},
+  "muse-ember-1.1": {"context":1048576,"max_output":128000},
   "muse-spark-1-3": {"context":1048576,"max_output":128000},
   "muse-spark-1.1": {"context":1048576,"max_output":128000},
   "muse-spark-1.2": {"context":1048576,"max_output":128000},
@@ -9621,7 +9635,9 @@
   "qwen3.8-27b": {"context":1000000,"max_output":128000},
   "qwen3.8-flash": {"context":1000000,"max_output":128000},
   "qwen3.8-max": {"context":1000000,"max_output":128000},
-  "qwen4-max": {"context":1000000,"max_output":128000}
+  "qwen4-35b-a3b": {"context":1048576,"max_output":128000},
+  "qwen4-max": {"context":1000000,"max_output":128000},
+  "subq-savant-1.5": {"context":4194304,"max_output":128000}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
   "deepseek-v4.1-flash-1214": {"context":1000000,"max_output":384000},

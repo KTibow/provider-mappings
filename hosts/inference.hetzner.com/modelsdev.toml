@@ -2,6 +2,10 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["Aleph-Alpha/Bienenelfe-1"]
+model = "aleph-alpha/bienenelfe-1"
+pin = "pinned"
+
 ["Aleph-Alpha/Kolibri-1"]
 model = "aleph-alpha/kolibri-1"
 pin = "pinned"

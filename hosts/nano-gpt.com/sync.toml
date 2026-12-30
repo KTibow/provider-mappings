@@ -15,6 +15,18 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["TEE/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["TEE/deepseek-v4.1-flash-1214-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["TEE/deepseek-v4.1-flash-1214:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
 ["TEE/gemma-4-26b-a4b-uncensored"]
 model = "google/gemma-4-26b-a4b-it-uncensored"
 pin = "pinned"
@@ -29,6 +41,14 @@ pin = "pinned"
 
 ["TEE/gemma4-31b:thinking"]
 model = "google/gemma-4-31b-it"
+pin = "pinned"
+
+["TEE/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["TEE/glm-5.2:thinking"]
+model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["TEE/glm-5.3"]
@@ -47,6 +67,10 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
+["TEE/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["TEE/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
@@ -59,12 +83,36 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
+["TEE/muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
+["TEE/qwen3-30b-a3b-instruct-2507"]
+model = "qwen/qwen3-30b-a3b-instruct-2507"
+pin = "pinned"
+
+["TEE/qwen3-coder-next"]
+model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
+["TEE/qwen3-vl-30b-a3b-instruct"]
+model = "qwen/qwen3-vl-30b-a3b-instruct"
+pin = "pinned"
+
+["TEE/qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
 ["TEE/qwen3.6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
 ["TEE/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["TEE/qwen3.8-27b-uncensored-fp8"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["abliteration-ai/abliterated-model"]
@@ -543,14 +591,6 @@ pin = "pinned"
 model = "ibm-granite/granite-4.2-8b"
 pin = "pinned"
 
-["inception/mercury-2.5-preview"]
-model = "inception/mercury-2.5-preview"
-pin = "pinned"
-
-["inception/mercury-3"]
-model = "inception/mercury-3"
-pin = "pinned"
-
 ["inclusionai/ling-3.0-flash"]
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
@@ -591,6 +631,14 @@ pin = "pinned"
 model = "liquid/lfm-2.5-24b-a2b"
 pin = "pinned"
 
+["logitshq/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
+["logitshq/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["longcat-2.0"]
 model = "meituan/longcat-2.0"
 pin = "pinned"
@@ -609,10 +657,6 @@ pin = "pinned"
 
 ["lyber/kimi-k3.1-pro-abliterated"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
-pin = "pinned"
-
-["mercury-2"]
-model = "inception/mercury-2"
 pin = "pinned"
 
 ["meta-llama/llama-3.1-8b-instruct"]

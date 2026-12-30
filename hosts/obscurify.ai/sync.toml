@@ -591,6 +591,14 @@ pin = "pinned"
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
+["logitshq/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
+["logitshq/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["lyber/deepseek-v4.1-flash-1214-abliterated"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"

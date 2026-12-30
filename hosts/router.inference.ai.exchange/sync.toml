@@ -247,10 +247,6 @@ pin = "pinned"
 model = "tngtech/deepseek-r1t2-chimera"
 pin = "pinned"
 
-["deepseek-v3"]
-model = "deepseek/deepseek-chat"
-pin = "pinned"
-
 ["deepseek-v3-0324"]
 model = "deepseek/deepseek-chat-v3-0324"
 pin = "pinned"
@@ -647,6 +643,10 @@ pin = "pinned"
 model = "openai/gpt-4o-mini"
 pin = "pinned"
 
+["gpt-5-mini"]
+model = "openai/gpt-5-mini"
+pin = "pinned"
+
 ["gpt-5.1"]
 model = "openai/gpt-5.1"
 pin = "pinned"
@@ -792,10 +792,6 @@ pin = "pinned"
 
 ["grok-4.20"]
 model = "x-ai/grok-4.20"
-pin = "pinned"
-
-["grok-4.20-multi-agent"]
-model = "x-ai/grok-4.20-multi-agent"
 pin = "pinned"
 
 ["grok-4.3"]
@@ -1016,18 +1012,6 @@ pin = "pinned"
 
 ["mai-transcribe-2.5"]
 model = "microsoft/mai-transcribe-2.5"
-pin = "pinned"
-
-["mercury-2"]
-model = "inception/mercury-2"
-pin = "pinned"
-
-["mercury-2.5-preview"]
-model = "inception/mercury-2.5-preview"
-pin = "pinned"
-
-["mercury-3"]
-model = "inception/mercury-3"
 pin = "pinned"
 
 ["meta-llama-3.1-8b-instruct-fp8"]

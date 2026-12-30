@@ -187,10 +187,6 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
 
-["google/gemini-3.1-pro"]
-model = "google/gemini-3.1-pro"
-pin = "pinned"
-
 ["google/gemini-3.1-pro-preview"]
 model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
@@ -401,6 +397,10 @@ pin = "pinned"
 
 ["minimax/minimax-m2.7"]
 model = "minimax/minimax-m2.7"
+pin = "pinned"
+
+["minimax/minimax-m2.7-highspeed"]
+model = "minimax/minimax-m2.7-highspeed"
 pin = "pinned"
 
 ["minimax/minimax-m3"]
@@ -835,14 +835,6 @@ pin = "pinned"
 
 ["perceptron/perceptron-mk1"]
 model = "perceptron/perceptron-mk1"
-pin = "pinned"
-
-["perplexity/sonar-deep-research"]
-model = "perplexity/sonar-deep-research"
-pin = "pinned"
-
-["perplexity/sonar-reasoning-pro"]
-model = "perplexity/sonar-reasoning-pro"
 pin = "pinned"
 
 ["qwen/e2ee-qwen-2-5-7b-p"]

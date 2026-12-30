@@ -854,17 +854,17 @@
    "cache_read": 0.2,
    "host": "models.relace.ai",
    "id": "deepseek-ai/DeepSeek-V4-Pro",
-   "input": 0.8789,
+   "input": 0.89,
    "output": 1.5069
   }
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.0184,
-   "host": "api.baiduqianfan.ai",
-   "id": "deepseek-v4-pro-0813-intl",
-   "input": 0.5795,
-   "output": 1.7384
+   "cache_read": 0.0581,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4-pro-0813",
+   "input": 0.5808,
+   "output": 1.7424
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
@@ -2047,11 +2047,11 @@
  ],
  "moonshotai/kimi-k3.1-pro": [
   {
-   "cache_read": 0.059,
-   "host": "serve.ornn.com",
+   "cache_read": 0.15,
+   "host": "api.tokenfactory.kt.com",
    "id": "moonshotai/kimi-k3.1-pro",
-   "input": 0.66,
-   "output": 4.01
+   "input": 0.3,
+   "output": 8
   }
  ],
  "moonshotai/kimi-k3.2-flash": [
@@ -3661,6 +3661,13 @@
  "tencent/hy4": [
   {
    "cache_read": 0.021,
+   "host": "api.venice.ai",
+   "id": "hy4",
+   "input": 0.417,
+   "output": 1.2505
+  },
+  {
+   "cache_read": 0.021,
    "host": "tokenhub-intl.tencentcloudmaas.com",
    "id": "hy4",
    "input": 0.417,
@@ -3934,25 +3941,11 @@
  ],
  "xiaomi/mimo-v2.6-flash": [
   {
-   "cache_read": 0.0028,
+   "cache_read": 0.0014,
    "host": "api.venice.ai",
    "id": "xiaomi-mimo-v2-6-flash",
-   "input": 0.14,
-   "output": 0.28
-  },
-  {
-   "cache_read": 0.0028,
-   "host": "api.xiaomimimo.com",
-   "id": "xiaomi/mimo-v2.6-flash",
-   "input": 0.14,
-   "output": 0.28
-  },
-  {
-   "cache_read": 0.0028,
-   "host": "us.api.deepinfra.com",
-   "id": "XiaomiMiMo/MiMo-V2.6-Flash",
-   "input": 0.14,
-   "output": 0.28
+   "input": 0.07,
+   "output": 0.14
   }
  ],
  "xiaomi/mimo-v2.6-flash-mopd": [
@@ -4063,11 +4056,11 @@
  ],
  "z-ai/glm-5.3-flash": [
   {
-   "cache_read": 0.013,
-   "host": "serve.ornn.com",
-   "id": "zai-org/GLM-5.3-Flash",
-   "input": 0.058,
-   "output": 0.2
+   "cache_read": 0.0156,
+   "host": "api.paretoinference.com",
+   "id": "z-ai/glm-5.3-flash",
+   "input": 0.0585,
+   "output": 0.235
   }
  ],
  "z-ai/glm-5.3-flashx": [

@@ -21,3 +21,8 @@ quant = "mxfp4"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 quant = "nvfp4"
+
+["zai-org/GLM-5.4:eu"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+quant = "nvfp4"

@@ -18,8 +18,20 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["claude-opus-5.6"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["claude-sonnet-5.5"]
 model = "anthropic/claude-sonnet-5.5"
+pin = "pinned"
+
+["claude-sonnet-5.6"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
+["deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
 ["gemini-3.8-flash"]
@@ -30,12 +42,24 @@ pin = "pinned"
 model = "google/gemini-4-argon"
 pin = "pinned"
 
+["gemini-4-carbon"]
+model = "google/gemini-4-carbon"
+pin = "pinned"
+
 ["gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
 
 ["gemini-4-neon"]
 model = "google/gemini-4-neon"
+pin = "pinned"
+
+["gemini-helium"]
+model = "google/gemini-helium"
+pin = "pinned"
+
+["glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["gpt-6-astra"]
@@ -74,6 +98,14 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["minimax-m4"]
+model = "minimax/minimax-m4"
+pin = "pinned"
+
 ["qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
+
+["qwen4-max"]
+model = "qwen/qwen4-max"
+pin = "pinned"

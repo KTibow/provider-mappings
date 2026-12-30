@@ -28,6 +28,9 @@
   "api.edenai.run": "text>text",
   "nano-gpt.com": "text>text"
  },
+ "aleph-alpha/bienenelfe-1": {
+  "inference.hetzner.com": "text>text"
+ },
  "aleph-alpha/kolibri-1": {
   "aki.io": "text>text",
   "api.cortecs.ai": "text>text",

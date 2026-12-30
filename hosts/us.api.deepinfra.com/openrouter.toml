@@ -387,11 +387,6 @@ model = "nvidia/nemotron-3.5-rerank-8b"
 pin = "pinned"
 quant = "fp16"
 
-["nvidia/Nemotron-Content-Safety-3.5"]
-model = "nvidia/nemotron-3.5-content-safety"
-pin = "pinned"
-quant = "bf16"
-
 ["openai/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"

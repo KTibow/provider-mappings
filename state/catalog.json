@@ -2126,7 +2126,7 @@
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
    "cache_read": 0.2,
-   "input": 0.87894,
+   "input": 0.89,
    "output": 1.5069
   }
  },
@@ -3448,9 +3448,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.0375,
-   "input": 0.075,
-   "output": 0.225
+   "cache_read": 0.031875,
+   "input": 0.06375,
+   "output": 0.19125
   }
  },
  "google/gemma-4-31b-it": {
@@ -9703,8 +9703,9 @@
   ],
   "permaslug": "qwen/qwen4-35b-a3b-20261203",
   "price": {
-   "input": 0.02,
-   "output": 0.15
+   "cache_read": 0.003,
+   "input": 0.06,
+   "output": 0.36
   }
  },
  "qwen/qwen4-max": {
@@ -10923,16 +10924,16 @@
    "image",
    "text"
   ],
-  "max_output": 471859,
+  "max_output": 943718,
   "name": "Tencent: Hy4 flash",
   "output": [
    "text"
   ],
   "permaslug": "tencent/hy4-flash-20261116",
   "price": {
-   "cache_read": 0.0015,
-   "input": 0.035,
-   "output": 0.1405
+   "cache_read": 0.003,
+   "input": 0.05,
+   "output": 0.2
   }
  },
  "tencent/hy4-preview": {
@@ -11909,9 +11910,9 @@
   ],
   "permaslug": "z-ai/glm-5.2-20260616",
   "price": {
-   "cache_read": 0.14,
-   "input": 0.62,
-   "output": 2.42
+   "cache_read": 0.055,
+   "input": 0.065,
+   "output": 5.2
   }
  },
  "z-ai/glm-5.3": {
@@ -11927,8 +11928,9 @@
   ],
   "permaslug": "z-ai/glm-5.3-20260816",
   "price": {
-   "input": 0.45,
-   "output": 2
+   "cache_read": 0.0765,
+   "input": 0.0774,
+   "output": 1.554
   }
  },
  "z-ai/glm-5.3-flash": {
