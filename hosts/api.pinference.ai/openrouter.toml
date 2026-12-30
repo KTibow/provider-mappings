@@ -15,6 +15,11 @@ pin = "pinned"
 model = "cloudflare/clef-flash"
 pin = "pinned"
 
+["deepseek/deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+quant = "fp8"
+
 ["deepseek/deepseek-v4.1-flash-1017"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"

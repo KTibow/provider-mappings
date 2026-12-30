@@ -8,7 +8,7 @@
   "failing_since": "2026-12-19"
  },
  "apihub.agnes-ai.com": {
-  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 2026123000423143352794480dzTbWW)\",\"type\":\"AgnesAI_error\"}}",
+  "error": "GET https://apihub.agnes-ai.com/v1/models -> HTTP 401: {\"error\":{\"code\":\"\",\"message\":\"Token not provided (request id: 2026123008005879521005Mo6L3F9Y)\",\"type\":\"AgnesAI_error\"}}",
   "failing_since": "2026-12-29"
  }
 }

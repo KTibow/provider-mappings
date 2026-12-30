@@ -71,7 +71,6 @@
   "api.qnaigc.com": "text>text"
  },
  "alibaba/qwen2.5-7b-instruct": {
-  "api.edenai.run": "text>text",
   "api.siliconflow.cn": "text>text",
   "api.siliconflow.com": "text>text",
   "api.trustedrouter.com": "text>text",
@@ -103,7 +102,6 @@
   "api-gateway.merge.dev": "text>text",
   "api.302.ai": "text>text",
   "api.concentrate.ai": "file,text>text",
-  "api.edenai.run": "text>text",
   "api.orcarouter.ai": "text>text",
   "api.qnaigc.com": "text>text"
  },
@@ -577,19 +575,13 @@
   "{region}.ml.cloud.ibm.com": "text>text"
  },
  "inception/mercury-2": {
-  "api.inceptionlabs.ai": "text>text",
-  "nano-gpt.com": "text>text"
+  "api.inceptionlabs.ai": "text>text"
  },
  "inception/mercury-2.5": {
   "api.inceptionlabs.ai": "text>text"
  },
- "inception/mercury-2.5-preview": {
-  "nano-gpt.com": "text>text"
- },
  "inception/mercury-3": {
-  "api.inceptionlabs.ai": "text>text",
-  "api.trustedrouter.com": "text>text",
-  "nano-gpt.com": "text>text"
+  "api.inceptionlabs.ai": "text>text"
  },
  "inception/mercury-edit-2": {
   "api.inceptionlabs.ai": "text>text"
@@ -643,8 +635,7 @@
   "nano-gpt.com": "text>text"
  },
  "meta/llama-3.2-11b-vision-instruct": {
-  "api.cloudflare.com": "image,text>text",
-  "api.edenai.run": "image,text>text"
+  "api.cloudflare.com": "image,text>text"
  },
  "meta/llama-3.2-3b": {
   "api.trustedrouter.com": "text>text"
@@ -690,7 +681,6 @@
   "{resource}.openai.azure.com": "text>text"
  },
  "microsoft/wizardlm-2-8x22b": {
-  "api.edenai.run": "text>text",
   "api.novita.ai": "text>text",
   "nano-gpt.com": "file,text>text"
  },
@@ -900,18 +890,13 @@
   "api.novita.ai": "text>text",
   "api.trustedrouter.com": "text>text"
  },
- "nousresearch/hermes-3-llama-3.1-405b": {
-  "api.edenai.run": "text>text"
- },
  "nousresearch/hermes-3-llama-3.1-70b": {
-  "api.edenai.run": "text>text",
   "api.trustedrouter.com": "text>text"
  },
  "nvidia/ising-calibration-1.5-31b": {
   "integrate.api.nvidia.com": "image,text>text"
  },
  "nvidia/llama-3.1-nemotron-70b-instruct": {
-  "api.edenai.run": "text>text",
   "nano-gpt.com": "text>text"
  },
  "nvidia/llama-3.1-nemotron-safety-guard-8b-v3": {

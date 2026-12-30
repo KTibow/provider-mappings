@@ -162,6 +162,7 @@
   "command-a-plus-05-2026": {"context":192000,"max_output":64000},
   "command-r-08-2024": {"context":128000,"max_output":4000},
   "command-r-plus-08-2024": {"context":128000,"max_output":4000},
+  "command-r7b-12-2024": {"context":128000,"max_output":4000},
   "deepseek-v4-1-flash": {"context":1048576,"max_output":384000},
   "deepseek-v4-1-flash-1017": {"context":1048576,"max_output":384000},
   "deepseek-v4-1-flash-1214": {"context":1048576,"max_output":393216},
@@ -274,7 +275,7 @@
  },
  "api.friendli.ai": {
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":1048576},
-  "google/gemma-4-31B-it": {"context":262144,"max_output":8192},
+  "google/gemma-4-31B-it": {"context":262144,"max_output":32768},
   "zai-org/GLM-5.3": {"context":1048576,"max_output":1048576},
   "zai-org/GLM-5.3-Flash": {"context":1048576,"max_output":1048576},
   "zai-org/GLM-5.4": {"context":1048576,"max_output":1048576}
@@ -346,7 +347,8 @@
   "inworld/models/gemma-4-26b-a4b-it": {"context":262144},
   "inworld/models/gemma-4-31b-it": {"context":262144},
   "inworld/models/mimo-v2.6-pro": {"context":524288,"max_output":131072},
-  "inworld/models/muse-glimmer-1.5": {"context":1048576}
+  "inworld/models/muse-glimmer-1.5": {"context":1048576},
+  "inworld/models/qwen3.8-27b": {"context":262144,"max_output":131072}
  },
  "api.krea.ai": {
   "krea-2/large": {"context":65536},
@@ -535,6 +537,7 @@
   "PrimeIntellect/INTELLECT-4": {"context":1048576,"max_output":131072},
   "cloudflare/clef": {"context":65536},
   "cloudflare/clef-flash": {"context":24576},
+  "deepseek/deepseek-v4.1-flash": {"context":1048576,"max_output":32768},
   "deepseek/deepseek-v4.1-flash-1017": {"context":1048576,"max_output":131072},
   "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":131072},
   "google/gemma-4-26b-a4b-it": {"context":262144,"max_output":32768},
@@ -905,6 +908,7 @@
   "riverflow-2-fast": {"context":8192},
   "riverflow-2-pro": {"context":8192},
   "riverflow-2.5-fast": {"context":32768},
+  "riverflow-2.5-pro": {"context":32768},
   "riverflow-2.7-pro": {"context":32768}
  },
  "edge-api.inference.alchemy.com": {
@@ -949,6 +953,7 @@
   "recraftv4_1_utility_pro": {"context":65536},
   "recraftv4_1_vector": {"context":65536},
   "recraftv4_pro": {"context":65536},
+  "recraftv4_pro_vector": {"context":65536},
   "recraftv4_styles": {"context":65536},
   "recraftv4_styles_pro": {"context":65536},
   "recraftv4_styles_pro_vector": {"context":65536},
@@ -1070,18 +1075,19 @@
   "thinkingmachines/Inkling-2-Mini-TEE": {"context":262144,"max_output":65536},
   "zai-org/GLM-5.1-TEE": {"context":202752,"max_output":65535}
  },
+ "llms.krea.ai": {
+  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":393216}
+ },
  "maas-api.computrix.ai": {
   "ling-3.0-flash": {"context":262144,"max_output":32768},
   "ling-3.1-flash": {"context":1048576,"max_output":262144}
  },
  "models-us.relace.ai": {
   "deepseek-ai/DeepSeek-V4-Flash-0731": {"context":1048576,"max_output":1048576},
-  "deepseek-ai/DeepSeek-V4-Pro": {"context":1048576,"max_output":393216},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":1048576}
  },
  "models.relace.ai": {
   "deepseek-ai/DeepSeek-V4-Flash-0731": {"context":1048576,"max_output":1048576},
-  "deepseek-ai/DeepSeek-V4-Pro": {"context":1048576,"max_output":393216},
   "deepseek-ai/DeepSeek-V4.1-Flash": {"context":1048576,"max_output":1048576},
   "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"context":1048576,"max_output":1048576},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"context":1048576,"max_output":1048576},
@@ -1099,14 +1105,11 @@
   "GLM-5.2": {"context":1048576,"max_output":1048576},
   "GLM-5.3": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash": {"context":1048576,"max_output":943718},
-  "GLM-5.4": {"context":1048576,"max_output":262144},
+  "GLM-5.4": {"context":450000,"max_output":262144},
   "Kimi-K3": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro": {"context":1048576,"max_output":943718},
   "Qwen3.8-27B": {"context":262144,"max_output":262144},
   "Qwen4-35B-A3B": {"context":262144,"max_output":131072}
- },
- "serve.ornn.com": {
-  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":262144}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
   "hy-image-v3.5-preview": {"context":100000},
@@ -1280,7 +1283,7 @@
   "GLM-5.2-US": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash-US": {"context":1048576,"max_output":943718},
   "GLM-5.3-US": {"context":1048576,"max_output":1048576},
-  "GLM-5.4-US": {"context":1048576,"max_output":262144},
+  "GLM-5.4-US": {"context":450000,"max_output":262144},
   "Kimi-K3-US": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro-US": {"context":1048576,"max_output":943718}
  },

@@ -821,10 +821,6 @@ pin = "pinned"
 model = "openai/o3-mini"
 pin = "pinned"
 
-["openai/o3-pro"]
-model = "openai/o3-pro"
-pin = "pinned"
-
 ["orcacyber/orcacyber-glm-5.3-flash"]
 model = "orcacyber/orcacyber-glm-5.3-flash"
 pin = "pinned"
@@ -1129,19 +1125,11 @@ pin = "pinned"
 model = "x-ai/grok-4.20"
 pin = "pinned"
 
-["x-ai/grok-4.20-0309-reasoning"]
-model = "x-ai/grok-4.20"
-pin = "pinned"
-
 ["x-ai/grok-4.20-beta"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
 
 ["x-ai/grok-4.20-multi-agent"]
-model = "x-ai/grok-4.20-multi-agent"
-pin = "pinned"
-
-["x-ai/grok-4.20-multi-agent-0309"]
 model = "x-ai/grok-4.20-multi-agent"
 pin = "pinned"
 

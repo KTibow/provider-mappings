@@ -122,10 +122,6 @@ pin = "pinned"
 model = "deepseek/deepseek-chat"
 pin = "pinned"
 
-["deepseek-v3-0324"]
-model = "deepseek/deepseek-chat-v3-0324"
-pin = "pinned"
-
 ["deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -522,10 +518,6 @@ pin = "pinned"
 model = "openai/gpt-oss-safeguard-20b"
 pin = "pinned"
 
-["granite-4.2-8b"]
-model = "ibm-granite/granite-4.2-8b"
-pin = "pinned"
-
 ["grok-4.20-0309-reasoning"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
@@ -550,14 +542,6 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["hermes-3-llama-3.1-405b"]
-model = "nousresearch/hermes-3-llama-3.1-405b"
-pin = "pinned"
-
-["hermes-3-llama-3.1-70b"]
-model = "nousresearch/hermes-3-llama-3.1-70b"
-pin = "pinned"
-
 ["hy3"]
 model = "tencent/hy3"
 pin = "pinned"
@@ -570,24 +554,12 @@ pin = "pinned"
 model = "tencent/hy4-preview"
 pin = "pinned"
 
-["inkling"]
-model = "thinkingmachines/inkling"
-pin = "pinned"
-
 ["inkling-2-mini"]
 model = "thinkingmachines/inkling-2-mini"
 pin = "pinned"
 
 ["inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
-pin = "pinned"
-
-["inkling-small"]
-model = "thinkingmachines/inkling-small"
-pin = "pinned"
-
-["kimi-k2-instruct"]
-model = "moonshotai/kimi-k2"
 pin = "pinned"
 
 ["kimi-k2-thinking"]
@@ -622,24 +594,16 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-highspeed"
 pin = "pinned"
 
+["kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["llama-3.1-70b-instruct"]
 model = "meta-llama/llama-3.1-70b-instruct"
 pin = "pinned"
 
 ["llama-3.1-8b-instruct"]
 model = "meta-llama/llama-3.1-8b-instruct"
-pin = "pinned"
-
-["llama-3.1-nemotron-70b-instruct"]
-model = "nvidia/llama-3.1-nemotron-70b-instruct"
-pin = "pinned"
-
-["llama-3.2-11b-vision-instruct"]
-model = "meta/llama-3.2-11b-vision-instruct"
-pin = "pinned"
-
-["llama-3.2-3b-instruct"]
-model = "meta-llama/llama-3.2-3b-instruct"
 pin = "pinned"
 
 ["llama-3.3-70b-instruct"]
@@ -660,6 +624,10 @@ pin = "pinned"
 
 ["llama-prompt-guard-2-86m"]
 model = "meta/llama-prompt-guard-2-86m"
+pin = "pinned"
+
+["lyria-4"]
+model = "google/lyria-4"
 pin = "pinned"
 
 ["minimax-m2"]
@@ -794,14 +762,6 @@ pin = "pinned"
 model = "meta/muse-wonder"
 pin = "pinned"
 
-["mythomax-l2-13b"]
-model = "gryphe/mythomax-l2-13b"
-pin = "pinned"
-
-["nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
-pin = "pinned"
-
 ["nemotron-3-super-120b-a12b"]
 model = "nvidia/nemotron-3-super-120b-a12b"
 pin = "pinned"
@@ -850,20 +810,12 @@ pin = "pinned"
 model = "qwen/qwen-2.5-72b-instruct"
 pin = "pinned"
 
-["qwen2.5-7b-instruct"]
-model = "alibaba/qwen2.5-7b-instruct"
-pin = "pinned"
-
 ["qwen2.5-coder-32b-instruct"]
 model = "qwen/qwen-2.5-coder-32b-instruct"
 pin = "pinned"
 
 ["qwen3-235b-a22b-instruct-2507"]
 model = "qwen/qwen3-235b-a22b-2507"
-pin = "pinned"
-
-["qwen3-235b-a22b-thinking-2507"]
-model = "qwen/qwen3-235b-a22b-thinking-2507"
 pin = "pinned"
 
 ["qwen3-30b-a3b-instruct-2507"]
@@ -884,10 +836,6 @@ pin = "pinned"
 
 ["qwen3-coder-next"]
 model = "qwen/qwen3-coder-next"
-pin = "pinned"
-
-["qwen3-max"]
-model = "alibaba/qwen3-max"
 pin = "pinned"
 
 ["qwen3-next-80b-a3b-instruct"]
@@ -954,14 +902,6 @@ pin = "pinned"
 model = "perplexity/sonar-reasoning-pro"
 pin = "pinned"
 
-["step-3.5-flash"]
-model = "stepfun/step-3.5-flash"
-pin = "pinned"
-
-["step-3.7-flash"]
-model = "stepfun/step-3.7-flash"
-pin = "pinned"
-
 ["step-5"]
 model = "stepfun/step-5"
 pin = "pinned"
@@ -976,10 +916,6 @@ pin = "pinned"
 
 ["voxtral-small-24b-2507"]
 model = "mistralai/voxtral-small-24b-2507"
-pin = "pinned"
-
-["wizardlm-2-8x22b"]
-model = "microsoft/wizardlm-2-8x22b"
 pin = "pinned"
 
 ["~claude-fable-latest"]

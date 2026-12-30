@@ -49,3 +49,7 @@ pin = "pinned"
 ["inworld/models/muse-glimmer-1.5"]
 model = "meta/muse-glimmer-1.5"
 pin = "pinned"
+
+["inworld/models/qwen3.8-27b"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"

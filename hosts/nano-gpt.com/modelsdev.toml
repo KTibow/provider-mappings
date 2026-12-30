@@ -654,14 +654,6 @@ pin = "pinned"
 model = "ibm-granite/granite-4.2-8b"
 pin = "pinned"
 
-["inception/mercury-2.5-preview"]
-model = "inception/mercury-2.5-preview"
-pin = "pinned"
-
-["inception/mercury-3"]
-model = "inception/mercury-3"
-pin = "pinned"
-
 ["inclusionai/ling-3.0-flash"]
 model = "inclusionai/ling-3.0-flash"
 pin = "pinned"
@@ -710,6 +702,14 @@ pin = "pinned"
 model = "liquid/lfm-2.5-24b-a2b"
 pin = "pinned"
 
+["logitshq/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
+["logitshq/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
+pin = "pinned"
+
 ["longcat-2.0"]
 model = "meituan/longcat-2.0"
 pin = "pinned"
@@ -732,10 +732,6 @@ pin = "pinned"
 
 ["meituan/longcat-2.5"]
 model = "meituan/longcat-2.5"
-pin = "pinned"
-
-["mercury-2"]
-model = "inception/mercury-2"
 pin = "pinned"
 
 ["meta-llama/llama-3.1-8b-instruct"]

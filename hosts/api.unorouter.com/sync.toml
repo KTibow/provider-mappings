@@ -117,6 +117,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
 
+["claude-sonnet-4.5[1m]"]
+model = "anthropic/claude-sonnet-4.5"
+pin = "pinned"
+
 ["claude-sonnet-4.6"]
 model = "anthropic/claude-sonnet-4.6"
 pin = "pinned"
@@ -203,32 +207,22 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek-v4.1-flash:free"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+free = true
+
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
-
-["flint-v1.1:free"]
-model = "recursive/flint-v1.1"
-pin = "pinned"
-free = true
 
 ["gemini-2.5-flash"]
 model = "google/gemini-2.5-flash"
 pin = "pinned"
 
-["gemini-2.5-flash:free"]
-model = "google/gemini-2.5-flash"
-pin = "pinned"
-free = true
-
 ["gemini-3-flash"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
-
-["gemini-3.1-flash-lite:free"]
-model = "google/gemini-3.1-flash-lite"
-pin = "pinned"
-free = true
 
 ["gemini-3.1-pro"]
 model = "google/gemini-3.1-pro"
@@ -327,14 +321,13 @@ model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 free = true
 
+["glm-5.3-flashx"]
+model = "z-ai/glm-5.3-flashx"
+pin = "pinned"
+
 ["glm-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
-
-["glm-5:free"]
-model = "z-ai/glm-5"
-pin = "pinned"
-free = true
 
 ["glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
@@ -373,6 +366,10 @@ pin = "pinned"
 
 ["gpt-6-astra"]
 model = "openai/gpt-6-astra"
+pin = "pinned"
+
+["gpt-6-luna"]
+model = "openai/gpt-6-luna"
 pin = "pinned"
 
 ["gpt-6-luna:free"]
@@ -439,11 +436,6 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["grok-4.7:free"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-free = true
-
 ["hy4"]
 model = "tencent/hy4"
 pin = "pinned"
@@ -462,10 +454,6 @@ pin = "pinned"
 
 ["kimi-k2.6"]
 model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
 ["kimi-k3"]
@@ -488,20 +476,9 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
 
-["minimax-m2.5:free"]
-model = "minimax/minimax-m2.5"
-pin = "pinned"
-free = true
-
-["minimax-m2.7:free"]
+["minimax-m2.7"]
 model = "minimax/minimax-m2.7"
 pin = "pinned"
-free = true
-
-["minimax-m2:free"]
-model = "minimax/minimax-m2"
-pin = "pinned"
-free = true
 
 ["minimax-m3"]
 model = "minimax/minimax-m3"
@@ -510,11 +487,6 @@ pin = "pinned"
 ["minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
-
-["minimax-m3:free"]
-model = "minimax/minimax-m3"
-pin = "pinned"
-free = true
 
 ["minimax-m4"]
 model = "minimax/minimax-m4"
@@ -549,11 +521,6 @@ free = true
 model = "meta/muse-wonder"
 pin = "pinned"
 
-["nemotron-3-nano-omni-30b-a3b-reasoning-free:free"]
-model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-pin = "pinned"
-free = true
-
 ["nemotron-3-nano-omni-30b-a3b-reasoning:free"]
 model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
 pin = "pinned"
@@ -578,24 +545,9 @@ free = true
 model = "particle-ai/particle-1"
 pin = "pinned"
 
-["qwen3.5-flash:free"]
-model = "qwen/qwen3.5-flash-02-23"
-pin = "pinned"
-free = true
-
-["qwen3.7-flash:free"]
-model = "qwen/qwen3.7-flash"
-pin = "pinned"
-free = true
-
 ["qwen3.7-max"]
 model = "qwen/qwen3.7-max"
 pin = "pinned"
-
-["qwen3.7-plus:free"]
-model = "qwen/qwen3.7-plus"
-pin = "pinned"
-free = true
 
 ["qwen3.8-27b:free"]
 model = "qwen/qwen3.8-27b"
@@ -606,11 +558,6 @@ free = true
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
 
-["qwen3.8-flash-next:free"]
-model = "qwen/qwen3.8-flash-next"
-pin = "pinned"
-free = true
-
 ["qwen3.8-max"]
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
@@ -618,11 +565,6 @@ pin = "floating"
 ["qwen3.8-omni-flash"]
 model = "qwen/qwen3.8-omni-flash"
 pin = "pinned"
-
-["qwen3.8-omni-flash:free"]
-model = "qwen/qwen3.8-omni-flash"
-pin = "pinned"
-free = true
 
 ["qwen4-max"]
 model = "qwen/qwen4-max"

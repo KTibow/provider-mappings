@@ -523,16 +523,8 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["z-ai/glm-4.7"]
-model = "z-ai/glm-4.7"
-pin = "pinned"
-
 ["z-ai/glm-5"]
 model = "z-ai/glm-5"
-pin = "pinned"
-
-["z-ai/glm-5-turbo"]
-model = "z-ai/glm-5-turbo"
 pin = "pinned"
 
 ["z-ai/glm-5.1"]
@@ -557,8 +549,4 @@ pin = "pinned"
 
 ["z-ai/glm-5.4"]
 model = "z-ai/glm-5.4"
-pin = "pinned"
-
-["z-ai/glm-5v-turbo"]
-model = "z-ai/glm-5v-turbo"
 pin = "pinned"

@@ -1516,6 +1516,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["inferhub/glm-5.3-flashx"]
+model = "z-ai/glm-5.3-flashx"
+pin = "pinned"
+
 ["inferhub/glm-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
@@ -2006,6 +2010,18 @@ pin = "floating"
 
 ["local/qwen4-max"]
 model = "qwen/qwen4-max"
+pin = "pinned"
+
+["local/surplus/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["local/surplus/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["local/surplus/glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
 pin = "pinned"
 
 ["minimax/MiniMax-M3"]

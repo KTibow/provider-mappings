@@ -583,7 +583,8 @@
   "fal.run": "text>image"
  },
  "topaz-labs/video-upscale": {
-  "api.venice.ai": "text,video>video"
+  "api.venice.ai": "text,video>video",
+  "kenari.id": "video>video"
  },
  "uncensored-ai/uncensored-av-gen": {
   "api.uncensored.com": "image,text>video"
