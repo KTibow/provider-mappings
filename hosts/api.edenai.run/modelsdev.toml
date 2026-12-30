@@ -322,14 +322,6 @@ pin = "pinned"
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
 
-["gpt-3.5-turbo"]
-model = "openai/gpt-3.5-turbo"
-pin = "pinned"
-
-["gpt-4"]
-model = "openai/gpt-4"
-pin = "pinned"
-
 ["gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"
@@ -542,16 +534,8 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
 ["hy4"]
 model = "tencent/hy4"
-pin = "pinned"
-
-["hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["inkling-2-mini"]
@@ -682,10 +666,6 @@ pin = "pinned"
 model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
-["mistral-large-2407"]
-model = "mistralai/mistral-large-2407"
-pin = "pinned"
-
 ["mistral-large-2512"]
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
@@ -708,10 +688,6 @@ pin = "pinned"
 
 ["mistral-medium-3.5"]
 model = "mistralai/mistral-medium-3-5"
-pin = "pinned"
-
-["mistral-nemo"]
-model = "mistralai/mistral-nemo"
 pin = "pinned"
 
 ["mistral-small-24b-instruct-2501"]

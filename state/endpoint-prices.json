@@ -903,11 +903,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.0009,
+   "cache_read": 0.0006,
    "host": "api.baiduqianfan.ai",
    "id": "deepseek-v4.1-flash-1214",
-   "input": 0.045,
-   "output": 0.18
+   "input": 0.03,
+   "output": 0.12
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -1362,11 +1362,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.031,
+   "cache_read": 0.044,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.061,
-   "output": 0.103
+   "input": 0.087,
+   "output": 0.146
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -3428,11 +3428,11 @@
  ],
  "qwen/qwen3.8-27b": [
   {
-   "cache_read": 0.035,
-   "host": "vanchin.streamlake.ai",
-   "id": "qwen3.8-27b",
-   "input": 0.175,
-   "output": 1.05
+   "cache_read": 0.022,
+   "host": "api.pinference.ai",
+   "id": "qwen/qwen3.8-27b",
+   "input": 0.104,
+   "output": 0.953
   }
  ],
  "qwen/qwen3.8-flash": [

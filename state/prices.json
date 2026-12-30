@@ -1425,11 +1425,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1017": {
   "cheapest": {
-   "cache_read": 0.0025,
-   "host": "api.ambient.xyz",
-   "id": "ambient/large",
-   "input": 0.045,
-   "output": 0.25
+   "cache_read": 0.01,
+   "host": "api.trustedrouter.com",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "input": 0.05275,
+   "output": 0.11183
   }
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
@@ -1443,11 +1443,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.018,
-   "host": "router.huggingface.co",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "cache_read": 0.0006,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4.1-flash-1214",
    "input": 0.03,
-   "output": 0.15
+   "output": 0.12
   },
   "official": {
    "cache_read": 0.003,
@@ -2149,11 +2149,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.031,
+   "cache_read": 0.044,
    "host": "openrouter.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.061,
-   "output": 0.103
+   "input": 0.087,
+   "output": 0.146
   }
  },
  "google/gemma-4-31b-it-uncensored": {
@@ -2631,11 +2631,11 @@
  },
  "meta/muse-glimmer-1.5": {
   "cheapest": {
-   "cache_read": 0.012,
-   "host": "api.empiriolabs.ai",
-   "id": "muse-glimmer-1-5-30b",
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.02,
+   "host": "oathbreaker.ai",
+   "id": "oathbreaker-muse-glimmer-1.5",
+   "input": 0.16,
+   "output": 0.48
   }
  },
  "meta/muse-glimmer-30b": {
@@ -3164,9 +3164,8 @@
  },
  "mistralai/mistral-large-2407": {
   "cheapest": {
-   "cache_read": 0.2,
-   "host": "api.edenai.run",
-   "id": "mistral-large-2407",
+   "host": "{account}.snowflakecomputing.com",
+   "id": "mistral-large2",
    "input": 2,
    "output": 6
   }
@@ -4803,6 +4802,15 @@
    "output": 0.5
   }
  },
+ "paperinstruments/ultramarine-1.5-flash": {
+  "cheapest": {
+   "cache_read": 0.03,
+   "host": "api.fireworks.ai",
+   "id": "accounts/fireworks/models/ultramarine-1p5-flash",
+   "input": 0.3,
+   "output": 1
+  }
+ },
  "particle-ai/particle-1": {
   "cheapest": {
    "cache_read": 0.03,
@@ -5045,8 +5053,8 @@
  },
  "qwen/qwen3-30b-a3b-instruct-2507": {
   "cheapest": {
-   "host": "ai-gateway.kilo.ai",
-   "id": "qwen/qwen3-30b-a3b-instruct-2507",
+   "host": "api.siliconflow.com",
+   "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
    "input": 0.09,
    "output": 0.3
   }
@@ -5648,6 +5656,14 @@
    "output": 4
   }
  },
+ "salesforce/sov-omni-1-mini": {
+  "cheapest": {
+   "host": "api.deepinfra.com",
+   "id": "salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+   "input": 0.2,
+   "output": 0.4
+  }
+ },
  "sao10k/l3-lunaris-8b": {
   "cheapest": {
    "host": "api.parasail.io",
@@ -5955,8 +5971,8 @@
  "tencent/hy3": {
   "cheapest": {
    "cache_read": 0.033,
-   "host": "api.edenai.run",
-   "id": "hy3",
+   "host": "api.siliconflow.com",
+   "id": "tencent/Hy3",
    "input": 0.132,
    "output": 0.528
   }
@@ -6071,6 +6087,14 @@
    "id": "thinkingmachines/Inkling-2-Mini-Base",
    "input": 0.15,
    "output": 0.5
+  }
+ },
+ "thinkingmachines/inkling-2-mini-uncensored": {
+  "cheapest": {
+   "host": "nano-gpt.com",
+   "id": "openuncensored/inkling-2-mini-uncensored",
+   "input": 0.225,
+   "output": 0.9
   }
  },
  "thinkingmachines/inkling-2-small": {
@@ -6447,8 +6471,8 @@
  "xiaomi/mimo-v2.6-flash": {
   "cheapest": {
    "cache_read": 0.0014,
-   "host": "api.venice.ai",
-   "id": "xiaomi-mimo-v2-6-flash",
+   "host": "router.huggingface.co",
+   "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
    "input": 0.07,
    "output": 0.14
   },

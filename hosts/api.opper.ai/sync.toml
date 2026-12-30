@@ -341,6 +341,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["aws/claude-sonnet-5-6-global"]
+model = "anthropic/claude-sonnet-5.6"
+pin = "pinned"
+
 ["aws/cohere/rerank-v3.5"]
 model = "cohere/rerank-v3.5"
 pin = "pinned"
@@ -383,6 +387,10 @@ pin = "pinned"
 
 ["aws/gpt-6.2-sol"]
 model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["aws/gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
 ["aws/gpt-oss-120b-eu"]
@@ -2927,6 +2935,10 @@ pin = "pinned"
 model = "tencent/hy4-preview"
 pin = "pinned"
 
+["hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["ideogram-v4.5"]
 model = "ideogram/ideogram-v4.5"
 pin = "pinned"
@@ -3728,6 +3740,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3"
 pin = "pinned"
 
+["multiverse:eu/hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["multiverse:eu/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
@@ -3939,6 +3955,16 @@ pin = "pinned"
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
 quant = "bf16"
+
+["nextbit:eu/mistral:nemo-12b"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+quant = "int4"
+
+["nextbit:eu/muse:glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+quant = "fp4"
 
 ["nextbit:eu/qwen3:14b"]
 model = "qwen/qwen3-14b"

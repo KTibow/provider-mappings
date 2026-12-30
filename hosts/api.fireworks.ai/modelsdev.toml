@@ -78,6 +78,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
+["accounts/fireworks/models/nemotron-3p5-super-vl"]
+model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
 ["accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
@@ -100,6 +104,10 @@ pin = "pinned"
 
 ["accounts/fireworks/models/ultramarine-1-flash-us"]
 model = "paperinstruments/ultramarine-1-flash"
+pin = "pinned"
+
+["accounts/fireworks/models/ultramarine-1p5-flash"]
+model = "paperinstruments/ultramarine-1.5-flash"
 pin = "pinned"
 
 ["accounts/fireworks/routers/deepseek-flash-latest"]

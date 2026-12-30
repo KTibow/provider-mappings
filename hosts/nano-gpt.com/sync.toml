@@ -11,10 +11,6 @@ pin = "pinned"
 model = "meta-llama/llama-3.1-8b-instruct"
 pin = "pinned"
 
-["TEE/deepseek-v4.1-flash"]
-model = "deepseek/deepseek-v4.1-flash"
-pin = "pinned"
-
 ["TEE/deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
@@ -71,10 +67,6 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
-["TEE/hy4.1-flash"]
-model = "tencent/hy4.1-flash"
-pin = "pinned"
-
 ["TEE/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
@@ -85,26 +77,6 @@ pin = "pinned"
 
 ["TEE/kimi-k3.1-pro-uncensored"]
 model = "moonshotai/kimi-k3.1-pro-uncensored"
-pin = "pinned"
-
-["TEE/muse-glimmer-1.5"]
-model = "meta/muse-glimmer-1.5"
-pin = "pinned"
-
-["TEE/qwen3-30b-a3b-instruct-2507"]
-model = "qwen/qwen3-30b-a3b-instruct-2507"
-pin = "pinned"
-
-["TEE/qwen3-coder-next"]
-model = "qwen/qwen3-coder-next"
-pin = "pinned"
-
-["TEE/qwen3-vl-30b-a3b-instruct"]
-model = "qwen/qwen3-vl-30b-a3b-instruct"
-pin = "pinned"
-
-["TEE/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
 pin = "pinned"
 
 ["TEE/qwen3.6-35b-a3b"]
@@ -846,6 +818,14 @@ pin = "pinned"
 ["moonshotai/kimi-latest"]
 model = "~moonshotai/kimi-latest"
 pin = "floating"
+
+["mrfakename/deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["mrfakename/deepseek-v4.1-flash-1214-abliterated:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
 
 ["nvidia/nemotron-3-nano-30b-a3b"]
 model = "nvidia/nemotron-3-nano-30b-a3b"

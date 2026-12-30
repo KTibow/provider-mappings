@@ -748,11 +748,6 @@ free = true
 model = "nvidia/nemotron-3.5-embed-1b"
 pin = "pinned"
 
-["nvidia/nemotron-3.5-embed-8b:free"]
-model = "nvidia/nemotron-3.5-embed-8b"
-pin = "pinned"
-free = true
-
 ["nvidia/nemotron-3.5-lightning"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"

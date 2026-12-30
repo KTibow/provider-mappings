@@ -270,6 +270,7 @@
   "accounts/fireworks/models/minimax-m4": {"context":1048576},
   "accounts/fireworks/models/muse-spark-open": {"context":1048576},
   "accounts/fireworks/models/nemotron-3-ultra-nvfp4": {"context":262144},
+  "accounts/fireworks/models/nemotron-3p5-super-vl": {"context":1048576},
   "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b": {"context":262144},
   "accounts/fireworks/models/qwen3-reranker-8b": {"context":40960}
  },
@@ -1074,9 +1075,6 @@
   "tencent/Hy4.1-Flash-TEE": {"context":1048576,"max_output":65536},
   "thinkingmachines/Inkling-2-Mini-TEE": {"context":262144,"max_output":65536},
   "zai-org/GLM-5.1-TEE": {"context":202752,"max_output":65535}
- },
- "llms.krea.ai": {
-  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":393216}
  },
  "maas-api.computrix.ai": {
   "ling-3.0-flash": {"context":262144,"max_output":32768},

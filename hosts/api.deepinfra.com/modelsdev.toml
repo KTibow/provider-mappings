@@ -262,6 +262,10 @@ pin = "pinned"
 model = "openai/gpt-oss-20b"
 pin = "pinned"
 
+["salesforce-sovereign-intelligence/SOV-Omni-1-Mini"]
+model = "salesforce/sov-omni-1-mini"
+pin = "pinned"
+
 ["tencent/Hy4"]
 model = "tencent/hy4"
 pin = "pinned"

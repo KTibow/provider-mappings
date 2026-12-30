@@ -1807,10 +1807,6 @@ pin = "pinned"
 model = "alibaba/z-image-turbo"
 pin = "pinned"
 
-["undi95/remm-slerp-l2-13b"]
-model = "undi95/remm-slerp-l2-13b"
-pin = "pinned"
-
 ["upstage/solar-decide"]
 model = "upstage/solar-decide"
 pin = "pinned"

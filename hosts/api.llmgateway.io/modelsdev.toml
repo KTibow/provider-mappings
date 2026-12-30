@@ -610,14 +610,6 @@ pin = "pinned"
 model = "baidu/ernie-5.5-flash-preview"
 pin = "pinned"
 
-["baidu/glm-5.1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-
-["baidu/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
 ["baidu/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"

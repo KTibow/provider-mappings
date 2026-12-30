@@ -2125,9 +2125,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.08,
-   "input": 0.9,
-   "output": 1.7
+   "cache_read": 0.07448,
+   "input": 0.89908,
+   "output": 1.79816
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -3468,9 +3468,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.031,
-   "input": 0.061,
-   "output": 0.103
+   "cache_read": 0.044,
+   "input": 0.087,
+   "output": 0.146
   }
  },
  "google/lyria-3-clip-preview": {
@@ -6633,6 +6633,7 @@
  },
  "nvidia/nemotron-3.5-embed-8b": {
   "context": 32768,
+  "delisted": "2026-12-30",
   "formerly": [
    "nvidia/nemotron-3.5-embed-8b:free"
   ],

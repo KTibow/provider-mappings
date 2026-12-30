@@ -1700,6 +1700,10 @@ quant = "fp4"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["fireworks/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["fireworks/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"

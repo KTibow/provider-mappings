@@ -351,11 +351,6 @@ pin = "pinned"
 model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
-["liquid/lfm3-1.7b-free"]
-model = "liquid/lfm-3-1.7b"
-pin = "pinned"
-free = true
-
 ["llmtr/qwen3-8-27b"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"

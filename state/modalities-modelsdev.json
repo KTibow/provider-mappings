@@ -928,7 +928,6 @@
  },
  "openai/gpt-3.5-turbo": {
   "api-gateway.merge.dev": "text>text",
-  "api.edenai.run": "text>text",
   "api.orcarouter.ai": "text>text",
   "api.poe.com": "image,text>text"
  },
@@ -1099,6 +1098,9 @@
   "api.fireworks.ai": "image,text>text",
   "nano-gpt.com": "image,text>text"
  },
+ "paperinstruments/ultramarine-1.5-flash": {
+  "api.fireworks.ai": "image,text>text"
+ },
  "pipecat-ai/phonellm-mini-alpha-2": {
   "api.cloudflare.com": "text>text",
   "api.edenai.run": "text>text"
@@ -1161,6 +1163,9 @@
  "sakana/fugu-max-v2": {
   "api.empiriolabs.ai": "image,text>text",
   "api.sakana.ai": "file,image,text>text"
+ },
+ "salesforce/sov-omni-1-mini": {
+  "api.deepinfra.com": "audio,text>text"
  },
  "sao10k/l3.3-euryale-70b": {
   "nano-gpt.com": "text>text"
@@ -1233,6 +1238,9 @@
  },
  "thinkingmachines/inkling-2-mini-base": {
   "tinker.thinkingmachines.dev": "text>text"
+ },
+ "thinkingmachines/inkling-2-mini-uncensored": {
+  "nano-gpt.com": "image,text>text"
  },
  "trendyol/asure-12b": {
   "llmtr.com": "image,text>text"

@@ -785,6 +785,30 @@ pin = "pinned"
 model = "perceptron/perceptron-mk1"
 pin = "pinned"
 
+["perceptron/perceptron-mk1.5"]
+model = "perceptron/perceptron-mk1.5"
+pin = "pinned"
+
+["perplexity/sonar"]
+model = "perplexity/sonar"
+pin = "pinned"
+
+["perplexity/sonar-deep-research"]
+model = "perplexity/sonar-deep-research"
+pin = "pinned"
+
+["perplexity/sonar-pro"]
+model = "perplexity/sonar-pro"
+pin = "pinned"
+
+["perplexity/sonar-pro-search"]
+model = "perplexity/sonar-pro-search"
+pin = "pinned"
+
+["perplexity/sonar-reasoning-pro"]
+model = "perplexity/sonar-reasoning-pro"
+pin = "pinned"
+
 ["qwen/e2ee-qwen-2-5-7b-p"]
 model = "venice/e2ee-qwen2.5-7b"
 pin = "pinned"

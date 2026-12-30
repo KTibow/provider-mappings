@@ -279,8 +279,6 @@
     ],
     "api.edenai.run": [
       "codestral-latest",
-      "devstral-medium-latest",
-      "grok-4-fast-non-reasoning",
       "grok-4.20-0309-non-reasoning",
       "magistral-medium-latest",
       "mistral-medium-latest",
@@ -500,6 +498,7 @@
     "api.neuralwatt.com": [
       "deepseek-v4.1-flash-flex",
       "deepseek-v4.1-flash-speed",
+      "gemma-4-31b-flex",
       "glm-5.3-flash-flex",
       "glm-5.3-flex",
       "kimi-k3.1-pro-flex",
@@ -509,7 +508,9 @@
       "nw-small-flex",
       "qwen-3.8-27b-flex",
       "qwen3.6-35b-fast",
-      "qwen3.6-35b-flex"
+      "qwen3.6-35b-flex",
+      "qwen4-35b-fast",
+      "qwen4-35b-flex"
     ],
     "api.nova.amazon.com": [
       "nova-2-pro-v1"
@@ -950,6 +951,7 @@
       "google/gemini-flash-lite-latest",
       "google/gemini-pro-latest",
       "google/gemma-4-26b-a4b-it-cybersecurity",
+      "hauhaucs/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive",
       "heabsy/cyberheabsy",
       "heabsy/qwen3.8-27b-uncensored-fast",
       "heabsy/qwen4-35b-a3b-unc-fast",
@@ -995,6 +997,10 @@
       "openai/gpt-luna-latest",
       "openai/gpt-sol-latest",
       "openai/gpt-terra-latest",
+      "openuncensored/deepseek-rsi",
+      "openuncensored/deepseek-rsi:thinking",
+      "openuncensored/inkling-2-small-uncensored",
+      "openuncensored/muse-glimmer-1.5-30b-uncensored",
       "openuncensored/nemochonk-nano-95b-a7b-uncensored",
       "orca/orcacyber-ergo-1.0",
       "orca/orcacyber-glm-5.3",

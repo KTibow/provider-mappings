@@ -661,6 +661,10 @@ operation = "reference-to-video"
 model = "google/gemini-omni-1.1-flash"
 pin = "pinned"
 
+["google/lyria-4"]
+model = "google/lyria-4"
+pin = "pinned"
+
 ["google/nano-banana-2.1"]
 model = "google/gemini-nano-banana-2.1"
 pin = "pinned"
