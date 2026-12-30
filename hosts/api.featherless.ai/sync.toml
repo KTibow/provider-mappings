@@ -31,6 +31,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
+["deepseek-ai/DeepSeek-V4-Pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
 ["deepseek-ai/DeepSeek-V4.1-Flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -77,6 +81,10 @@ pin = "pinned"
 
 ["moonshotai/Kimi-K3"]
 model = "moonshotai/kimi-k3"
+pin = "pinned"
+
+["openai/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
 pin = "pinned"
 
 ["openai/gpt-oss-20b"]

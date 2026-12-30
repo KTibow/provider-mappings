@@ -148,6 +148,7 @@
   "api.venice.ai": "image,text>text",
   "cloud-api.near.ai": "image,text>text",
   "inference.phala.com": "image,text>text",
+  "kenari.id": "file,image,text>text",
   "llm.chutes.ai": "image,text>text",
   "router-api.0g.ai": "image,text>text"
  },
@@ -164,8 +165,7 @@
   "api.uncensored.com": "image,text>text",
   "api.venice.ai": "image,text>text",
   "go.fastrouter.ai": "image,text>text",
-  "inference.coralbricks.ai": "image,text>text",
-  "kenari.id": "file,image,text>text"
+  "inference.coralbricks.ai": "image,text>text"
  },
  "elevenlabs/music": {
   "api.venice.ai": "text>audio",
@@ -198,7 +198,8 @@
  },
  "google/gemini-3.1-pro": {
   "api.aile.sh": "file,image,text>text",
-  "api.lowrouter.ai": "image,text>text"
+  "api.lowrouter.ai": "image,text>text",
+  "api.martllm.com": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",
@@ -240,6 +241,12 @@
   "api.wavespeed.ai": "image,text>image",
   "fal.run": "image,text>image",
   "routellm.abacus.ai": "text>image"
+ },
+ "inception/mercury-2": {
+  "api.inceptionlabs.ai": "text>text"
+ },
+ "inception/mercury-2.5": {
+  "api.inceptionlabs.ai": "text>text"
  },
  "inception/mercury-3": {
   "api.inceptionlabs.ai": "text>text"
@@ -710,7 +717,7 @@
   "api.aile.sh": "image,text>text",
   "api.entrim.ai": "file,image,text>text",
   "api.impossibl.com": "image,text>text",
-  "api.kitani.ai": "image,text>text",
+  "api.kitani.ai": "text>text",
   "api.martllm.com": "text>text",
   "api.opper.ai": "image,text>text",
   "api.saygm.com": "text>text",

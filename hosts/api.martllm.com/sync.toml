@@ -35,22 +35,6 @@ pin = "pinned"
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["amazon/nova-2-lite"]
-model = "amazon/nova-2-lite-v1"
-pin = "pinned"
-
-["amazon/nova-lite-v1"]
-model = "amazon/nova-lite-v1"
-pin = "pinned"
-
-["amazon/nova-micro"]
-model = "amazon/nova-micro-v1"
-pin = "pinned"
-
-["amazon/nova-pro"]
-model = "amazon/nova-pro-v1"
-pin = "pinned"
-
 ["bytedance/seed-2-1-turbo"]
 model = "bytedance-seed/seed-2-1-turbo"
 pin = "pinned"
@@ -163,10 +147,6 @@ pin = "pinned"
 model = "venice/e2ee-gemma-4-26b-a4b-uncensored"
 pin = "pinned"
 
-["google/gemini-2.5-pro"]
-model = "google/gemini-2.5-pro"
-pin = "pinned"
-
 ["google/gemini-3-6-flash"]
 model = "google/gemini-3.6-flash"
 pin = "pinned"
@@ -179,12 +159,12 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
-["google/gemini-3.1-flash-lite-image"]
-model = "google/gemini-3.1-flash-lite-image"
-pin = "pinned"
-
 ["google/gemini-3.1-flash-lite-preview"]
 model = "google/gemini-3.1-flash-lite-preview"
+pin = "pinned"
+
+["google/gemini-3.1-pro"]
+model = "google/gemini-3.1-pro"
 pin = "pinned"
 
 ["google/gemini-3.1-pro-preview"]
@@ -261,22 +241,6 @@ pin = "pinned"
 
 ["ibm-granite/granite-4.2-8b"]
 model = "ibm-granite/granite-4.2-8b"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash"]
-model = "inclusionai/ling-3.0-flash"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash-fin"]
-model = "inclusionai/ling-3.0-flash-fin"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash-sante"]
-model = "inclusionai/ling-3.0-flash-sante"
-pin = "pinned"
-
-["inclusionai/ling-3.0-flash-vl"]
-model = "inclusionai/ling-3.0-flash-vl"
 pin = "pinned"
 
 ["inclusionai/ling-3.1-flash"]
@@ -471,10 +435,6 @@ pin = "pinned"
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
 
-["mistralai/mistral-large-4"]
-model = "mistralai/mistral-large-4-0"
-pin = "pinned"
-
 ["mistralai/mistral-large-4-0"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
@@ -592,10 +552,6 @@ model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 
 ["nvidia/nemotron-nano-12b-v2"]
-model = "nvidia/nemotron-nano-12b-v2-vl"
-pin = "pinned"
-
-["nvidia/nemotron-nano-12b-v2-vl"]
 model = "nvidia/nemotron-nano-12b-v2-vl"
 pin = "pinned"
 
@@ -817,10 +773,6 @@ pin = "pinned"
 model = "openai/o3"
 pin = "pinned"
 
-["openai/o3-mini"]
-model = "openai/o3-mini"
-pin = "pinned"
-
 ["orcacyber/orcacyber-glm-5.3-flash"]
 model = "orcacyber/orcacyber-glm-5.3-flash"
 pin = "pinned"
@@ -1021,10 +973,6 @@ pin = "pinned"
 model = "sakana/fugu-max"
 pin = "pinned"
 
-["sakana/fugu-ultra"]
-model = "sakana/fugu-ultra"
-pin = "pinned"
-
 ["sakana/fugu-ultra-v2"]
 model = "sakana/fugu-ultra-v2"
 pin = "pinned"
@@ -1049,20 +997,12 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
-["tencent/hy-mt2-plus"]
-model = "tencent/hy-mt2-7b"
-pin = "pinned"
-
 ["tencent/hy4"]
 model = "tencent/hy4"
 pin = "pinned"
 
 ["tencent/hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["tencent/hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["tencent/hy4.1-flash"]
@@ -1099,10 +1039,6 @@ pin = "pinned"
 
 ["uncensored/deepseek-v4.1-flash-1214-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["upstage/solar-mini-4-5"]
-model = "upstage/solar-mini-4-5"
 pin = "pinned"
 
 ["upstage/solar-pro4"]
@@ -1175,10 +1111,6 @@ pin = "pinned"
 
 ["z-ai/glm-4.5-air"]
 model = "z-ai/glm-4.5-air"
-pin = "pinned"
-
-["z-ai/glm-4.5v"]
-model = "z-ai/glm-4.5v"
 pin = "pinned"
 
 ["z-ai/glm-4.6"]

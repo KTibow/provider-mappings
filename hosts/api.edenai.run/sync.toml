@@ -367,14 +367,6 @@ pin = "pinned"
 model = "z-ai/glm-5v-turbo"
 pin = "pinned"
 
-["gpt-3.5-turbo-16k"]
-model = "openai/gpt-3.5-turbo-16k"
-pin = "pinned"
-
-["gpt-4"]
-model = "openai/gpt-4"
-pin = "pinned"
-
 ["gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"
@@ -583,26 +575,6 @@ pin = "pinned"
 model = "openai/gpt-oss-safeguard-20b"
 pin = "pinned"
 
-["grok-4"]
-model = "x-ai/grok-4"
-pin = "pinned"
-
-["grok-4-1-fast"]
-model = "x-ai/grok-4.1-fast"
-pin = "pinned"
-
-["grok-4-1-fast-reasoning"]
-model = "x-ai/grok-4.1-fast"
-pin = "pinned"
-
-["grok-4-fast"]
-model = "x-ai/grok-4-fast"
-pin = "pinned"
-
-["grok-4-fast-reasoning"]
-model = "x-ai/grok-4-fast"
-pin = "pinned"
-
 ["grok-4.20"]
 model = "x-ai/grok-4.20"
 pin = "pinned"
@@ -647,20 +619,12 @@ pin = "pinned"
 model = "tencent/hy-mt2-30b-a3b"
 pin = "pinned"
 
-["hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
 ["hy4"]
 model = "tencent/hy4"
 pin = "pinned"
 
 ["hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["hy4-preview"]
-model = "tencent/hy4-preview"
 pin = "pinned"
 
 ["hy4.1-flash"]
@@ -735,16 +699,8 @@ pin = "pinned"
 model = "meta-llama/llama-guard-4-12b"
 pin = "pinned"
 
-["lyria-4"]
-model = "google/lyria-4"
-pin = "pinned"
-
 ["magistral-small-2509"]
 model = "mistralai/magistral-small-2509"
-pin = "pinned"
-
-["mimo-v2.5-pro"]
-model = "xiaomi/mimo-v2.5-pro"
 pin = "pinned"
 
 ["mimo-v2.6-flash"]
@@ -819,10 +775,6 @@ pin = "pinned"
 model = "mistralai/mistral-5-nano"
 pin = "pinned"
 
-["mistral-large-2407"]
-model = "mistralai/mistral-large-2407"
-pin = "pinned"
-
 ["mistral-large-2512"]
 model = "mistralai/mistral-large-2512"
 pin = "pinned"
@@ -845,10 +797,6 @@ pin = "pinned"
 
 ["mistral-medium-3.5"]
 model = "mistralai/mistral-medium-3-5"
-pin = "pinned"
-
-["mistral-nemo"]
-model = "mistralai/mistral-nemo"
 pin = "pinned"
 
 ["mistral-nemo-instruct-2407"]
@@ -941,10 +889,6 @@ pin = "pinned"
 
 ["nova-micro"]
 model = "amazon/nova-micro-v1"
-pin = "pinned"
-
-["open-mixtral-8x22b"]
-model = "mistralai/mixtral-8x22b-instruct"
 pin = "pinned"
 
 ["palmyra-vision-7b"]

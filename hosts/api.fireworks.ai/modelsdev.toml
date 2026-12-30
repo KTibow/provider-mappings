@@ -54,6 +54,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["accounts/fireworks/models/kimi-k3p2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["accounts/fireworks/models/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"

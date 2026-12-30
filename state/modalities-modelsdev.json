@@ -725,7 +725,6 @@
   "api.minimax.cn": "text>text",
   "api.minimax.io": "text>text",
   "api.qnaigc.com": "text>text",
-  "api.trustedrouter.com": "text>text",
   "bedrock-runtime.{region}.amazonaws.com": "text>text",
   "zenmux.ai": "text>text"
  },

@@ -259,10 +259,6 @@ pin = "pinned"
 model = "cohere/rerank-5-pro"
 pin = "pinned"
 
-["coralbricks/amazon-ergo-1.0"]
-model = "amazon/ergo-1.0"
-pin = "pinned"
-
 ["coralbricks/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"

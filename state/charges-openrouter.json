@@ -117,7 +117,6 @@
   "qwen/qwen-image-3": [{"unit":"output_image","usd":0.03,"when":{"resolution":"1K"}},{"unit":"output_image","usd":0.03,"when":{"resolution":"2K"}},{"unit":"input_image","usd":0.003}],
   "qwen/qwen-image-3-pro": [{"unit":"output_image","usd":0.04,"when":{"resolution":"1K"}},{"unit":"output_image","usd":0.075,"when":{"resolution":"2K"}},{"unit":"input_image","usd":0.003}],
   "qwen/qwen3-tts-1.7b": [{"unit":"input_character","usd":20}],
-  "recraft/recraft-v2": [{"unit":"output_image","usd":0.022}],
   "recraft/recraft-v3": [{"unit":"output_image","usd":0.04}],
   "recraft/recraft-v4": [{"unit":"output_image","usd":0.04}],
   "recraft/recraft-v4-pro": [{"unit":"output_image","usd":0.25}],

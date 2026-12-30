@@ -318,10 +318,6 @@ pin = "pinned"
 model = "meta/muse-wonder"
 pin = "pinned"
 
-["minimax/minimax-m2"]
-model = "minimax/minimax-m2"
-pin = "pinned"
-
 ["minimax/minimax-m2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"

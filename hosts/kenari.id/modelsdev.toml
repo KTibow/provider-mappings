@@ -50,8 +50,8 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
-["deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
+["deepseek-v4-pro-0813"]
+model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
 
 ["ergo-1-0"]

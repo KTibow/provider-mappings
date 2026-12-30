@@ -435,14 +435,6 @@ pin = "pinned"
 model = "typesafe/jev-1.14"
 pin = "pinned"
 
-["kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
@@ -481,10 +473,6 @@ pin = "pinned"
 
 ["minimax-h3-max"]
 model = "minimax/hailuo-3-max"
-pin = "pinned"
-
-["minimax-m2.1"]
-model = "minimax/minimax-m2.1"
 pin = "pinned"
 
 ["minimax-m3"]

@@ -2200,9 +2200,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.006,
-   "input": 0.3,
-   "output": 1.2
+   "cache_read": 0.003,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3448,9 +3448,9 @@
   ],
   "permaslug": "google/gemma-4-26b-a4b-it-20260403",
   "price": {
-   "cache_read": 0.0375,
-   "input": 0.075,
-   "output": 0.225
+   "cache_read": 0.02275,
+   "input": 0.0455,
+   "output": 0.221
   }
  },
  "google/gemma-4-31b-it": {
@@ -3468,9 +3468,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.028,
-   "input": 0.055,
-   "output": 0.093
+   "cache_read": 0.031,
+   "input": 0.061,
+   "output": 0.103
   }
  },
  "google/lyria-3-clip-preview": {
@@ -5179,9 +5179,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -8964,15 +8964,16 @@
   "input": [
    "text"
   ],
-  "max_output": 235929,
+  "max_output": 65536,
   "name": "Qwen: Qwen3 30B A3B Instruct 2507",
   "output": [
    "text"
   ],
   "permaslug": "qwen/qwen3-30b-a3b-instruct-2507",
   "price": {
-   "input": 0.09,
-   "output": 0.3
+   "cache_read": 0.05,
+   "input": 0.1,
+   "output": 0.32
   }
  },
  "qwen/qwen3-32b": {
@@ -9749,6 +9750,7 @@
  },
  "recraft/recraft-v2": {
   "context": 65536,
+  "delisted": "2026-12-30",
   "input": [
    "text"
   ],

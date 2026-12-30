@@ -131,18 +131,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
-["auto/command-a-03-2025"]
-model = "cohere/command-a"
-pin = "pinned"
-
-["auto/command-r-08-2024"]
-model = "cohere/command-r-08-2024"
-pin = "pinned"
-
-["auto/command-r-plus-08-2024"]
-model = "cohere/command-r-plus-08-2024"
-pin = "pinned"
-
 ["auto/command-r7b-12-2024"]
 model = "cohere/command-r7b-12-2024"
 pin = "pinned"
@@ -1252,22 +1240,6 @@ pin = "pinned"
 model = "openai/gpt-image-2"
 pin = "pinned"
 
-["cohere/command-a-03-2025"]
-model = "cohere/command-a"
-pin = "pinned"
-
-["cohere/command-r-08-2024"]
-model = "cohere/command-r-08-2024"
-pin = "pinned"
-
-["cohere/command-r-plus-08-2024"]
-model = "cohere/command-r-plus-08-2024"
-pin = "pinned"
-
-["cohere/command-r7b-12-2024"]
-model = "cohere/command-r7b-12-2024"
-pin = "pinned"
-
 ["cohere/embed-english-v3.0"]
 model = "cohere/embed-english-v3.0"
 pin = "pinned"
@@ -1700,6 +1672,10 @@ pin = "pinned"
 model = "openai/gpt-6-luna"
 pin = "pinned"
 
+["local/codex/gpt-6.1-sol"]
+model = "openai/gpt-6.1-sol"
+pin = "pinned"
+
 ["local/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -1798,6 +1774,10 @@ pin = "pinned"
 
 ["local/glm-5.4"]
 model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["local/gpt-6.1-sol"]
+model = "openai/gpt-6.1-sol"
 pin = "pinned"
 
 ["local/gpt-6.2-astra"]
@@ -2008,6 +1988,10 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["local/qwen3.8-omni-flash"]
+model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
 ["local/qwen4-max"]
 model = "qwen/qwen4-max"
 pin = "pinned"
@@ -2022,6 +2006,14 @@ pin = "pinned"
 
 ["local/surplus/glm-5.3-flash-uncensored"]
 model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
+["local/surplus/qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
+["local/surplus/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["minimax/MiniMax-M3"]

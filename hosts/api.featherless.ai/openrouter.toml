@@ -70,7 +70,7 @@ quant = "fp8"
 ["tencent/Hy4.1-flash"]
 model = "tencent/hy4.1-flash"
 pin = "pinned"
-quant = "int4"
+quant = "fp4"
 
 ["tngtech/DeepSeek-TNG-R1T2-Chimera"]
 model = "tngtech/deepseek-r1t2-chimera"

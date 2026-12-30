@@ -147,6 +147,10 @@ pin = "pinned"
 model = "deepseek/deepseek-chat"
 pin = "pinned"
 
+["deepseek-v4-1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
 ["deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -327,8 +331,36 @@ pin = "pinned"
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
 
+["mistral-nemo"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
+["mistral-small-2506"]
+model = "mistralai/mistral-small-3.2-24b-instruct"
+pin = "pinned"
+
+["mistral-small-latest"]
+model = "~mistralai/mistral-small-latest"
+pin = "floating"
+
+["mistral/mistral-small-2506"]
+model = "mistralai/mistral-small-3.2-24b-instruct"
+pin = "pinned"
+
+["mistral/mistral-small-latest"]
+model = "~mistralai/mistral-small-latest"
+pin = "floating"
+
+["mistralai/Mistral-Nemo-Instruct-2407"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
 ["mistralai/Mistral-Small-24B-Instruct-2501"]
 model = "mistralai/mistral-small-24b-instruct-2501"
+pin = "pinned"
+
+["mistralai/Mistral-Small-3.2-24B-Instruct-2506"]
+model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
 ["mistralai/Voxtral-Mini-3B-2507"]
@@ -341,6 +373,14 @@ pin = "pinned"
 
 ["mistralai/codestral-2508"]
 model = "mistralai/codestral-2508"
+pin = "pinned"
+
+["mistralai/mistral-nemo"]
+model = "mistralai/mistral-nemo"
+pin = "pinned"
+
+["mistralai/mistral-small-3.2-24b-instruct"]
+model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
 ["moonshotai/Kimi-K2-Thinking"]
@@ -524,6 +564,14 @@ model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["z-ai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["zai-glm-5-3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["zai-glm-5-3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 

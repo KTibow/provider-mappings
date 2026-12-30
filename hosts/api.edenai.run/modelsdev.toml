@@ -626,10 +626,6 @@ pin = "pinned"
 model = "meta/llama-prompt-guard-2-86m"
 pin = "pinned"
 
-["lyria-4"]
-model = "google/lyria-4"
-pin = "pinned"
-
 ["minimax-m2"]
 model = "minimax/minimax-m2"
 pin = "pinned"
