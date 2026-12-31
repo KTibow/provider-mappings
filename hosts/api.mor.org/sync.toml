@@ -71,10 +71,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["DeepSeek V4 Flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
 ["DeepSeek V4 Flash 0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -123,10 +119,6 @@ pin = "pinned"
 model = "olafangensan/glm-4.7-flash-heretic"
 pin = "pinned"
 
-["GLM 5.1"]
-model = "z-ai/glm-5.1"
-pin = "pinned"
-
 ["GLM 5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -145,14 +137,6 @@ pin = "pinned"
 
 ["GLM 5V Turbo"]
 model = "z-ai/glm-5v-turbo"
-pin = "pinned"
-
-["GLM-5"]
-model = "z-ai/glm-5"
-pin = "pinned"
-
-["GLM-5.1"]
-model = "z-ai/glm-5.1"
 pin = "pinned"
 
 ["GPT-4o"]
@@ -361,10 +345,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["Kimi-K2.5"]
-model = "moonshotai/kimi-k2.5"
-pin = "pinned"
-
 ["MiMo-V2.6-Flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -501,10 +481,6 @@ pin = "pinned"
 model = "google/gemini-3.1-pro-preview"
 pin = "pinned"
 
-["gemini-3.5-flash-lite"]
-model = "google/gemini-3.5-flash-lite"
-pin = "pinned"
-
 ["glm-4.6"]
 model = "z-ai/glm-4.6"
 pin = "pinned"
@@ -529,10 +505,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
-["gpt-5.4-mini"]
-model = "openai/gpt-5.4-mini"
-pin = "pinned"
-
 ["gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
@@ -545,10 +517,6 @@ pin = "pinned"
 model = "openai/gpt-5.6-sol"
 pin = "pinned"
 mode = "pro"
-
-["gpt-5.6-terra"]
-model = "openai/gpt-5.6-terra"
-pin = "pinned"
 
 ["gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
@@ -586,40 +554,12 @@ pin = "pinned"
 model = "meta-llama/llama-3.3-70b-instruct"
 pin = "pinned"
 
-["meta/llama-3.1-8b-instruct"]
-model = "meta-llama/llama-3.1-8b-instruct"
-pin = "pinned"
-
 ["mistral-31-24b"]
 model = "mistralai/mistral-small-3.1-24b-instruct"
 pin = "pinned"
 
-["qwen3-coder-480b-a35b-instruct"]
-model = "qwen/qwen3-coder"
-pin = "pinned"
-
-["qwen3-coder-flash"]
-model = "qwen/qwen3-coder-flash"
-pin = "pinned"
-
-["qwen3-coder-next"]
-model = "qwen/qwen3-coder-next"
-pin = "pinned"
-
 ["qwen3-next-80b"]
 model = "qwen/qwen3-next-80b-a3b-instruct"
-pin = "pinned"
-
-["qwen3.5-397b-a17b"]
-model = "qwen/qwen3.5-397b-a17b"
-pin = "pinned"
-
-["qwen3.5-flash"]
-model = "qwen/qwen3.5-flash-02-23"
-pin = "pinned"
-
-["qwen3.7-flash"]
-model = "qwen/qwen3.7-flash"
 pin = "pinned"
 
 ["qwen3.8-2.4t-a95b"]
@@ -630,36 +570,8 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
-["qwen3.8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
-
 ["qwen35-35b-a3b"]
 model = "qwen/qwen3.5-35b-a3b"
-pin = "pinned"
-
-["qwen35-9b"]
-model = "qwen/qwen3.5-9b"
-pin = "pinned"
-
-["seed-2.0-code"]
-model = "bytedance-seed/seed-2.0-code"
-pin = "pinned"
-
-["seed-2.0-lite"]
-model = "bytedance-seed/seed-2.0-lite"
-pin = "pinned"
-
-["seed-2.0-mini"]
-model = "bytedance-seed/seed-2.0-mini"
-pin = "pinned"
-
-["seed-2.0-pro"]
-model = "bytedance-seed/seed-2.0-pro"
-pin = "pinned"
-
-["seed-2.1-turbo"]
-model = "bytedance-seed/seed-2-1-turbo"
 pin = "pinned"
 
 ["seedream-5.0-lite"]

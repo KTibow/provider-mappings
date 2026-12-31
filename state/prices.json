@@ -1392,11 +1392,10 @@
  },
  "deepseek/deepseek-v4-pro": {
   "cheapest": {
-   "cache_read": 0.01,
-   "host": "api.trustedrouter.com",
-   "id": "deepseek/deepseek-v4-pro",
-   "input": 0.15825,
-   "output": 0.633
+   "host": "api.routing.run",
+   "id": "deepseek-v4-pro",
+   "input": 0.348,
+   "output": 0.696
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1417,8 +1416,9 @@
  },
  "deepseek/deepseek-v4.1-flash": {
   "cheapest": {
-   "host": "gateway.respan.ai",
-   "id": "deepseek-v4.1-flash",
+   "cache_read": 0.024,
+   "host": "openrouter.ai",
+   "id": "deepseek/deepseek-v4.1-flash",
    "input": 0.05,
    "output": 0.24
   }
@@ -1443,11 +1443,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.0006,
+   "cache_read": 0.0005,
    "host": "api.baiduqianfan.ai",
    "id": "deepseek-v4.1-flash-1214",
-   "input": 0.03,
-   "output": 0.12
+   "input": 0.0225,
+   "output": 0.09
   },
   "official": {
    "cache_read": 0.003,
@@ -2149,11 +2149,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.044,
-   "host": "openrouter.ai",
+   "cache_read": 0.029,
+   "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.087,
-   "output": 0.146
+   "input": 0.059,
+   "output": 0.098
   }
  },
  "google/gemma-4-31b-it-uncensored": {
@@ -5703,6 +5703,14 @@
    "host": "ai-gateway.kilo.ai",
    "id": "scaledown/summarize",
    "input": 0.04,
+   "output": 0
+  }
+ },
+ "scaledown/toolcall": {
+  "cheapest": {
+   "host": "ai-gateway.kilo.ai",
+   "id": "scaledown/toolcall",
+   "input": 0.05,
    "output": 0
   }
  },

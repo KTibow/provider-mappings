@@ -7,10 +7,6 @@
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
-["deepseek/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
 ["deepseek/deepseek-v4-pro-0813"]
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
@@ -29,10 +25,6 @@ pin = "pinned"
 
 ["inclusionai/ling-3.1-flash"]
 model = "inclusionai/ling-3.1-flash"
-pin = "pinned"
-
-["moonshotai/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
 pin = "pinned"
 
 ["moonshotai/kimi-k3"]
@@ -71,20 +63,8 @@ pin = "pinned"
 model = "qwen/qwen4-max"
 pin = "pinned"
 
-["stepfun/step-3.7-flash"]
-model = "stepfun/step-3.7-flash"
-pin = "pinned"
-
 ["stepfun/step-5"]
 model = "stepfun/step-5"
-pin = "pinned"
-
-["stepfun/step-5-preview"]
-model = "stepfun/step-5-preview"
-pin = "pinned"
-
-["tencent/hy3"]
-model = "tencent/hy3"
 pin = "pinned"
 
 ["tencent/hy4"]
@@ -101,14 +81,6 @@ pin = "pinned"
 
 ["xiaomimimo/mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
-["zai-org/glm-4.5-air"]
-model = "z-ai/glm-4.5-air"
-pin = "pinned"
-
-["zai-org/glm-4.6"]
-model = "z-ai/glm-4.6"
 pin = "pinned"
 
 ["zai-org/glm-4.7"]

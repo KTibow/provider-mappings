@@ -67,10 +67,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-flash-vision-exp"
 pin = "pinned"
 
-["deepseek/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
 ["deepseek/deepseek-v4-pro-0813"]
 model = "deepseek/deepseek-v4-pro-0813"
 pin = "pinned"
@@ -435,16 +431,8 @@ pin = "pinned"
 model = "qwen/qwen3-next-80b-a3b-instruct"
 pin = "pinned"
 
-["qwen/qwen3.5-122b-a10b"]
-model = "qwen/qwen3.5-122b-a10b"
-pin = "pinned"
-
 ["qwen/qwen3.5-27b"]
 model = "qwen/qwen3.5-27b"
-pin = "pinned"
-
-["qwen/qwen3.5-35b-a3b"]
-model = "qwen/qwen3.5-35b-a3b"
 pin = "pinned"
 
 ["qwen/qwen3.5-397b-a17b"]

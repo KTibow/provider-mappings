@@ -195,8 +195,7 @@
   "fal.run": "audio,text>audio"
  },
  "google/gemini-3.1-pro": {
-  "api.lowrouter.ai": "image,text>text",
-  "api.martllm.com": "image,text>text"
+  "api.lowrouter.ai": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",
@@ -362,7 +361,6 @@
  "minimax/minimax-m2": {
   "api.cortecs.ai": "text>text",
   "api.llmgateway.io": "text>text",
-  "api.lowrouter.ai": "text>text",
   "api.martllm.com": "text>text",
   "api.trustedrouter.com": "text>text",
   "zenmux.ai": "text>text"
@@ -373,7 +371,6 @@
   "api.cortecs.ai": "text>text",
   "api.jiekou.ai": "text>text",
   "api.llmgateway.io": "text>text",
-  "api.lowrouter.ai": "text>text",
   "api.martllm.com": "text>text",
   "api.meganova.ai": "text>text",
   "api.trustedrouter.com": "text>text",
@@ -452,7 +449,6 @@
  "nvidia/nemotron-nano-12b-v2-vl": {
   "ai-gateway.kilo.ai": "image,text>text",
   "ai-gateway.vercel.sh": "image,text>text",
-  "api.lowrouter.ai": "image,text>text",
   "api.martllm.com": "image,text>text",
   "api.opper.ai": "image,text>text",
   "api.runcrate.ai": "image,text>text",
@@ -461,7 +457,6 @@
  "nvidia/nemotron-nano-9b-v2": {
   "ai-gateway.kilo.ai": "text>text",
   "ai-gateway.vercel.sh": "text>text",
-  "api.lowrouter.ai": "text>text",
   "api.martllm.com": "text>text",
   "api.opper.ai": "text>text",
   "api.trustedrouter.com": "text>text"
@@ -727,6 +722,7 @@
   "api.entrim.ai": "file,text>text",
   "api.impossibl.com": "text>text",
   "api.martllm.com": "text>text",
+  "api.trustedrouter.com": "text>text",
   "api.uncensored.com": "text>text",
   "go.fastrouter.ai": "text>text",
   "inference.phala.com": "text>text"

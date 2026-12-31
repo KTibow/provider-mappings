@@ -903,10 +903,6 @@ pin = "pinned"
 model = "fish-audio/drama-3"
 pin = "pinned"
 
-["openrouter/fish-audio/s1"]
-model = "fish-audio/s1"
-pin = "pinned"
-
 ["openrouter/fish-audio/s2-pro"]
 model = "fish-audio/s2-pro"
 pin = "pinned"
@@ -917,10 +913,6 @@ pin = "pinned"
 
 ["openrouter/fish-audio/s3-pro"]
 model = "fish-audio/s3-pro"
-pin = "pinned"
-
-["openrouter/fish-audio/transcribe-1"]
-model = "fish-audio/transcribe-1"
 pin = "pinned"
 
 ["openrouter/fish-audio/transcribe-1-pro"]
@@ -2167,10 +2159,6 @@ pin = "pinned"
 
 ["openrouter/radixark/daisyrose-27b"]
 model = "radixark/daisyrose-27b"
-pin = "pinned"
-
-["openrouter/recraft/recraft-v2"]
-model = "recraft/recraft-v2"
 pin = "pinned"
 
 ["openrouter/recraft/recraft-v3"]

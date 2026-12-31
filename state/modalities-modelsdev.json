@@ -447,6 +447,7 @@
   "api.unrestricted.sh": "image,text>text",
   "cloud-api.near.ai": "text>text",
   "inference.phala.com": "image,text>text",
+  "kenari.id": "file,image,text>text",
   "llm.chutes.ai": "image,text>text",
   "nano-gpt.com": "image,text>text"
  },

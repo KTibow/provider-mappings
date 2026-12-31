@@ -1276,6 +1276,10 @@ pin = "pinned"
 model = "anthropic/claude-fable-5.2"
 pin = "pinned"
 
+["local/claude-haiku-5-5"]
+model = "anthropic/claude-haiku-5.5"
+pin = "pinned"
+
 ["local/claude-haiku-5.5"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
@@ -1681,6 +1685,14 @@ model = "z-ai/glm-5.2"
 pin = "pinned"
 
 ["local/vercel-ai-gateway/zai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["local/zai/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["local/zai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 

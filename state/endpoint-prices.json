@@ -876,20 +876,20 @@
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.043,
-   "host": "inference.pearlresearch.ai",
-   "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-   "input": 1.05,
-   "output": 3.2
+   "cache_read": 0.0581,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4-pro-0813",
+   "input": 0.5808,
+   "output": 1.7424
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.02,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "input": 0.15,
-   "output": 0.2
+   "cache_read": 0.0018,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4.1-flash",
+   "input": 0.09,
+   "output": 0.36
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -903,11 +903,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
   {
-   "cache_read": 0.0006,
+   "cache_read": 0.0005,
    "host": "api.baiduqianfan.ai",
    "id": "deepseek-v4.1-flash-1214",
-   "input": 0.03,
-   "output": 0.12
+   "input": 0.0225,
+   "output": 0.09
   }
  ],
  "elevenlabs/eleven-flash-v2": [
@@ -1346,11 +1346,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.054,
+   "cache_read": 0.029,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.107,
-   "output": 0.18
+   "input": 0.059,
+   "output": 0.098
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -4108,7 +4108,7 @@
  ],
  "z-ai/glm-5.4": [
   {
-   "cache_read": 0.22,
+   "cache_read": 0.18,
    "host": "us.api.morphllm.com",
    "id": "morph-glm54",
    "input": 1.12,

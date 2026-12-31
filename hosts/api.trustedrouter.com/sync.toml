@@ -607,6 +607,10 @@ pin = "pinned"
 model = "gryphe/mythomax-l2-13b"
 pin = "pinned"
 
+["heabsy/mimo-v26-flash"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+
 ["hexgrad/kokoro-82m"]
 model = "hexgrad/kokoro-82m"
 pin = "pinned"
@@ -1299,8 +1303,28 @@ pin = "pinned"
 model = "openai/whisper-large-v3-turbo"
 pin = "pinned"
 
+["openuncensored/deepseek-v4.1-flash-1017-heretic"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
+["openuncensored/deepseek-v4.1-flash-1017-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-1017-uncensored"
+pin = "pinned"
+
 ["openuncensored/deepseek-v4.1-flash-1214-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["openuncensored/deepseek-v4.1-flash-uncensored"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
+["openuncensored/glm-5.3-flash-uncensored"]
+model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
+["openuncensored/qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["orcarouter/qwen3.8-27b-uncensored"]
@@ -1627,8 +1651,20 @@ pin = "pinned"
 model = "reflection/beam-1.0-501b-a23b"
 pin = "pinned"
 
+["refuseless/deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
+["refuseless/glm-5.3-abliterated"]
+model = "z-ai/glm-5.3-uncensored"
+pin = "pinned"
+
 ["refuseless/glm-5.3-flash-abliterated"]
 model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
+["refuseless/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["regolo/glm5.3"]
