@@ -3424,16 +3424,15 @@
    "image",
    "text"
   ],
-  "max_output": 117964,
+  "max_output": 16384,
   "name": "Google: Gemma 3 4B",
   "output": [
    "text"
   ],
   "permaslug": "google/gemma-3-4b-it",
   "price": {
-   "cache_read": 0.02,
-   "input": 0.04,
-   "output": 0.05
+   "input": 0.05,
+   "output": 0.1
   }
  },
  "google/gemma-4-26b-a4b-it": {
@@ -4937,6 +4936,7 @@
   }
  },
  "microsoft/mai-voice-2": {
+  "delisted": "2026-12-31",
   "input": [
    "text"
   ],
@@ -4951,6 +4951,7 @@
   }
  },
  "microsoft/mai-voice-2-flash": {
+  "delisted": "2026-12-31",
   "input": [
    "text"
   ],
@@ -5027,6 +5028,7 @@
  },
  "microsoft/phi-4": {
   "context": 16384,
+  "delisted": "2026-12-31",
   "hf": "microsoft/phi-4",
   "input": [
    "text"
@@ -5182,9 +5184,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -5236,6 +5238,7 @@
  },
  "mistralai/codestral-2508": {
   "context": 256000,
+  "delisted": "2026-12-31",
   "input": [
    "file",
    "text"

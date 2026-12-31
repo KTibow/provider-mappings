@@ -679,10 +679,6 @@ pin = "pinned"
 model = "microsoft/microsoft-decision-1.1"
 pin = "pinned"
 
-["microsoft/phi-4"]
-model = "microsoft/phi-4"
-pin = "pinned"
-
 ["minimax/minimax-m2.5"]
 model = "minimax/minimax-m2.5"
 pin = "pinned"
@@ -705,10 +701,6 @@ pin = "pinned"
 
 ["minimax/minimax-m4"]
 model = "minimax/minimax-m4"
-pin = "pinned"
-
-["mistralai/codestral-2508"]
-model = "mistralai/codestral-2508"
 pin = "pinned"
 
 ["mistralai/ministral-14b-2512"]

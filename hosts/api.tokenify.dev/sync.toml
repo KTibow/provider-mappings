@@ -67,6 +67,14 @@ pin = "pinned"
 model = "minimax/hailuo-3"
 pin = "pinned"
 
+["qwen/qwen-image-2.1-pro"]
+model = "qwen/qwen-image-2.1-pro"
+pin = "pinned"
+
+["qwen/qwen-image-2.1-turbo"]
+model = "qwen/qwen-image-2.1-turbo"
+pin = "pinned"
+
 ["wan-ai/happywan"]
 model = "alibaba/happywan"
 pin = "pinned"

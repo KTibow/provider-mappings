@@ -441,7 +441,7 @@
   "api.venice.ai": "image,text>text",
   "cloud-api.near.ai": "image,text>text",
   "inference.phala.com": "image,text,video>text",
-  "kenari.id": "file,text>text"
+  "kenari.id": "file,image,text>text"
  },
  "nvidia/cosmos-predict": {
   "api.uncensored.com": "image,text>video"
@@ -716,6 +716,7 @@
   "api.uncensored.com": "image,text>text",
   "api.venice.ai": "image,text>text",
   "go.fastrouter.ai": "image,text>text",
+  "kenari.id": "file,text>text",
   "llm.chutes.ai": "text>text"
  },
  "z-ai/glm-5.3-uncensored": {

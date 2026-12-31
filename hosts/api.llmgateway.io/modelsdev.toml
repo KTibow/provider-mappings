@@ -94,6 +94,10 @@ pin = "pinned"
 model = "qwen/qwen3.5-35b-a3b"
 pin = "pinned"
 
+["alibaba/qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
 ["alibaba/qwen3.6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
@@ -2604,6 +2608,10 @@ pin = "pinned"
 
 ["runware/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["runware/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["runware/kimi-k3.1-pro"]

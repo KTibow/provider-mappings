@@ -31,6 +31,9 @@
  "aleph-alpha/bienenelfe-1": {
   "inference.hetzner.com": "text>text"
  },
+ "aleph-alpha/bienenelfe-1.1": {
+  "api.cortecs.ai": "text>text"
+ },
  "aleph-alpha/kolibri-1": {
   "aki.io": "text>text",
   "api.cortecs.ai": "text>text",
@@ -456,6 +459,7 @@
   "api.refuseless.com": "text>text",
   "api.unrestricted.sh": "text>text",
   "api.venice.ai": "image,text>text",
+  "inference.coralbricks.ai": "image,text>text",
   "nano-gpt.com": "image,text>text",
   "nokeep.ai": "image,text>text",
   "uncensuredai.com": "text>text"
@@ -820,15 +824,14 @@
   "aihubmix.com": "image,text,video>text",
   "api-gateway.merge.dev": "image,text>text",
   "api.commandcode.ai": "image,text,video>text",
-  "api.edenai.run": "image,text,video>text",
+  "api.edenai.run": "text>text",
   "api.gmi-serving.com": "text>text",
   "api.kimi.ai": "image,text,video>text",
   "api.kimi.com": "image,text,video>text",
   "api.llmgateway.io": "image,text,video>text",
-  "api.moonshot.ai": "image,text,video>text",
   "api.moonshot.cn": "image,text,video>text",
   "api.ofox.ai": "image,text,video>text",
-  "api.trustedrouter.com": "image,text>text",
+  "api.trustedrouter.com": "text>text",
   "nano-gpt.com": "image,text>text",
   "tokenhub.tencentmaas.com": "image,text,video>text",
   "zenmux.ai": "image,text,video>text"

@@ -325,8 +325,11 @@
       "accounts/fireworks/routers/inkling-2-mini-spot",
       "accounts/fireworks/routers/kimi-fast-latest",
       "accounts/fireworks/routers/kimi-k3-spot",
+      "accounts/fireworks/routers/kimi-k3p1-pro-flex",
       "accounts/fireworks/routers/kimi-k3p1-pro-spot",
       "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
+      "accounts/fireworks/routers/kimi-k3p2-flash-flex",
+      "accounts/fireworks/routers/kimi-k3p2-flash-spot",
       "accounts/fireworks/routers/minimax-latest",
       "accounts/fireworks/routers/minimax-m3p1-flash-spot",
       "accounts/fireworks/routers/muse-spark-open-spot",
@@ -664,7 +667,8 @@
       "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot"
     ],
     "api.tokenfactory.nebius.com": [
-      "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast"
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast"
     ],
     "api.tokenlab.sh": [
       "grok-4.20-non-reasoning"
@@ -819,6 +823,7 @@
       "zai-org/GLM-5.3-Fast"
     ],
     "inference.coralbricks.ai": [
+      "deepseek-v4.1-flash-abliterated-value",
       "deepseek-v4.1-flash-fast"
     ],
     "inference.do-ai.run": [
@@ -919,6 +924,7 @@
       "auto-model-premium",
       "auto-model-standard",
       "bsc-lt/alia-40b-instruct",
+      "bytedance/doubao-seed-2.1-pro",
       "claw-high",
       "claw-low",
       "claw-medium",
@@ -1022,6 +1028,7 @@
       "qwen/qwen3.8-27b-queen",
       "qwen/qwen3.8-27b-synthia",
       "qwen/qwen4-35b-a3b-abliterated",
+      "qwen/qwen4-35b-a3b-fp8-abliterated",
       "qwen/qwen4-35b-a3b-uncensored",
       "routerhub/gemma-4-26b-uncensored",
       "routerhub/glm-5.3-flash-uncensored-roleplay",

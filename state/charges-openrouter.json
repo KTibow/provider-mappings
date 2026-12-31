@@ -86,8 +86,6 @@
   "microsoft/mai-image-2.6-flash": [{"unit":"input_token","usd":1.75},{"unit":"input_image_token","usd":2.5},{"unit":"output_image_token","usd":19}],
   "microsoft/mai-image-2.7": [{"unit":"input_token","usd":5},{"unit":"input_image_token","usd":8},{"unit":"output_image_token","usd":34}],
   "microsoft/mai-image-2.7-flash": [{"unit":"input_token","usd":1.75},{"unit":"input_image_token","usd":2.5},{"unit":"output_image_token","usd":10}],
-  "microsoft/mai-voice-2": [{"unit":"input_character","usd":22}],
-  "microsoft/mai-voice-2-flash": [{"unit":"input_character","usd":15}],
   "microsoft/mai-voice-2.1": [{"unit":"input_character","usd":22}],
   "microsoft/mai-voice-2.1-flash": [{"unit":"input_character","usd":15}],
   "minimax/hailuo-2.3": [{"unit":"output_second","usd":0.0817}],

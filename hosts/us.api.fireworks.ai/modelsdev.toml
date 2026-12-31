@@ -29,3 +29,7 @@ pin = "pinned"
 ["accounts/fireworks/routers/kimi-k3p1-pro-us"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
+
+["accounts/fireworks/routers/kimi-k3p2-flash-us"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"

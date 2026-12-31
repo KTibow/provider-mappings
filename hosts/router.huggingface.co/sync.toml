@@ -15,10 +15,6 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
-["CohereLabs/c4ai-command-r-08-2024"]
-model = "cohere/command-r-08-2024"
-pin = "pinned"
-
 ["CohereLabs/c4ai-command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -309,10 +305,6 @@ pin = "pinned"
 
 ["meta-models/Muse-Spark-Open-816B-A42B"]
 model = "meta/muse-spark-open"
-pin = "pinned"
-
-["microsoft/phi-4"]
-model = "microsoft/phi-4"
 pin = "pinned"
 
 ["mistralai/Mistral-Large-4-1T-A52B"]

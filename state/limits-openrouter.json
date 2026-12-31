@@ -715,6 +715,8 @@
   "flux-2-max": {"context":46864}
  },
  "api.us.doubleword.ai": {
+  "Qwen/Qwen3-VL-235B-A22B-Instruct-FP8:us": {"context":262144,"max_output":16384},
+  "Qwen/Qwen3.8-27B-FP8:us": {"context":262144,"max_output":65536},
   "deepseek-ai/DeepSeek-V4.1-Flash-1214:us": {"context":1048576}
  },
  "api.us.mistral.ai": {
@@ -1036,6 +1038,7 @@
   "kimi-k2.6": {"context":262144,"max_output":262144},
   "kimi-k3": {"context":1048576},
   "kimi-k3.1-pro": {"context":1048576,"max_output":1048576},
+  "kimi-k3.2-flash": {"context":1048576},
   "minimax-m2.5": {"context":65536,"max_output":65536},
   "minimax-m3.1-flash": {"context":1048576,"max_output":1048576},
   "openai-gpt-oss-120b": {"context":128000,"max_output":4096},
@@ -1075,7 +1078,8 @@
   "openai/gpt-oss-120b-TEE": {"context":131072,"max_output":65536},
   "tencent/Hy4.1-Flash-TEE": {"context":1048576,"max_output":65536},
   "thinkingmachines/Inkling-2-Mini-TEE": {"context":262144,"max_output":65536},
-  "zai-org/GLM-5.1-TEE": {"context":202752,"max_output":65535}
+  "zai-org/GLM-5.1-TEE": {"context":202752,"max_output":65535},
+  "zai-org/GLM-5.4-TEE": {"context":262144,"max_output":131072}
  },
  "maas-api.computrix.ai": {
   "ling-3.0-flash": {"context":262144,"max_output":32768},
@@ -1105,7 +1109,7 @@
   "GLM-5.2": {"context":1048576,"max_output":1048576},
   "GLM-5.3": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash": {"context":1048576,"max_output":943718},
-  "GLM-5.4": {"context":1048576,"max_output":262144},
+  "GLM-5.4": {"context":450000,"max_output":262144},
   "Kimi-K3": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro": {"context":1048576,"max_output":943718},
   "Qwen3.8-27B": {"context":262144,"max_output":262144},
@@ -1286,7 +1290,7 @@
   "GLM-5.2-US": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash-US": {"context":1048576,"max_output":943718},
   "GLM-5.3-US": {"context":1048576,"max_output":1048576},
-  "GLM-5.4-US": {"context":1048576,"max_output":262144},
+  "GLM-5.4-US": {"context":450000,"max_output":262144},
   "Kimi-K3-US": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro-US": {"context":1048576,"max_output":943718}
  },

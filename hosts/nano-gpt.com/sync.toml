@@ -11,16 +11,8 @@ pin = "pinned"
 model = "meta-llama/llama-3.1-8b-instruct"
 pin = "pinned"
 
-["TEE/deepseek-v4.1-flash-1214"]
-model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-
 ["TEE/deepseek-v4.1-flash-1214-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["TEE/deepseek-v4.1-flash-1214:thinking"]
-model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
 ["TEE/ergo-1.0"]
@@ -1399,10 +1391,6 @@ pin = "pinned"
 
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
-pin = "pinned"
-
-["tencent/hy3"]
-model = "tencent/hy3"
 pin = "pinned"
 
 ["tencent/hy4"]

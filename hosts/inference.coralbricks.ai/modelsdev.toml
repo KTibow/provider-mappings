@@ -2,14 +2,22 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
-["amazon-ergo-1.0-value"]
-model = "amazon/ergo-1.0"
-pin = "pinned"
-
 ["deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
+["deepseek-v4.1-flash-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-uncensored"
+pin = "pinned"
+
 ["deepseek-v4.1-flash-value"]
 model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
+pin = "pinned"
+
+["qwen4-35b-a3b-value"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"

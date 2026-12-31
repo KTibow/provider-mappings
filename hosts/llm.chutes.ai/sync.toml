@@ -88,8 +88,3 @@ pin = "pinned"
 ["zai-org/GLM-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
-
-["zai-org/GLM-5.4-TEE"]
-model = "z-ai/glm-5.4"
-pin = "pinned"
-quant = "fp4"

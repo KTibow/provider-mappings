@@ -532,10 +532,6 @@ pin = "pinned"
 model = "meta/muse-wonder"
 pin = "pinned"
 
-["microsoft/phi-4"]
-model = "microsoft/phi-4"
-pin = "pinned"
-
 ["minimax/minimax-m2.1"]
 model = "minimax/minimax-m2.1"
 pin = "pinned"

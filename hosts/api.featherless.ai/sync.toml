@@ -87,6 +87,10 @@ pin = "pinned"
 model = "openai/gpt-oss-20b"
 pin = "pinned"
 
+["zai-org/GLM-4.7-Flash"]
+model = "z-ai/glm-4.7-flash"
+pin = "pinned"
+
 ["zai-org/GLM-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"

@@ -382,14 +382,6 @@ pin = "pinned"
 model = "mistralai/mistral-small-3.1-24b-instruct"
 pin = "pinned"
 
-["moonshotai/kimi-k2-0905"]
-model = "moonshotai/kimi-k2-0905"
-pin = "pinned"
-
-["moonshotai/kimi-k2-instruct"]
-model = "moonshotai/kimi-k2"
-pin = "pinned"
-
 ["moonshotai/kimi-k2.5"]
 model = "moonshotai/kimi-k2.5"
 pin = "pinned"
@@ -786,16 +778,8 @@ pin = "pinned"
 model = "stepfun/step-3.5-flash-2603"
 pin = "pinned"
 
-["stepfun/step-3.7-flash"]
-model = "stepfun/step-3.7-flash"
-pin = "pinned"
-
 ["stepfun/step-5"]
 model = "stepfun/step-5"
-pin = "pinned"
-
-["stepfun/step-5-preview"]
-model = "stepfun/step-5-preview"
 pin = "pinned"
 
 ["subquadratic/subq-savant-1.4"]
@@ -920,14 +904,6 @@ pin = "pinned"
 
 ["z-ai/glm-5v-turbo"]
 model = "z-ai/glm-5v-turbo"
-pin = "pinned"
-
-["zai-org/glm-4.5-air"]
-model = "z-ai/glm-4.5-air"
-pin = "pinned"
-
-["zai-org/glm-4.6"]
-model = "z-ai/glm-4.6"
 pin = "pinned"
 
 ["zai-org/glm-4.7"]

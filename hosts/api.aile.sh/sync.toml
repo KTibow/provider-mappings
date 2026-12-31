@@ -1696,6 +1696,14 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["local/zai/kimi-k3.1-pro"]
+model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["local/zai/qwen3.8-flash"]
+model = "qwen/qwen3.8-flash"
+pin = "pinned"
+
 ["minimax/MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
 pin = "pinned"
@@ -1786,6 +1794,10 @@ pin = "pinned"
 
 ["ollama-cloud/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["ollama-cloud/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
 ["ollama-cloud/mimo-v2.6-flash"]

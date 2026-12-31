@@ -59,10 +59,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["deepseek-v3.2"]
-model = "deepseek/deepseek-v3.2"
-pin = "pinned"
-
 ["deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -198,10 +194,6 @@ pin = "pinned"
 
 ["gpt-6-astra"]
 model = "openai/gpt-6-astra"
-pin = "pinned"
-
-["gpt-6-luna"]
-model = "openai/gpt-6-luna"
 pin = "pinned"
 
 ["gpt-6-sol"]

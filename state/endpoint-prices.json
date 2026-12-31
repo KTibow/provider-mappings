@@ -876,11 +876,11 @@
  ],
  "deepseek/deepseek-v4-pro-0813": [
   {
-   "cache_read": 0.0581,
-   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
-   "id": "deepseek-v4-pro-0813",
-   "input": 0.5808,
-   "output": 1.7424
+   "cache_read": 0.0184,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4-pro-0813-intl",
+   "input": 0.5795,
+   "output": 1.7384
   }
  ],
  "deepseek/deepseek-v4.1-flash": [
@@ -894,11 +894,11 @@
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
   {
-   "cache_read": 0.0025,
-   "host": "api.ambient.xyz",
-   "id": "deepseek/deepseek-v4.1-flash-1017",
-   "input": 0.045,
-   "output": 0.25
+   "cache_read": 0.0009,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4.1-flash-1017-intl",
+   "input": 0.042,
+   "output": 0.1695
   }
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
@@ -1725,22 +1725,6 @@
    "output": 0
   }
  ],
- "microsoft/mai-voice-2": [
-  {
-   "host": "{resource}.cognitiveservices.azure.com",
-   "id": "mai-voice-2",
-   "input": 22,
-   "output": 0
-  }
- ],
- "microsoft/mai-voice-2-flash": [
-  {
-   "host": "{resource}.cognitiveservices.azure.com",
-   "id": "mai-voice-2-flash",
-   "input": 15,
-   "output": 0
-  }
- ],
  "microsoft/mai-voice-2.1": [
   {
    "host": "{resource}.cognitiveservices.azure.com",
@@ -1771,14 +1755,6 @@
    "id": "decision-1.1",
    "input": 0.042,
    "output": 0
-  }
- ],
- "microsoft/phi-4": [
-  {
-   "host": "us.api.deepinfra.com",
-   "id": "microsoft/phi-4",
-   "input": 0.07,
-   "output": 0.14
   }
  ],
  "minimax/minimax-h3-image": [
@@ -1825,11 +1801,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.009,
-   "host": "api.doubleword.ai",
-   "id": "MiniMaxAI/MiniMax-M3.1-Flash",
-   "input": 0.09,
-   "output": 0.38
+   "cache_read": 0.0075,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3.1-Flash",
+   "input": 0.075,
+   "output": 0.3
   }
  ],
  "minimax/minimax-m4": [
@@ -1862,15 +1838,6 @@
    "id": "speech-2.8-turbo",
    "input": 60,
    "output": 0
-  }
- ],
- "mistralai/codestral-2508": [
-  {
-   "cache_read": 0.03,
-   "host": "api.mistral.ai",
-   "id": "codestral-2508",
-   "input": 0.3,
-   "output": 0.9
   }
  ],
  "mistralai/mistral-nemo": [
@@ -2058,6 +2025,13 @@
   {
    "cache_read": 0.006,
    "host": "api.moonshot.ai",
+   "id": "kimi-k3.2-flash",
+   "input": 0.3,
+   "output": 1.2
+  },
+  {
+   "cache_read": 0.006,
+   "host": "inference.do-ai.run",
    "id": "kimi-k3.2-flash",
    "input": 0.3,
    "output": 1.2
@@ -3412,11 +3386,11 @@
  ],
  "qwen/qwen3.8-27b": [
   {
-   "cache_read": 0.035,
-   "host": "vanchin.streamlake.ai",
-   "id": "qwen3.8-27b",
-   "input": 0.175,
-   "output": 1.05
+   "cache_read": 0.027,
+   "host": "api.doubleword.ai",
+   "id": "Qwen/Qwen3.8-27B-FP8",
+   "input": 0.09,
+   "output": 1.15
   }
  ],
  "qwen/qwen3.8-flash": [

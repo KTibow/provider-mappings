@@ -259,10 +259,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
-["kimi-k3-tee"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
