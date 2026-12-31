@@ -2118,16 +2118,16 @@
   "input": [
    "text"
   ],
-  "max_output": 393216,
+  "max_output": 943718,
   "name": "DeepSeek: DeepSeek V4 Pro 0423",
   "output": [
    "text"
   ],
   "permaslug": "deepseek/deepseek-v4-pro-20260423",
   "price": {
-   "cache_read": 0.07448,
-   "input": 0.89908,
-   "output": 1.79816
+   "cache_read": 0.1,
+   "input": 1.3,
+   "output": 2.6
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -2162,9 +2162,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20260910",
   "price": {
-   "cache_read": 0.018,
-   "input": 0.05,
-   "output": 0.24
+   "cache_read": 0.002,
+   "input": 0.13,
+   "output": 0.59
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -2200,9 +2200,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.006,
+   "input": 0.3,
+   "output": 1.2
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -2441,6 +2441,7 @@
   }
  },
  "fish-audio/s1": {
+  "delisted": "2026-12-31",
   "input": [
    "text"
   ],
@@ -2513,6 +2514,7 @@
   }
  },
  "fish-audio/transcribe-1": {
+  "delisted": "2026-12-31",
   "input": [
    "audio"
   ],
@@ -3422,15 +3424,16 @@
    "image",
    "text"
   ],
-  "max_output": 16384,
+  "max_output": 117964,
   "name": "Google: Gemma 3 4B",
   "output": [
    "text"
   ],
   "permaslug": "google/gemma-3-4b-it",
   "price": {
-   "input": 0.05,
-   "output": 0.1
+   "cache_read": 0.02,
+   "input": 0.04,
+   "output": 0.05
   }
  },
  "google/gemma-4-26b-a4b-it": {
@@ -3468,9 +3471,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.044,
-   "input": 0.087,
-   "output": 0.146
+   "cache_read": 0.054,
+   "input": 0.107,
+   "output": 0.18
   }
  },
  "google/lyria-3-clip-preview": {
@@ -5179,9 +5182,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -9101,7 +9104,6 @@
   "input": [
    "text"
   ],
-  "max_output": 29491,
   "name": "Qwen: Qwen3 Embedding 4B",
   "output": [
    "embeddings"

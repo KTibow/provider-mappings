@@ -1652,6 +1652,10 @@ pin = "pinned"
 model = "qwen/qwen3.7-flash"
 pin = "pinned"
 
+["local/vercel-ai-gateway/alibaba/qwen3.8-omni-flash"]
+model = "qwen/qwen3.8-omni-flash"
+pin = "pinned"
+
 ["local/vercel-ai-gateway/google/gemma-4-26b-a4b-it"]
 model = "google/gemma-4-26b-a4b-it"
 pin = "pinned"
@@ -1662,6 +1666,22 @@ pin = "pinned"
 
 ["local/vercel-ai-gateway/openai/gpt-6-luna"]
 model = "openai/gpt-6-luna"
+pin = "pinned"
+
+["local/vercel-ai-gateway/spacexai/grok-4.6"]
+model = "x-ai/grok-4.6"
+pin = "pinned"
+
+["local/vercel-ai-gateway/zai/glm-4.7-flash"]
+model = "z-ai/glm-4.7-flash"
+pin = "pinned"
+
+["local/vercel-ai-gateway/zai/glm-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["local/vercel-ai-gateway/zai/glm-5.3-flash"]
+model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
 ["minimax/MiniMax-M3.1-Flash"]
@@ -2355,6 +2375,10 @@ pin = "pinned"
 
 ["surplus/kimi-k3.2-flash"]
 model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
+["surplus/llama-guard-4-12b"]
+model = "meta-llama/llama-guard-4-12b"
 pin = "pinned"
 
 ["surplus/mimo-v2.6-flash-mopd"]

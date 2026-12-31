@@ -1592,10 +1592,6 @@ model = "alibaba/wan-2.5-preview"
 pin = "pinned"
 operation = "image-to-video"
 
-["wan-2.5-preview-text-to-video"]
-model = "alibaba/wan-2.5-preview"
-pin = "pinned"
-
 ["wan-2.6-flash-image-to-video"]
 model = "alibaba/wan-2.6-flash"
 pin = "pinned"
@@ -1605,10 +1601,6 @@ operation = "image-to-video"
 model = "alibaba/wan-2.6"
 pin = "pinned"
 operation = "image-to-video"
-
-["wan-2.6-text-to-video"]
-model = "alibaba/wan-2.6"
-pin = "pinned"
 
 ["wan-3-0-image-to-video"]
 model = "alibaba/wan-3.0"

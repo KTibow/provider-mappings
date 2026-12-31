@@ -6495,9 +6495,9 @@
  },
  "xiaomi/mimo-v2.6-flash-uncensored": {
   "cheapest": {
-   "cache_read": 0.275,
+   "cache_read": 0.1995,
    "host": "nano-gpt.com",
-   "id": "xiaomi/mimo-v2.6-flash-abliterated",
+   "id": "xiaomi/mimo-v2.6-flash-uncensored",
    "input": 0.5,
    "output": 1.5
   }

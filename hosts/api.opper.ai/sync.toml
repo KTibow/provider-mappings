@@ -321,6 +321,10 @@ pin = "pinned"
 model = "anthropic/claude-opus-5.5"
 pin = "pinned"
 
+["aws/claude-opus-5-6-global"]
+model = "anthropic/claude-opus-5.6"
+pin = "pinned"
+
 ["aws/claude-sonnet-4-5-eu"]
 model = "anthropic/claude-sonnet-4.5"
 pin = "pinned"
@@ -1144,10 +1148,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["codestral-2508"]
-model = "mistralai/codestral-2508"
-pin = "pinned"
-
 ["codestral-embed-2505"]
 model = "mistralai/codestral-embed-2505"
 pin = "pinned"
@@ -1424,11 +1424,6 @@ quant = "bf16"
 ["deepinfra/meta-models/Muse-Glimmer-30B"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"
-
-["deepinfra/microsoft/phi-4"]
-model = "microsoft/phi-4"
-pin = "pinned"
-quant = "bf16"
 
 ["deepinfra/mistralai/Mistral-Nemo-Instruct-2407"]
 model = "mistralai/mistral-nemo"
@@ -3437,10 +3432,6 @@ pin = "pinned"
 model = "mistralai/mistral-small-3.2-24b-instruct"
 pin = "pinned"
 
-["mistral/codestral-2508"]
-model = "mistralai/codestral-2508"
-pin = "pinned"
-
 ["mistral/codestral-embed-2505"]
 model = "mistralai/codestral-embed-2505"
 pin = "pinned"
@@ -3528,10 +3519,6 @@ pin = "pinned"
 
 ["mistral:eu/voxtral-mini-tts-3-1"]
 model = "mistralai/voxtral-mini-tts-3-1"
-pin = "pinned"
-
-["mistral:global/codestral-2508"]
-model = "mistralai/codestral-2508"
 pin = "pinned"
 
 ["mistral:global/codestral-embed-2505"]
@@ -4486,10 +4473,6 @@ pin = "pinned"
 
 ["perplexity/sonar-reasoning-pro"]
 model = "perplexity/sonar-reasoning-pro"
-pin = "pinned"
-
-["phi-4"]
-model = "microsoft/phi-4"
 pin = "pinned"
 
 ["pixtral-large-2502"]

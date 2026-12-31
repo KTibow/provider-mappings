@@ -579,10 +579,6 @@ pin = "pinned"
 model = "fish-audio/drama-3"
 pin = "pinned"
 
-["fish-audio/s1"]
-model = "fish-audio/s1"
-pin = "pinned"
-
 ["fish-audio/s2-pro"]
 model = "fish-audio/s2-pro"
 pin = "pinned"
@@ -593,10 +589,6 @@ pin = "pinned"
 
 ["fish-audio/s3-pro"]
 model = "fish-audio/s3-pro"
-pin = "pinned"
-
-["fish-audio/transcribe-1"]
-model = "fish-audio/transcribe-1"
 pin = "pinned"
 
 ["fish-audio/transcribe-1-pro"]

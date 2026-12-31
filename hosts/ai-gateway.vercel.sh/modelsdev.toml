@@ -393,20 +393,12 @@ pin = "pinned"
 model = "fish-audio/drama-3"
 pin = "pinned"
 
-["fish-audio/s1"]
-model = "fish-audio/s1"
-pin = "pinned"
-
 ["fish-audio/s2-pro"]
 model = "fish-audio/s2-pro"
 pin = "pinned"
 
 ["fish-audio/s2.1-pro"]
 model = "fish-audio/s2.1-pro"
-pin = "pinned"
-
-["fish-audio/transcribe-1"]
-model = "fish-audio/transcribe-1"
 pin = "pinned"
 
 ["google/gemini-2.5-flash"]

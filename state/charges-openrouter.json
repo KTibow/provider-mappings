@@ -44,7 +44,6 @@
   "elevenlabs/eleven-v4": [{"unit":"input_character","usd":80}],
   "elevenlabs/eleven-v4-turbo": [{"unit":"input_character","usd":40}],
   "fish-audio/drama-3": [{"unit":"input_character","usd":10}],
-  "fish-audio/s1": [{"unit":"input_character","usd":15}],
   "fish-audio/s2-pro": [{"unit":"input_character","usd":15}],
   "fish-audio/s2.1-pro": [{"unit":"input_character","usd":15}],
   "fish-audio/s3-pro": [{"unit":"input_character","usd":15}],

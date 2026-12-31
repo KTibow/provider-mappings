@@ -411,10 +411,6 @@ pin = "pinned"
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
 
-["gemini-3-pro-image-preview"]
-model = "google/gemini-3-pro-image-preview"
-pin = "pinned"
-
 ["gemini-3.1-flash-lite"]
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
@@ -474,10 +470,6 @@ pin = "pinned"
 ["gemini-flash-latest"]
 model = "~google/gemini-flash-latest"
 pin = "floating"
-
-["gemini-nano-banana-3"]
-model = "google/gemini-nano-banana-3"
-pin = "pinned"
 
 ["gemini-pro-latest"]
 model = "~google/gemini-pro-latest"

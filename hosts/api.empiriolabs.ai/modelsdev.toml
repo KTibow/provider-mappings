@@ -98,10 +98,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
-["kimi-k2-7-code-highspeed"]
-model = "moonshotai/kimi-k2.7-code-highspeed"
-pin = "pinned"
-
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"

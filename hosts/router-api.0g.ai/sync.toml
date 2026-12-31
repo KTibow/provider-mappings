@@ -271,10 +271,6 @@ pin = "pinned"
 model = "alibaba/happywan"
 pin = "pinned"
 
-["hy3"]
-model = "tencent/hy3"
-pin = "pinned"
-
 ["hy4-flash"]
 model = "tencent/hy4-flash"
 pin = "pinned"

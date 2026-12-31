@@ -43,14 +43,6 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["TEE/glm-5.2"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["TEE/glm-5.2:thinking"]
-model = "z-ai/glm-5.2"
-pin = "pinned"
-
 ["TEE/glm-5.3"]
 model = "z-ai/glm-5.3"
 pin = "pinned"
@@ -61,6 +53,10 @@ pin = "pinned"
 
 ["TEE/glm-5.3-uncensored"]
 model = "z-ai/glm-5.3-uncensored"
+pin = "pinned"
+
+["TEE/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["TEE/gpt-oss-120b"]
@@ -79,12 +75,32 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
+["TEE/muse-glimmer-1.5"]
+model = "meta/muse-glimmer-1.5"
+pin = "pinned"
+
+["TEE/qwen3-coder-next"]
+model = "qwen/qwen3-coder-next"
+pin = "pinned"
+
+["TEE/qwen3-vl-30b-a3b-instruct"]
+model = "qwen/qwen3-vl-30b-a3b-instruct"
+pin = "pinned"
+
+["TEE/qwen3.6-27b"]
+model = "qwen/qwen3.6-27b"
+pin = "pinned"
+
 ["TEE/qwen3.6-35b-a3b"]
 model = "qwen/qwen3.6-35b-a3b"
 pin = "pinned"
 
 ["TEE/qwen3.8-27b"]
 model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
+["TEE/qwen3.8-27b-uncensored-fp8"]
+model = "qwen/qwen3.8-27b-uncensored"
 pin = "pinned"
 
 ["abliteration-ai/abliterated-model"]

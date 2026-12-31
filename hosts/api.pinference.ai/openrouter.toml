@@ -43,16 +43,6 @@ model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 quant = "fp4"
 
-["moondream/moondream3-preview"]
-model = "moondream/moondream3-preview"
-pin = "pinned"
-quant = "fp8"
-
-["moondream/moondream3.1-9b-a2b"]
-model = "moondream/moondream3.1-9b-a2b"
-pin = "pinned"
-quant = "fp8"
-
 ["moondream/parakeet-ultra"]
 model = "moondream/parakeet-ultra"
 pin = "pinned"

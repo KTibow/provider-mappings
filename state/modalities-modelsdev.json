@@ -820,7 +820,6 @@
   "api-gateway.merge.dev": "image,text>text",
   "api.commandcode.ai": "image,text,video>text",
   "api.edenai.run": "image,text,video>text",
-  "api.empiriolabs.ai": "image,text,video>text",
   "api.gmi-serving.com": "text>text",
   "api.kimi.ai": "image,text,video>text",
   "api.kimi.com": "image,text,video>text",

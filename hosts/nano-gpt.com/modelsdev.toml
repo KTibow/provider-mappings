@@ -66,6 +66,10 @@ pin = "pinned"
 model = "z-ai/glm-5.3-uncensored"
 pin = "pinned"
 
+["TEE/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
 ["TEE/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
 pin = "pinned"
@@ -932,6 +936,14 @@ pin = "pinned"
 
 ["moonshotai/kimi-k3.2-flash"]
 model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
+["mrfakename/deepseek-v4.1-flash-1214-abliterated"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
+pin = "pinned"
+
+["mrfakename/deepseek-v4.1-flash-1214-abliterated:thinking"]
+model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
 ["nvidia/Llama-3.1-Nemotron-70B-Instruct-HF"]
