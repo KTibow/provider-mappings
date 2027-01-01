@@ -2162,9 +2162,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20260910",
   "price": {
-   "cache_read": 0.024,
-   "input": 0.05,
-   "output": 0.24
+   "cache_read": 0.002,
+   "input": 0.13,
+   "output": 0.59
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -2200,9 +2200,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.003,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0006,
+   "input": 0.03,
+   "output": 0.12
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3006,10 +3006,10 @@
   ],
   "permaslug": "google/gemini-3.6-flash-20260721",
   "price": {
-   "cache_read": 0.075,
-   "cache_write": 0.04166666667,
-   "input": 0.75,
-   "output": 3.75
+   "cache_read": 0.15,
+   "cache_write": 0.08333333333,
+   "input": 1.5,
+   "output": 7.5
   }
  },
  "google/gemini-3.7-flash": {
@@ -3028,10 +3028,10 @@
   ],
   "permaslug": "google/gemini-3.7-flash-20260813",
   "price": {
-   "cache_read": 0.075,
-   "cache_write": 0.04166666667,
-   "input": 0.75,
-   "output": 3.75
+   "cache_read": 0.15,
+   "cache_write": 0.08333333333,
+   "input": 1.5,
+   "output": 7.5
   }
  },
  "google/gemini-3.8-flash": {
@@ -3050,10 +3050,10 @@
   ],
   "permaslug": "google/gemini-3.8-flash-20260902",
   "price": {
-   "cache_read": 0.0825,
-   "cache_write": 0.04166666667,
-   "input": 0.825,
-   "output": 4.125
+   "cache_read": 0.165,
+   "cache_write": 0.08333333333,
+   "input": 1.65,
+   "output": 8.25
   }
  },
  "google/gemini-3.8-flash-lite-tts": {
@@ -3068,8 +3068,8 @@
   ],
   "permaslug": "google/gemini-3.8-flash-lite-tts-20260922",
   "price": {
-   "input": 0.5,
-   "output": 6
+   "input": 1,
+   "output": 12
   }
  },
  "google/gemini-3.8-flash-tts": {
@@ -3084,8 +3084,8 @@
   ],
   "permaslug": "google/gemini-3.8-flash-tts-20260922",
   "price": {
-   "input": 0.5,
-   "output": 9
+   "input": 1,
+   "output": 18
   }
  },
  "google/gemini-4-argon": {
@@ -3471,9 +3471,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.039,
-   "input": 0.079,
-   "output": 0.132
+   "cache_read": 0.029,
+   "input": 0.059,
+   "output": 0.098
   }
  },
  "google/lyria-3-clip-preview": {
@@ -4155,7 +4155,11 @@
   "output": [
    "decisions"
   ],
-  "permaslug": "langchain/raven-1-20261208"
+  "permaslug": "langchain/raven-1-20261208",
+  "price": {
+   "input": 0.001875,
+   "output": 0
+  }
  },
  "levanto/sage2": {
   "context": 32768,
@@ -5186,9 +5190,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.0075,
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.015,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "minimax/minimax-m4": {
@@ -8133,16 +8137,15 @@
   "input": [
    "text"
   ],
-  "max_output": 65536,
+  "max_output": 117964,
   "name": "OpenAI: gpt-oss-safeguard-20b",
   "output": [
    "text"
   ],
   "permaslug": "openai/gpt-oss-safeguard-20b",
   "price": {
-   "cache_read": 0.09,
-   "input": 0.17,
-   "output": 0.36
+   "input": 0.07,
+   "output": 0.2
   }
  },
  "openai/gpt-transcribe": {
@@ -9297,15 +9300,15 @@
    "text",
    "video"
   ],
-  "max_output": 81920,
+  "max_output": 65536,
   "name": "Qwen: Qwen3.5-27B",
   "output": [
    "text"
   ],
   "permaslug": "qwen/qwen3.5-27b-20260224",
   "price": {
-   "input": 0.26,
-   "output": 2.6
+   "input": 0.195,
+   "output": 1.56
   }
  },
  "qwen/qwen3.5-35b-a3b": {

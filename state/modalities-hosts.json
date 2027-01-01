@@ -194,7 +194,8 @@
   "fal.run": "audio,text>audio"
  },
  "google/gemini-3.1-pro": {
-  "api.lowrouter.ai": "image,text>text"
+  "api.lowrouter.ai": "image,text>text",
+  "api.martllm.com": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",
@@ -719,7 +720,6 @@
   "api.entrim.ai": "file,text>text",
   "api.impossibl.com": "text>text",
   "api.martllm.com": "text>text",
-  "api.trustedrouter.com": "text>text",
   "api.uncensored.com": "text>text",
   "go.fastrouter.ai": "text>text",
   "inference.phala.com": "text>text"
@@ -912,7 +912,7 @@
   "aigrow.gg": "image,text>text",
   "api.abliteratedllm.dev": "image,text>text",
   "api.aile.sh": "file,image,text>text",
-  "api.empiriolabs.ai": "image,text,video>text",
+  "api.empiriolabs.ai": "file,image,text,video>text",
   "api.impossibl.com": "image,text>text",
   "api.jiekou.ai": "image,text,video>text",
   "api.llmgateway.io": "image,text>text",

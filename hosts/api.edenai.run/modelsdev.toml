@@ -98,14 +98,6 @@ pin = "pinned"
 model = "cohere/command-r7b-12-2024"
 pin = "pinned"
 
-["deep-research-max-preview-04-2026"]
-model = "google/deep-research-max-preview-04-2026"
-pin = "pinned"
-
-["deep-research-preview-04-2026"]
-model = "google/deep-research-preview-04-2026"
-pin = "pinned"
-
 ["deepseek-chat"]
 model = "deepseek/deepseek-chat"
 pin = "pinned"
@@ -304,10 +296,6 @@ pin = "pinned"
 
 ["glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["glm-5.3-flashx"]
-model = "z-ai/glm-5.3-flashx"
 pin = "pinned"
 
 ["glm-5.3-flashx-legal"]
@@ -562,20 +550,12 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
-["kimi-k2.7-code-highspeed"]
-model = "moonshotai/kimi-k2.7-code-highspeed"
-pin = "pinned"
-
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["kimi-k3.1-pro-highspeed"]
-model = "moonshotai/kimi-k3.1-pro-highspeed"
 pin = "pinned"
 
 ["kimi-k3.2-flash"]
@@ -636,10 +616,6 @@ pin = "pinned"
 
 ["minimax-m4"]
 model = "minimax/minimax-m4"
-pin = "pinned"
-
-["minimax-m4-highspeed"]
-model = "minimax/MiniMax-M4-Highspeed"
 pin = "pinned"
 
 ["ministral-14b"]
@@ -756,10 +732,6 @@ pin = "pinned"
 
 ["palmyra-vision-7b"]
 model = "writer/palmyra-vision-7b"
-pin = "pinned"
-
-["phi-4"]
-model = "microsoft/phi-4"
 pin = "pinned"
 
 ["phonellm-mini-alpha-2"]

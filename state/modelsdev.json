@@ -113,7 +113,6 @@
       "klingai/kling-v3.0-motion-control",
       "klingai/kling-v3.0-t2v",
       "microsoft/mai-transcribe-2-streaming",
-      "mistral/codestral",
       "mistral/ministral-3b",
       "mistral/ministral-8b",
       "openai/gpt-4.1-fast",
@@ -823,8 +822,14 @@
       "zai-org/GLM-5.3-Fast"
     ],
     "inference.coralbricks.ai": [
+      "deepseek-v4.1-flash-abliterated-fast",
       "deepseek-v4.1-flash-abliterated-value",
-      "deepseek-v4.1-flash-fast"
+      "deepseek-v4.1-flash-fast",
+      "glm-5.4-abliterated-value",
+      "qwen4-35b-a3b-abliterated",
+      "qwen4-35b-a3b-abliterated-fast",
+      "qwen4-35b-a3b-abliterated-value",
+      "qwen4-35b-a3b-fast"
     ],
     "inference.do-ai.run": [
       "all-mini-lm-l6-v2",

@@ -267,10 +267,6 @@ pin = "pinned"
 model = "google/gemini-3.5-flash"
 pin = "pinned"
 
-["gemini-3.7-flash"]
-model = "google/gemini-3.7-flash"
-pin = "pinned"
-
 ["gemma-2-27b-it"]
 model = "google/gemma-2-27b-it"
 pin = "pinned"

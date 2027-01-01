@@ -1279,24 +1279,12 @@ pin = "pinned"
 model = "microsoft/mai-image-2.7-flash"
 pin = "pinned"
 
-["openrouter/microsoft/mai-voice-2"]
-model = "microsoft/mai-voice-2"
-pin = "pinned"
-
-["openrouter/microsoft/mai-voice-2-flash"]
-model = "microsoft/mai-voice-2-flash"
-pin = "pinned"
-
 ["openrouter/microsoft/mai-voice-2.1"]
 model = "microsoft/mai-voice-2.1"
 pin = "pinned"
 
 ["openrouter/microsoft/mai-voice-2.1-flash"]
 model = "microsoft/mai-voice-2.1-flash"
-pin = "pinned"
-
-["openrouter/microsoft/phi-4"]
-model = "microsoft/phi-4"
 pin = "pinned"
 
 ["openrouter/minimax/hailuo-2.3"]
@@ -1345,10 +1333,6 @@ pin = "pinned"
 
 ["openrouter/minimax/speech-2.8-turbo"]
 model = "minimax/speech-2.8-turbo"
-pin = "pinned"
-
-["openrouter/mistralai/codestral-2508"]
-model = "mistralai/codestral-2508"
 pin = "pinned"
 
 ["openrouter/mistralai/codestral-embed-2505"]
@@ -2598,6 +2582,10 @@ model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["openrouter/z-ai/glm-5.4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["openrouter/z-ai/glm-5.4:tee"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
 

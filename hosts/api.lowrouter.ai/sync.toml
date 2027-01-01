@@ -543,6 +543,10 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["auto/moonshotai/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["auto/nvidia/llama-nemotron-embed-vl-1b-v2"]
 model = "nvidia/llama-nemotron-embed-vl-1b-v2"
 pin = "pinned"
@@ -1753,6 +1757,10 @@ pin = "pinned"
 
 ["nebius/moonshotai/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
+pin = "pinned"
+
+["nebius/moonshotai/kimi-k3.2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
 ["nebius/nvidia/nemotron-3.5-lightning-30b-a3b"]

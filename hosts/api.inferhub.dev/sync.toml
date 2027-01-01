@@ -15,16 +15,8 @@ pin = "pinned"
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
-["ag/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
 ["ag/gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
-pin = "pinned"
-
-["ag/gemini-4-neon"]
-model = "google/gemini-4-neon"
 pin = "pinned"
 
 ["ag/gemini-helium"]
@@ -299,10 +291,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
-["az/DeepSeek-V4-Flash-0731"]
-model = "deepseek/deepseek-v4-flash-0731"
-pin = "pinned"
-
 ["az/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -407,14 +395,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["cb/gemini-4-argon"]
-model = "google/gemini-4-argon"
-pin = "pinned"
-
-["cb/gemini-4-carbon"]
-model = "google/gemini-4-carbon"
-pin = "pinned"
-
 ["cb/glm-5.2"]
 model = "z-ai/glm-5.2"
 pin = "pinned"
@@ -457,10 +437,6 @@ pin = "pinned"
 
 ["cb/kimi-k3"]
 model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["cb/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["cb/kimi-k3.2-flash"]
@@ -720,8 +696,8 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
-["cmc/Qwen/Qwen3.8-Flash"]
-model = "qwen/qwen3.8-flash"
+["cmc/deepseek/deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
 
 ["cmc/deepseek/deepseek-v4.1-flash"]
@@ -732,24 +708,28 @@ pin = "pinned"
 model = "inclusionai/ling-3.1-flash"
 pin = "pinned"
 
+["cmc/meituan/LongCat-2.0"]
+model = "meituan/longcat-2.0"
+pin = "pinned"
+
+["cmc/moonshotai/Kimi-K2.7-Code"]
+model = "moonshotai/kimi-k2.7-code"
+pin = "pinned"
+
 ["cmc/moonshotai/Kimi-K3.1-Pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
-["cmc/xai/grok-4.7"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-
-["cmc/xiaomi/mimo-v2.6-flash"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
-["cmc/xiaomi/mimo-v2.6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
-pin = "pinned"
-
 ["cmc/z-ai/glm-5.3-flash"]
 model = "z-ai/glm-5.3-flash"
+pin = "pinned"
+
+["cmc/zai-org/GLM-5.2"]
+model = "z-ai/glm-5.2"
+pin = "pinned"
+
+["cmc/zai-org/GLM-5.3"]
+model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["cx/gpt-5.6-luna"]

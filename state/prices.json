@@ -406,11 +406,11 @@
  },
  "amazon/ergo-1.0": {
   "cheapest": {
-   "cache_read": 0.02,
-   "host": "api.engy.ai",
-   "id": "ergo-1.0",
-   "input": 0.65,
-   "output": 1.95
+   "cache_read": 0.03,
+   "host": "api.doubleword.ai",
+   "id": "Amazon-FMR/Ergo",
+   "input": 0.6,
+   "output": 2.1
   }
  },
  "amazon/ergo-1.0-uncensored": {
@@ -1397,11 +1397,10 @@
  },
  "deepseek/deepseek-v4-pro": {
   "cheapest": {
-   "cache_read": 0.01,
-   "host": "api.trustedrouter.com",
-   "id": "deepseek/deepseek-v4-pro",
-   "input": 0.15825,
-   "output": 0.633
+   "host": "api.routing.run",
+   "id": "deepseek-v4-pro",
+   "input": 0.348,
+   "output": 0.696
   }
  },
  "deepseek/deepseek-v4-pro-0813": {
@@ -1450,11 +1449,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1214": {
   "cheapest": {
-   "cache_read": 0.0005,
+   "cache_read": 0.0006,
    "host": "api.baiduqianfan.ai",
    "id": "deepseek-v4.1-flash-1214",
-   "input": 0.0225,
-   "output": 0.09
+   "input": 0.03,
+   "output": 0.12
   },
   "official": {
    "cache_read": 0.003,
@@ -2087,11 +2086,11 @@
  },
  "google/gemini-robotics-er-2-preview": {
   "cheapest": {
-   "cache_read": 0.1,
+   "cache_read": 0.2,
    "host": "api.edenai.run",
    "id": "gemini-robotics-er-2-preview",
-   "input": 1,
-   "output": 5
+   "input": 2,
+   "output": 10
   }
  },
  "google/gemma-2-27b-it": {
@@ -2156,11 +2155,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.029,
+   "cache_read": 0.039,
    "host": "openrouter.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.059,
-   "output": 0.098
+   "input": 0.079,
+   "output": 0.132
   }
  },
  "google/gemma-4-31b-it-uncensored": {
@@ -4510,7 +4509,6 @@
  },
  "openai/gpt-oss-safeguard-20b": {
   "cheapest": {
-   "cache_read": 0.09,
    "host": "ai-gateway.kilo.ai",
    "id": "openai/gpt-oss-safeguard-20b",
    "input": 0.07,
@@ -4890,10 +4888,10 @@
  },
  "pipecat-ai/phonellm-mini-alpha-2": {
   "cheapest": {
-   "host": "api.edenai.run",
-   "id": "phonellm-mini-alpha-2",
-   "input": 0.0011,
-   "output": 0.0011
+   "host": "api.cloudflare.com",
+   "id": "@cf/daily-co/phonellm-mini-alpha-2",
+   "input": 0.06,
+   "output": 0.24
   }
  },
  "poolside/laguna-xs-2.1": {
@@ -6663,9 +6661,9 @@
  },
  "z-ai/glm-4.7-flash": {
   "cheapest": {
-   "host": "api.cloudflare.com",
-   "id": "@cf/zai-org/glm-4.7-flash",
-   "input": 0.0605,
+   "host": "api.edenai.run",
+   "id": "glm-4.7-flash",
+   "input": 0.06,
    "output": 0.4
   }
  },
@@ -6841,11 +6839,12 @@
  },
  "z-ai/glm-5.4": {
   "cheapest": {
-   "cache_read": 0.0417,
-   "host": "kenari.id",
-   "id": "glm-5-4",
-   "input": 0.2778,
-   "output": 3.33
+   "cache_read": 0.052,
+   "cache_write": 0.28,
+   "host": "inference.coralbricks.ai",
+   "id": "glm-5.4-value",
+   "input": 0.28,
+   "output": 0.88
   },
   "official": {
    "cache_read": 0.26,

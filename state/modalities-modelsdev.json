@@ -471,11 +471,9 @@
   "api.vachana.ai": "text>text"
  },
  "google/deep-research-max-preview-04-2026": {
-  "api.edenai.run": "image,text>text",
   "generativelanguage.googleapis.com": "audio,file,image,text,video>image,text"
  },
  "google/deep-research-preview-04-2026": {
-  "api.edenai.run": "image,text>text",
   "generativelanguage.googleapis.com": "audio,file,image,text,video>image,text"
  },
  "google/gemini-2.0-flash": {
@@ -708,7 +706,6 @@
  },
  "minimax/MiniMax-M4-Highspeed": {
   "api.concentrate.ai": "file,image,text>text",
-  "api.edenai.run": "text>text",
   "api.empiriolabs.ai": "image,text>text",
   "api.minimax.cn": "image,text,video>text",
   "api.minimax.io": "image,text,video>text",
@@ -824,7 +821,6 @@
   "aihubmix.com": "image,text,video>text",
   "api-gateway.merge.dev": "image,text>text",
   "api.commandcode.ai": "image,text,video>text",
-  "api.edenai.run": "text>text",
   "api.gmi-serving.com": "text>text",
   "api.kimi.ai": "image,text,video>text",
   "api.kimi.com": "image,text,video>text",
@@ -860,7 +856,6 @@
   "ai-gateway.vercel.sh": "image,text>text",
   "api.302.ai": "image,text,video>text",
   "api.concentrate.ai": "image,text>text",
-  "api.edenai.run": "image,text,video>text",
   "api.kimi.ai": "image,text,video>text",
   "api.kimi.com": "image,text,video>text",
   "api.llmgateway.io": "image,text>text",
@@ -1523,7 +1518,7 @@
   "api.crossmodel.ai": "image,text,video>text",
   "api.deepinfra.com": "file,image,text,video>text",
   "api.edenai.run": "image,text,video>text",
-  "api.empiriolabs.ai": "image,text,video>text",
+  "api.empiriolabs.ai": "file,image,text,video>text",
   "api.fireworks.ai": "image,text>text",
   "api.gmi-serving.com": "file,image,text,video>text",
   "api.iteracompute.com": "image,text>text",

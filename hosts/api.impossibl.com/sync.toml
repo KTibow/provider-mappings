@@ -403,6 +403,10 @@ pin = "pinned"
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
 
+["nvidia/nemotron-3.5-super-vl"]
+model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+
 ["openai/gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"

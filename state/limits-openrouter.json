@@ -964,6 +964,9 @@
   "recraftv4_styles_vector": {"context":65536},
   "recraftv4_vector": {"context":65536}
  },
+ "gateway.smith.langchain.com": {
+  "raven-1": {"context":5000000}
+ },
  "generativelanguage.googleapis.com": {
   "gemini-2.5-flash-lite": {"context":1048576,"max_output":65535},
   "gemini-3-flash-preview": {"context":1048576,"max_output":65536},
@@ -1109,14 +1112,11 @@
   "GLM-5.2": {"context":1048576,"max_output":1048576},
   "GLM-5.3": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash": {"context":1048576,"max_output":943718},
-  "GLM-5.4": {"context":450000,"max_output":262144},
+  "GLM-5.4": {"context":1048576,"max_output":262144},
   "Kimi-K3": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro": {"context":1048576,"max_output":943718},
   "Qwen3.8-27B": {"context":262144,"max_output":262144},
   "Qwen4-35B-A3B": {"context":262144,"max_output":131072}
- },
- "serve.ornn.com": {
-  "zai-org/GLM-5.3-Flash": {"context":1048576}
  },
  "tokenhub-intl.tencentcloudmaas.com": {
   "hy-image-v3.5-preview": {"context":100000},
@@ -1290,7 +1290,7 @@
   "GLM-5.2-US": {"context":1048576,"max_output":1048576},
   "GLM-5.3-Flash-US": {"context":1048576,"max_output":943718},
   "GLM-5.3-US": {"context":1048576,"max_output":1048576},
-  "GLM-5.4-US": {"context":450000,"max_output":262144},
+  "GLM-5.4-US": {"context":1048576,"max_output":262144},
   "Kimi-K3-US": {"context":1048576,"max_output":1048576},
   "Kimi-K3.1-Pro-US": {"context":1048576,"max_output":943718}
  },

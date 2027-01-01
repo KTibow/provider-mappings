@@ -938,10 +938,9 @@ pin = "pinned"
 model = "kt/midm-k-3.0-pro"
 pin = "pinned"
 
-["langchain/raven-1:free"]
+["langchain/raven-1"]
 model = "langchain/raven-1"
 pin = "pinned"
-free = true
 
 ["levanto/sage2"]
 model = "levanto/sage2"

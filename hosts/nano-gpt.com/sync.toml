@@ -91,10 +91,6 @@ pin = "pinned"
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
 
-["TEE/qwen3-vl-30b-a3b-instruct"]
-model = "qwen/qwen3-vl-30b-a3b-instruct"
-pin = "pinned"
-
 ["TEE/qwen3.6-27b"]
 model = "qwen/qwen3.6-27b"
 pin = "pinned"
