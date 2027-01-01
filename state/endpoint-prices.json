@@ -55,9 +55,9 @@
  "amazon/ergo-1.0": [
   {
    "cache_read": 0.03,
-   "host": "api.doubleword.ai",
-   "id": "Amazon-FMR/Ergo",
-   "input": 0.6,
+   "host": "api.inference.net",
+   "id": "ergo-1.0",
+   "input": 0.9,
    "output": 2.1
   }
  ],
@@ -1346,11 +1346,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.021,
+   "cache_read": 0.029,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.041,
-   "output": 0.069
+   "input": 0.059,
+   "output": 0.098
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -4065,7 +4065,7 @@
    "host": "chat.ionstream.ai",
    "id": "zai-org/glm-5.3-flash",
    "input": 0.05,
-   "output": 0.1
+   "output": 0.12
   }
  ],
  "z-ai/glm-5.3-flashx": [

@@ -6,6 +6,26 @@
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
 
+["anthropic/claude-opus-4.6"]
+model = "anthropic/claude-opus-4.6"
+pin = "pinned"
+
+["anthropic/claude-opus-4.7"]
+model = "anthropic/claude-opus-4.7"
+pin = "pinned"
+
+["anthropic/claude-sonnet-4.6"]
+model = "anthropic/claude-sonnet-4.6"
+pin = "pinned"
+
 ["openai/gpt-4o-mini"]
 model = "openai/gpt-4o-mini"
+pin = "pinned"
+
+["openai/gpt-5.4"]
+model = "openai/gpt-5.4"
+pin = "pinned"
+
+["openai/gpt-5.5"]
+model = "openai/gpt-5.5"
 pin = "pinned"

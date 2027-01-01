@@ -661,10 +661,10 @@
   "ai-gateway.vercel.sh": "image,text>image"
  },
  "microsoft/mai-code-2": {
-  "api.githubcopilot.com": "image,text>text"
+  "api.githubcopilot.com": "file,image,text>text"
  },
  "microsoft/mai-code-2-flash": {
-  "api.githubcopilot.com": "image,text>text"
+  "api.githubcopilot.com": "file,image,text>text"
  },
  "microsoft/phi-4-mini": {
   "{resource}.cognitiveservices.azure.com": "text>text",
@@ -828,7 +828,6 @@
   "api.moonshot.cn": "image,text,video>text",
   "api.ofox.ai": "image,text,video>text",
   "api.trustedrouter.com": "text>text",
-  "nano-gpt.com": "image,text>text",
   "tokenhub.tencentmaas.com": "image,text,video>text",
   "zenmux.ai": "image,text,video>text"
  },

@@ -6,10 +6,6 @@
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
 
-["DeepSeek-V4-Flash-Vision-Exp"]
-model = "deepseek/deepseek-v4-flash-vision-exp"
-pin = "pinned"
-
 ["DeepSeek-V4.1-Flash"]
 model = "deepseek/deepseek-v4.1-flash-1017"
 pin = "pinned"
@@ -22,8 +18,8 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
-["Hy4-flash"]
-model = "tencent/hy4-flash"
+["Hy4.1-flash"]
+model = "tencent/hy4.1-flash"
 pin = "pinned"
 
 ["MiMo-V2.6-Flash"]

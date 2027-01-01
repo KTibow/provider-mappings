@@ -31,8 +31,44 @@ pin = "pinned"
 model = "aion-labs/aion-3.5-mini"
 pin = "pinned"
 
+["aion-labs/aion-rp-llama-3.1-8b"]
+model = "aion-labs/aion-rp-llama-3.1-8b"
+pin = "pinned"
+
 ["amazon/ergo-1.0"]
 model = "amazon/ergo-1.0"
+pin = "pinned"
+
+["amazon/nova-2-lite"]
+model = "amazon/nova-2-lite-v1"
+pin = "pinned"
+
+["amazon/nova-lite-v1"]
+model = "amazon/nova-lite-v1"
+pin = "pinned"
+
+["amazon/nova-micro"]
+model = "amazon/nova-micro-v1"
+pin = "pinned"
+
+["amazon/nova-pro"]
+model = "amazon/nova-pro-v1"
+pin = "pinned"
+
+["baidu/ernie-5.5-flash-preview"]
+model = "baidu/ernie-5.5-flash-preview"
+pin = "pinned"
+
+["baidu/ernie-light-dt-1.0-intl"]
+model = "baidu/ernie-light-dt-1.0-intl"
+pin = "pinned"
+
+["bytedance-seed/seed-2.0-lite"]
+model = "bytedance-seed/seed-2.0-lite"
+pin = "pinned"
+
+["bytedance-seed/seed-2.0-mini"]
+model = "bytedance-seed/seed-2.0-mini"
 pin = "pinned"
 
 ["bytedance/seed-2-1-turbo"]
@@ -41,6 +77,10 @@ pin = "pinned"
 
 ["bytedance/ui-tars-1.5-7b"]
 model = "bytedance/ui-tars-1.5-7b"
+pin = "pinned"
+
+["cognitivecomputations/dolphin-mistral-24b-venice-edition"]
+model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"
 
 ["cohere/command-a"]
@@ -143,6 +183,10 @@ pin = "pinned"
 model = "venice/e2ee-gemma-4-26b-a4b-uncensored"
 pin = "pinned"
 
+["google/gemini-2.5-flash-lite"]
+model = "google/gemini-2.5-flash-lite"
+pin = "pinned"
+
 ["google/gemini-3-6-flash"]
 model = "google/gemini-3.6-flash"
 pin = "pinned"
@@ -151,20 +195,32 @@ pin = "pinned"
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
 
+["google/gemini-3-pro-image-preview"]
+model = "google/gemini-3-pro-image-preview"
+pin = "pinned"
+
+["google/gemini-3.1-flash-image-preview"]
+model = "google/gemini-3.1-flash-image-preview"
+pin = "pinned"
+
 ["google/gemini-3.1-flash-lite"]
 model = "google/gemini-3.1-flash-lite"
+pin = "pinned"
+
+["google/gemini-3.1-flash-lite-image"]
+model = "google/gemini-3.1-flash-lite-image"
 pin = "pinned"
 
 ["google/gemini-3.1-flash-lite-preview"]
 model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
 
-["google/gemini-3.1-pro"]
-model = "google/gemini-3.1-pro"
-pin = "pinned"
-
 ["google/gemini-3.1-pro-preview"]
 model = "google/gemini-3.1-pro-preview"
+pin = "pinned"
+
+["google/gemini-3.1-pro-preview-customtools"]
+model = "google/gemini-3.1-pro-preview-customtools"
 pin = "pinned"
 
 ["google/gemini-3.5-flash"]
@@ -201,6 +257,22 @@ pin = "pinned"
 
 ["google/gemini-helium"]
 model = "google/gemini-helium"
+pin = "pinned"
+
+["google/gemini-nano-banana-2.1"]
+model = "google/gemini-nano-banana-2.1"
+pin = "pinned"
+
+["google/gemini-omni-1.1-flash"]
+model = "google/gemini-omni-1.1-flash"
+pin = "pinned"
+
+["google/gemini-omni-1.2-flash"]
+model = "google/gemini-omni-1.2-flash"
+pin = "pinned"
+
+["google/gemma-2-27b-it"]
+model = "google/gemma-2-27b-it"
 pin = "pinned"
 
 ["google/gemma-3-12b-it"]
@@ -269,6 +341,10 @@ pin = "pinned"
 
 ["liquid/lfm-2.5-24b-a2b"]
 model = "liquid/lfm-2.5-24b-a2b"
+pin = "pinned"
+
+["liquid/lfm-3-1.7b"]
+model = "liquid/lfm-3-1.7b"
 pin = "pinned"
 
 ["meta-llama/llama-3.1-8b-instruct"]
@@ -773,6 +849,14 @@ pin = "pinned"
 model = "perceptron/perceptron-mk1.5"
 pin = "pinned"
 
+["prism-ml/ternary-bonsai-2-27b"]
+model = "prism-ml/ternary-bonsai-2-27b"
+pin = "pinned"
+
+["prism-ml/ternary-bonsai-2-9b"]
+model = "prism-ml/ternary-bonsai-2-9b"
+pin = "pinned"
+
 ["qwen/e2ee-qwen-2-5-7b-p"]
 model = "venice/e2ee-qwen2.5-7b"
 pin = "pinned"
@@ -801,6 +885,10 @@ pin = "pinned"
 model = "~qwen/qwen3.8-max-latest"
 pin = "floating"
 
+["qwen/qwen-plus"]
+model = "qwen/qwen-plus"
+pin = "pinned"
+
 ["qwen/qwen2.5-72b-instruct"]
 model = "qwen/qwen-2.5-72b-instruct"
 pin = "pinned"
@@ -817,6 +905,10 @@ pin = "pinned"
 model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
 
+["qwen/qwen3-30b-a3b-instruct-2507"]
+model = "qwen/qwen3-30b-a3b-instruct-2507"
+pin = "pinned"
+
 ["qwen/qwen3-32b"]
 model = "qwen/qwen3-32b"
 pin = "pinned"
@@ -831,6 +923,10 @@ pin = "pinned"
 
 ["qwen/qwen3-coder-30b-a3b-instruct"]
 model = "qwen/qwen3-coder-30b-a3b-instruct"
+pin = "pinned"
+
+["qwen/qwen3-coder-flash"]
+model = "qwen/qwen3-coder-flash"
 pin = "pinned"
 
 ["qwen/qwen3-coder-next"]
@@ -861,6 +957,10 @@ pin = "pinned"
 model = "qwen/qwen3-vl-8b-instruct"
 pin = "pinned"
 
+["qwen/qwen3.5-122b-a10b"]
+model = "qwen/qwen3.5-122b-a10b"
+pin = "pinned"
+
 ["qwen/qwen3.5-27b"]
 model = "qwen/qwen3.5-27b"
 pin = "pinned"
@@ -883,6 +983,14 @@ pin = "pinned"
 
 ["qwen/qwen3.5-plus"]
 model = "qwen/qwen3.5-plus-02-15"
+pin = "pinned"
+
+["qwen/qwen3.5-plus-02-15"]
+model = "qwen/qwen3.5-plus-02-15"
+pin = "pinned"
+
+["qwen/qwen3.5-plus-20260420"]
+model = "qwen/qwen3.5-plus-20260420"
 pin = "pinned"
 
 ["qwen/qwen3.6-27b"]
@@ -953,12 +1061,28 @@ pin = "pinned"
 model = "rekaai/reka-edge"
 pin = "pinned"
 
+["rekaai/reka-flash-3"]
+model = "rekaai/reka-flash-3"
+pin = "pinned"
+
+["relace/relace-apply-3"]
+model = "relace/relace-apply-3"
+pin = "pinned"
+
+["relace/relace-search"]
+model = "relace/relace-search"
+pin = "pinned"
+
 ["ricursiveai/ripple-65b-preview"]
 model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"
 
 ["sakana/fugu-max"]
 model = "sakana/fugu-max"
+pin = "pinned"
+
+["sakana/fugu-ultra"]
+model = "sakana/fugu-ultra"
 pin = "pinned"
 
 ["sakana/fugu-ultra-v2"]
@@ -983,6 +1107,18 @@ pin = "pinned"
 
 ["stepfun/step-5-preview"]
 model = "stepfun/step-5-preview"
+pin = "pinned"
+
+["tencent/hy-mt2-1.8b"]
+model = "tencent/hy-mt2-1.8b"
+pin = "pinned"
+
+["tencent/hy-mt2-30b-a3b"]
+model = "tencent/hy-mt2-30b-a3b"
+pin = "pinned"
+
+["tencent/hy-mt2-7b"]
+model = "tencent/hy-mt2-7b"
 pin = "pinned"
 
 ["tencent/hy4"]
@@ -1029,6 +1165,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
+["upstage/solar-mini-4-5"]
+model = "upstage/solar-mini-4-5"
+pin = "pinned"
+
 ["upstage/solar-pro4"]
 model = "upstage/solar-pro4"
 pin = "pinned"
@@ -1043,6 +1183,10 @@ pin = "pinned"
 
 ["writer/palmyra-vision-7b"]
 model = "writer/palmyra-vision-7b"
+pin = "pinned"
+
+["writer/palmyra-x5"]
+model = "writer/palmyra-x5"
 pin = "pinned"
 
 ["x-ai/grok-4.20"]
@@ -1103,6 +1247,10 @@ pin = "pinned"
 
 ["z-ai/glm-4.6"]
 model = "z-ai/glm-4.6"
+pin = "pinned"
+
+["z-ai/glm-4.6v"]
+model = "z-ai/glm-4.6v"
 pin = "pinned"
 
 ["z-ai/glm-4.7"]

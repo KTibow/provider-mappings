@@ -902,10 +902,6 @@ pin = "pinned"
 model = "moonshotai/kimi-k2.7-code"
 pin = "pinned"
 
-["moonshotai/kimi-k2.7-code-highspeed"]
-model = "moonshotai/kimi-k2.7-code-highspeed"
-pin = "pinned"
-
 ["moonshotai/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
@@ -932,10 +928,6 @@ pin = "pinned"
 
 ["nvidia/Llama-3.1-Nemotron-70B-Instruct-HF"]
 model = "nvidia/llama-3.1-nemotron-70b-instruct"
-pin = "pinned"
-
-["nvidia/nemotron-3-nano-30b-a3b"]
-model = "nvidia/nemotron-3-nano-30b-a3b"
 pin = "pinned"
 
 ["nvidia/nemotron-3-super-120b-a12b"]

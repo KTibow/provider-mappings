@@ -115,10 +115,6 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.6"
 pin = "pinned"
 
-["apodex/apodex-1.1-mini"]
-model = "apodex/apodex-1.1-mini"
-pin = "pinned"
-
 ["baseten/bison-1"]
 model = "baseten/bison-1"
 pin = "pinned"

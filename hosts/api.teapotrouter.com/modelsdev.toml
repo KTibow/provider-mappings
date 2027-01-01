@@ -2,6 +2,14 @@
 # snapshot pinned in upstream.lock. Lowest precedence. Do not edit: put fixes
 # and additions in manual.toml next to it.
 
+["claude-fable-5"]
+model = "anthropic/claude-fable-5"
+pin = "pinned"
+
+["claude-fable-5-2"]
+model = "anthropic/claude-fable-5.2"
+pin = "pinned"
+
 ["claude-haiku-4-5"]
 model = "anthropic/claude-haiku-4.5"
 pin = "pinned"
@@ -28,4 +36,20 @@ pin = "pinned"
 
 ["gpt-6.1-sol"]
 model = "openai/gpt-6.1-sol"
+pin = "pinned"
+
+["gpt-6.1-terra"]
+model = "openai/gpt-6.1-terra"
+pin = "pinned"
+
+["gpt-6.2-astra"]
+model = "openai/gpt-6.2-astra"
+pin = "pinned"
+
+["gpt-6.2-sol"]
+model = "openai/gpt-6.2-sol"
+pin = "pinned"
+
+["gpt-6.3-astra"]
+model = "openai/gpt-6.3-astra"
 pin = "pinned"

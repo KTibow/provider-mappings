@@ -194,8 +194,7 @@
   "fal.run": "audio,text>audio"
  },
  "google/gemini-3.1-pro": {
-  "api.lowrouter.ai": "image,text>text",
-  "api.martllm.com": "image,text>text"
+  "api.lowrouter.ai": "image,text>text"
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",

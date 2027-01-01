@@ -1280,10 +1280,6 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
-["local/gemma-4-26b-a4b-it"]
-model = "google/gemma-4-26b-a4b-it"
-pin = "pinned"
-
 ["local/glm-4.7-flash"]
 model = "z-ai/glm-4.7-flash"
 pin = "pinned"

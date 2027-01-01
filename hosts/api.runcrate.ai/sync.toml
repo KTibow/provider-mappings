@@ -221,10 +221,6 @@ quant = "fp8"
 model = "meta-llama/llama-guard-4-12b"
 pin = "pinned"
 
-["meta-llama/muse-spark-open"]
-model = "meta/muse-spark-open"
-pin = "pinned"
-
 ["meta-models/Muse-Glimmer-30B"]
 model = "meta/muse-glimmer-30b"
 pin = "pinned"

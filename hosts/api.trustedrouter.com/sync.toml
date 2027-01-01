@@ -1703,6 +1703,10 @@ pin = "pinned"
 model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"
 
+["river/river-1-base"]
+model = "river/river-1-base"
+pin = "pinned"
+
 ["runway/gen-4.5"]
 model = "runway/gen-4.5"
 pin = "pinned"

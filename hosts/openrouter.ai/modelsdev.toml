@@ -1182,6 +1182,10 @@ pin = "pinned"
 model = "ricursiveai/ripple-65b-preview"
 pin = "pinned"
 
+["river/river-1-base"]
+model = "river/river-1-base"
+pin = "pinned"
+
 ["sakana/fugu-max"]
 model = "sakana/fugu-max"
 pin = "pinned"

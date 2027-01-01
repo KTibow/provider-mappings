@@ -63,10 +63,6 @@ pin = "pinned"
 model = "openai/gpt-oss-120b"
 pin = "pinned"
 
-["TEE/hy4.1-flash"]
-model = "tencent/hy4.1-flash"
-pin = "pinned"
-
 ["TEE/inkling-2-small"]
 model = "thinkingmachines/inkling-2-small"
 pin = "pinned"
@@ -1379,6 +1375,10 @@ pin = "pinned"
 
 ["relace/relace-search"]
 model = "relace/relace-search"
+pin = "pinned"
+
+["river/river-1-base"]
+model = "river/river-1-base"
 pin = "pinned"
 
 ["stepfun/step-3.7-flash:thinking"]

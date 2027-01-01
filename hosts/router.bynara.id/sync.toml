@@ -101,6 +101,14 @@ pin = "pinned"
 model = "x-ai/grok-imagine-video"
 pin = "pinned"
 
+["hy4"]
+model = "tencent/hy4"
+pin = "pinned"
+
+["hy4.1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["jev-1.14.0"]
 model = "typesafe/jev-1.14"
 pin = "pinned"

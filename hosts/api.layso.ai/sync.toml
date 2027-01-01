@@ -192,6 +192,10 @@ pin = "pinned"
 model = "openai/gpt-6-astra"
 pin = "pinned"
 
+["gpt-6-luna"]
+model = "openai/gpt-6-luna"
+pin = "pinned"
+
 ["gpt-6-sol"]
 model = "openai/gpt-6-sol"
 pin = "pinned"
@@ -298,10 +302,6 @@ pin = "pinned"
 
 ["qwen3-32b"]
 model = "qwen/qwen3-32b"
-pin = "pinned"
-
-["qwen3-coder"]
-model = "qwen/qwen3-coder"
 pin = "pinned"
 
 ["qwen3-coder-30b-a3b-instruct"]

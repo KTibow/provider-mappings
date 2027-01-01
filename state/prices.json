@@ -406,11 +406,11 @@
  },
  "amazon/ergo-1.0": {
   "cheapest": {
-   "cache_read": 0.03,
-   "host": "api.doubleword.ai",
-   "id": "Amazon-FMR/Ergo",
-   "input": 0.6,
-   "output": 2.1
+   "cache_read": 0.02,
+   "host": "api.engy.ai",
+   "id": "ergo-1.0",
+   "input": 0.65,
+   "output": 1.95
   }
  },
  "amazon/ergo-1.0-uncensored": {
@@ -510,11 +510,11 @@
  },
  "anthropic/claude-fable-5": {
   "cheapest": {
-   "cache_read": 0.3,
-   "host": "www.xpersona.co",
+   "cache_read": 0.34,
+   "host": "api.teapotrouter.com",
    "id": "claude-fable-5",
-   "input": 3,
-   "output": 18.5
+   "input": 3.4,
+   "output": 17
   },
   "official": {
    "cache_read": 1,
@@ -545,12 +545,11 @@
  },
  "anthropic/claude-fable-5.2": {
   "cheapest": {
-   "cache_read": 0.2,
-   "cache_write": 6.4,
-   "host": "aigrow.gg",
-   "id": "claude-fable-5.2",
-   "input": 3.2,
-   "output": 16
+   "cache_read": 0.068,
+   "host": "api.teapotrouter.com",
+   "id": "claude-fable-5-2",
+   "input": 2.72,
+   "output": 13.6
   },
   "official": {
    "cache_read": 0.2,
@@ -789,10 +788,11 @@
  },
  "anthropic/claude-sonnet-5": {
   "cheapest": {
+   "cache_read": 0.068,
    "host": "api.teapotrouter.com",
    "id": "claude-sonnet-5",
-   "input": 0.7,
-   "output": 3.5
+   "input": 0.68,
+   "output": 3.4
   },
   "official": {
    "cache_read": 0.2,
@@ -805,10 +805,11 @@
  },
  "anthropic/claude-sonnet-5.5": {
   "cheapest": {
+   "cache_read": 0.034,
    "host": "api.teapotrouter.com",
    "id": "claude-sonnet-5-5",
-   "input": 0.7,
-   "output": 3.5
+   "input": 0.68,
+   "output": 3.4
   },
   "official": {
    "cache_read": 0.1,
@@ -1432,11 +1433,11 @@
  },
  "deepseek/deepseek-v4.1-flash-1017": {
   "cheapest": {
-   "cache_read": 0.01,
-   "host": "api.trustedrouter.com",
-   "id": "deepseek/deepseek-v4.1-flash-1017",
-   "input": 0.05275,
-   "output": 0.1055
+   "cache_read": 0.0025,
+   "host": "api.ambient.xyz",
+   "id": "ambient/large",
+   "input": 0.045,
+   "output": 0.25
   }
  },
  "deepseek/deepseek-v4.1-flash-1017-uncensored": {
@@ -1864,11 +1865,12 @@
  },
  "google/gemini-3.6-flash": {
   "cheapest": {
-   "cache_read": 0.0579375,
-   "host": "api.saygm.com",
+   "cache_read": 0.072,
+   "cache_write": 0.036,
+   "host": "api.cortecs.ai",
    "id": "gemini-3.6-flash",
-   "input": 0.579375,
-   "output": 2.896875
+   "input": 0.72,
+   "output": 3.603
   },
   "official": {
    "cache_read": 0.15,
@@ -2156,11 +2158,11 @@
  },
  "google/gemma-4-31b-it": {
   "cheapest": {
-   "cache_read": 0.021,
-   "host": "api.pinference.ai",
-   "id": "google/gemma-4-31b-it",
-   "input": 0.041,
-   "output": 0.069
+   "cache_read": 0.029,
+   "host": "router.huggingface.co",
+   "id": "google/gemma-4-31B-it",
+   "input": 0.059,
+   "output": 0.098
   }
  },
  "google/gemma-4-31b-it-uncensored": {
@@ -4291,12 +4293,12 @@
  },
  "openai/gpt-6.1-terra": {
   "cheapest": {
-   "cache_read": 0.0156,
-   "cache_write": 0.1557,
-   "host": "jzstoken.com",
+   "cache_read": 0.00325,
+   "cache_write": 0.08125,
+   "host": "api.teapotrouter.com",
    "id": "gpt-6.1-terra",
-   "input": 0.1557,
-   "output": 0.7784
+   "input": 0.065,
+   "output": 0.325
   },
   "official": {
    "cache_read": 0.05,
@@ -4327,12 +4329,12 @@
  },
  "openai/gpt-6.2-astra": {
   "cheapest": {
-   "cache_read": 0.4,
-   "cache_write": 2,
-   "host": "aigrow.gg",
+   "cache_read": 0.026,
+   "cache_write": 0.65,
+   "host": "api.teapotrouter.com",
    "id": "gpt-6.2-astra",
-   "input": 2,
-   "output": 10
+   "input": 0.52,
+   "output": 2.6
   },
   "official": {
    "cache_read": 0.4,
@@ -4398,11 +4400,12 @@
  },
  "openai/gpt-6.3-astra": {
   "cheapest": {
-   "cache_read": 0.04,
-   "host": "api.apiko.app",
+   "cache_read": 0.026,
+   "cache_write": 0.65,
+   "host": "api.teapotrouter.com",
    "id": "gpt-6.3-astra",
-   "input": 0.8,
-   "output": 4
+   "input": 0.52,
+   "output": 2.6
   },
   "official": {
    "cache_read": 0.4,
@@ -5574,6 +5577,15 @@
    "output": 0.3
   }
  },
+ "river/river-1-base": {
+  "cheapest": {
+   "cache_read": 0.1,
+   "host": "ai-gateway.kilo.ai",
+   "id": "river/river-1-base",
+   "input": 1,
+   "output": 5
+  }
+ },
  "sakana/fugu-max": {
   "cheapest": {
    "cache_read": 0.25,
@@ -6463,8 +6475,8 @@
  "xiaomi/mimo-v2.6-flash": {
   "cheapest": {
    "cache_read": 0.0014,
-   "host": "router.huggingface.co",
-   "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+   "host": "api.venice.ai",
+   "id": "xiaomi-mimo-v2-6-flash",
    "input": 0.07,
    "output": 0.14
   },
