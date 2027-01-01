@@ -1823,6 +1823,10 @@ pin = "pinned"
 model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
+["nextbit/thinkingmachines/inkling-2-mini"]
+model = "thinkingmachines/inkling-2-mini"
+pin = "pinned"
+
 ["openai/openai/gpt-4.1"]
 model = "openai/gpt-4.1"
 pin = "pinned"

@@ -151,7 +151,6 @@
   "router-api.0g.ai": "image,text>text"
  },
  "deepseek/deepseek-v4.1-flash-uncensored": {
-  "api.aile.sh": "image,text>text",
   "api.impossibl.com": "image,text>text",
   "api.koscompute.com": "text>text",
   "api.llmgateway.io": "image,text>text",
@@ -488,9 +487,6 @@
  "openai/sora-2-pro": {
   "api.trustedrouter.com": "image,text>video",
   "api.wavespeed.ai": "image,text>video"
- },
- "orcacyber/orcacyber-glm-5.3-flash": {
-  "api.martllm.com": "image,text,video>text"
  },
  "pixverse/pixverse-c1": {
   "api.empiriolabs.ai": "image,text>video",

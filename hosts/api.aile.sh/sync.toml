@@ -171,10 +171,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 pin = "pinned"
 
-["auto/deepseek-v4.1-flash-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
 ["auto/deepseek-v4.1-flash-free"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -1024,10 +1020,6 @@ pin = "pinned"
 model = "anthropic/claude-fable-5.1"
 pin = "pinned"
 
-["inferhub/claude-fable-5.2"]
-model = "anthropic/claude-fable-5.2"
-pin = "pinned"
-
 ["inferhub/claude-haiku-5.5"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
@@ -1272,6 +1264,10 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
+["local/Qwen/Qwen3.8-27B"]
+model = "qwen/qwen3.8-27b"
+pin = "pinned"
+
 ["local/claude-fable-5.2"]
 model = "anthropic/claude-fable-5.2"
 pin = "pinned"
@@ -1422,6 +1418,10 @@ pin = "pinned"
 
 ["local/gpt-6.3-astra"]
 model = "openai/gpt-6.3-astra"
+pin = "pinned"
+
+["local/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
 pin = "pinned"
 
 ["local/grok-4.6"]
@@ -1703,6 +1703,10 @@ pin = "pinned"
 ["local/zai/qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
 pin = "pinned"
+
+["local/zai/qwen3.8-max"]
+model = "~qwen/qwen3.8-max-latest"
+pin = "floating"
 
 ["minimax/MiniMax-M3.1-Flash"]
 model = "minimax/minimax-m3.1-flash"
@@ -2295,10 +2299,6 @@ pin = "pinned"
 
 ["surplus/deepseek-v4.1-flash-1214-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["surplus/deepseek-v4.1-flash-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
 
 ["surplus/ergo-1.0"]

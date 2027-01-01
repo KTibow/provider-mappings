@@ -275,10 +275,6 @@ pin = "pinned"
 model = "x-ai/grok-4.7"
 pin = "pinned"
 
-["hy4"]
-model = "tencent/hy4"
-pin = "pinned"
-
 ["hy4-flash"]
 model = "tencent/hy4-flash"
 pin = "pinned"

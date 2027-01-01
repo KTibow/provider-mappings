@@ -347,16 +347,8 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
-["glm-5.3-flashx"]
-model = "z-ai/glm-5.3-flashx"
-pin = "pinned"
-
 ["glm-5.3-flashx-legal"]
 model = "z-ai/glm-5.3-flashx-legal"
-pin = "pinned"
-
-["glm-5.3-prime"]
-model = "z-ai/glm-5.3-prime"
 pin = "pinned"
 
 ["glm-5.4"]
@@ -897,10 +889,6 @@ pin = "pinned"
 
 ["palmyra-x5"]
 model = "writer/palmyra-x5"
-pin = "pinned"
-
-["phi-4"]
-model = "microsoft/phi-4"
 pin = "pinned"
 
 ["pixtral-large-2502"]

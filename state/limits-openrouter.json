@@ -266,6 +266,7 @@
   "accounts/fireworks/models/inkling-2-small": {"context":1048576},
   "accounts/fireworks/models/kimi-k3": {"context":1048576},
   "accounts/fireworks/models/kimi-k3p1-pro": {"context":1048576},
+  "accounts/fireworks/models/kimi-k3p2-flash": {"context":1048576},
   "accounts/fireworks/models/minimax-m3p1-flash": {"context":1048576},
   "accounts/fireworks/models/minimax-m4": {"context":1048576},
   "accounts/fireworks/models/muse-spark-open": {"context":1048576},
@@ -348,8 +349,7 @@
   "inworld/models/gemma-4-26b-a4b-it": {"context":262144},
   "inworld/models/gemma-4-31b-it": {"context":262144},
   "inworld/models/mimo-v2.6-pro": {"context":524288,"max_output":131072},
-  "inworld/models/muse-glimmer-1.5": {"context":1048576},
-  "inworld/models/qwen3.8-27b": {"context":262144,"max_output":131072}
+  "inworld/models/muse-glimmer-1.5": {"context":1048576}
  },
  "api.krea.ai": {
   "krea-2/large": {"context":65536},
@@ -541,7 +541,7 @@
   "cloudflare/clef-flash": {"context":24576},
   "deepseek/deepseek-v4.1-flash": {"context":1048576,"max_output":32768},
   "deepseek/deepseek-v4.1-flash-1017": {"context":1048576,"max_output":131072},
-  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":131072},
+  "deepseek/deepseek-v4.1-flash-1214": {"context":1048576,"max_output":393216},
   "google/gemma-4-26b-a4b-it": {"context":262144,"max_output":32768},
   "google/gemma-4-31b-it": {"context":262144,"max_output":16384},
   "meta-models/muse-glimmer-1.5-30b": {"context":1048576,"max_output":32768},

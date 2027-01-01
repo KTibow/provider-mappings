@@ -1346,11 +1346,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.029,
+   "cache_read": 0.039,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.059,
-   "output": 0.098
+   "input": 0.079,
+   "output": 0.132
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -2022,6 +2022,13 @@
   }
  ],
  "moonshotai/kimi-k3.2-flash": [
+  {
+   "cache_read": 0.006,
+   "host": "api.fireworks.ai",
+   "id": "accounts/fireworks/models/kimi-k3p2-flash",
+   "input": 0.3,
+   "output": 1.2
+  },
   {
    "cache_read": 0.006,
    "host": "api.moonshot.ai",
@@ -3386,11 +3393,11 @@
  ],
  "qwen/qwen3.8-27b": [
   {
-   "cache_read": 0.027,
+   "cache_read": 0.024,
    "host": "api.doubleword.ai",
    "id": "Qwen/Qwen3.8-27B-FP8",
-   "input": 0.09,
-   "output": 1.15
+   "input": 0.08,
+   "output": 1.25
   }
  ],
  "qwen/qwen3.8-flash": [
@@ -3820,7 +3827,7 @@
   {
    "host": "api.typesafe.ai",
    "id": "jev-1.16.0",
-   "input": 0.021,
+   "input": 0.042,
    "output": 0
   }
  ],

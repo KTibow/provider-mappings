@@ -581,12 +581,11 @@
  },
  "anthropic/claude-haiku-5.5": {
   "cheapest": {
-   "cache_read": 0.01,
-   "cache_write": 0.05,
-   "host": "aigrow.gg",
-   "id": "claude-haiku-5.5",
-   "input": 0.04,
-   "output": 0.2
+   "cache_read": 0.0022,
+   "host": "api.apiko.app",
+   "id": "claude-haiku-5-5",
+   "input": 0.022,
+   "output": 0.1102
   },
   "official": {
    "cache_read": 0.01,
@@ -736,12 +735,11 @@
  },
  "anthropic/claude-opus-5.6": {
   "cheapest": {
-   "cache_read": 0.2,
-   "cache_write": 2.5,
-   "host": "aigrow.gg",
-   "id": "claude-opus-5.6",
-   "input": 2,
-   "output": 10
+   "cache_read": 0.08,
+   "host": "api.apiko.app",
+   "id": "claude-opus-5-6",
+   "input": 1.6,
+   "output": 8
   },
   "official": {
    "cache_read": 0.2,
@@ -823,12 +821,11 @@
  },
  "anthropic/claude-sonnet-5.6": {
   "cheapest": {
-   "cache_read": 0.075,
-   "cache_write": 1.25,
-   "host": "aigrow.gg",
-   "id": "claude-sonnet-5.6",
-   "input": 1,
-   "output": 5
+   "cache_read": 0.043,
+   "host": "api.apiko.app",
+   "id": "claude-sonnet-5-6",
+   "input": 0.86,
+   "output": 4.3
   },
   "official": {
    "cache_read": 0.1,
@@ -4366,12 +4363,11 @@
  },
  "openai/gpt-6.2-sol": {
   "cheapest": {
-   "cache_read": 0.1,
-   "cache_write": 0.5,
-   "host": "aigrow.gg",
+   "cache_read": 0.005625,
+   "host": "api.apiko.app",
    "id": "gpt-6.2-sol",
-   "input": 0.5,
-   "output": 2.5
+   "input": 0.1125,
+   "output": 0.5625
   },
   "official": {
    "cache_read": 0.1,
@@ -4402,12 +4398,11 @@
  },
  "openai/gpt-6.3-astra": {
   "cheapest": {
-   "cache_read": 0.4,
-   "cache_write": 2.5,
-   "host": "aigrow.gg",
+   "cache_read": 0.04,
+   "host": "api.apiko.app",
    "id": "gpt-6.3-astra",
-   "input": 2,
-   "output": 10
+   "input": 0.8,
+   "output": 4
   },
   "official": {
    "cache_read": 0.4,

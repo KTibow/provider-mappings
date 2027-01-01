@@ -3424,15 +3424,16 @@
    "image",
    "text"
   ],
-  "max_output": 16384,
+  "max_output": 117964,
   "name": "Google: Gemma 3 4B",
   "output": [
    "text"
   ],
   "permaslug": "google/gemma-3-4b-it",
   "price": {
-   "input": 0.05,
-   "output": 0.1
+   "cache_read": 0.02,
+   "input": 0.04,
+   "output": 0.05
   }
  },
  "google/gemma-4-26b-a4b-it": {
@@ -3470,9 +3471,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.029,
-   "input": 0.059,
-   "output": 0.098
+   "cache_read": 0.039,
+   "input": 0.079,
+   "output": 0.132
   }
  },
  "google/lyria-3-clip-preview": {
@@ -4395,15 +4396,16 @@
   "input": [
    "text"
   ],
-  "max_output": 16384,
+  "max_output": 117964,
   "name": "Meta: Llama 3.1 8B Instruct",
   "output": [
    "text"
   ],
   "permaslug": "meta-llama/llama-3.1-8b-instruct",
   "price": {
-   "input": 0.02,
-   "output": 0.04
+   "cache_read": 0.025,
+   "input": 0.05,
+   "output": 0.08
   }
  },
  "meta-llama/llama-3.2-1b-instruct": {
@@ -9430,15 +9432,14 @@
    "text",
    "video"
   ],
-  "max_output": 32768,
+  "max_output": 81920,
   "name": "Qwen: Qwen3.6 27B",
   "output": [
    "text"
   ],
   "permaslug": "qwen/qwen3.6-27b-20260422",
   "price": {
-   "cache_read": 0.1,
-   "input": 0.45,
+   "input": 0.32,
    "output": 3.2
   }
  },
@@ -11227,7 +11228,7 @@
   ],
   "permaslug": "typesafe/jev-1.16-20261216",
   "price": {
-   "input": 0.021,
+   "input": 0.042,
    "output": 0
   }
  },

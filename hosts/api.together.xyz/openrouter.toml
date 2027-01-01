@@ -117,3 +117,8 @@ pin = "pinned"
 # ["deepseek-ai/DeepSeek-V4.1-Flash-1214-spot"]
 # model = "deepseek/deepseek-v4.1-flash-1214"
 # pin = "pinned"
+
+# needs review: native id has "spot", which moonshotai/kimi-k3.1-pro lacks: a tier or variant, not the model itself
+# ["moonshotai/Kimi-K3.1-Pro-spot"]
+# model = "moonshotai/kimi-k3.1-pro"
+# pin = "pinned"

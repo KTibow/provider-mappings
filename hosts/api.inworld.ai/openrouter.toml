@@ -50,6 +50,11 @@ pin = "pinned"
 model = "meta/muse-glimmer-1.5"
 pin = "pinned"
 
-["inworld/models/qwen3.8-27b"]
-model = "qwen/qwen3.8-27b"
-pin = "pinned"
+# ---------------------------------------------------------------------------
+# Rows below need a person to check them, so they are commented out.
+# Once verified, copy the row (uncommented) into manual.toml.
+
+# needs review: native id has "fast", which deepseek/deepseek-v3.2 lacks: a tier or variant, not the model itself
+# ["inworld/models/deepseek-v3.2:fast"]
+# model = "deepseek/deepseek-v3.2"
+# pin = "pinned"

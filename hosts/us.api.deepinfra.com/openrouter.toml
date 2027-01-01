@@ -134,11 +134,6 @@ pin = "pinned"
 model = "resembleai/chatterbox-turbo"
 pin = "pinned"
 
-["Sao10K/L3.1-70B-Euryale-v2.2"]
-model = "sao10k/l3.1-euryale-70b"
-pin = "pinned"
-quant = "fp8"
-
 ["XiaomiMiMo/MiMo-V2.6-Flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"

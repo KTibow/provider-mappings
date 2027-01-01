@@ -3,8 +3,16 @@
 # manual.toml next to it, which takes precedence. Ids this sync could not map
 # are listed in state/hosts.json.
 
+["gemini-2.5-flash"]
+model = "google/gemini-2.5-flash"
+pin = "pinned"
+
 ["gemini-2.5-flash-image"]
 model = "google/gemini-2.5-flash-image"
+pin = "pinned"
+
+["gemini-2.5-pro"]
+model = "google/gemini-2.5-pro"
 pin = "pinned"
 
 ["gemma-3-27b-it"]

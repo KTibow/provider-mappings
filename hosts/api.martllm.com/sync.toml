@@ -127,10 +127,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["deepseek/deepseek-v4.1-flash-abliterated"]
-model = "deepseek/deepseek-v4.1-flash-uncensored"
-pin = "pinned"
-
 ["deepseek/deepseek-v4.1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -759,10 +755,6 @@ pin = "pinned"
 
 ["openai/o3"]
 model = "openai/o3"
-pin = "pinned"
-
-["orcacyber/orcacyber-glm-5.3-flash"]
-model = "orcacyber/orcacyber-glm-5.3-flash"
 pin = "pinned"
 
 ["particle-ai/particle-1"]

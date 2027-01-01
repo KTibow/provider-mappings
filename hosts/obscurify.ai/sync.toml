@@ -475,10 +475,6 @@ pin = "pinned"
 model = "google/gemini-nano-banana-3"
 pin = "pinned"
 
-["google/gemini-omni-1.2-flash"]
-model = "google/gemini-omni-1.2-flash"
-pin = "pinned"
-
 ["google/gemma-2-27b-it"]
 model = "google/gemma-2-27b-it"
 pin = "pinned"
@@ -1483,10 +1479,6 @@ pin = "pinned"
 
 ["tee/gpt-oss-120b"]
 model = "openai/gpt-oss-120b"
-pin = "pinned"
-
-["tee/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["tee/kimi-k3.1-pro"]
