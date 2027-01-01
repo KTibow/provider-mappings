@@ -673,6 +673,11 @@ pin = "pinned"
 model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 
+["nvidia/nemotron-3-ultra-550b-a55b:free"]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+pin = "pinned"
+free = true
+
 ["nvidia/nemotron-3.5-lightning"]
 model = "nvidia/nemotron-3.5-lightning"
 pin = "pinned"
@@ -1198,6 +1203,10 @@ pin = "pinned"
 
 ["ricursiveai/ripple-65b-preview"]
 model = "ricursiveai/ripple-65b-preview"
+pin = "pinned"
+
+["river/river-1-base"]
+model = "river/river-1-base"
 pin = "pinned"
 
 ["sakana/fugu-max"]

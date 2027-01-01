@@ -291,6 +291,10 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["az/DeepSeek-V4-Flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
 ["az/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -556,14 +560,6 @@ pin = "pinned"
 model = "stepfun/step-5-preview"
 pin = "pinned"
 
-["cc/claude-fable-5"]
-model = "anthropic/claude-fable-5"
-pin = "pinned"
-
-["cc/claude-fable-5-1"]
-model = "anthropic/claude-fable-5.1"
-pin = "pinned"
-
 ["cc/claude-fable-5-2"]
 model = "anthropic/claude-fable-5.2"
 pin = "pinned"
@@ -696,6 +692,10 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
+["cmc/Qwen/Qwen3.7-Plus"]
+model = "qwen/qwen3.7-plus"
+pin = "pinned"
+
 ["cmc/deepseek/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -712,10 +712,6 @@ pin = "pinned"
 model = "meituan/longcat-2.0"
 pin = "pinned"
 
-["cmc/moonshotai/Kimi-K2.7-Code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
 ["cmc/moonshotai/Kimi-K3.1-Pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -726,10 +722,6 @@ pin = "pinned"
 
 ["cmc/zai-org/GLM-5.2"]
 model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["cmc/zai-org/GLM-5.3"]
-model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["cx/gpt-5.6-luna"]
@@ -836,6 +828,14 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
+["fw/glm-5p4"]
+model = "z-ai/glm-5.4"
+pin = "pinned"
+
+["fw/hy4p1-flash"]
+model = "tencent/hy4.1-flash"
+pin = "pinned"
+
 ["fw/kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
@@ -844,12 +844,20 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
+["fw/kimi-k3p2-flash"]
+model = "moonshotai/kimi-k3.2-flash"
+pin = "pinned"
+
 ["fw/minimax-m3"]
 model = "minimax/minimax-m3"
 pin = "pinned"
 
 ["fw/minimax-m3p1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["fw/minimax-m4"]
+model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["fw/muse-spark-open"]
@@ -1334,8 +1342,16 @@ pin = "pinned"
 model = "meta/muse-spark-1.2"
 pin = "pinned"
 
+["mai/muse-spark-1.2-contributor"]
+model = "meta/muse-spark-1.2-contributor"
+pin = "pinned"
+
 ["mai/muse-spark-1.3"]
 model = "meta/muse-spark-1.3"
+pin = "pinned"
+
+["mai/muse-spark-1.3-contributor"]
+model = "meta/muse-spark-1.3-contributor"
 pin = "pinned"
 
 ["mai/muse-video-2.0"]

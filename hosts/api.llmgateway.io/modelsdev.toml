@@ -1566,22 +1566,6 @@ pin = "pinned"
 model = "openai/gpt-transcribe"
 pin = "pinned"
 
-["greenference/glm-5.3-flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
-["greenference/qwen3-14b"]
-model = "qwen/qwen3-14b"
-pin = "pinned"
-
-["greenference/qwen3-30b-a3b"]
-model = "qwen/qwen3-30b-a3b"
-pin = "pinned"
-
-["greenference/qwen3.6-27b"]
-model = "qwen/qwen3.6-27b"
-pin = "pinned"
-
 ["grok-4"]
 model = "x-ai/grok-4"
 pin = "pinned"
@@ -2444,14 +2428,6 @@ pin = "pinned"
 
 ["qwen-plus"]
 model = "qwen/qwen-plus"
-pin = "pinned"
-
-["qwen3-14b"]
-model = "qwen/qwen3-14b"
-pin = "pinned"
-
-["qwen3-30b-a3b"]
-model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
 
 ["qwen3-32b"]

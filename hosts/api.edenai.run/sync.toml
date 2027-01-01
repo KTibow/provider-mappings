@@ -707,6 +707,10 @@ pin = "pinned"
 model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
 
+["mimo-v2.6-pro-ultraspeed"]
+model = "xiaomi/mimo-v2.6-pro-ultraspeed"
+pin = "pinned"
+
 ["minimax-m2"]
 model = "minimax/minimax-m2"
 pin = "pinned"

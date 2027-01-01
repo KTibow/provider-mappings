@@ -27,10 +27,6 @@ pin = "pinned"
 model = "minimax/minimax-m3"
 pin = "pinned"
 
-["qwen3-coder-480b-a35b-instruct"]
-model = "qwen/qwen3-coder"
-pin = "pinned"
-
 ["venice-uncensored"]
 model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 pin = "pinned"

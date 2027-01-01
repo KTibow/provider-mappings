@@ -611,6 +611,14 @@ pin = "pinned"
 model = "gryphe/mythomax-l2-13b"
 pin = "pinned"
 
+["heabsy/deepseek-v4.1-flash"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+
+["heabsy/deepseek-v4.1-flash-1017"]
+model = "deepseek/deepseek-v4.1-flash-1017"
+pin = "pinned"
+
 ["heabsy/mimo-v26-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -1657,6 +1665,10 @@ pin = "pinned"
 
 ["refuseless/glm-5.3-flash-abliterated"]
 model = "z-ai/glm-5.3-flash-uncensored"
+pin = "pinned"
+
+["refuseless/kimi-k3.1-pro-abliterated"]
+model = "moonshotai/kimi-k3.1-pro-uncensored"
 pin = "pinned"
 
 ["regolo/glm5.3"]

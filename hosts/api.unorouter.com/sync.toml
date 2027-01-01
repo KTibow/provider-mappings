@@ -207,28 +207,23 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
+["deepseek-v4.1-flash:free"]
+model = "deepseek/deepseek-v4.1-flash"
+pin = "pinned"
+free = true
+
 ["ergo-1.0"]
 model = "amazon/ergo-1.0"
 pin = "pinned"
 
-["gemini-2.5-flash:free"]
-model = "google/gemini-2.5-flash"
+["flint-v1.1:free"]
+model = "recursive/flint-v1.1"
 pin = "pinned"
 free = true
 
 ["gemini-3-flash"]
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
-
-["gemini-3-flash:free"]
-model = "google/gemini-3-flash-preview"
-pin = "pinned"
-free = true
-
-["gemini-3.1-flash-lite:free"]
-model = "google/gemini-3.1-flash-lite"
-pin = "pinned"
-free = true
 
 ["gemini-3.1-pro"]
 model = "google/gemini-3.1-pro"
@@ -256,11 +251,6 @@ free = true
 model = "google/gemini-3.8-flash"
 pin = "pinned"
 
-["gemini-3.8-flash:free"]
-model = "google/gemini-3.8-flash"
-pin = "pinned"
-free = true
-
 ["gemini-4-argon"]
 model = "google/gemini-4-argon"
 pin = "pinned"
@@ -272,11 +262,6 @@ pin = "pinned"
 ["gemini-4-hydrogen"]
 model = "google/gemini-4-hydrogen"
 pin = "pinned"
-
-["gemini-4-hydrogen:free"]
-model = "google/gemini-4-hydrogen"
-pin = "pinned"
-free = true
 
 ["gemini-4-neon"]
 model = "google/gemini-4-neon"
@@ -327,11 +312,6 @@ pin = "pinned"
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
 
-["glm-5.3-flash:free"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-free = true
-
 ["glm-5.4"]
 model = "z-ai/glm-5.4"
 pin = "pinned"
@@ -350,11 +330,6 @@ model = "openai/gpt-4.1"
 pin = "pinned"
 free = true
 
-["gpt-4o:free"]
-model = "openai/gpt-4o"
-pin = "pinned"
-free = true
-
 ["gpt-5.4-mini:free"]
 model = "openai/gpt-5.4-mini"
 pin = "pinned"
@@ -367,11 +342,6 @@ pin = "pinned"
 ["gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"
-
-["gpt-5.6-luna:free"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-free = true
 
 ["gpt-5.6-sol"]
 model = "openai/gpt-5.6-sol"
@@ -457,10 +427,6 @@ pin = "pinned"
 model = "tencent/hy4"
 pin = "pinned"
 
-["hy4-flash"]
-model = "tencent/hy4-flash"
-pin = "pinned"
-
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
 pin = "pinned"
@@ -493,9 +459,19 @@ pin = "pinned"
 model = "moonshotai/kimi-k3.2-flash"
 pin = "pinned"
 
+["lfm-3-1.7b:free"]
+model = "liquid/lfm-3-1.7b"
+pin = "pinned"
+free = true
+
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
+
+["mimo-v2.6-flash:free"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+free = true
 
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
@@ -507,10 +483,6 @@ pin = "pinned"
 
 ["minimax-m3"]
 model = "minimax/minimax-m3"
-pin = "pinned"
-
-["minimax-m4"]
-model = "minimax/minimax-m4"
 pin = "pinned"
 
 ["mistral-5-flash"]
@@ -528,21 +500,6 @@ pin = "pinned"
 ["mistral-large-4"]
 model = "mistralai/mistral-large-4-0"
 pin = "pinned"
-
-["mistral-large:free"]
-model = "mistralai/mistral-large"
-pin = "pinned"
-free = true
-
-["mistral-medium-3.5:free"]
-model = "mistralai/mistral-medium-3-5"
-pin = "pinned"
-free = true
-
-["mistral-nemo:free"]
-model = "mistralai/mistral-nemo"
-pin = "pinned"
-free = true
 
 ["mistral-small-4-119b-2603"]
 model = "mistralai/mistral-small-2603"
@@ -567,8 +524,8 @@ model = "nvidia/nemotron-3-ultra-550b-a55b"
 pin = "pinned"
 free = true
 
-["nova-3:free"]
-model = "deepgram/nova-3"
+["nemotron-3.5-super-vl:free"]
+model = "nvidia/nemotron-3.5-super-vl"
 pin = "pinned"
 free = true
 
@@ -662,10 +619,5 @@ free = true
 
 ["voyage-code-4:free"]
 model = "mongodb/voyage-code-4"
-pin = "pinned"
-free = true
-
-["whisper-large-v3-turbo:free"]
-model = "openai/whisper-large-v3-turbo"
 pin = "pinned"
 free = true

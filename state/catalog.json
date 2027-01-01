@@ -2200,9 +2200,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20261214",
   "price": {
-   "cache_read": 0.0006,
-   "input": 0.03,
-   "output": 0.12
+   "cache_read": 0.003,
+   "input": 0.15,
+   "output": 0.6
   }
  },
  "dots-studio/dots-3-note-preview": {
@@ -3471,9 +3471,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.029,
-   "input": 0.059,
-   "output": 0.098
+   "cache_read": 0.021,
+   "input": 0.041,
+   "output": 0.069
   }
  },
  "google/lyria-3-clip-preview": {
@@ -4400,16 +4400,15 @@
   "input": [
    "text"
   ],
-  "max_output": 117964,
+  "max_output": 16384,
   "name": "Meta: Llama 3.1 8B Instruct",
   "output": [
    "text"
   ],
   "permaslug": "meta-llama/llama-3.1-8b-instruct",
   "price": {
-   "cache_read": 0.025,
-   "input": 0.05,
-   "output": 0.08
+   "input": 0.02,
+   "output": 0.04
   }
  },
  "meta-llama/llama-3.2-1b-instruct": {
@@ -5190,9 +5189,9 @@
   ],
   "permaslug": "minimax/minimax-m3.1-flash-20261019",
   "price": {
-   "cache_read": 0.015,
-   "input": 0.15,
-   "output": 0.6
+   "cache_read": 0.0075,
+   "input": 0.075,
+   "output": 0.3
   }
  },
  "minimax/minimax-m4": {
@@ -10205,6 +10204,24 @@
    "cache_read": 0.02,
    "input": 0.2,
    "output": 0.6
+  }
+ },
+ "river/river-1-base": {
+  "context": 1048576,
+  "hf": "riverai-org/River-1-Base",
+  "input": [
+   "text"
+  ],
+  "max_output": 131072,
+  "name": "River: River-1 Base",
+  "output": [
+   "text"
+  ],
+  "permaslug": "river/river-1-base-20261231",
+  "price": {
+   "cache_read": 0.1,
+   "input": 1,
+   "output": 5
   }
  },
  "runway/aleph-2": {

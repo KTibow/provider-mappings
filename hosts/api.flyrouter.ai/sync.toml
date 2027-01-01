@@ -83,11 +83,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"
 
-["deepseek-v4.1-flash-1214-free"]
-model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-free = true
-
 ["deepseek-v4.1-flash-uncensored"]
 model = "deepseek/deepseek-v4.1-flash-uncensored"
 pin = "pinned"
@@ -224,6 +219,10 @@ pin = "pinned"
 model = "tencent/hy4"
 pin = "pinned"
 
+["jev-1.14"]
+model = "typesafe/jev-1.14"
+pin = "pinned"
+
 ["kimi-k3"]
 model = "moonshotai/kimi-k3"
 pin = "pinned"
@@ -246,6 +245,10 @@ pin = "pinned"
 
 ["minimax-m3.1-flash"]
 model = "minimax/minimax-m3.1-flash"
+pin = "pinned"
+
+["muse-ember-1.1"]
+model = "meta/muse-ember-1.1"
 pin = "pinned"
 
 ["nano-banana-2"]

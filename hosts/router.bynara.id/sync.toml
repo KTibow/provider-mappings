@@ -31,11 +31,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 
-["deepseek-v4.1-flash-1017-free"]
-model = "deepseek/deepseek-v4.1-flash-1017"
-pin = "pinned"
-free = true
-
 ["deepseek-v4.1-flash-1214"]
 model = "deepseek/deepseek-v4.1-flash-1214"
 pin = "pinned"

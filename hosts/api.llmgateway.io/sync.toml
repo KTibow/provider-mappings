@@ -783,6 +783,10 @@ pin = "pinned"
 model = "microsoft/microsoft-decision-1"
 pin = "pinned"
 
+["microsoft-decision-1.1"]
+model = "microsoft/microsoft-decision-1.1"
+pin = "pinned"
+
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
@@ -1021,14 +1025,6 @@ pin = "pinned"
 
 ["qwen-plus"]
 model = "qwen/qwen-plus"
-pin = "pinned"
-
-["qwen3-14b"]
-model = "qwen/qwen3-14b"
-pin = "pinned"
-
-["qwen3-30b-a3b"]
-model = "qwen/qwen3-30b-a3b"
 pin = "pinned"
 
 ["qwen3-32b"]

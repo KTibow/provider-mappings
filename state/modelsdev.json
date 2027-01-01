@@ -270,11 +270,9 @@
       "qwen3guard-gen-8b"
     ],
     "api.deepinfra.com": [
-      "google/gemma-4-31B-it-Ultra",
       "google/gemma-4-31B-it-turbo",
       "meta-llama/Llama-3.3-70B-Instruct-Turbo",
-      "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
-      "openai/gpt-oss-120b-Ultra"
+      "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
     ],
     "api.edenai.run": [
       "codestral-latest",

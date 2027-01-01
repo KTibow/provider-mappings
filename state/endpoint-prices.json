@@ -867,11 +867,11 @@
  ],
  "deepseek/deepseek-v4-pro": [
   {
-   "cache_read": 0.08,
-   "host": "api.siliconflow.com",
-   "id": "deepseek-ai/DeepSeek-V4-Pro",
-   "input": 0.9,
-   "output": 1.7
+   "cache_read": 0.07,
+   "host": "api.baiduqianfan.ai",
+   "id": "deepseek-v4-pro",
+   "input": 0.845,
+   "output": 1.69
   }
  ],
  "deepseek/deepseek-v4-pro-0813": [
@@ -885,11 +885,11 @@
  ],
  "deepseek/deepseek-v4.1-flash": [
   {
-   "cache_read": 0.02,
-   "host": "models.relace.ai",
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "input": 0.15,
-   "output": 0.2
+   "cache_read": 0.0018,
+   "host": "{account}.ap-southeast-1.maas.aliyuncs.com",
+   "id": "deepseek-v4.1-flash",
+   "input": 0.09,
+   "output": 0.36
   }
  ],
  "deepseek/deepseek-v4.1-flash-1017": [
@@ -1182,8 +1182,8 @@
   {
    "host": "generativelanguage.googleapis.com",
    "id": "gemini-3.8-flash-lite-tts",
-   "input": 0.5,
-   "output": 6
+   "input": 1,
+   "output": 12
   }
  ],
  "google/gemini-3.8-flash-tts": [
@@ -1346,11 +1346,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.039,
+   "cache_read": 0.021,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.079,
-   "output": 0.132
+   "input": 0.041,
+   "output": 0.069
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -1809,11 +1809,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.009,
-   "host": "api.doubleword.ai",
-   "id": "MiniMaxAI/MiniMax-M3.1-Flash",
-   "input": 0.09,
-   "output": 0.38
+   "cache_read": 0.0075,
+   "host": "api.minimax.io",
+   "id": "MiniMax-M3.1-Flash",
+   "input": 0.075,
+   "output": 0.3
   }
  ],
  "minimax/minimax-m4": [
@@ -3401,11 +3401,11 @@
  ],
  "qwen/qwen3.8-27b": [
   {
-   "cache_read": 0.025,
-   "host": "api.pinference.ai",
-   "id": "qwen/qwen3.8-27b",
-   "input": 0.118,
-   "output": 1.078
+   "cache_read": 0.033,
+   "host": "api.doubleword.ai",
+   "id": "Qwen/Qwen3.8-27B-FP8",
+   "input": 0.11,
+   "output": 1.24
   }
  ],
  "qwen/qwen3.8-flash": [
@@ -4043,11 +4043,11 @@
  ],
  "z-ai/glm-5.2": [
   {
-   "cache_read": 0.105,
-   "host": "us.api.deepinfra.com",
-   "id": "zai-org/GLM-5.2",
-   "input": 0.5625,
-   "output": 1.8
+   "cache_read": 0.1032,
+   "host": "vanchin.streamlake.ai",
+   "id": "glm-5.2",
+   "input": 0.5555,
+   "output": 1.7459
   }
  ],
  "z-ai/glm-5.3": [
@@ -4061,11 +4061,11 @@
  ],
  "z-ai/glm-5.3-flash": [
   {
-   "cache_read": 0.0156,
-   "host": "api.paretoinference.com",
-   "id": "z-ai/glm-5.3-flash",
-   "input": 0.0585,
-   "output": 0.235
+   "cache_read": 0.03,
+   "host": "chat.ionstream.ai",
+   "id": "zai-org/glm-5.3-flash",
+   "input": 0.05,
+   "output": 0.1
   }
  ],
  "z-ai/glm-5.3-flashx": [
