@@ -1,6 +1,6 @@
 # Upstream snapshots the committed data was built from. Written by the syncs.
 
 [modelsdev]
-fetched_at = "2027-01-02T03:33:50Z"
-sha256 = "e41a16b2d81edd3858ccf96dc1cac6d4894860b3bd2bfbaf79094ea89ba3d67d"
+fetched_at = "2027-01-02T11:32:46Z"
+sha256 = "f93e487e5a16ce55178251dd174c4a389d2f0fcaa973e29a69507318c1823cf2"
 url = "https://models.dev/api.json"

@@ -106,7 +106,6 @@
   "kenari.id": "image,text>image"
  },
  "bytedance/seedance-1.5-pro": {
-  "api.wavespeed.ai": "image,text>video",
   "go.fastrouter.ai": "image,text>video"
  },
  "character-ai/ovi": {
@@ -132,7 +131,8 @@
   "api.martllm.com": "image,text>text",
   "api.trustedrouter.com": "image,text>text",
   "api.venice.ai": "image,text>text",
-  "cloud-api.near.ai": "image,text>text"
+  "cloud-api.near.ai": "image,text>text",
+  "inference.runanywhere.ai": "text>text"
  },
  "deepseek/deepseek-v4.1-flash-1214-uncensored": {
   "api.aile.sh": "image,text>text",
@@ -162,7 +162,8 @@
   "api.uncensored.com": "image,text>text",
   "api.venice.ai": "image,text>text",
   "go.fastrouter.ai": "image,text>text",
-  "inference.coralbricks.ai": "image,text>text"
+  "inference.coralbricks.ai": "image,text>text",
+  "inference.runanywhere.ai": "text>text"
  },
  "elevenlabs/music": {
   "api.venice.ai": "text>audio",
@@ -198,7 +199,6 @@
  },
  "google/gemini-omni-flash": {
   "api.venice.ai": "image,text>video",
-  "api.wavespeed.ai": "image,text>video",
   "fal.run": "image,text>video",
   "kenari.id": "image,text,video>video"
  },
@@ -215,12 +215,10 @@
   "api.trustedrouter.com": "image,text>text"
  },
  "google/veo-3": {
-  "api.wavespeed.ai": "image,text>video",
   "fal.run": "image,text>video",
   "go.fastrouter.ai": "image,text>video"
  },
  "google/veo-3-fast": {
-  "api.wavespeed.ai": "image,text>video",
   "fal.run": "image,text>video",
   "go.fastrouter.ai": "image,text>video"
  },
@@ -467,7 +465,6 @@
  },
  "openai/gpt-image-1.5": {
   "api.ofox.ai": "image,text>image",
-  "api.wavespeed.ai": "image,text>image",
   "router.hostinger.com": "image,text>image",
   "zenmux.ai": "image,text>image"
  },
@@ -481,12 +478,10 @@
   "api.trustedrouter.com": "text>text"
  },
  "openai/sora-2": {
-  "api.trustedrouter.com": "image,text>video",
-  "api.wavespeed.ai": "image,text>video"
+  "api.trustedrouter.com": "image,text>video"
  },
  "openai/sora-2-pro": {
-  "api.trustedrouter.com": "image,text>video",
-  "api.wavespeed.ai": "image,text>video"
+  "api.trustedrouter.com": "image,text>video"
  },
  "pixverse/pixverse-c1": {
   "api.empiriolabs.ai": "image,text>video",
@@ -691,7 +686,6 @@
  },
  "x-ai/grok-imagine-image-quality": {
   "api.opper.ai": "image,text>image",
-  "api.wavespeed.ai": "image,text>image",
   "fal.run": "image,text>image",
   "kenari.id": "text>image",
   "routellm.abacus.ai": "image,text>image"
@@ -707,7 +701,6 @@
   "api.kitani.ai": "text>text",
   "api.martllm.com": "text>text",
   "api.opper.ai": "image,text>text",
-  "api.saygm.com": "text>text",
   "api.trustedrouter.com": "image,text>text",
   "api.uncensored.com": "image,text>text",
   "api.venice.ai": "image,text>text",

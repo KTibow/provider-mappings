@@ -232,7 +232,7 @@
   "muse-image": [{"unit":"output_image","usd":0.02}],
   "muse-image-2": [{"unit":"output_image","usd":0.02,"when":{"resolution":"1K"}},{"unit":"output_image","usd":0.02,"when":{"resolution":"2K"}}],
   "muse-image-edit": [{"unit":"output_image","usd":0.02}],
-  "muse-video-2-image-to-video": [{"unit":"request","usd":0.25,"when":{"resolution":"720p","duration":5}}],
+  "muse-video-2-image-to-video": [{"unit":"request","usd":0.5,"when":{"resolution":"720p","duration":5}}],
   "muse-video-2-reference-to-video": [{"unit":"request","usd":0.5,"when":{"resolution":"720p","duration":5}}],
   "muse-video-2-text-to-video": [{"unit":"request","usd":0.25,"when":{"resolution":"720p","duration":5}}],
   "nano-banana-2": [{"unit":"output_image","usd":0.1,"when":{"resolution":"1K"}},{"unit":"output_image","usd":0.14,"when":{"resolution":"2K"}},{"unit":"output_image","usd":0.19,"when":{"resolution":"4K"}}],

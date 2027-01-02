@@ -867,11 +867,11 @@
  ],
  "deepseek/deepseek-v4-pro": [
   {
-   "cache_read": 0.07,
-   "host": "api.baiduqianfan.ai",
+   "cache_read": 0.0345,
+   "host": "vanchin.streamlake.ai",
    "id": "deepseek-v4-pro",
-   "input": 0.845,
-   "output": 1.69
+   "input": 0.4138,
+   "output": 0.8275
   }
  ],
  "deepseek/deepseek-v4-pro-0813": [
@@ -1346,11 +1346,11 @@
  ],
  "google/gemma-4-31b-it": [
   {
-   "cache_read": 0.029,
+   "cache_read": 0.042,
    "host": "api.pinference.ai",
    "id": "google/gemma-4-31b-it",
-   "input": 0.059,
-   "output": 0.098
+   "input": 0.083,
+   "output": 0.14
   }
  ],
  "gryphe/mythomax-l2-13b": [
@@ -2022,11 +2022,11 @@
  ],
  "moonshotai/kimi-k3.1-pro": [
   {
-   "cache_read": 0.15,
-   "host": "api.tokenfactory.kt.com",
-   "id": "moonshotai/kimi-k3.1-pro",
-   "input": 0.3,
-   "output": 8
+   "cache_read": 0.074,
+   "host": "us.api.morphllm.com",
+   "id": "morph-kimik31",
+   "input": 0.75,
+   "output": 5.8
   }
  ],
  "moonshotai/kimi-k3.2-flash": [
@@ -3857,6 +3857,15 @@
    "output": 0
   }
  ],
+ "upstage/solar-mini4": [
+  {
+   "cache_read": 0.005,
+   "host": "api.upstage.ai",
+   "id": "solar-mini4",
+   "input": 0.05,
+   "output": 0.2
+  }
+ ],
  "upstage/solar-pro-4-contributor": [
   {
    "cache_read": 0.018,
@@ -4097,11 +4106,11 @@
  ],
  "z-ai/glm-5.4": [
   {
-   "cache_read": 0.18,
-   "host": "us.api.morphllm.com",
-   "id": "morph-glm54",
-   "input": 1.12,
-   "output": 0.9
+   "cache_read": 0.19,
+   "host": "api.inference.net",
+   "id": "glm-5.4",
+   "input": 0.9,
+   "output": 2.4
   }
  ],
  "z-ai/glm-5v-turbo": [

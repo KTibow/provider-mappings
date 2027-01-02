@@ -2162,9 +2162,9 @@
   ],
   "permaslug": "deepseek/deepseek-v4.1-flash-20260910",
   "price": {
-   "cache_read": 0.024,
-   "input": 0.05,
-   "output": 0.24
+   "cache_read": 0.002,
+   "input": 0.13,
+   "output": 0.59
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -3471,9 +3471,9 @@
   ],
   "permaslug": "google/gemma-4-31b-it-20260402",
   "price": {
-   "cache_read": 0.029,
-   "input": 0.059,
-   "output": 0.098
+   "cache_read": 0.042,
+   "input": 0.083,
+   "output": 0.14
   }
  },
  "google/lyria-3-clip-preview": {
@@ -11359,10 +11359,11 @@
   }
  },
  "upstage/solar-mini4": {
-  "delisted": "2026-12-05",
+  "context": 524288,
   "input": [
    "text"
   ],
+  "max_output": 131072,
   "name": "Upstage: Solar Mini 4",
   "output": [
    "text"

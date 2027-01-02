@@ -195,14 +195,6 @@ pin = "pinned"
 model = "google/gemini-3-flash-preview"
 pin = "pinned"
 
-["google/gemini-3-pro-image-preview"]
-model = "google/gemini-3-pro-image-preview"
-pin = "pinned"
-
-["google/gemini-3.1-flash-image-preview"]
-model = "google/gemini-3.1-flash-image-preview"
-pin = "pinned"
-
 ["google/gemini-3.1-flash-lite"]
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
@@ -1155,6 +1147,10 @@ pin = "pinned"
 
 ["upstage/solar-mini-4-5"]
 model = "upstage/solar-mini-4-5"
+pin = "pinned"
+
+["upstage/solar-mini4"]
+model = "upstage/solar-mini4"
 pin = "pinned"
 
 ["upstage/solar-pro4"]

@@ -27,10 +27,6 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
-["deepseek-ai/DeepSeek-V4-Flash"]
-model = "deepseek/deepseek-v4-flash"
-pin = "pinned"
-
 ["deepseek-ai/DeepSeek-V4-Pro"]
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
@@ -45,6 +41,10 @@ pin = "pinned"
 
 ["google/gemma-3-12b-it"]
 model = "google/gemma-3-12b-it"
+pin = "pinned"
+
+["google/gemma-3-4b-it"]
+model = "google/gemma-3-4b-it"
 pin = "pinned"
 
 ["google/gemma-4-26B-A4B-it"]

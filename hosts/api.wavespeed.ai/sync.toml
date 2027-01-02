@@ -276,15 +276,6 @@ operation = "reference-to-video"
 model = "bytedance/seedance-2.6"
 pin = "pinned"
 
-["bytedance/seedance-v1.5-pro/image-to-video"]
-model = "bytedance/seedance-1.5-pro"
-pin = "pinned"
-operation = "image-to-video"
-
-["bytedance/seedance-v1.5-pro/text-to-video"]
-model = "bytedance/seedance-1.5-pro"
-pin = "pinned"
-
 ["bytedance/seedream-v4"]
 model = "bytedance-seed/seedream-4.0"
 pin = "pinned"
@@ -401,20 +392,6 @@ operation = "edit"
 model = "google/gemini-3-pro-image"
 pin = "pinned"
 
-["google/gemini-omni-1.1-flash/image-to-video"]
-model = "google/gemini-omni-1.1-flash"
-pin = "pinned"
-operation = "image-to-video"
-
-["google/gemini-omni-1.1-flash/reference-to-video"]
-model = "google/gemini-omni-1.1-flash"
-pin = "pinned"
-operation = "reference-to-video"
-
-["google/gemini-omni-1.1-flash/text-to-video"]
-model = "google/gemini-omni-1.1-flash"
-pin = "pinned"
-
 ["google/gemini-omni-1.2-flash/image-to-video"]
 model = "google/gemini-omni-1.2-flash"
 pin = "pinned"
@@ -427,20 +404,6 @@ operation = "reference-to-video"
 
 ["google/gemini-omni-1.2-flash/text-to-video"]
 model = "google/gemini-omni-1.2-flash"
-pin = "pinned"
-
-["google/gemini-omni-flash/image-to-video"]
-model = "google/gemini-omni-flash"
-pin = "pinned"
-operation = "image-to-video"
-
-["google/gemini-omni-flash/reference-to-video"]
-model = "google/gemini-omni-flash"
-pin = "pinned"
-operation = "reference-to-video"
-
-["google/gemini-omni-flash/text-to-video"]
-model = "google/gemini-omni-flash"
 pin = "pinned"
 
 ["google/nano-banana-2-lite/edit"]
@@ -488,19 +451,6 @@ operation = "edit"
 model = "google/gemini-3-pro-image-preview"
 pin = "pinned"
 
-["google/veo3"]
-model = "google/veo-3"
-pin = "pinned"
-
-["google/veo3-fast"]
-model = "google/veo-3-fast"
-pin = "pinned"
-
-["google/veo3-fast/image-to-video"]
-model = "google/veo-3-fast"
-pin = "pinned"
-operation = "image-to-video"
-
 ["google/veo3.1-fast/image-to-video"]
 model = "google/veo-3.1-fast"
 pin = "pinned"
@@ -537,11 +487,6 @@ operation = "reference-to-video"
 ["google/veo3.1/text-to-video"]
 model = "google/veo-3.1"
 pin = "pinned"
-
-["google/veo3/image-to-video"]
-model = "google/veo-3"
-pin = "pinned"
-operation = "image-to-video"
 
 ["heygen/avatar-6"]
 model = "heygen/heygen-avatar-6"
@@ -826,15 +771,6 @@ pin = "pinned"
 model = "minimax/speech-2.8-turbo"
 pin = "pinned"
 
-["openai/gpt-image-1.5/edit"]
-model = "openai/gpt-image-1.5"
-pin = "pinned"
-operation = "edit"
-
-["openai/gpt-image-1.5/text-to-image"]
-model = "openai/gpt-image-1.5"
-pin = "pinned"
-
 ["openai/gpt-image-2.5-flare/edit"]
 model = "openai/gpt-image-2.5-flare"
 pin = "pinned"
@@ -878,24 +814,6 @@ operation = "edit"
 
 ["openai/gpt-image-2/text-to-image"]
 model = "openai/gpt-image-2"
-pin = "pinned"
-
-["openai/sora-2-pro/image-to-video"]
-model = "openai/sora-2-pro"
-pin = "pinned"
-operation = "image-to-video"
-
-["openai/sora-2-pro/text-to-video"]
-model = "openai/sora-2-pro"
-pin = "pinned"
-
-["openai/sora-2/image-to-video"]
-model = "openai/sora-2"
-pin = "pinned"
-operation = "image-to-video"
-
-["openai/sora-2/text-to-video"]
-model = "openai/sora-2"
 pin = "pinned"
 
 ["pixverse/pixverse-c1/image-to-video"]
@@ -1096,15 +1014,6 @@ pin = "pinned"
 
 ["wavespeed-ai/z-image/turbo"]
 model = "alibaba/z-image-turbo"
-pin = "pinned"
-
-["x-ai/grok-imagine-image-quality/edit"]
-model = "x-ai/grok-imagine-image-quality"
-pin = "pinned"
-operation = "edit"
-
-["x-ai/grok-imagine-image-quality/text-to-image"]
-model = "x-ai/grok-imagine-image-quality"
 pin = "pinned"
 
 ["x-ai/grok-imagine-image-v2.0/edit"]

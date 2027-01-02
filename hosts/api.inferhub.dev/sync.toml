@@ -303,14 +303,6 @@ pin = "pinned"
 model = "deepseek/deepseek-v4-pro"
 pin = "pinned"
 
-["az/FW-GLM-5.3"]
-model = "z-ai/glm-5.3"
-pin = "pinned"
-
-["az/FW-GLM-5.3-Flash"]
-model = "z-ai/glm-5.3-flash"
-pin = "pinned"
-
 ["az/claude-fable-5"]
 model = "anthropic/claude-fable-5"
 pin = "pinned"
@@ -393,6 +385,10 @@ pin = "pinned"
 
 ["az/gpt-6-luna"]
 model = "openai/gpt-6-luna"
+pin = "pinned"
+
+["az/gpt-6-sol"]
+model = "openai/gpt-6-sol"
 pin = "pinned"
 
 ["az/gpt-6.1-sol"]
@@ -720,10 +716,6 @@ pin = "pinned"
 model = "qwen/qwen3.7-plus"
 pin = "pinned"
 
-["cmc/Qwen/Qwen3.8-Flash"]
-model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
 ["cmc/deepseek/deepseek-v4-flash"]
 model = "deepseek/deepseek-v4-flash"
 pin = "pinned"
@@ -742,18 +734,6 @@ pin = "pinned"
 
 ["cmc/moonshotai/Kimi-K3.1-Pro"]
 model = "moonshotai/kimi-k3.1-pro"
-pin = "pinned"
-
-["cmc/xai/grok-4.7"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-
-["cmc/xiaomi/mimo-v2.6-flash"]
-model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
-["cmc/xiaomi/mimo-v2.6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
 
 ["cmc/z-ai/glm-5.3-flash"]
@@ -1550,18 +1530,6 @@ pin = "pinned"
 model = "minimax/minimax-m4"
 pin = "pinned"
 
-["moon/kimi-k2.6"]
-model = "moonshotai/kimi-k2.6"
-pin = "pinned"
-
-["moon/kimi-k2.7-code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
-["moon/kimi-k3"]
-model = "moonshotai/kimi-k3"
-pin = "pinned"
-
 ["muse-ember-1.0"]
 model = "meta/muse-ember"
 pin = "pinned"
@@ -1718,10 +1686,6 @@ pin = "pinned"
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
-["ocg/deepseek-v4-pro"]
-model = "deepseek/deepseek-v4-pro"
-pin = "pinned"
-
 ["ocg/deepseek-v4.1-flash"]
 model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
@@ -1742,28 +1706,12 @@ pin = "pinned"
 model = "z-ai/glm-5.4"
 pin = "pinned"
 
-["ocg/gpt-5.6-luna"]
-model = "openai/gpt-5.6-luna"
-pin = "pinned"
-
-["ocg/gpt-6-luna"]
-model = "openai/gpt-6-luna"
-pin = "pinned"
-
-["ocg/grok-4.7"]
-model = "x-ai/grok-4.7"
-pin = "pinned"
-
 ["ocg/hy4"]
 model = "tencent/hy4"
 pin = "pinned"
 
 ["ocg/hy4-flash"]
 model = "tencent/hy4-flash"
-pin = "pinned"
-
-["ocg/kimi-k3"]
-model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["ocg/kimi-k3.1-pro"]
@@ -1776,10 +1724,6 @@ pin = "pinned"
 
 ["ocg/mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
-pin = "pinned"
-
-["ocg/mimo-v2.6-pro"]
-model = "xiaomi/mimo-v2.6-pro"
 pin = "pinned"
 
 ["ocg/minimax-m3"]
@@ -1800,18 +1744,6 @@ pin = "pinned"
 
 ["ocg/qwen3.8-flash"]
 model = "qwen/qwen3.8-flash"
-pin = "pinned"
-
-["ocg/qwen3.8-max"]
-model = "~qwen/qwen3.8-max-latest"
-pin = "floating"
-
-["ocg/qwen4-max"]
-model = "qwen/qwen4-max"
-pin = "pinned"
-
-["ocg/step-5"]
-model = "stepfun/step-5"
 pin = "pinned"
 
 ["qwen-image-3.0-pro"]
@@ -1924,6 +1856,18 @@ pin = "pinned"
 
 ["veo-3.1-lite"]
 model = "google/veo-3.1-lite"
+pin = "pinned"
+
+["vtp/deepseek/deepseek-v4.1-flash-1214"]
+model = "deepseek/deepseek-v4.1-flash-1214"
+pin = "pinned"
+
+["vtp/zai/glm-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
+["vtp/zai/glm-5.4"]
+model = "z-ai/glm-5.4"
 pin = "pinned"
 
 ["wan-2.6"]

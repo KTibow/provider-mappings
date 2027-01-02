@@ -87,6 +87,10 @@ pin = "pinned"
 model = "qwen/qwen3-coder-next"
 pin = "pinned"
 
+["TEE/qwen3-vl-30b-a3b-instruct"]
+model = "qwen/qwen3-vl-30b-a3b-instruct"
+pin = "pinned"
+
 ["TEE/qwen3.6-27b"]
 model = "qwen/qwen3.6-27b"
 pin = "pinned"
@@ -1067,10 +1071,6 @@ pin = "pinned"
 
 ["openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking"]
 model = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-pin = "pinned"
-
-["openuncensored/inkling-2-mini-uncensored"]
-model = "thinkingmachines/inkling-2-mini-uncensored"
 pin = "pinned"
 
 ["orca/orcacyber-flash-1.0"]
