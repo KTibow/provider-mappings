@@ -1241,6 +1241,10 @@ model = "qwen/qwen3-next-80b-a3b-instruct"
 pin = "pinned"
 quant = "fp8"
 
+["deepinfra/Qwen/Qwen3-TTS"]
+model = "qwen/qwen3-tts-1.7b"
+pin = "pinned"
+
 ["deepinfra/Qwen/Qwen3-VL-235B-A22B-Instruct"]
 model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"
@@ -4563,6 +4567,10 @@ pin = "pinned"
 model = "qwen/qwen3-next-80b-a3b-instruct"
 pin = "pinned"
 
+["qwen3-tts"]
+model = "qwen/qwen3-tts-1.7b"
+pin = "pinned"
+
 ["qwen3-vl-235b-a22b-instruct"]
 model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"
@@ -5083,10 +5091,6 @@ pin = "pinned"
 
 ["tencent:sg/step-5"]
 model = "stepfun/step-5"
-pin = "pinned"
-
-["tencent:sg/step-5-preview"]
-model = "stepfun/step-5-preview"
 pin = "pinned"
 
 ["tensorx/cloudflare/clef"]

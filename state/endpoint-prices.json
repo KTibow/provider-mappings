@@ -1809,11 +1809,11 @@
  ],
  "minimax/minimax-m3.1-flash": [
   {
-   "cache_read": 0.0075,
-   "host": "api.minimax.io",
-   "id": "MiniMax-M3.1-Flash",
-   "input": 0.075,
-   "output": 0.3
+   "cache_read": 0.0098,
+   "host": "api.venice.ai",
+   "id": "minimax-m3-1-flash",
+   "input": 0.0975,
+   "output": 0.39
   }
  ],
  "minimax/minimax-m4": [
@@ -3964,11 +3964,11 @@
  ],
  "xiaomi/mimo-v2.6-pro": [
   {
-   "cache_read": 0.0032,
-   "host": "us.api.deepinfra.com",
-   "id": "XiaomiMiMo/MiMo-V2.6-Pro",
-   "input": 0.387,
-   "output": 0.783
+   "cache_read": 0.0031,
+   "host": "api.inworld.ai",
+   "id": "inworld/models/mimo-v2.6-pro",
+   "input": 0.3655,
+   "output": 0.7395
   }
  ],
  "xiaomi/mimo-v2.6-pro-ultraspeed": [

@@ -1073,10 +1073,6 @@ pin = "pinned"
 model = "thinkingmachines/inkling-2-mini-uncensored"
 pin = "pinned"
 
-["openuncensored/kimi-k3.1-pro-uncensored"]
-model = "moonshotai/kimi-k3.1-pro-uncensored"
-pin = "pinned"
-
 ["orca/orcacyber-flash-1.0"]
 model = "orcacyber/orcacyber-flash-1.0"
 pin = "pinned"

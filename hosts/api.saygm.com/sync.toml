@@ -175,10 +175,6 @@ pin = "pinned"
 model = "openai/gpt-5.5"
 pin = "pinned"
 
-["gpt-5.5-pro"]
-model = "openai/gpt-5.5-pro"
-pin = "pinned"
-
 ["gpt-5.6-luna"]
 model = "openai/gpt-5.6-luna"
 pin = "pinned"

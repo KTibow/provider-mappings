@@ -1280,6 +1280,10 @@ pin = "pinned"
 model = "google/gemini-4-neon"
 pin = "pinned"
 
+["local/gemma-4-26b-a4b-it"]
+model = "google/gemma-4-26b-a4b-it"
+pin = "pinned"
+
 ["local/glm-4.7-flash"]
 model = "z-ai/glm-4.7-flash"
 pin = "pinned"
@@ -1308,12 +1312,20 @@ pin = "pinned"
 model = "openai/gpt-6.3-astra"
 pin = "pinned"
 
+["local/gpt-oss-120b"]
+model = "openai/gpt-oss-120b"
+pin = "pinned"
+
 ["local/kimi-k3.1-pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["local/minimax-m4"]
 model = "minimax/minimax-m4"
+pin = "pinned"
+
+["local/qwen4-35b-a3b"]
+model = "qwen/qwen4-35b-a3b"
 pin = "pinned"
 
 ["local/qwen4-max"]

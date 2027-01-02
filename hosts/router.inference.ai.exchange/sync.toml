@@ -83,10 +83,6 @@ pin = "pinned"
 model = "cohere/command-a"
 pin = "pinned"
 
-["c4ai-command-r-08-2024"]
-model = "cohere/command-r-08-2024"
-pin = "pinned"
-
 ["c4ai-command-r-plus-08-2024"]
 model = "cohere/command-r-plus-08-2024"
 pin = "pinned"
@@ -959,6 +955,10 @@ model = "meta-llama/llama-3.3-70b-instruct-uncensored"
 pin = "pinned"
 
 ["llama-4-maverick"]
+model = "meta-llama/llama-4-maverick"
+pin = "pinned"
+
+["llama-4-maverick-17b-128e-instruct-fp8"]
 model = "meta-llama/llama-4-maverick"
 pin = "pinned"
 

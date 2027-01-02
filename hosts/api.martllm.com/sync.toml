@@ -207,10 +207,6 @@ pin = "pinned"
 model = "google/gemini-3.1-flash-lite"
 pin = "pinned"
 
-["google/gemini-3.1-flash-lite-image"]
-model = "google/gemini-3.1-flash-lite-image"
-pin = "pinned"
-
 ["google/gemini-3.1-flash-lite-preview"]
 model = "google/gemini-3.1-flash-lite-preview"
 pin = "pinned"
@@ -259,16 +255,8 @@ pin = "pinned"
 model = "google/gemini-helium"
 pin = "pinned"
 
-["google/gemini-nano-banana-2.1"]
-model = "google/gemini-nano-banana-2.1"
-pin = "pinned"
-
 ["google/gemini-omni-1.1-flash"]
 model = "google/gemini-omni-1.1-flash"
-pin = "pinned"
-
-["google/gemini-omni-1.2-flash"]
-model = "google/gemini-omni-1.2-flash"
 pin = "pinned"
 
 ["google/gemma-2-27b-it"]

@@ -1333,6 +1333,14 @@ pin = "pinned"
 model = "qwen/qwen3.8-27b"
 pin = "pinned"
 
+["qwen/qwen3.8-27b-uncensored"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
+["qwen/qwen3.8-27b-uncensored:thinking"]
+model = "qwen/qwen3.8-27b-uncensored"
+pin = "pinned"
+
 ["qwen/qwen3.8-27b:thinking"]
 model = "qwen/qwen3.8-27b"
 pin = "pinned"

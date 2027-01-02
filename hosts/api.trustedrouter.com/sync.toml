@@ -1495,6 +1495,10 @@ pin = "pinned"
 model = "qwen/qwen3-reranker-8b"
 pin = "pinned"
 
+["qwen/qwen3-tts"]
+model = "qwen/qwen3-tts-1.7b"
+pin = "pinned"
+
 ["qwen/qwen3-vl-235b-a22b-instruct"]
 model = "qwen/qwen3-vl-235b-a22b-instruct"
 pin = "pinned"

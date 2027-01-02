@@ -39,16 +39,6 @@ pin = "pinned"
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
 
-["claude-haiku-5-5:free"]
-model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-free = true
-
-["claude-haiku-5-5:free[1m]"]
-model = "anthropic/claude-haiku-5.5"
-pin = "pinned"
-free = true
-
 ["claude-haiku-5-5[1m]"]
 model = "anthropic/claude-haiku-5.5"
 pin = "pinned"
@@ -179,6 +169,10 @@ pin = "pinned"
 model = "deepseek/deepseek-v3.2"
 pin = "pinned"
 
+["deepseek-v4-flash"]
+model = "deepseek/deepseek-v4-flash"
+pin = "pinned"
+
 ["deepseek-v4-flash-0731"]
 model = "deepseek/deepseek-v4-flash-0731"
 pin = "pinned"
@@ -205,11 +199,6 @@ pin = "pinned"
 
 ["deepseek-v4.1-flash-1214:free"]
 model = "deepseek/deepseek-v4.1-flash-1214"
-pin = "pinned"
-free = true
-
-["deepseek-v4.1-flash:free"]
-model = "deepseek/deepseek-v4.1-flash"
 pin = "pinned"
 free = true
 
@@ -276,6 +265,11 @@ pin = "pinned"
 model = "google/gemma-4-31b-it"
 pin = "pinned"
 
+["glm-4.5-air:free"]
+model = "z-ai/glm-4.5-air"
+pin = "pinned"
+free = true
+
 ["glm-4.6"]
 model = "z-ai/glm-4.6"
 pin = "pinned"
@@ -328,11 +322,6 @@ pin = "pinned"
 
 ["gpt-4.1-mini:free"]
 model = "openai/gpt-4.1-mini"
-pin = "pinned"
-free = true
-
-["gpt-4.1:free"]
-model = "openai/gpt-4.1"
 pin = "pinned"
 free = true
 
@@ -437,6 +426,11 @@ pin = "pinned"
 model = "tencent/hy4-flash"
 pin = "pinned"
 
+["hy4flash:free"]
+model = "tencent/hy4-flash"
+pin = "pinned"
+free = true
+
 ["jev-1.13"]
 model = "typesafe/jev-1.13"
 pin = "pinned"
@@ -477,6 +471,11 @@ free = true
 ["mimo-v2.6-flash"]
 model = "xiaomi/mimo-v2.6-flash"
 pin = "pinned"
+
+["mimo-v2.6-flash:free"]
+model = "xiaomi/mimo-v2.6-flash"
+pin = "pinned"
+free = true
 
 ["mimo-v2.6-pro"]
 model = "xiaomi/mimo-v2.6-pro"
@@ -524,6 +523,11 @@ free = true
 model = "meta/muse-wonder"
 pin = "pinned"
 
+["nemotron-3-nano-30b-a3b:free"]
+model = "nvidia/nemotron-3-nano-30b-a3b"
+pin = "pinned"
+free = true
+
 ["nemotron-3-nano-omni-30b-a3b-reasoning:free"]
 model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
 pin = "pinned"
@@ -536,6 +540,11 @@ free = true
 
 ["nemotron-3.5-super-vl:free"]
 model = "nvidia/nemotron-3.5-super-vl"
+pin = "pinned"
+free = true
+
+["nova-3:free"]
+model = "deepgram/nova-3"
 pin = "pinned"
 free = true
 
@@ -634,5 +643,10 @@ free = true
 
 ["voyage-code-4:free"]
 model = "mongodb/voyage-code-4"
+pin = "pinned"
+free = true
+
+["whisper-large-v3-turbo:free"]
+model = "openai/whisper-large-v3-turbo"
 pin = "pinned"
 free = true

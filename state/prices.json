@@ -1423,12 +1423,12 @@
  },
  "deepseek/deepseek-v4.1-flash": {
   "cheapest": {
-   "cache_read": 0.00225,
-   "cache_write": 0.005,
+   "cache_read": 0.00165,
+   "cache_write": 0.0037,
    "host": "inference.coralbricks.ai",
    "id": "deepseek-v4.1-flash-value",
-   "input": 0.005,
-   "output": 0.22
+   "input": 0.0037,
+   "output": 0.1615
   }
  },
  "deepseek/deepseek-v4.1-flash-1017": {
@@ -2140,11 +2140,11 @@
  },
  "google/gemma-4-26b-a4b-it": {
   "cheapest": {
-   "cache_read": 0.0177,
+   "cache_read": 0.012,
    "host": "nano-gpt.com",
-   "id": "google/gemma-4-26b-a4b-it",
-   "input": 0.0354,
-   "output": 0.0943
+   "id": "google/gemma-4-26b-a4b-it:thinking",
+   "input": 0.024,
+   "output": 0.086
   }
  },
  "google/gemma-4-26b-a4b-it-uncensored": {
@@ -5579,11 +5579,11 @@
  },
  "river/river-1-base": {
   "cheapest": {
-   "cache_read": 0.1,
+   "cache_read": 0.05,
    "host": "ai-gateway.kilo.ai",
    "id": "river/river-1-base",
-   "input": 1,
-   "output": 5
+   "input": 0.5,
+   "output": 2.5
   }
  },
  "sakana/fugu-max": {
@@ -6475,8 +6475,8 @@
  "xiaomi/mimo-v2.6-flash": {
   "cheapest": {
    "cache_read": 0.0014,
-   "host": "api.venice.ai",
-   "id": "xiaomi-mimo-v2-6-flash",
+   "host": "router.huggingface.co",
+   "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
    "input": 0.07,
    "output": 0.14
   },
@@ -6491,8 +6491,8 @@
  "xiaomi/mimo-v2.6-flash-mopd": {
   "cheapest": {
    "cache_read": 0.05,
-   "host": "ai-gateway.kilo.ai",
-   "id": "xiaomi/mimo-v2.6-flash-mopd",
+   "host": "api.featherless.ai",
+   "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
    "input": 0.5,
    "output": 1
   }
@@ -6508,9 +6508,9 @@
  },
  "xiaomi/mimo-v2.6-pro": {
   "cheapest": {
-   "cache_read": 0.00306,
-   "host": "router.huggingface.co",
-   "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+   "cache_read": 0.0031,
+   "host": "api.inworld.ai",
+   "id": "inworld/models/mimo-v2.6-pro",
    "input": 0.3655,
    "output": 0.7395
   },

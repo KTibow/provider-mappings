@@ -299,6 +299,14 @@ pin = "pinned"
 model = "anthropic/claude-sonnet-5.5"
 pin = "pinned"
 
+["az/DeepSeek-V4-Pro"]
+model = "deepseek/deepseek-v4-pro"
+pin = "pinned"
+
+["az/FW-GLM-5.3"]
+model = "z-ai/glm-5.3"
+pin = "pinned"
+
 ["az/FW-GLM-5.3-Flash"]
 model = "z-ai/glm-5.3-flash"
 pin = "pinned"
@@ -449,10 +457,6 @@ pin = "pinned"
 
 ["cb/kimi-k3"]
 model = "moonshotai/kimi-k3"
-pin = "pinned"
-
-["cb/kimi-k3.1-pro"]
-model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
 
 ["cb/kimi-k3.2-flash"]
@@ -736,10 +740,6 @@ pin = "pinned"
 model = "meituan/longcat-2.0"
 pin = "pinned"
 
-["cmc/moonshotai/Kimi-K2.7-Code"]
-model = "moonshotai/kimi-k2.7-code"
-pin = "pinned"
-
 ["cmc/moonshotai/Kimi-K3.1-Pro"]
 model = "moonshotai/kimi-k3.1-pro"
 pin = "pinned"
@@ -762,10 +762,6 @@ pin = "pinned"
 
 ["cmc/zai-org/GLM-5.2"]
 model = "z-ai/glm-5.2"
-pin = "pinned"
-
-["cmc/zai-org/GLM-5.3"]
-model = "z-ai/glm-5.3"
 pin = "pinned"
 
 ["cx/gpt-5.6-luna"]
@@ -1552,6 +1548,18 @@ pin = "pinned"
 
 ["mmcn/MiniMax-M4"]
 model = "minimax/minimax-m4"
+pin = "pinned"
+
+["moon/kimi-k2.6"]
+model = "moonshotai/kimi-k2.6"
+pin = "pinned"
+
+["moon/kimi-k2.7-code"]
+model = "moonshotai/kimi-k2.7-code"
+pin = "pinned"
+
+["moon/kimi-k3"]
+model = "moonshotai/kimi-k3"
 pin = "pinned"
 
 ["muse-ember-1.0"]
